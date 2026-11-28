@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Un millón de dólares hoy… o un centavo que se duplica cada día por 30 días?", "¿Un millón de dólares hoy, o un centavo que se duplica cada día, por treinta días?"]],
+   "elements": [
+    {"type":"big","text":"$1.000.000","size":160,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"o","size":80,"color":"grey","at":0},
+    {"type":"big","text":"1 CENTAVO","size":170,"color":"a","at":0.1},
+    {"type":"text","text":"que se duplica 30 días","size":72,"color":"white","hl":["duplica"],"at":0.2}
+   ]},
+  {"say": [["Elige rápido. Casi todos agarran el millón.", "Elige rápido. Casi todos agarran el millón."], ["Y al día 20, el centavo va por apenas…", "Y al día veinte, el centavo va por apenas…"]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":260,"color":"c","at":0},
+    {"type":"text","text":"DÍA 20","size":110,"color":"white","at":"s1"},
+    {"type":"big","count_to":5242,"prefix":"$","size":220,"color":"b","at":"s1+1.2"}
+   ]},
+  {"say": [["Cinco mil dólares. Parece un fracaso.", "Cinco mil dólares. Parece un fracaso."], ["Pero aquí viene lo bueno…", "Pero aquí viene lo bueno…"]],
+   "elements": [
+    {"type":"big","text":"FRACASO","size":195,"color":"b","shake":true,"at":"s0+1.0"},
+    {"type":"text","text":"pero aquí viene lo bueno…","size":80,"color":"white","hl":["bueno"],"at":"s1"}
+   ]},
+  {"say": [["Día 28: pasa el millón.", "Día veintiocho: pasa el millón."], ["Día 30: más de cinco millones.", "Día treinta: más de cinco millones."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":240,"color":"d","at":0},
+    {"type":"text","text":"DÍA 28: pasa el millón","size":80,"color":"white","hl":["millón"],"at":0.1},
+    {"type":"text","text":"DÍA 30","size":100,"color":"d","at":"s1"},
+    {"type":"big","count_to":5368709,"prefix":"$","size":170,"color":"yellow","shake":true,"at":"s1+0.5"}
+   ]},
+  {"say": [["Así funciona la constancia: lo grande llega al final.", "Así funciona la constancia: lo grande llega al final."], ["Y casi todos se rinden antes.", "Y casi todos se rinden antes."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"a","at":0},
+    {"type":"text","text":"Lo grande llega al final","size":100,"color":"white","hl":["final"],"at":0.2},
+    {"type":"text","text":"casi todos se rinden antes","size":72,"color":"b","at":"s1"}
+   ]},
+  {"say": [["¿Cuál elegiste? Escribe millón o centavo.", "¿Cuál elegiste? Escribe: millón, o centavo."], ["Y ahora piénsalo otra vez:", "Y ahora, piénsalo otra vez."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"¿MILLÓN o CENTAVO?","size":100,"color":"white","hl":["millón","centavo"],"at":0.2},
+    {"type":"text","text":"Escríbelo abajo","size":64,"color":"d","at":0.5},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
