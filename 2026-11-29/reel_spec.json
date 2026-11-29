@@ -1,0 +1,358 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tienes iPhone? El jefe de Telegram lanzó una alerta:",
+     "¿Tienes áifon? El jefe de Telegram, lanzó una alerta:"
+    ],
+    [
+     "dice que los están hackeando en masa.",
+     "dice que los están jaqueando, en masa."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "ALERTA iPHONE",
+     "size": 100,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Telegram lanza un aviso",
+     "size": 66,
+     "at": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 300,
+     "color": "b",
+     "at": 0.6
+    },
+    {
+     "type": "big",
+     "text": "HACKEOS",
+     "size": 180,
+     "color": "yellow",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El 27 de noviembre, Pavel Durov escribió en X:",
+     "El veintisiete de noviembre, Pável Dúrov, escribió en equis:"
+    ],
+    [
+     "si tu iOS está un poco viejo, tus datos están en riesgo,",
+     "si tu ái o es está un poco viejo, tus datos están en riesgo,"
+    ],
+    [
+     "y basta con abrir una página web.",
+     "y basta, con abrir una página web."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué pasó?",
+     "size": 110,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "list",
+     "items": [
+      "Pavel Durov, CEO de Telegram, lo dijo en X",
+      "iOS desactualizado: tus datos en riesgo",
+      "Basta con abrir una página web"
+     ],
+     "size": 52,
+     "at": "s0+0.4",
+     "step": 2.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Telegram ya avisa a sus usuarios con iOS viejo.",
+     "Telegram ya avisa, a sus usuarios con ái o es viejo."
+    ],
+    [
+     "Pero ojo: Durov no mostró pruebas, y Apple no ha confirmado un ataque nuevo.",
+     "Pero ojo: Dúrov no mostró pruebas, y Apple no ha confirmado un ataque nuevo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que se sabe",
+     "size": 96,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Avisa a quien tenga iOS viejo",
+     "size": 58,
+     "at": "s0+0.5"
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Sin pruebas",
+      "Apple: sin confirmar"
+     ],
+     "size": 44,
+     "step": 0.8,
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Lo seguro: la versión más reciente es iOS 27.2.1.",
+     "Lo seguro: la versión más reciente, es ái o es veintisiete punto dos punto uno."
+    ],
+    [
+     "Y hay parches para modelos viejos.",
+     "Y hay parches, para modelos viejos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "La versión segura",
+     "size": 92,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "iOS 27.2.1",
+     "size": 170,
+     "color": "yellow",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "Modelos viejos: iOS 26.7.3 o 18.7.12",
+     "size": 54,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Qué hacer: entra a Ajustes, General, Actualización de software,",
+     "Qué hacer: entra a Ajustes, General, Actualización de software,"
+    ],
+    [
+     "instala lo que haya, y activa las actualizaciones automáticas.",
+     "instala lo que haya, y activa las actualizaciones automáticas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "QUÉ HACER",
+     "size": 110,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 250,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ajustes > General > Actualización de software",
+      "Instala la última versión",
+      "Activa las actualizaciones automáticas"
+     ],
+     "size": 52,
+     "at": "s0+0.6",
+     "step": 2.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso: este año, Apple ha corregido 707 fallas del iPhone.",
+     "Dato curioso: este año, Apple ha corregido setecientas siete fallas del áifon."
+    ],
+    [
+     "Más del doble que en todo 2025.",
+     "Más del doble, que en todo el dos mil veinticinco."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "bsod",
+     "size": 240,
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "707",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+2.6"
+    },
+    {
+     "type": "bar",
+     "label": "Fallas corregidas en 2025",
+     "value": 334,
+     "max": 707,
+     "unit": "",
+     "color": "grey",
+     "at": "s1"
+    },
+    {
+     "type": "bar",
+     "label": "Fallas corregidas en 2026",
+     "value": 707,
+     "max": 707,
+     "unit": "",
+     "color": "c",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y solo en agosto, Apple avisó a usuarios de 110 países",
+     "Y solo en agosto, Apple avisó a usuarios de ciento diez países,"
+    ],
+    [
+     "que podían ser blanco de software espía.",
+     "que podían ser blanco de software espía."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "map",
+     "size": 260,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "110",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+2.2"
+    },
+    {
+     "type": "text",
+     "text": "países recibieron alertas de espionaje de Apple",
+     "size": 56,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y en 2026, Apple ya sacó parches en 13 fechas distintas.",
+     "Y en el dos mil veintiséis, Apple ya sacó parches, en trece fechas distintas."
+    ],
+    [
+     "¿Ya actualizaste? Te leo en los comentarios. Sígueme para más noticias tech.",
+     "¿Ya actualizaste? Te leo en los comentarios. Sígueme, para más noticias tec."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #3",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 220,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "13",
+     "size": 180,
+     "color": "yellow",
+     "at": "s0+2.6"
+    },
+    {
+     "type": "text",
+     "text": "fechas con parches en 2026",
+     "size": 54,
+     "at": "s0+2.9"
+    },
+    {
+     "type": "text",
+     "text": "¿Ya actualizaste tu iPhone?",
+     "size": 70,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  }
+ ]
+}
