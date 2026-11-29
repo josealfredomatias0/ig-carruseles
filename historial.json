@@ -589,5 +589,26 @@
   ],
   "metricool_post_id": 445308901,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-29",
+  "tema": "Pavel Durov (CEO de Telegram) avisa en X (27 nov.) que iPhones con iOS desactualizado están siendo hackeados en masa y que basta abrir una web; Telegram muestra alerta a usuarios con iOS viejo; sin pruebas ni falla nombrada, Apple no confirmó ataque nuevo; versiones al día: iOS 27.2.1, 26.7.3, 18.7.12; consejos para actualizar",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "Telegram",
+   "Pavel Durov",
+   "iPhone",
+   "iOS 27.2.1",
+   "Apple",
+   "hackeo",
+   "actualizar"
+  ],
+  "datos_curiosos": [
+   "Apple ha corregido 707 fallas del iPhone en 2026 vs 334 en todo 2025 (9to5Mac)",
+   "En agosto Apple envió alertas de spyware a usuarios de 110 países (9to5Mac)",
+   "Apple publicó parches de seguridad de iOS en 13 fechas en 2026 (9to5Mac)"
+  ],
+  "metricool_post_id": 446266279,
+  "formato": "reel"
  }
 ]
