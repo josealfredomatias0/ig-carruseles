@@ -1,0 +1,342 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "Bitcoin acaba de tener su peor mes en más de cuatro años.",
+     "Bítcoin, acaba de tener su peor mes, en más de cuatro años."
+    ],
+    [
+     "Cayó más de un veintitrés por ciento.",
+     "Cayó más de un veintitrés por ciento."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "BITCOIN",
+     "size": 80,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trend_down",
+     "size": 300,
+     "color": "b",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "-23%",
+     "size": 220,
+     "color": "b",
+     "at": 0.9
+    },
+    {
+     "type": "text",
+     "text": "Su peor mes desde junio de 2022",
+     "size": 60,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pasó de unos 77 mil dólares a menos de 60 mil.",
+     "Pasó de unos setenta y siete mil dólares, a menos de sesenta mil."
+    ],
+    [
+     "Salió dinero de los fondos, y se teme una subida de tasas.",
+     "Salió dinero de los fondos, y se teme una subida de tasas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué pasó?",
+     "size": 100,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 260,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Inicio de mes: ~US$77,500",
+      "Fin de mes: menos de US$60,000",
+      "Salida récord de dinero de fondos (ETF)",
+      "Miedo a que la Fed suba las tasas"
+     ],
+     "size": 52,
+     "step": 1.2,
+     "at": "s0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se esfumaron más de trescientos cincuenta mil millones de dólares.",
+     "Se esfumaron más de trescientos cincuenta mil millones de dólares."
+    ],
+    [
+     "Y los fondos ETF tuvieron su peor mes de retiros.",
+     "Y los fondos e te efe, tuvieron su peor mes de retiros."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "El golpe",
+     "size": 100,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "tag",
+     "size": 250,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "-US$350 mil M",
+     "size": 140,
+     "color": "yellow",
+     "at": "s0+1.0"
+    },
+    {
+     "type": "bar",
+     "label": "Retiros de fondos ETF (US$)",
+     "value": 5.8,
+     "max": 6.5,
+     "unit": " mil millones",
+     "color": "b",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El jefe de Coinbase cree que ya tocó fondo. Nadie lo sabe.",
+     "El jefe de Cóinbeis, cree que ya tocó fondo. Nadie lo sabe."
+    ],
+    [
+     "Si inviertes, solo lo que puedas perder.",
+     "Si inviertes, solo lo que puedas perder."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Y ahora qué?",
+     "size": 100,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 260,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Arriesga solo lo que puedes perder",
+      "Nada de “ganancias garantizadas”",
+      "Las cripto suben y bajan fuerte"
+     ],
+     "size": 46,
+     "step": 1.0,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso uno: en dos mil diez, alguien pagó diez mil bitcoins por dos pizzas.",
+     "Dato curioso uno: en dos mil diez, alguien pagó diez mil bítcoins, por dos pizzas."
+    ],
+    [
+     "Hoy valdrían unos seiscientos millones de dólares.",
+     "Hoy valdrían unos seiscientos millones de dólares."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 80,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "cart",
+     "size": 260,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "2010: dos pizzas = 10,000 bitcoins",
+     "size": 56,
+     "at": "s0+2.0"
+    },
+    {
+     "type": "big",
+     "text": "~US$600 M",
+     "size": 180,
+     "color": "yellow",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso dos: el primer bloque de bitcoin nació el tres de enero de dos mil nueve,",
+     "Dato curioso dos: el primer bloque de bítcoin, nació el tres de enero de dos mil nueve,"
+    ],
+    [
+     "con un titular escondido sobre el rescate a los bancos.",
+     "con un titular escondido, sobre el rescate a los bancos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 80,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 260,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "3/1/2009",
+     "size": 170,
+     "color": "yellow",
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "Lleva escondido un titular de The Times sobre el rescate a los bancos",
+     "size": 54,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso tres: nadie sabe quién es Satoshi Nakamoto, su creador.",
+     "Dato curioso tres: nadie sabe quién es Satoshi Nakamoto, su creador."
+    ],
+    [
+     "Y solo existirán veintiún millones de bitcoins.",
+     "Y solo existirán veintiún millones de bítcoins."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #3",
+     "size": 80,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "¿Quién es Satoshi Nakamoto? Nadie lo sabe",
+     "size": 64,
+     "at": "s0+1.5"
+    },
+    {
+     "type": "big",
+     "text": "21 millones",
+     "size": 160,
+     "color": "yellow",
+     "at": "s1+0.6"
+    },
+    {
+     "type": "text",
+     "text": "Máximo de bitcoins que existirán",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Comprarías bitcoin ahora, o ni loco? Te leo en los comentarios.",
+     "¿Comprarías bítcoin ahora, o ni loco? Te leo en los comentarios."
+    ],
+    [
+     "Sígueme para más noticias tech.",
+     "Sígueme, para más noticias tec."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 300,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Comprarías bitcoin ahora?",
+     "size": 84,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Sígueme para más noticias tech",
+     "size": 62,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  }
+ ],
+ "speed": 1.15
+}
