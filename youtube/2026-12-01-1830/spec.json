@@ -1,0 +1,45 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Sueldo fijo, o tu propio negocio?", "¿Sueldo fijo, o tu propio negocio?"], ["Solo puedes elegir uno.", "Solo puedes elegir uno."]],
+   "elements": [
+    {"type":"big","text":"FIJO","size":240,"color":"a","shake":true,"at":0},
+    {"type":"text","text":"o","size":90,"color":"white","at":0},
+    {"type":"big","text":"NEGOCIO","size":180,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"Solo puedes elegir uno","size":72,"color":"yellow","hl":["uno"],"at":"s1"}
+   ]},
+  {"say": [["El sueldo fijo te da paz: sabes lo que entra cada quincena.", "El sueldo fijo te da paz. Sabes lo que entra cada quincena."], ["Pero tu techo lo pone otro.", "Pero tu techo, lo pone otro."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":260,"color":"a","at":0},
+    {"type":"text","text":"Sueldo fijo","size":110,"color":"a","at":0.2},
+    {"type":"list","items":["Paz","Quincena segura"],"size":72,"step":0.35,"at":"s0+1.0"},
+    {"type":"text","text":"Pero tu techo lo pone otro","size":70,"color":"b","hl":["otro"],"at":"s1"}
+   ]},
+  {"say": [["Tu negocio, tu colmado, tu idea, no tiene techo.", "Tu negocio, tu colmado, tu idea, no tiene techo."], ["Pero si un mes no vendes, no cobras.", "Pero si un mes no vendes, no cobras."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"d","at":0},
+    {"type":"big","text":"SIN TECHO","size":180,"color":"d","at":"s0+1.6"},
+    {"type":"text","text":"si no vendes, no cobras","size":76,"color":"b","hl":["no","cobras"],"at":"s1"}
+   ]},
+  {"say": [["Y aquí viene lo bueno: los dos tienen precio.", "Y aquí viene lo bueno. Los dos, tienen precio."], ["Uno te cobra en sueños. El otro, en tranquilidad.", "Uno te cobra en sueños. El otro, en tranquilidad."]],
+   "elements": [
+    {"type":"big","text":"LOS DOS","size":200,"color":"c","shake":true,"at":"s0+1.0"},
+    {"type":"text","text":"tienen precio","size":96,"color":"white","hl":["precio"],"at":"s0+1.3"},
+    {"type":"chips","pieces":["SUEÑOS","PAZ MENTAL"],"at":"s1"}
+   ]},
+  {"say": [["No hay camino sin riesgo. Solo elige qué precio quieres pagar.", "No hay camino sin riesgo. Solo elige, qué precio quieres pagar."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":270,"color":"yellow","at":0},
+    {"type":"text","text":"No hay camino sin riesgo","size":74,"color":"white","hl":["riesgo"],"at":0.2},
+    {"type":"text","text":"Elige qué precio pagas","size":84,"color":"d","hl":["precio"],"at":"s0+1.6"}
+   ]},
+  {"say": [["¿Cuál eliges tú? Escribe: fijo, o negocio.", "¿Cuál eliges tú? Escribe: fijo, o negocio."], ["Pero ojo, solo puedes elegir uno.", "Pero ojo, solo puedes elegir uno."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":250,"color":"b","at":0},
+    {"type":"text","text":"¿FIJO o NEGOCIO?","size":110,"color":"white","hl":["fijo","negocio"],"at":0.2},
+    {"type":"text","text":"Escríbelo abajo","size":70,"color":"yellow","at":0.5},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
