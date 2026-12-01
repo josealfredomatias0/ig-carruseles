@@ -1,0 +1,67 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Eres médico u odontólogo y quieres especializarte?", "¿Eres médico u odontólogo, y quieres especializarte?"]],
+   "elements": [
+    {"type": "text", "text": "Médicos y odontólogos", "size": 72, "color": "yellow", "at": 0},
+    {"type": "text", "text": "RESIDENCIAS", "size": 130, "weight": "bold", "color": "white", "at": 0.5},
+    {"type": "big", "text": "2027", "size": 230, "color": "d", "at": 0.9},
+    {"type": "text", "text": "inscripciones abiertas", "size": 70, "weight": "bold", "color": "a", "at": 1.4}
+   ]
+  },
+  {
+   "say": [["El MESCyT y la UASD abrieron las inscripciones", "El mescyt, y la uásd, abrieron las inscripciones"],
+           ["para el Examen Nacional Único de Residencias Médicas.", "para el Examen Nacional Único, de Residencias Médicas."]],
+   "elements": [
+    {"type": "text", "text": "MESCyT · UASD", "size": 70, "color": "a", "at": 0},
+    {"type": "text", "text": "Examen Nacional Único", "size": 92, "weight": "bold", "color": "yellow", "at": "s1"},
+    {"type": "text", "text": "de Residencias Médicas 2027", "size": 64, "weight": "bold", "color": "white", "at": "s1+0.6"},
+    {"type": "chips", "pieces": ["Medicina", "Odontología"], "at": "s1+1.4"}
+   ]
+  },
+  {
+   "say": [["Es la prueba para optar por una plaza de especialidad.", "Es la prueba para optar por una plaza de especialidad."],
+           ["Cuesta tres mil pesos y se paga en línea.", "Cuesta tres mil pesos, y se paga en línea."]],
+   "elements": [
+    {"type": "text", "text": "Tu puerta a la especialidad", "size": 70, "color": "white", "at": 0},
+    {"type": "gap", "h": 30},
+    {"type": "big", "text": "RD$3,000", "size": 200, "color": "d", "at": "s1+0.3"},
+    {"type": "text", "text": "costo del examen", "size": 62, "color": "grey", "at": "s1+0.9"},
+    {"type": "text", "text": "Pago en línea, transferencia o tarjeta", "size": 52, "weight": "med", "color": "a", "at": "s1+1.5"}
+   ]
+  },
+  {
+   "say": [["Es para graduados en medicina u odontología, dominicanos y extranjeros.", "Es para graduados en medicina u odontología, dominicanos y extranjeros."],
+           ["Todo el registro es en línea, y el examen es el 7 de marzo en la UASD.", "Todo el registro es en línea, y el examen, es el siete de marzo, en la uásd."]],
+   "elements": [
+    {"type": "text", "text": "Lo que debes saber", "size": 80, "color": "a", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Graduados en Medicina u Odontología", "Dominicanos y extranjeros", "Registro y documentos 100% en línea", "Examen: 7 de marzo de 2027 (UASD)"], "size": 54, "step": 1.4, "at": 0.4}
+   ]
+  },
+  {
+   "say": [["Las inscripciones cierran el 31 de enero de 2027.", "Las inscripciones cierran, el treinta y uno de enero, de dos mil veintisiete."],
+           ["Se esperan unos 7,000 aspirantes: no lo dejes para última hora.", "Se esperan unos siete mil aspirantes. No lo dejes para última hora."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 80, "color": "grey", "at": 0},
+    {"type": "big", "text": "31 ENE 2027", "size": 170, "color": "b", "at": 0.6},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "~7,000 aspirantes esperados", "size": 64, "weight": "bold", "color": "yellow", "at": "s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
