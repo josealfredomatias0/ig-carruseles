@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Quieres hacer tu maestría en Europa con beca?", "¿Quieres hacer tu maestría en Europa, con beca?"]],
+   "elements": [
+    {"type": "text", "text": "Maestría en Países Bajos", "size": 72, "color": "yellow", "at": 0},
+    {"type": "big", "text": "BECA", "size": 230, "color": "d", "at": 0.5},
+    {"type": "text", "text": "hasta €22,000", "size": 96, "weight": "bold", "color": "white", "at": 1.0}
+   ]
+  },
+  {
+   "say": [["La Universidad de Twente, en Países Bajos,", "La Universidad de Tuente, en Países Bajos,"],
+           ["tiene abierta su beca UTS para maestrías que inician en septiembre de 2027.", "tiene abierta su beca u te ese, para maestrías que inician en septiembre, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Universidad de Twente", "size": 84, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Países Bajos", "size": 60, "color": "grey", "at": 0.4},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "University of Twente Scholarship", "size": 64, "weight": "bold", "color": "yellow", "at": "s1"},
+    {"type": "chips", "pieces": ["Maestría", "Inicio: sept. 2027"], "at": "s1+1.2"}
+   ]
+  },
+  {
+   "say": [["La beca va de tres mil a veintidós mil euros para un año de estudios.", "La beca va de tres mil, a veintidós mil euros, para un año de estudios."]],
+   "elements": [
+    {"type": "text", "text": "Monto de la beca", "size": 70, "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "big", "text": "€3,000", "size": 190, "color": "d", "at": 0.6},
+    {"type": "text", "text": "a", "size": 60, "color": "grey", "at": 1.6},
+    {"type": "big", "text": "€22,000", "size": 190, "color": "d", "at": 2.0}
+   ]
+  },
+  {
+   "say": [["Es para estudiantes de fuera de la Unión Europea, como los dominicanos.", "Es para estudiantes de fuera de la Unión Europea, como los dominicanos."],
+           ["Debes estar entre el cinco y el diez por ciento mejor de tu promoción, y tener admisión a la maestría.", "Debes estar entre el cinco y el diez por ciento mejor de tu promoción, y tener admisión a la maestría."]],
+   "elements": [
+    {"type": "text", "text": "Requisitos clave", "size": 80, "color": "a", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Estudiantes de fuera de la UE", "Top 5–10% de tu promoción", "Admisión (aunque sea condicional) a una maestría de Twente", "Primero aplicas a la maestría, luego a la beca"], "size": 52, "step": 1.5, "at": 0.4}
+   ]
+  },
+  {
+   "say": [["La fecha límite es el primero de abril de 2027,", "La fecha límite es el primero de abril, de dos mil veintisiete,"],
+           ["pero primero debes aplicar a la maestría, así que empieza ya.", "pero primero debes aplicar a la maestría, así que empieza ya."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 80, "color": "grey", "at": 0},
+    {"type": "big", "text": "1 ABR 2027", "size": 180, "color": "yellow", "at": 0.6},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Aplica primero a la maestría", "size": 64, "weight": "bold", "color": "b", "at": "s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
