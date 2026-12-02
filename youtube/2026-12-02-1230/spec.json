@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Tu celular te roba concentración…", "Tu celular te roba concentración."], ["aunque no lo toques.", "Aunque no lo toques."]],
+   "elements": [
+    {"type":"big","text":"CELULAR","size":195,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"te roba concentración","size":86,"color":"white","hl":["concentración"],"at":0},
+    {"type":"text","text":"aunque no lo toques","size":80,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["Un estudio de la Universidad de Texas probó a casi 800 personas.", "Un estudio de la Universidad de Texas, probó a casi ochocientas personas."]],
+   "elements": [
+    {"type":"icon","name":"magnifier","size":250,"color":"a","at":0},
+    {"type":"big","count_to":800,"prefix":"~","size":220,"color":"a","at":"s0+1.6"},
+    {"type":"text","text":"personas · Universidad de Texas, 2017","size":52,"color":"grey","at":"s0+1.9"}
+   ]},
+  {"say": [["Unos con el celular en la mesa, otros en otro cuarto.", "Unos, con el celular en la mesa. Otros, en otro cuarto."], ["Y aquí viene lo bueno…", "Y aquí viene lo bueno."]],
+   "elements": [
+    {"type":"list","items":["En la mesa","En el bolsillo","En otro cuarto"],"size":80,"step":0.45,"at":0.2},
+    {"type":"text","text":"¿Quién rindió mejor?","size":90,"color":"c","hl":["mejor"],"at":"s1"}
+   ]},
+  {"say": [["Los del otro cuarto rindieron mejor en las pruebas.", "Los del otro cuarto, rindieron mejor en las pruebas."], ["Aunque el celular estuviera en silencio y boca abajo.", "Aunque el celular estuviera en silencio, y boca abajo."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"big","text":"OTRO CUARTO","size":128,"color":"d","shake":true,"at":"s0+0.3"},
+    {"type":"text","text":"en silencio y boca abajo, igual","size":58,"color":"b","hl":["igual"],"at":"s1"}
+   ]},
+  {"say": [["Según los autores, tu mente gasta energía solo en no agarrarlo.", "Según los autores, tu mente gasta energía, solo en no agarrarlo."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":270,"color":"yellow","at":0},
+    {"type":"text","text":"Tu mente gasta energía solo en NO agarrarlo","size":92,"color":"white","hl":["energía","no"],"at":0.3}
+   ]},
+  {"say": [["¿Dónde está tu celular ahora? Mano, mesa o bolsillo.", "¿Dónde está tu celular ahora mismo? Escribe: mano, mesa, o bolsillo."], ["Porque aunque no lo toques…", "Porque aunque no lo toques..."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"c","at":0},
+    {"type":"text","text":"¿Dónde está tu celular AHORA?","size":96,"color":"white","hl":["ahora"],"at":0.2},
+    {"type":"chips","pieces":["mano","mesa","bolsillo"],"at":"s0+1.5"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
