@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Dentro de un año vas a desear haber empezado hoy.", "Dentro de un año, vas a desear haber empezado hoy."]],
+   "elements": [
+    {"type":"big","text":"1 AÑO","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"vas a desear haber empezado","size":80,"color":"white","at":0},
+    {"type":"text","text":"HOY","size":130,"color":"yellow","at":"s0+1.4"}
+   ]},
+  {"say": [["Porque el año va a pasar igual…", "Porque el año va a pasar igual."], ["empieces o no.", "Empieces, o no."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":280,"color":"a","at":0},
+    {"type":"big","count_to":365,"size":220,"color":"a","at":0.2},
+    {"type":"text","text":"días pasan igual","size":90,"color":"white","hl":["igual"],"at":"s1"}
+   ]},
+  {"say": [["Diez minutos al día, en un año…", "Diez minutos al día, en un año..."], ["son más de sesenta horas.", "son más de sesenta horas."]],
+   "elements": [
+    {"type":"text","text":"10 minutos al día","size":96,"color":"white","hl":["10"],"at":0.1},
+    {"type":"icon","name":"rocket","size":240,"color":"d","at":0.2},
+    {"type":"big","count_to":60,"prefix":"+","suffix":" HORAS","size":160,"color":"d","shake":true,"at":"s1"}
+   ]},
+  {"say": [["No te falta talento. Te falta el día uno.", "No te falta talento. Te falta el día uno."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":270,"color":"b","at":0},
+    {"type":"text","text":"No te falta talento","size":96,"color":"grey","at":0.2},
+    {"type":"big","text":"DÍA 1","size":240,"color":"yellow","shake":true,"at":"s0+1.5"}
+   ]},
+  {"say": [["El lunes no existe. Existe hoy.", "El lunes no existe. Existe hoy."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":260,"color":"c","at":0},
+    {"type":"text","text":"El lunes no existe","size":110,"color":"white","hl":["lunes"],"at":0.2},
+    {"type":"text","text":"Existe HOY","size":120,"color":"c","hl":["hoy"],"at":"s0+1.2"}
+   ]},
+  {"say": [["¿Qué llevas meses diciendo que empiezas? Escríbelo en una palabra.", "¿Qué llevas meses diciendo que empiezas? Escríbelo, en una palabra."], ["Porque dentro de un año…", "Porque dentro de un año..."]],
+   "elements": [
+    {"type":"icon","name":"question","size":240,"color":"yellow","at":0},
+    {"type":"text","text":"¿Qué llevas meses posponiendo?","size":92,"color":"white","hl":["posponiendo"],"at":0.2},
+    {"type":"text","text":"Escríbelo en 1 palabra","size":72,"color":"d","at":"s0+1.8"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
