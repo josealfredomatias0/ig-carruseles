@@ -1,0 +1,331 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "Meta acaba de lanzar un aparato con IA del tamaño de un llavero.",
+     "Meta acaba de lanzar un aparato con i a, del tamaño de un llavero."
+    ],
+    [
+     "Y para comprarlo, tienes que pedírselo a la propia IA.",
+     "Y para comprarlo, tienes que pedírselo a la propia i a."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "NUEVO GADGET DE META",
+     "size": 72,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "chip",
+     "size": 300,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "Muse Charm",
+     "size": 150,
+     "color": "yellow",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Se compra pidiéndoselo a la IA",
+     "size": 62,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es un mini aparato con pantalla, que cuelga de tu llavero.",
+     "Es un mini aparato con pantalla, que cuelga de tu llavero."
+    ],
+    [
+     "Le hablas, y te escribe correos y agenda citas, con su propio 5G.",
+     "Le hablas, y te escribe correos, y agenda citas, con su propio cinco ge."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué es?",
+     "size": 100,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 250,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Pantalla táctil de unas 2 pulgadas",
+      "Correos, recordatorios y citas",
+      "Trae su propio 5G"
+     ],
+     "size": 52,
+     "step": 1.6,
+     "at": "s0+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Cuesta 299 dólares, con hasta un año de 5G gratis, según reportes.",
+     "Cuesta doscientos noventa y nueve dólares, con hasta un año de cinco ge gratis, según reportes."
+    ],
+    [
+     "Y Muse ya tiene más de diez millones de usuarios.",
+     "Y Miús, ya tiene más de diez millones de usuarios."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Los números",
+     "size": 96,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "tag",
+     "size": 250,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "US$299",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+0.6"
+    },
+    {
+     "type": "text",
+     "text": "Hasta 12 meses de 5G gratis (Verizon, según reportes)",
+     "size": 48,
+     "weight": "med",
+     "color": "grey",
+     "at": "s0+2.5"
+    },
+    {
+     "type": "text",
+     "text": "Muse: +10 millones de usuarios",
+     "size": 60,
+     "color": "a",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Lo raro: no lo compras en la web, se lo pides a Muse en su app.",
+     "Lo raro: no lo compras en la web, se lo pides a Miús, en su app."
+    ],
+    [
+     "Por ahora, solo en Estados Unidos.",
+     "Por ahora, solo en Estados Unidos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo más raro",
+     "size": 100,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "cart",
+     "size": 250,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "En la web: solo “Avísame”",
+      "Se lo pides a Muse en su app",
+      "Solo en EE. UU., por ahora",
+      "Tiendas de Meta: desde el 3 dic."
+     ],
+     "size": 52,
+     "step": 1.3,
+     "at": "s0+0.3"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso: lo comparan con el Tamagotchi, que Bandai lanzó en 1996.",
+     "Dato curioso: lo comparan con el Tamagóchi, que Bandái lanzó en mil novecientos noventa y seis."
+    ],
+    [
+     "Tamago significa huevo en japonés.",
+     "Tamágo, significa huevo, en japonés."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 84,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 250,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "1996",
+     "size": 200,
+     "color": "yellow",
+     "at": "s0+2.6"
+    },
+    {
+     "type": "text",
+     "text": "“Tamago” = huevo en japonés",
+     "size": 64,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato dos: en 2025, el Tamagotchi superó los cien millones de unidades.",
+     "Dato dos: en el dos mil veinticinco, el Tamagóchi superó los cien millones de unidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 84,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 260,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "100 M",
+     "size": 210,
+     "color": "yellow",
+     "at": "s0+2.4"
+    },
+    {
+     "type": "text",
+     "text": "Tamagotchis enviados al mundo (agosto 2025)",
+     "size": 54,
+     "at": "s0+2.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato tres: en 1997, escuelas de varios países lo prohibieron.",
+     "Dato tres: en mil novecientos noventa y siete, escuelas de varios países, lo prohibieron."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #3",
+     "size": 84,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "gavel",
+     "size": 260,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "1997",
+     "size": 200,
+     "color": "b",
+     "at": "s0+1.2"
+    },
+    {
+     "type": "text",
+     "text": "Prohibido en escuelas de EE. UU., China, Hong Kong y Tailandia",
+     "size": 54,
+     "at": "s0+2.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Tú te comprarías un llavero con IA? Te leo en los comentarios.",
+     "¿Tú te comprarías un llavero con i a? Te leo en los comentarios."
+    ],
+    [
+     "Sígueme para más noticias tech.",
+     "Sígueme, para más noticias tec."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 300,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Te comprarías un llavero con IA?",
+     "size": 80,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Sígueme para más noticias tech",
+     "size": 58,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  }
+ ]
+}
