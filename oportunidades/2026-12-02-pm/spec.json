@@ -1,0 +1,67 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Tienes menos de 35 años y estás innovando con tecnología?", "¿Tienes menos de treinta y cinco años, y estás innovando con tecnología?"]],
+   "elements": [
+    {"type": "text", "text": "Jóvenes innovadores", "size": 72, "color": "yellow", "at": 0},
+    {"type": "text", "text": "CONVOCATORIA", "size": 120, "weight": "bold", "color": "white", "at": 0.5},
+    {"type": "big", "text": "<35", "size": 230, "color": "d", "at": 1.0},
+    {"type": "text", "text": "años", "size": 70, "weight": "bold", "color": "a", "at": 1.4}
+   ]
+  },
+  {
+   "say": [["MIT Technology Review abrió las nominaciones", "Em, ai, ti, Tecnología Rivíu, abrió las nominaciones"],
+           ["para su lista Innovators Under 35 de 2027.", "para su lista, Innovéitors Ánder Térti Faiv, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "MIT Technology Review", "size": 72, "color": "a", "at": 0},
+    {"type": "text", "text": "Innovators", "size": 110, "weight": "bold", "color": "yellow", "at": "s1"},
+    {"type": "text", "text": "Under 35 · 2027", "size": 90, "weight": "bold", "color": "white", "at": "s1+0.5"},
+    {"type": "chips", "pieces": ["Ciencia", "Tecnología", "Impacto"], "at": "s1+1.3"}
+   ]
+  },
+  {
+   "say": [["Es un reconocimiento mundial a jóvenes con avances reales.", "Es un reconocimiento mundial, a jóvenes con avances reales."],
+           ["Nominar es gratis, y puedes nominarte a ti mismo.", "Nominar es gratis, y puedes nominarte a ti mismo."]],
+   "elements": [
+    {"type": "text", "text": "Reconocimiento mundial", "size": 76, "color": "white", "at": 0},
+    {"type": "gap", "h": 30},
+    {"type": "big", "text": "GRATIS", "size": 210, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Puedes nominarte tú mismo", "size": 64, "weight": "bold", "color": "a", "at": "s1+0.8"}
+   ]
+  },
+  {
+   "say": [["Puedes estar en cualquier país del mundo.", "Puedes estar, en cualquier país del mundo."],
+           ["Debes tener menos de 35 años al primero de octubre de 2027,", "Debes tener menos de treinta y cinco años, al primero de octubre, de dos mil veintisiete,"],
+           ["y mostrar un avance con impacto real.", "y mostrar un avance, con impacto real."]],
+   "elements": [
+    {"type": "text", "text": "Lo que debes saber", "size": 80, "color": "a", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Abierto a todo el mundo", "Menor de 35 al 1 oct. 2027", "Avance o hallazgo con impacto", "Formulario en línea"], "size": 56, "step": 1.6, "at": 0.4}
+   ]
+  },
+  {
+   "say": [["Las nominaciones cierran el 19 de enero de 2027.", "Las nominaciones cierran, el diecinueve de enero, de dos mil veintisiete."],
+           ["Luego, los semifinalistas completan una solicitud formal.", "Luego, los semifinalistas completan una solicitud formal."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 80, "color": "grey", "at": 0},
+    {"type": "big", "text": "19 ENE 2027", "size": 170, "color": "b", "at": 0.6},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "11:59 p.m. hora del Este (EE. UU.)", "size": 54, "weight": "med", "color": "yellow", "at": 1.2}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
