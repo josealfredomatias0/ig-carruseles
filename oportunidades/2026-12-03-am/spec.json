@@ -1,0 +1,266 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Quieres aprender inteligencia artificial sin pagar un peso?",
+     "¿Quieres aprender inteligencia artificial, sin pagar un peso?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Inteligencia artificial",
+     "size": 76,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CURSO",
+     "size": 220,
+     "color": "d",
+     "at": 0.5
+    },
+    {
+     "type": "big",
+     "text": "GRATIS",
+     "size": 220,
+     "color": "d",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El ITLA tiene abierto RD Inteligente,",
+     "El itla, tiene abierto, erre de inteligente,"
+    ],
+    [
+     "el programa nacional para aprender IA, con meta de un millón de dominicanos.",
+     "el programa nacional para aprender inteligencia artificial, con la meta de capacitar a un millón de dominicanos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "ITLA",
+     "size": 110,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "RD Inteligente",
+     "size": 96,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Programa nacional de IA",
+     "size": 60,
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Meta: 1 millón de dominicanos",
+     "size": 56,
+     "color": "grey",
+     "at": "s1+1.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Empiezas con un curso de diez horas, a tu ritmo y en línea.",
+     "Empiezas con un curso de diez horas, a tu ritmo, y en línea."
+    ],
+    [
+     "Al terminarlo, recibes un certificado del ITLA.",
+     "Al terminarlo, recibes un certificado del itla."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Nivel 1",
+     "size": 70,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "10 HORAS",
+     "size": 200,
+     "color": "d",
+     "at": 0.8
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "En línea",
+      "A tu ritmo"
+     ],
+     "at": 2.0
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Certificado del ITLA",
+     "size": 72,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Luego puedes seguir con productividad, y después especializarte en datos, desarrollo o seguridad.",
+     "Luego puedes seguir con productividad, y después, especializarte en datos, desarrollo, o seguridad."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Y puedes seguir subiendo",
+     "size": 70,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nivel 2: Productividad (25 horas)",
+      "Nivel 3: Especialización (60 a 120 horas)",
+      "Datos, automatización, desarrollo, seguridad"
+     ],
+     "size": 50,
+     "step": 1.6,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para dominicanos mayores de dieciocho años con cédula.",
+     "Es para dominicanos mayores de dieciocho años, con cédula."
+    ],
+    [
+     "Solo necesitas tu cédula y un correo. Inscripción abierta.",
+     "Solo necesitas tu cédula, y un correo. La inscripción está abierta."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién puede?",
+     "size": 80,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "+18 años",
+      "Con cédula"
+     ],
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "big",
+     "text": "ABIERTO",
+     "size": 200,
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Todo gratis, incluido el certificado",
+     "size": 54,
+     "color": "d",
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
