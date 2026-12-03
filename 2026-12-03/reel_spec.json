@@ -1,0 +1,331 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "Elon Musk quiere unir Tesla y SpaceX en una sola empresa.",
+     "Ílon Mask quiere unir Tesla y Spéis Éx, en una sola empresa."
+    ],
+    [
+     "Y sería la fusión más grande de la historia.",
+     "Y sería, la fusión más grande de la historia."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "TESLA + SPACEX",
+     "size": 96,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "merge",
+     "size": 300,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "¿Una sola empresa de Musk?",
+     "size": 70,
+     "at": 0.8
+    },
+    {
+     "type": "big",
+     "text": "RÉCORD",
+     "size": 190,
+     "color": "b",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Según el Wall Street Journal y el Financial Times, negocian una fusión pagada solo con acciones.",
+     "Según el Uól Strit Yórnal, y el Fáinanshal Táims, negocian una fusión pagada solo con acciones."
+    ],
+    [
+     "Podría cerrarse a fines de 2026 o inicios de 2027, pero aún no hay nada firmado.",
+     "Podría cerrarse a fines del dos mil veintiséis, o inicios del dos mil veintisiete, pero aún no hay nada firmado."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué está pasando?",
+     "size": 96,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "docs",
+     "size": 240,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Negocian una fusión pagada solo con acciones",
+      "Podría cerrarse a fines de 2026 o inicios de 2027",
+      "Aún no hay nada firmado"
+     ],
+     "size": 52,
+     "at": "s0+1.5",
+     "step": 2.3
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Juntas valdrían unos tres punto cinco billones de dólares.",
+     "Juntas, valdrían unos tres punto cinco billones de dólares."
+    ],
+    [
+     "Casi el triple del récord anterior: SpaceX con xAI, en febrero.",
+     "Casi el triple del récord anterior: Spéis Éx con Equis ei ái, en febrero."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Los números",
+     "size": 96,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 250,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "$3.5",
+     "size": 200,
+     "color": "yellow",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "billones de dólares (trillion en inglés)",
+     "size": 52,
+     "weight": "med",
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "Récord anterior: SpaceX + xAI, $1.25 billones",
+     "size": 50,
+     "color": "a",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y hoy, Tesla tiene su junta anual de accionistas.",
+     "Y hoy, Tesla tiene su junta anual de accionistas."
+    ],
+    [
+     "Según el Journal, pedirían al menos un 20% extra para aprobarla.",
+     "Según el Yórnal, pedirían al menos un veinte por ciento extra, para aprobarla."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Por qué importa hoy",
+     "size": 92,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "ballot",
+     "size": 260,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Junta anual de accionistas de Tesla: hoy",
+     "size": 56,
+     "at": "s0+0.8"
+    },
+    {
+     "type": "big",
+     "text": "+20%",
+     "size": 190,
+     "color": "b",
+     "at": "s1+1.6"
+    },
+    {
+     "type": "text",
+     "text": "de prima que pedirían los accionistas",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+2.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso #1: en 2018, SpaceX lanzó al espacio el Tesla Roadster de Musk.",
+     "Dato curioso número uno: en el dos mil dieciocho, Spéis Éx lanzó al espacio, el Tesla Róudster de Mask."
+    ],
+    [
+     "Récord Guinness: primer auto de serie en el espacio. Y sigue orbitando el Sol.",
+     "Récord Guínes: primer auto de serie en el espacio. Y sigue orbitando el Sol."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 90,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 270,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "2018",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "Un Tesla Roadster, lanzado al espacio",
+     "size": 58,
+     "at": "s0+3.0"
+    },
+    {
+     "type": "text",
+     "text": "Récord Guinness: primer auto de serie en el espacio",
+     "size": 46,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso #2: el Falcon 1, primer cohete de SpaceX, falló tres veces.",
+     "Dato curioso número dos: el Fálcon uno, primer cohete de Spéis Éx, falló tres veces."
+    ],
+    [
+     "Al cuarto intento, en 2008, llegó a órbita.",
+     "Al cuarto intento, en el dos mil ocho, llegó a órbita."
+    ],
+    [
+     "El primer cohete privado de combustible líquido en lograrlo.",
+     "El primer cohete privado de combustible líquido, en lograrlo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 90,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 250,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Falla",
+      "Falla",
+      "Falla"
+     ],
+     "size": 56,
+     "step": 0.6,
+     "at": "s0+2.2"
+    },
+    {
+     "type": "big",
+     "text": "4.º intento",
+     "size": 170,
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Primer cohete privado de combustible líquido en órbita",
+     "size": 48,
+     "color": "a",
+     "at": "s2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Una sola mega empresa de Musk: buena o mala idea?",
+     "¿Una sola mega empresa de Mask: buena, o mala idea?"
+    ],
+    [
+     "Te leo en los comentarios. Y sígueme para más noticias tech.",
+     "Te leo en los comentarios. Y sígueme, para más noticias tec."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 280,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Buena o mala idea?",
+     "size": 100,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Te leo en los comentarios",
+     "size": 64,
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Sígueme para más noticias tech",
+     "size": 60,
+     "color": "a",
+     "at": "s1+1.5"
+    }
+   ]
+  }
+ ]
+}
