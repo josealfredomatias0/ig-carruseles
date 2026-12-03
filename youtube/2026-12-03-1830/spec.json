@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Lo dejaron ir. Gratis.", "Lo dejaron ir. Gratis."], ["Y se volvió leyenda.", "Y se volvió leyenda."]],
+   "elements": [
+    {"type":"big","text":"GRATIS","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"lo dejaron ir","size":90,"color":"white","at":0.15},
+    {"type":"text","text":"y se volvió leyenda","size":84,"color":"yellow","hl":["leyenda"],"at":"s1"}
+   ]},
+  {"say": [["2002: un dominicano, y su equipo lo suelta.", "Dos mil dos. Un dominicano, y su equipo lo suelta."], ["Nadie lo quiso ni en un cambio. Pero entonces…", "Nadie lo quiso ni en un cambio. Pero entonces..."]],
+   "elements": [
+    {"type":"text","text":"2002","size":110,"color":"grey","at":0},
+    {"type":"big","text":"FUERA","size":230,"color":"b","shake":true,"at":"s0+1.2"},
+    {"type":"text","text":"nadie lo quiso ni en un cambio","size":72,"color":"white","hl":["nadie"],"at":"s1"}
+   ]},
+  {"say": [["Boston le da un chance: un año, nada más.", "Boston le da un chance. Un año, nada más."], ["Y ahí nace el Big Papi.", "Y ahí nace el Big Papi."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"a","at":0},
+    {"type":"big","text":"1 AÑO","size":200,"color":"a","at":"s0+1.3"},
+    {"type":"text","text":"y nace el Big Papi","size":90,"color":"white","hl":["big","papi"],"at":"s1"}
+   ]},
+  {"say": [["541 jonrones. 3 Series Mundiales.", "Quinientos cuarenta y un jonrones. Tres Series Mundiales."], ["Y el Salón de la Fama, al primer intento.", "Y el Salón de la Fama, al primer intento."]],
+   "elements": [
+    {"type":"icon","name":"cup","size":240,"color":"yellow","at":0},
+    {"type":"big","count_to":541,"size":230,"color":"d","shake":true,"at":0.1},
+    {"type":"text","text":"jonrones · 3 Series Mundiales","size":66,"color":"white","hl":["3"],"at":"s0+1.6"},
+    {"type":"text","text":"Salón de la Fama","size":84,"color":"d","hl":["fama"],"at":"s1"}
+   ]},
+  {"say": [["Que te suelten, no dice lo que vales.", "Que te suelten, no dice lo que vales."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":270,"color":"c","at":0},
+    {"type":"text","text":"Que te suelten no dice lo que vales","size":96,"color":"white","hl":["vales"],"at":0.2}
+   ]},
+  {"say": [["¿A ti alguna vez te dejaron ir? Escribe YO.", "¿A ti alguna vez te dejaron ir? Escribe yo."], ["Porque a él lo dejaron ir. Gratis.", "Porque a él, lo dejaron ir. Gratis."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":240,"color":"b","at":0},
+    {"type":"text","text":"¿Te dejaron ir alguna vez?","size":80,"color":"white","at":0.2},
+    {"type":"big","text":"YO","size":220,"color":"yellow","shake":true,"at":"s0+1.5"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
