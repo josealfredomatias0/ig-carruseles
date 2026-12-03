@@ -1,0 +1,247 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Un dulce ahora… o dos si aguantas 15 minutos.",
+     "Un dulce ahora, o dos, si aguantas quince minutos."
+    ],
+    [
+     "¿Tú qué haces?",
+     "¿Tú qué haces?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "1 o 2",
+     "size": 250,
+     "color": "yellow",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "uno ya, o dos en 15 minutos",
+     "size": 76,
+     "color": "white",
+     "hl": [
+      "ya"
+     ],
+     "at": 0.15
+    },
+    {
+     "type": "text",
+     "text": "¿Tú qué haces?",
+     "size": 96,
+     "color": "b",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "En Stanford le hicieron esta prueba a más de 500 niños.",
+     "En Stanford le hicieron esta prueba a más de quinientos niños."
+    ],
+    [
+     "Pero los que aguantaron… tenían un truco.",
+     "Pero los que aguantaron, tenían un truco."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "count_to": 500,
+     "prefix": "+",
+     "size": 230,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "niños en la prueba",
+     "size": 80,
+     "color": "white",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "los que aguantaron tenían un truco",
+     "size": 70,
+     "color": "yellow",
+     "hl": [
+      "truco"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No se quedaban mirándolo.",
+     "No se quedaban mirándolo."
+    ],
+    [
+     "Se tapaban los ojos, le daban la espalda, cantaban.",
+     "Se tapaban los ojos, le daban la espalda, cantaban."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "Taparse los ojos",
+      "Darle la espalda",
+      "Cantar bajito"
+     ],
+     "size": 72,
+     "step": 0.5,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La conclusión: el autocontrol no viene fijo.",
+     "La conclusión: el autocontrol no viene fijo."
+    ],
+    [
+     "Se aprende.",
+     "Se aprende."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 260,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "el autocontrol no viene fijo",
+     "size": 80,
+     "color": "white",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "SE APRENDE",
+     "size": 150,
+     "color": "d",
+     "shake": true,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Tú también tienes tu dulce en la mesa: el celular, la compra, la excusa.",
+     "Tú también tienes tu dulce en la mesa: el celular, la compra, la excusa."
+    ],
+    [
+     "Deja de mirarlo.",
+     "Deja de mirarlo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 250,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "celular",
+      "compra",
+      "excusa"
+     ],
+     "at": "s0+1.8"
+    },
+    {
+     "type": "text",
+     "text": "Deja de mirarlo.",
+     "size": 110,
+     "color": "yellow",
+     "hl": [
+      "mirarlo"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Escribe 1 o 2: ¿te lo comías o esperabas?",
+     "Escribe uno o dos: ¿te lo comías, o esperabas?"
+    ],
+    [
+     "Un dulce ahora… o dos si aguantas.",
+     "Un dulce ahora, o dos, si aguantas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "1 o 2",
+     "size": 220,
+     "color": "yellow",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Escríbelo abajo",
+     "size": 80,
+     "color": "white",
+     "hl": [
+      "abajo"
+     ],
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
