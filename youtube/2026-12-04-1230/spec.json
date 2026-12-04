@@ -1,0 +1,274 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿21 días para crear un hábito?",
+     "¿Veintiún días para crear un hábito?"
+    ],
+    [
+     "Falso.",
+     "Falso."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "21 DÍAS",
+     "size": 240,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "para crear un hábito",
+     "size": 86,
+     "color": "white",
+     "at": 0.15
+    },
+    {
+     "type": "big",
+     "text": "FALSO",
+     "size": 200,
+     "color": "yellow",
+     "shake": true,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "En Londres siguieron a 96 personas creando un hábito nuevo.",
+     "En Londres, siguieron a noventa y seis personas creando un hábito nuevo."
+    ],
+    [
+     "¿El promedio? No fue 21…",
+     "¿El promedio? No fue veintiuno..."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 250,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 96,
+     "size": 220,
+     "color": "a",
+     "at": "s0+1.0"
+    },
+    {
+     "type": "text",
+     "text": "personas · University College London",
+     "size": 60,
+     "color": "white",
+     "hl": [
+      "personas"
+     ],
+     "at": "s0+1.4"
+    },
+    {
+     "type": "text",
+     "text": "¿El promedio?",
+     "size": 90,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Fueron 66 días.",
+     "Fueron sesenta y seis días."
+    ],
+    [
+     "Y a algunos les tomaría más de 200.",
+     "Y a algunos, les tomaría más de doscientos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 240,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 66,
+     "suffix": " DÍAS",
+     "size": 220,
+     "color": "d",
+     "shake": true,
+     "at": "s0+0.3"
+    },
+    {
+     "type": "text",
+     "text": "a algunos, más de 200",
+     "size": 84,
+     "color": "white",
+     "hl": [
+      "200"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pero aquí viene lo bueno:",
+     "Pero aquí viene lo bueno."
+    ],
+    [
+     "fallar un día casi no les afectó.",
+     "Fallar un día, casi no les afectó."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 240,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "fallar",
+     "size": 110,
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "1 DÍA",
+     "size": 210,
+     "color": "b",
+     "shake": true,
+     "at": "s1+0.3"
+    },
+    {
+     "type": "text",
+     "text": "casi no les afectó",
+     "size": 90,
+     "color": "d",
+     "hl": [
+      "casi",
+      "no"
+     ],
+     "at": "s1+0.9"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Lo que mata un hábito no es fallar un día.",
+     "Lo que mata un hábito, no es fallar un día."
+    ],
+    [
+     "Es rendirte.",
+     "Es rendirte."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "No es fallar un día",
+     "size": 96,
+     "color": "white",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "es",
+     "size": 90,
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "RENDIRTE",
+     "size": 190,
+     "color": "c",
+     "shake": true,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿En qué día de tu hábito vas? Pon el número.",
+     "¿Y tú, en qué día de tu hábito vas? Pon el número abajo."
+    ],
+    [
+     "Porque no son 21 días.",
+     "Porque no son veintiún días."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 240,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿En qué DÍA de tu hábito vas?",
+     "size": 86,
+     "color": "white",
+     "hl": [
+      "día"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "DÍA #",
+     "size": 200,
+     "color": "yellow",
+     "shake": true,
+     "at": "s0+2.2"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
