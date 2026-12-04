@@ -673,5 +673,27 @@
   ],
   "metricool_post_id": 452296641,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-04",
+  "tema": "Binance notifica a hackers norcoreanos (TraderTraitor) una orden judicial de congelamiento de US$6,500 M (tribunal ADGM, Abu Dabi) mediante pagos mínimos de bitcoin con mensaje a 23,444 direcciones el 1 dic., en inglés, coreano y chino; robo de ~US$6,300 M del 29 oct.; ~US$2,850 M ya congelados; origen: oferta de trabajo falsa (Bloomberg)",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "binance",
+   "bitcoin",
+   "corea del norte",
+   "tradertraitor",
+   "orden judicial",
+   "blockchain",
+   "abu dabi",
+   "hackeo"
+  ],
+  "datos_curiosos": [
+   "El bloque génesis de bitcoin (3 ene. 2009) lleva escondido un titular de The Times",
+   "La unidad mínima de bitcoin, el satoshi, es 0.00000001 BTC",
+   "El récord anterior de robo cripto fue Bybit (feb. 2025, ~US$1,500 M, atribuido por el FBI a Corea del Norte); el de Binance es ~4 veces mayor"
+  ],
+  "metricool_post_id": 453873355,
+  "formato": "reel"
  }
 ]
