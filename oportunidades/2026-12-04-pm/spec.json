@@ -1,0 +1,74 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Te gusta tomar fotos? Este concurso mundial es gratis.", "¿Te gusta tomar fotos? Este concurso mundial, es gratis."]],
+   "elements": [
+    {"type": "text", "text": "¿Te gusta tomar fotos?", "size": 76, "color": "yellow", "at": 0},
+    {"type": "big", "text": "CONCURSO", "size": 165, "color": "d", "at": 0.6},
+    {"type": "text", "text": "Mundial y gratis", "size": 88, "weight": "bold", "color": "white", "at": 1.4}
+   ]
+  },
+  {
+   "say": [
+    ["Abrieron los Sony World Photography Awards 2027,", "Abrieron los sóni uórld fotógrafi auórds, dos mil veintisiete,"],
+    ["uno de los concursos de fotografía más grandes del mundo.", "uno de los concursos de fotografía, más grandes del mundo."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Sony World", "size": 96, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Photography Awards 2027", "size": 64, "weight": "bold", "color": "yellow", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Concurso internacional de fotografía", "size": 54, "color": "white", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["Participar no cuesta nada: puedes enviar hasta tres fotos gratis.", "Participar no cuesta nada, puedes enviar hasta tres fotos gratis."],
+    ["El ganador de la categoría de foto individual se lleva 5,000 dólares y equipo Sony.", "El ganador de la categoría de foto individual, se lleva cinco mil dólares, y equipo sóni."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Hasta 3 fotos", "size": 80, "weight": "bold", "color": "white", "at": 0},
+    {"type": "text", "text": "GRATIS", "size": 110, "weight": "bold", "color": "d", "at": 1.2},
+    {"type": "gap", "h": 30},
+    {"type": "big", "text": "US$5,000", "size": 200, "color": "yellow", "at": "s1+2.2"},
+    {"type": "text", "text": "+ equipo Sony al ganador", "size": 56, "color": "d", "at": "s1+3.0"}
+   ]
+  },
+  {
+   "say": [
+    ["Hay dos opciones: la competencia abierta, para cualquier persona,", "Hay dos opciones, la competencia abierta, para cualquier persona,"],
+    ["y la juvenil, para jóvenes de diecinueve años o menos. Las mejores fotos van a una exposición en Londres.", "y la juvenil, para jóvenes de diecinueve años, o menos. Las mejores fotos, van a una exposición en Londres."]
+   ],
+   "elements": [
+    {"type": "text", "text": "¿Quién puede participar?", "size": 76, "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Abierto: cualquier persona", "Juvenil: 19 años o menos", "Desde cualquier país", "Exposición en Londres"], "size": 54, "step": 1.6, "at": 0.8}
+   ]
+  },
+  {
+   "say": [["La fecha límite es el cinco de enero de 2027, a las doce del mediodía, hora dominicana.", "La fecha límite es el cinco de enero, de dos mil veintisiete, a las doce del mediodía, hora dominicana."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 80, "color": "white", "at": 0},
+    {"type": "big", "text": "5 ENERO", "size": 210, "color": "b", "at": 0.8},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "b", "at": 1.6},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "12:00 del mediodía (hora RD)", "size": 54, "color": "yellow", "at": 3.0}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
