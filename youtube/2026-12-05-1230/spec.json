@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Ella no quería saber nada del atletismo.", "Ella no quería saber nada del atletismo."], ["Hoy es campeona olímpica.", "Hoy, es campeona olímpica."]],
+   "elements": [
+    {"type":"big","text":"NO QUERÍA","size":170,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"correr","size":110,"color":"white","at":0.2},
+    {"type":"icon","name":"cup","size":260,"color":"yellow","at":"s1"},
+    {"type":"text","text":"campeona olímpica","size":84,"color":"yellow","hl":["olímpica"],"at":"s1+0.3"}
+   ]},
+  {"say": [["Marileidy Paulino, de Nizao.", "Marileidi Paulino, de Nizao."], ["En su casa, a veces no había qué comer.", "En su casa, a veces no había qué comer."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":240,"color":"b","at":0},
+    {"type":"text","text":"Marileidy Paulino","size":96,"color":"white","at":0.1},
+    {"type":"text","text":"a veces no había qué comer","size":76,"color":"b","hl":["comer"],"at":"s1"}
+   ]},
+  {"say": [["Jugaba balonmano. Le ofrecieron un sueldo por correr…", "Jugaba balonmano. Le ofrecieron un sueldo por correr."], ["y aceptó. No por amor. Por necesidad.", "Y aceptó. No por amor. Por necesidad."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":240,"color":"a","at":0},
+    {"type":"big","text":"SUELDO","size":200,"color":"a","at":"s0+1.1"},
+    {"type":"text","text":"no por amor: por necesidad","size":80,"color":"white","hl":["necesidad"],"at":"s1+0.6"}
+   ]},
+  {"say": [["Tokio: plata. París 2024: oro…", "Tokio: plata. París, dos mil veinticuatro: oro."], ["y récord olímpico.", "Y récord olímpico."]],
+   "elements": [
+    {"type":"list","items":["Tokio 2020: plata","París 2024: ORO"],"size":84,"step":1.6,"at":0.2},
+    {"type":"big","text":"48.17","size":230,"color":"d","shake":true,"at":"s1"},
+    {"type":"text","text":"récord olímpico","size":76,"color":"d","at":"s1+0.3"}
+   ]},
+  {"say": [["No tienes que amarlo al principio.", "No tienes que amarlo al principio."], ["Tienes que no soltarlo.", "Tienes que no soltarlo."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"c","at":0},
+    {"type":"text","text":"No tienes que amarlo al principio","size":84,"color":"white","at":0.1},
+    {"type":"big","text":"NO LO SUELTES","size":118,"color":"c","at":"s1"}
+   ]},
+  {"say": [["¿Qué estás haciendo hoy por necesidad? Dilo en una palabra.", "¿Qué estás haciendo hoy por necesidad? Dilo en una palabra."], ["Porque ella tampoco quería.", "Porque ella, tampoco quería."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"yellow","at":0},
+    {"type":"text","text":"¿Qué haces HOY por necesidad?","size":96,"color":"white","hl":["hoy"],"at":0.2},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
