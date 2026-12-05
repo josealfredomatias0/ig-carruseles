@@ -1,0 +1,80 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Tienes una empresa y quieres vender fuera del país? Pon atención.", "¿Tienes una empresa, y quieres vender fuera del país? Pon atención."]],
+   "elements": [
+    {"type": "text", "text": "Para empresas dominicanas", "size": 70, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "EXPORTA", "size": 210, "color": "d", "at": 0.7},
+    {"type": "text", "text": "Rueda de Negocios 2027", "size": 70, "color": "white", "at": 1.5}
+   ]
+  },
+  {
+   "say": [
+    ["CAF, el banco de desarrollo de América Latina y el Caribe,", "Caf, el banco de desarrollo de América Latina y el Caribe,"],
+    ["abrió la inscripción para su Rueda de Negocios 2027 en Panamá.", "abrió la inscripción para su rueda de negocios, dos mil veintisiete, en Panamá."]
+   ],
+   "elements": [
+    {"type": "text", "text": "CAF", "size": 150, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Banco de desarrollo de América Latina y el Caribe", "size": 52, "weight": "med", "color": "white", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Rueda de Negocios 2027", "size": 80, "weight": "bold", "color": "yellow", "at": "s1"},
+    {"type": "text", "text": "Ciudad de Panamá", "size": 56, "color": "grey", "at": "s1+1.2"}
+   ]
+  },
+  {
+   "say": [
+    ["Ofrece citas de negocio con unos 150 compradores internacionales", "Ofrece citas de negocio, con unos ciento cincuenta compradores internacionales,"],
+    ["de las Américas, Europa y Asia.", "de las Américas, Europa y Asia."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Citas de negocio con", "size": 68, "color": "white", "at": 0},
+    {"type": "big", "text": "150", "size": 240, "color": "d", "at": 1.0},
+    {"type": "text", "text": "compradores internacionales", "size": 60, "weight": "bold", "color": "d", "at": 1.8},
+    {"type": "gap", "h": 20},
+    {"type": "chips", "pieces": ["Américas", "Europa", "Asia"], "size": 54, "step": 0.4, "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["Es para empresas exportadoras de América Latina y el Caribe.", "Es para empresas exportadoras, de América Latina y el Caribe."],
+    ["Sectores: agroalimentos, manufacturas, moda, químicos, servicios y turismo.", "Sectores: agroalimentos, manufacturas, moda, químicos, servicios y turismo."]
+   ],
+   "elements": [
+    {"type": "text", "text": "¿Quién puede participar?", "size": 76, "color": "white", "at": 0},
+    {"type": "text", "text": "Empresas exportadoras de América Latina y el Caribe", "size": 54, "weight": "med", "color": "a", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "chips", "pieces": ["Agroalimentos", "Manufacturas", "Moda"], "size": 46, "step": 0.5, "at": "s1"},
+    {"type": "chips", "pieces": ["Químicos", "Servicios", "Turismo"], "size": 46, "step": 0.5, "at": "s1+1.8"}
+   ]
+  },
+  {
+   "say": [
+    ["La inscripción cierra el 8 de enero de 2027.", "La inscripción cierra el ocho de enero, de dos mil veintisiete."],
+    ["La rueda será el 28 y 29 de enero, en Panamá.", "La rueda será el veintiocho y veintinueve de enero, en Panamá."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Inscripción hasta el", "size": 76, "color": "white", "at": 0},
+    {"type": "big", "text": "8 ENERO", "size": 210, "color": "b", "at": 0.8},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "b", "at": 1.5},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Evento: 28 y 29 de enero", "size": 58, "color": "grey", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
