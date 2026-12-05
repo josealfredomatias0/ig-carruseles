@@ -695,5 +695,25 @@
   ],
   "metricool_post_id": 453873355,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-05",
+  "tema": "Alerta cuántica: NSA, CISA y la Casa Blanca (2 dic.) piden acelerar el paso al cifrado poscuántico tras hallazgos de empresas de IA que afectan a algunos sistemas de cifrado; bitcoin toca US$50,062 el 4 dic. (mínimo desde ago. 2024, ~60% bajo récord de US$126,200 de oct. 2025); CEO de Coinbase declara 'código rojo' pero sin amenaza inmediata",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "computacion cuantica",
+   "cifrado poscuantico",
+   "NSA",
+   "bitcoin",
+   "Coinbase",
+   "codigo rojo"
+  ],
+  "datos_curiosos": [
+   "Algoritmo de Shor (1994) puede romper cifrados de clave pública con un computador cuántico grande",
+   "IBM factorizó 15 = 3x5 en un computador cuántico en 2001 (Nature)",
+   "Chip Willow de Google (dic. 2024, 105 cúbits): menos de 5 min vs. 10 cuatrillones (10^25) de años en supercomputadora"
+  ],
+  "metricool_post_id": 455244991,
+  "formato": "reel"
  }
 ]
