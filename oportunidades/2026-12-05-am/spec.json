@@ -1,0 +1,73 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Una maestría en Suecia sin pagar matrícula? Pon atención.", "¿Una maestría en Suecia, sin pagar matrícula? Pon atención."]],
+   "elements": [
+    {"type": "text", "text": "Maestría en Suecia", "size": 84, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "BECA 100%", "size": 165, "color": "d", "at": 0.7},
+    {"type": "text", "text": "de la matrícula", "size": 72, "color": "white", "at": 1.4}
+   ]
+  },
+  {
+   "say": [
+    ["KTH, el Instituto Real de Tecnología de Suecia, abrió la Beca KTH 2027,", "Ka te ache, el Instituto Real de Tecnología de Suecia, abrió la beca ka te ache, dos mil veintisiete,"],
+    ["para estudiar una maestría en Estocolmo.", "para estudiar una maestría, en Estocolmo."]
+   ],
+   "elements": [
+    {"type": "text", "text": "KTH", "size": 150, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Instituto Real de Tecnología", "size": 64, "weight": "bold", "color": "white", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Beca KTH 2027", "size": 84, "weight": "bold", "color": "yellow", "at": 2.4},
+    {"type": "text", "text": "Maestría en Estocolmo, Suecia", "size": 54, "color": "grey", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["Cubre el 100% de la matrícula de los dos años de la maestría,", "Cubre el cien por ciento de la matrícula, de los dos años de la maestría,"],
+    ["si apruebas bien el primer año. No incluye gastos de vida.", "si apruebas bien el primer año. No incluye gastos de vida."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Matrícula cubierta", "size": 70, "color": "white", "at": 0},
+    {"type": "big", "text": "100%", "size": 230, "color": "d", "at": 0.9},
+    {"type": "text", "text": "los 2 años de la maestría", "size": 58, "color": "d", "at": 1.8},
+    {"type": "gap", "h": 20},
+    {"type": "text", "text": "No incluye gastos de vida", "size": 54, "weight": "bold", "color": "b", "at": "s1+1.6"}
+   ]
+  },
+  {
+   "say": [
+    ["Es para quienes pagan matrícula en Suecia, como los dominicanos,", "Es para quienes pagan matrícula en Suecia, como los dominicanos,"],
+    ["con una maestría de KTH como primera opción y buenas notas.", "con una maestría de ka te ache como primera opción, y buenas notas."]
+   ],
+   "elements": [
+    {"type": "text", "text": "¿Quién puede aplicar?", "size": 80, "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Estudiantes de fuera de la UE", "KTH como primera opción", "Tasa de solicitud pagada", "Excelencia académica"], "size": 54, "step": 1.5, "at": 0.8}
+   ]
+  },
+  {
+   "say": [["La fecha límite para pedir la beca es el 15 de enero de 2027.", "La fecha límite para pedir la beca, es el quince de enero, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 80, "color": "white", "at": 0},
+    {"type": "big", "text": "15 ENERO", "size": 200, "color": "b", "at": 0.8},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "b", "at": 1.6}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
