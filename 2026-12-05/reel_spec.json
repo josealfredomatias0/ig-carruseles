@@ -1,0 +1,362 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "Alerta cuántica: el bitcoin se hundió a unos 50 mil dólares.",
+     "Alerta cuántica: el bitcoin se hundió, a unos cincuenta mil dólares."
+    ],
+    [
+     "Y Estados Unidos pide blindar el cifrado.",
+     "Y Estados Unidos, pide blindar el cifrado."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "ALERTA CUÁNTICA",
+     "size": 96,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "$50,000",
+     "size": 180,
+     "color": "yellow",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "text": "EE. UU. pide blindar el cifrado",
+     "size": 62,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El 2 de diciembre, la NSA, la CISA y la Casa Blanca dieron la alerta:",
+     "El dos de diciembre, la ene ese a, la cisa, y la Casa Blanca, dieron la alerta:"
+    ],
+    [
+     "empresas de IA hallaron puntos débiles en algunos cifrados.",
+     "empresas de i a, hallaron puntos débiles en algunos cifrados."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué pasó?",
+     "size": 110,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "docs",
+     "size": 240,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Alerta de NSA, CISA y la Casa Blanca (2 dic.)",
+      "Empresas de IA: hallazgos que afectan cierto cifrado",
+      "Piden pasar ya al cifrado poscuántico"
+     ],
+     "size": 50,
+     "at": "s0+0.3",
+     "step": 2.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Tocó 50,062 dólares, lo más bajo desde agosto de 2024.",
+     "Tocó cincuenta mil sesenta y dos dólares, lo más bajo, desde agosto del dos mil veinticuatro."
+    ],
+    [
+     "Su récord: 126,200, en 2025.",
+     "Su récord: ciento veintiséis mil doscientos, en el dos mil veinticinco."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "El golpe al bitcoin",
+     "size": 90,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trend_down",
+     "size": 240,
+     "color": "b",
+     "at": 0.2
+    },
+    {
+     "type": "bar",
+     "label": "Ahora (miles de US$)",
+     "value": 50.1,
+     "max": 126.2,
+     "unit": " mil",
+     "color": "b",
+     "at": "s0+1.2"
+    },
+    {
+     "type": "bar",
+     "label": "Récord, oct. 2025 (miles de US$)",
+     "value": 126.2,
+     "max": 126.2,
+     "unit": " mil",
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Unos 60% por debajo de su récord",
+     "size": 54,
+     "color": "yellow",
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Una computadora cuántica potente podría romper ese cifrado, aunque hoy no existe.",
+     "Una computadora cuántica potente, podría romper ese cifrado, aunque hoy, no existe."
+    ],
+    [
+     "Coinbase declaró código rojo, pero dice que no hay peligro inmediato.",
+     "Coinbeis declaró código rojo, pero dice que no hay peligro inmediato."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Por qué asusta?",
+     "size": 100,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 240,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "list",
+     "items": [
+      "Un PC cuántico potente podría romperlo",
+      "Hoy todavía no existe uno así",
+      "Coinbase: \"código rojo\", sin peligro inmediato"
+     ],
+     "size": 50,
+     "at": "s0+0.3",
+     "step": 2.3
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso: la receta para romperlo existe desde 1994.",
+     "Dato curioso: la receta para romperlo, existe desde mil novecientos noventa y cuatro."
+    ],
+    [
+     "La creó Peter Shor. Solo falta la máquina.",
+     "La creó Píter Shor. Solo falta la máquina."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "primes",
+     "size": 260,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "1994",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+2.2"
+    },
+    {
+     "type": "text",
+     "text": "El algoritmo de Peter Shor",
+     "size": 64,
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Solo falta la máquina",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "En 2001, una computadora cuántica de IBM logró calcular que 15 es 3 por 5.",
+     "En el dos mil uno, una computadora cuántica de i be eme, logró calcular que quince, es tres por cinco."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 240,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "IBM, año 2001",
+     "size": 80,
+     "at": 0.6
+    },
+    {
+     "type": "big",
+     "text": "15 = 3 × 5",
+     "size": 170,
+     "color": "yellow",
+     "at": "s0+3.6"
+    },
+    {
+     "type": "text",
+     "text": "Publicado en la revista Nature",
+     "size": 52,
+     "weight": "med",
+     "color": "grey",
+     "at": "s0+4.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y en 2024, el chip Willow de Google hizo en menos de cinco minutos",
+     "Y en el dos mil veinticuatro, el chip Wílou de Gúgol, hizo en menos de cinco minutos,"
+    ],
+    [
+     "lo que a una supercomputadora le tomaría diez cuatrillones de años.",
+     "lo que a una supercomputadora, le tomaría diez cuatrillones de años."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #3",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 240,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Chip Willow de Google (2024)",
+     "size": 66,
+     "at": 0.6
+    },
+    {
+     "type": "big",
+     "text": "< 5 min",
+     "size": 180,
+     "color": "yellow",
+     "at": "s0+2.8"
+    },
+    {
+     "type": "text",
+     "text": "vs. 10 cuatrillones de años en una supercomputadora",
+     "size": 50,
+     "color": "a",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Tu cripto está segura? Te leo en comentarios. Y sígueme para más.",
+     "¿Tu cripto está segura? Te leo en comentarios. Y sígueme, para más."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 280,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Tu cripto está segura?",
+     "size": 80,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Te leo en los comentarios",
+     "size": 60,
+     "at": 1.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Sígueme para más tech",
+     "size": 64,
+     "color": "a",
+     "at": 3.2
+    }
+   ]
+  }
+ ]
+}
