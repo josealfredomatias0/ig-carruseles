@@ -1,0 +1,235 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Cuánto de tu año se come el celular?",
+     "¿Cuánto de tu año se come el celular?"
+    ],
+    [
+     "Cuatro horas al día. Adivina.",
+     "Cuatro horas al día. Adivina."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "4 HORAS",
+     "size": 200,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "al día en el celular",
+     "size": 86,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "¿Una semana?",
+      "¿Un mes?",
+      "¿Dos meses?"
+     ],
+     "size": 68,
+     "step": 0.3,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Escribe tu respuesta antes de que te lo diga.",
+     "Escribe tu respuesta antes de que te lo diga."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 280,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Comenta tu respuesta YA",
+     "size": 96,
+     "color": "white",
+     "hl": [
+      "ya"
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Cuatro por trescientos sesenta y cinco…",
+     "Cuatro, por trescientos sesenta y cinco."
+    ],
+    [
+     "mil cuatrocientas sesenta horas.",
+     "Mil cuatrocientas sesenta horas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "4 × 365 días",
+     "size": 110,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 1460,
+     "suffix": " H",
+     "size": 230,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Eso son sesenta días completos.",
+     "Eso son sesenta días completos."
+    ],
+    [
+     "Dos meses enteros, sin dormir, mirando una pantalla.",
+     "Dos meses enteros, sin dormir, mirando una pantalla."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 260,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 60,
+     "suffix": " DÍAS",
+     "size": 220,
+     "color": "b",
+     "shake": true,
+     "at": "s0+0.4"
+    },
+    {
+     "type": "text",
+     "text": "2 meses al año",
+     "size": 90,
+     "color": "white",
+     "hl": [
+      "2",
+      "meses"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Con solo una de esas horas, son trescientas sesenta y cinco al año.",
+     "Con solo una de esas horas, son trescientas sesenta y cinco al año."
+    ],
+    [
+     "Para un idioma, un oficio, o entrenar.",
+     "Para un idioma, un oficio, o entrenar."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 240,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 365,
+     "suffix": " H",
+     "size": 200,
+     "color": "d",
+     "at": "s0+1.2"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Un idioma",
+      "Un oficio",
+      "Entrenar"
+     ],
+     "size": 72,
+     "step": 0.35,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Tu tiempo no se va. Lo estás regalando.",
+     "Tu tiempo no se va. Lo estás regalando."
+    ],
+    [
+     "¿Cuántas horas te marca hoy? Pon el número abajo.",
+     "¿Cuántas horas te marca hoy? Pon el número abajo."
+    ],
+    [
+     "Porque ahora sabes cuánto de tu año se come.",
+     "Porque ahora sabes cuánto de tu año se come."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Tu tiempo no se va. Lo estás regalando.",
+     "size": 96,
+     "color": "white",
+     "hl": [
+      "regalando"
+     ],
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Cuántas horas te marca HOY?",
+     "size": 84,
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": "s1+0.5"
+    }
+   ]
+  }
+ ]
+}
