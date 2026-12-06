@@ -1,0 +1,77 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Te gustaría hacer una maestría en Suecia con la matrícula pagada?", "¿Te gustaría hacer una maestría en Suecia, con la matrícula pagada?"]],
+   "elements": [
+    {"type": "text", "text": "Maestría en Suecia", "size": 84, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "BECA", "size": 230, "color": "d", "at": 0.8},
+    {"type": "text", "text": "de matrícula", "size": 72, "color": "white", "at": 1.6}
+   ]
+  },
+  {
+   "say": [
+    ["El Karolinska Institutet, en Estocolmo, ofrece la Beca Global Master's", "El Karolinska Institutet, en Estocolmo, ofrece la beca Global Másters,"],
+    ["para estudiar maestrías en ciencias de la salud y medicina.", "para estudiar maestrías en ciencias de la salud, y medicina."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Karolinska Institutet", "size": 92, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Estocolmo, Suecia", "size": 60, "color": "white", "at": 0.9},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Beca Global Master's", "size": 84, "weight": "bold", "color": "yellow", "at": 2.2},
+    {"type": "text", "text": "Maestrías en salud y medicina", "size": 54, "color": "grey", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["La beca cubre la matrícula de la maestría.", "La beca cubre la matrícula de la maestría."],
+    ["Los gastos de vida, vivienda y viaje van por tu cuenta.", "Los gastos de vida, vivienda y viaje, van por tu cuenta."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Lo que cubre", "size": 70, "color": "white", "at": 0},
+    {"type": "big", "text": "MATRÍCULA", "size": 170, "color": "d", "at": 0.8},
+    {"type": "gap", "h": 20},
+    {"type": "text", "text": "No incluye vida, vivienda ni viaje", "size": 52, "weight": "bold", "color": "b", "at": "s1+0.5"}
+   ]
+  },
+  {
+   "say": [
+    ["Es para estudiantes que pagan matrícula en Suecia, como los dominicanos,", "Es para estudiantes que pagan matrícula en Suecia, como los dominicanos,"],
+    ["con una maestría del Karolinska como primera opción. Hay unas diez becas al año.", "con una maestría del Karolinska como primera opción. Hay unas diez becas al año."]
+   ],
+   "elements": [
+    {"type": "text", "text": "¿Quién puede aplicar?", "size": 80, "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Estudiantes de fuera de la UE", "Karolinska como 1ra opción", "Aplicar antes a la maestría", "Unas 10 becas al año"], "size": 54, "step": 1.6, "at": 0.8}
+   ]
+  },
+  {
+   "say": [
+    ["Primero aplica a la maestría, hasta el 15 de enero de 2027.", "Primero aplica a la maestría, hasta el quince de enero, de dos mil veintisiete."],
+    ["La beca se solicita del 8 al 24 de febrero.", "La beca se solicita del ocho, al veinticuatro de febrero."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Aplica a la maestría hasta", "size": 66, "color": "white", "at": 0},
+    {"type": "big", "text": "15 ENERO", "size": 200, "color": "b", "at": 0.8},
+    {"type": "text", "text": "2027", "size": 80, "weight": "bold", "color": "b", "at": 1.5},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Beca: 8 al 24 de febrero", "size": 62, "weight": "bold", "color": "yellow", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
