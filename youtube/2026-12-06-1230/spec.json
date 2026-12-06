@@ -1,0 +1,45 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Todos te están mirando.", "Todos te están mirando."], ["Eso crees tú.", "Eso crees tú."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":240,"color":"b","at":0},
+    {"type":"big","text":"TODOS","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"te están mirando","size":90,"color":"white","at":0.1},
+    {"type":"text","text":"...eso crees tú","size":80,"color":"yellow","hl":["crees"],"at":"s1"}
+   ]},
+  {"say": [["En Cornell pusieron a estudiantes una camiseta vergonzosa.", "En la universidad de Cornel, le pusieron a unos estudiantes una camiseta vergonzosa."], ["Y los mandaron a un salón lleno de gente.", "Y los mandaron a un salón lleno de gente."]],
+   "elements": [
+    {"type":"text","text":"Universidad de Cornell","size":70,"color":"a","at":0},
+    {"type":"icon","name":"magnifier","size":250,"color":"a","at":0.1},
+    {"type":"big","text":"CAMISETA","size":190,"color":"c","at":"s0+1.6"},
+    {"type":"text","text":"vergonzosa","size":100,"color":"white","hl":["vergonzosa"],"at":"s0+2.2"}
+   ]},
+  {"say": [["Ellos creían que la mitad lo había notado.", "Ellos creían que la mitad del salón lo había notado."], ["Pero entonces vieron los resultados…", "Pero entonces, vieron los resultados."]],
+   "elements": [
+    {"type":"text","text":"Lo que ellos creían","size":76,"color":"white","at":0},
+    {"type":"big","count_to":50,"suffix":"%","size":250,"color":"b","at":"s0+0.6"},
+    {"type":"text","text":"lo notó","size":90,"color":"grey","at":"s0+1.2"}
+   ]},
+  {"say": [["Apenas uno de cada cuatro se fijó.", "Apenas uno de cada cuatro, se fijó."]],
+   "elements": [
+    {"type":"text","text":"Lo que pasó de verdad","size":76,"color":"white","at":0},
+    {"type":"big","text":"1 DE 4","size":230,"color":"d","shake":true,"at":"s0+0.5"},
+    {"type":"text","text":"se fijó","size":90,"color":"white","at":"s0+1.0"}
+   ]},
+  {"say": [["El qué dirán pesa más en tu cabeza que en la de ellos.", "El qué dirán, pesa más en tu cabeza que en la de ellos."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"yellow","at":0},
+    {"type":"text","text":"El qué dirán pesa más en TU cabeza","size":96,"color":"white","hl":["qué","dirán"],"at":0.2},
+    {"type":"text","text":"que en la de ellos","size":80,"color":"d","at":"s0+1.6"}
+   ]},
+  {"say": [["¿Qué harías si nadie te mirara? Dilo en una palabra.", "¿Qué harías si nadie te mirara? Dilo en una palabra."], ["Porque casi nadie te está mirando.", "Porque casi nadie, te está mirando."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"c","at":0},
+    {"type":"text","text":"¿Qué harías si nadie te mirara?","size":100,"color":"white","hl":["nadie"],"at":0.2},
+    {"type":"text","text":"Dilo en una palabra","size":76,"color":"yellow","at":"s0+1.5"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":"s1"}
+   ]}
+ ]
+}
