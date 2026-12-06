@@ -1,0 +1,361 @@
+{
+ "voice": "em_alex",
+ "background": "circuit",
+ "transition": "slide",
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Se desinfla la burbuja de la IA?",
+     "¿Se desinfla, la burbuja de la i a?"
+    ],
+    [
+     "Nvidia cayó casi un 8% en un solo día.",
+     "Envidia cayó casi un ocho por ciento, en un solo día."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿BURBUJA DE LA IA?",
+     "size": 88,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trend_down",
+     "size": 300,
+     "color": "b",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Nvidia en un solo día",
+     "size": 70,
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "-8%",
+     "size": 200,
+     "color": "yellow",
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El Wall Street Journal reveló que los ingresos de OpenAI se estancaron:",
+     "El Wol Strit Yérnal reveló que los ingresos de Open ei ai, se estancaron:"
+    ],
+    [
+     "unos 50,000 millones al año, casi 20% bajo su meta.",
+     "unos cincuenta mil millones al año, casi veinte por ciento bajo su meta."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué pasó?",
+     "size": 110,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "docs",
+     "size": 250,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ingresos de OpenAI: estancados desde septiembre",
+      "Unos US$50,000 millones al año",
+      "Casi 20% por debajo de su meta"
+     ],
+     "size": 54,
+     "at": "s0+1.5",
+     "step": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Nvidia, que le vende los chips, perdió unos 270,000 millones en valor.",
+     "Envidia, que le vende los chips, perdió unos doscientos setenta mil millones en valor."
+    ],
+    [
+     "El Nasdaq cayó más de 2%, y Oracle, casi 10%.",
+     "El Násdac cayó más de dos por ciento, y Óracol, casi diez."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "El golpe en la bolsa",
+     "size": 84,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "chip",
+     "size": 260,
+     "color": "b",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "-US$270,000 M",
+     "size": 128,
+     "color": "b",
+     "at": "s0+2.6"
+    },
+    {
+     "type": "text",
+     "text": "en valor de Nvidia (Reuters)",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s0+3.0"
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Nasdaq -2.3%",
+      "Oracle -10%"
+     ],
+     "size": 58,
+     "step": 0.6,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Se acaba la IA? No, pero el mercado ya pide resultados.",
+     "¿Se acaba la i a? No, pero el mercado ya pide resultados."
+    ],
+    [
+     "Si inviertes: no todo en una acción, y a largo plazo.",
+     "Si inviertes: no todo en una acción, y a largo plazo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Por qué te importa?",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "list",
+     "items": [
+      "La IA sigue, pero piden resultados",
+      "No pongas todo en una sola acción",
+      "Piensa a largo plazo, sin pánico"
+     ],
+     "size": 54,
+     "at": "s0+1.2",
+     "step": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dato curioso: en enero de 2025, por DeepSeek,",
+     "Dato curioso: en enero del dos mil veinticinco, por Dipsic,"
+    ],
+    [
+     "Nvidia perdió unos 590,000 millones en un día. Récord en Wall Street.",
+     "Envidia perdió unos quinientos noventa mil millones en un día. Récord en Wol Strit."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #1",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 260,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "US$590,000 M",
+     "size": 128,
+     "color": "yellow",
+     "at": "s1+0.6"
+    },
+    {
+     "type": "text",
+     "text": "perdidos en un día (enero 2025): récord",
+     "size": 56,
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "En la burbuja punto com, el Nasdaq bajó de 5,048 a 1,139 puntos.",
+     "En la burbuja punto com, el Násdac bajó de cinco mil cuarenta y ocho, a mil ciento treinta y nueve puntos."
+    ],
+    [
+     "Más del 75% entre 2000 y 2002.",
+     "Más del setenta y cinco por ciento, entre el dos mil y el dos mil dos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #2",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "5,048",
+      "→",
+      "1,139"
+     ],
+     "size": 80,
+     "step": 0.5,
+     "at": "s0+2.5"
+    },
+    {
+     "type": "big",
+     "text": "-77%",
+     "size": 190,
+     "color": "b",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Burbuja punto com (2000-2002)",
+     "size": 52,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+0.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y ChatGPT llegó a 100 millones de usuarios en solo dos meses.",
+     "Y Chat yi pi ti, llegó a cien millones de usuarios en solo dos meses."
+    ],
+    [
+     "TikTok tardó nueve meses; Instagram, dos años y medio.",
+     "Tik Tok tardó nueve meses; Instagram, dos años y medio."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DATO CURIOSO #3",
+     "size": 64,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "text": "2 meses",
+     "size": 190,
+     "color": "yellow",
+     "at": "s0+1.8"
+    },
+    {
+     "type": "text",
+     "text": "ChatGPT: 100 millones de usuarios",
+     "size": 58,
+     "at": "s0+2.2"
+    },
+    {
+     "type": "text",
+     "text": "TikTok: 9 meses · Instagram: 2 años y medio",
+     "size": 48,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Burbuja o solo un bache? Te leo en los comentarios.",
+     "¿Burbuja, o solo un bache? Te leo en los comentarios."
+    ],
+    [
+     "Sígueme para más noticias tech.",
+     "Sígueme, para más noticias tec."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 300,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Burbuja o solo un bache?",
+     "size": 90,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Sígueme: más noticias tech",
+     "size": 62,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  }
+ ]
+}
