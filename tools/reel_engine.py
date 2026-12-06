@@ -742,6 +742,7 @@ def s_height(e):
     if t == "board": return TB + 50 + 660 + 50
     if t == "scan": return TB + 30 + e.get("size", 560) + 60 + (120 if e.get("result") else 0) + 24
     if t == "cta": return TB + 40 + 150 * len(e["rows"]) + (90 if e.get("note") else 0) + 40
+    if t == "iconcard": return TB + 40 + e.get("size", 420) + (90 if e.get("caption") else 0) + 40
     if t == "badge": return e.get("size", 52) + 40
     if t == "chips": return 70
     return el_height(e)
@@ -883,6 +884,12 @@ def s_draw(L, e, y, t, at, subs_start=0):
                 d.rounded_rectangle([X0 + (CW - tw) / 2 - 80, ry, X0 + (CW + tw) / 2 + 36, ry + 84], radius=42, fill=(236, 247, 239, int(255 * v)))
                 check_mark(d, X0 + (CW - tw) / 2 - 36, ry + 42, 22, 1.0)
                 d.text((X0 + (CW - tw) / 2, ry + 17), e["result"], font=f, fill=(30, 90, 50, int(255 * v)))
+    elif typ == "iconcard":  # ícono animado grande dentro de una tarjeta, con una línea debajo
+        sz = e.get("size", 420); ic = icon_img(e.get("name", "question"), sz, u, e.get("color", "b"))
+        im.alpha_composite(ic, (int(X0 + (CW - sz) / 2), int(Y + 40)))
+        if e.get("caption"):
+            f = sfont("semi", 48); tw = d.textlength(e["caption"], font=f); v = ease((u - 0.4) / 0.3)
+            d.text((X0 + (CW - tw) / 2, Y + 40 + sz + 20), e["caption"], font=f, fill=(60, 60, 68, int(255 * v)))
     elif typ == "cta":  # filas numeradas con botón que cambia (Guardar -> Guardado, Seguir -> Siguiendo)
         Y += 40; f = sfont("black", 62); fb = sfont("semi", 38)
         for k, r in enumerate(e["rows"]):
@@ -905,6 +912,19 @@ def _chip_t(v, at, subs):
     """Tiempo relativo al elemento: número = segundos después del 'at' del elemento; 's1+0.5' = absoluto en la escena."""
     if isinstance(v, (int, float)): return float(v)
     return resolve_at(v, subs) - at
+
+def split_norm(e):
+    """Convierte elementos del estilo anterior a tarjetas del estilo split (por si un spec los usa)."""
+    t = e["type"]; e = dict(e)
+    if t == "panel":
+        if e.get("toggle"): return {**e, "type": "toggles", "rows": e.get("rows", [])}
+        return {**e, "type": "window", "items": e.get("rows", []), "input": False}
+    if t == "big": return {**e, "type": "stat", "size": min(280, e.get("size", 240)), "label": e.get("label", "")}
+    if t == "list": return {**e, "type": "window", "items": e["items"], "input": False}
+    if t == "icon": return {**e, "type": "iconcard", "size": min(460, e.get("size", 320) + 100)}
+    if t == "text": return {**e, "type": "window", "heading": e["text"], "items": [], "input": False}
+    if t in ("bar", "gap"): return None
+    return e
 
 _SPLIT_BG = None
 def split_background():
@@ -934,6 +954,8 @@ def main():
         for hh, g in zip(hs, gaps): ys.append(y); y += hh + g
         auto = [resolve_at(e["at"], subs) if "at" in e else i * 0.5 for i, e in enumerate(els)]
         if SPLIT:  # arriba: tarjetas centradas en la zona clara; abajo: etiqueta y chips en posiciones fijas
+            keep = [(split_norm(e), at_) for e, at_ in zip(els, auto)]; keep = [(e, at_) for e, at_ in keep if e]
+            els = [k[0] for k in keep]; auto = [k[1] for k in keep]
             top = [e for e in els if e["type"] not in ("badge", "chips")]; bot = [e for e in els if e["type"] in ("badge", "chips")]
             hs = [s_height(e) for e in top]; tot = sum(hs) + 40 * max(0, len(top) - 1)
             y = 40 + max(0, (SPLIT_Y - 60 - tot) / 2); ys = {}

@@ -1,0 +1,300 @@
+{
+ "_nota": "Modelo del estilo 'split' (pedido del usuario el 6 dic. 2026). Arriba: tarjetas tipo app que se animan solas (scan, stat, window, terminal, toggles, board, iconcard, cta). Abajo: badge blanco (o amarillo con bg), chips con borde de color y subtítulo blanco en caja negra. Narración: say con strings simples + voice_timing de ElevenLabs.",
+ "layout": "split",
+ "caption_chars": 14,
+ "scenes": [
+  {
+   "say": [
+    "Ese cuadrito que escaneas todos los días nació en una fábrica de piezas de carros."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "Cámara",
+     "icon": "qr",
+     "result": "Origen: fábrica de carros",
+     "result_at": 2.4,
+     "at": 0
+    },
+    {
+     "type": "badge",
+     "text": "Cómo funciona el código QR",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1994",
+      "Japón",
+      "Go",
+      "Estafas"
+     ],
+     "step": 0.3,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    "En mil novecientos noventa y cuatro, el ingeniero japonés Masahiro Hara lo creó en la empresa Denso.",
+    "Querían rastrear piezas de carros más rápido que con el código de barras."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Denso · Japón",
+     "text": "1994",
+     "count_to": 1994,
+     "count_from": 1960,
+     "label": "Masahiro Hara crea el código QR",
+     "at": 0.2,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "Fábrica",
+     "items": [
+      "Código de barras: lento",
+      "Código QR: más rápido"
+     ],
+     "item_at": [
+      "s1+0.3",
+      "s1+2.4"
+     ],
+     "input": false,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿De dónde salió?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ingeniero",
+      "Denso",
+      "Piezas de carros"
+     ],
+     "ats": [
+      2.2,
+      5.4,
+      "s1+1.0"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La idea le llegó jugando Go, un juego de mesa con fichas blancas y negras sobre una cuadrícula."
+   ],
+   "elements": [
+    {
+     "type": "board",
+     "title": "Go · juego de mesa",
+     "step": 0.2,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "Lo inspiró un juego",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Fichas blancas",
+      "Fichas negras",
+      "Cuadrícula"
+     ],
+     "ats": [
+      3.6,
+      4.2,
+      5.3
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Ves los tres cuadros de las esquinas? Le dicen a la cámara dónde está el código.",
+    "Por eso lo puedes leer desde cualquier ángulo."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "Cámara",
+     "icon": "qr",
+     "rotate": true,
+     "result": "Leído desde cualquier ángulo",
+     "result_at": "s1+0.8",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "¿Cómo funciona?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "3 esquinas",
+      "Ubican el código",
+      "Cualquier ángulo"
+     ],
+     "ats": [
+      0.8,
+      3.0,
+      "s1+1.0"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y aunque esté roto o sucio hasta en un treinta por ciento, se puede leer igual.",
+    "Además, guarda más de siete mil números."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Dato curioso",
+     "text": "30%",
+     "count_to": 30,
+     "suffix": "%",
+     "label": "puede estar dañado y se lee",
+     "bar": 30,
+     "bar_at": 1.4,
+     "at": 1.0,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Roto",
+      "Sucio",
+      "+7,000 números"
+     ],
+     "ats": [
+      1.3,
+      1.9,
+      "s1+1.2"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ojo: hay estafadores que pegan códigos falsos encima de los reales, como en parqueos.",
+    "Antes de abrirlo, mira bien el enlace."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Navegador",
+     "url": "pago-parque0.com",
+     "bad": [
+      11
+     ],
+     "heading": "Antes de abrir",
+     "items": [
+      "Revisa el enlace",
+      "¿Letras cambiadas?",
+      "Si dudas, no entres"
+     ],
+     "item_at": [
+      "s1+0.2",
+      "s1+1.0",
+      "s1+1.8"
+     ],
+     "input": false,
+     "at": 0.3,
+     "min_h": 800
+    },
+    {
+     "type": "badge",
+     "text": "OJO: estafas",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "QR falso",
+      "Parqueos",
+      "Mira el enlace"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "ats": [
+      2.1,
+      4.8,
+      "s1+1.0"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Sabías esto del QR? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 1.8,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
