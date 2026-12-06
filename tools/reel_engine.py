@@ -54,7 +54,27 @@ def ensure_model():
         if not os.path.exists(p) or os.path.getsize(p) < 1e6:
             subprocess.run(["curl", "-sSL", "-o", p, base + remote], check=True)
 
+def synth_external(path):
+    """Voz externa (p. ej. ElevenLabs): un audio por escena hecho fuera del motor. path = JSON con una entrada por
+    escena {"dur": segundos, "words": [{"text","start","end"}, ...]} (marcas de tiempo por palabra). El video sale
+    con pista muda y se escribe <OUT>_timing.json con el segundo en que debe empezar el audio de cada escena."""
+    tim = json.load(open(path)); res = []
+    for sc, tt in zip(SPEC["scenes"], tim):
+        ws = [w for w in tt.get("words", []) if w.get("type", "word") == "word"]; dur = float(tt["dur"])
+        lines = [(l, l) if isinstance(l, str) else l for l in sc["say"]]; subs = []; k = 0
+        counts = [len(shown.split()) for shown, _ in lines]
+        if ws and sum(counts) == len(ws):
+            for (shown, _), c in zip(lines, counts):
+                subs.append((float(ws[k]["start"]), float(ws[k + c - 1]["end"]), shown)); k += c
+        else:  # sin marcas que cuadren: reparte por número de caracteres
+            n = sum(len(s) for s, _ in lines) or 1; t = 0.0
+            for shown, _ in lines:
+                d = dur * len(shown) / n; subs.append((t, t + d, shown)); t += d
+        res.append((np.zeros(int(dur * SR), np.float32), dur, subs))
+    return res
+
 def synth():
+    if SPEC.get("voice_timing"): return synth_external(SPEC["voice_timing"])
     import soundfile as sf
     from kokoro_onnx import Kokoro
     ensure_model()
@@ -729,6 +749,9 @@ def main():
         for k, im in enumerate(ims): sheet.paste(im, (k * 360, 0))
         sheet.save(OUT.rsplit(".", 1)[0] + "_preview.png")
     import soundfile as sf
+    if SPEC.get("voice_timing"):
+        json.dump({"total": total, "scene_audio_start": [round(st + LEAD, 3) for st in starts]},
+                  open(OUT.rsplit(".", 1)[0] + "_timing.json", "w"))
     track = np.zeros(int((total + .5) * SR), np.float32)
     for st, (a, _, _) in zip(starts, voice):
         o = int((st + LEAD) * SR); track[o:o + len(a)] += a

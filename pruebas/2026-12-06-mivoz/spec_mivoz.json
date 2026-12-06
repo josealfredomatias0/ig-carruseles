@@ -1,0 +1,167 @@
+{
+ "voice": "em_alex",
+ "motion": "alta",
+ "background": "circuit",
+ "transition": "slide",
+ "captions": "pop",
+ "captions_upper": true,
+ "banner": "3 trucos de WhatsApp que no usas",
+ "scenes": [
+  {
+   "say": [
+    "Si usas WhatsApp, estos tres trucos te van a salvar."
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 280,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "3 TRUCOS",
+     "size": 190,
+     "color": "yellow",
+     "shake": true,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "text": "que casi nadie usa",
+     "size": 70,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número uno: editar un mensaje que ya enviaste.",
+    "Mantén presionado el mensaje y toca Editar. Tienes quince minutos."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "#1 Editar mensajes",
+     "size": 64,
+     "at": 0
+    },
+    {
+     "type": "panel",
+     "title": "Chat",
+     "color": "a",
+     "rows": [
+      "Nos vemos a las 8",
+      "Mantén presionado",
+      "Toca  Editar"
+     ],
+     "step": 0.7,
+     "at": "s0+1.0"
+    },
+    {
+     "type": "big",
+     "text": "15 min",
+     "size": 170,
+     "color": "yellow",
+     "at": "s1+2.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número dos: silenciar llamadas de números desconocidos.",
+    "Ajustes, Privacidad, Llamadas. Adiós a las llamadas raras."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "#2 Silenciar desconocidos",
+     "size": 60,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 240,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "panel",
+     "title": "Privacidad",
+     "color": "d",
+     "rows": [
+      "Llamadas",
+      "Silenciar desconocidos"
+     ],
+     "toggle": true,
+     "step": 0.8,
+     "at": "s0+1.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número tres: mensajes temporales.",
+    "Tus chats se borran solos a las veinticuatro horas, siete días o noventa días."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "#3 Mensajes temporales",
+     "size": 62,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 240,
+     "color": "c",
+     "at": 0.3
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "24 h",
+      "7 días",
+      "90 días"
+     ],
+     "size": 64,
+     "step": 0.6,
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Cuál no conocías? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "¿1, 2 o 3?",
+     "size": 180,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 240,
+     "color": "b",
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "size": 60,
+     "bg": "yellow",
+     "at": "s1+0.4"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "/home/claude/demo/timing.json"
+}
