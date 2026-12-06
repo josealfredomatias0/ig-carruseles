@@ -502,6 +502,8 @@ def el_height(e):
         return sum(max(1, len(wrap(i, f, 800))) * int(f.size * 1.22) + 70 for i in e["items"])
     if t == "gap": return e.get("h", 40)
     if t == "icon": return e.get("size", 320)
+    if t == "badge": return e.get("size", 64) + 56
+    if t == "panel": return 120 + len(e.get("rows", [])) * 96 + (70 if e.get("button") else 0)
     return 0
 
 MOTION = SPEC.get("motion") in ("alta", "high", True)
@@ -541,6 +543,45 @@ def draw_el(im, d, e, y, t, at):
         w = d.textlength(txt, font=f); yy = y + (size - f.size) * 0.55
         d.text(((W - w) / 2 + dx + 7, yy + 9), txt, font=f, fill=mix((0, 0, 0), 0.9 * al))
         d.text(((W - w) / 2 + dx, yy), txt, font=f, fill=mix(col, al)); return
+    if typ == "badge":  # etiqueta blanca tipo "#2 Firecrawl" que entra con rebote
+        if t < at: return
+        u = t - at; sc = 0.5 + 0.5 * back(u / 0.3); f = font("bold", max(12, int(e.get("size", 64) * sc / 2) * 2))
+        txt = e["text"]; w = d.textlength(txt, font=f); pad = 34; h = f.size + 40
+        x = (W - w) / 2; yy = y + (e.get("size", 64) + 56 - h) / 2; al = min(1.0, u / 0.1)
+        d.rounded_rectangle([x - pad + 6, yy + 8, x + w + pad + 6, yy + h + 8], radius=22, fill=mix((0, 0, 0), 0.6 * al))
+        d.rounded_rectangle([x - pad, yy, x + w + pad, yy + h], radius=22, fill=mix(e.get("bg", "white"), al))
+        d.text((x, yy + 16), txt, font=f, fill=mix(e.get("fg", BG), al)); return
+    if typ == "panel":  # tarjeta tipo pantalla de app (dibujada, sin capturas): filas que aparecen e interruptores que se encienden
+        if t < at: return
+        u = t - at; b = back(u / 0.4); al = min(1.0, u / 0.15); rows = e.get("rows", [])
+        pw = 900; ph = el_height(e) - 20; x0 = (W - pw) / 2; yy = y + (1 - b) * 120
+        P = Image.new("RGBA", (pw + 24, ph + 24), (0, 0, 0, 0)); pd = ImageDraw.Draw(P)
+        pd.rounded_rectangle([12, 18, pw + 12, ph + 18], radius=36, fill=(0, 0, 0, 120))
+        pd.rounded_rectangle([0, 0, pw, ph], radius=36, fill=(248, 248, 250, 255))
+        pd.rounded_rectangle([0, 0, pw, 96], radius=36, fill=rgb(e.get("color", "a")) + (255,)); pd.rectangle([0, 60, pw, 96], fill=rgb(e.get("color", "a")) + (255,))
+        for k, cx in enumerate((40, 74, 108)): pd.ellipse([cx - 11, 37, cx + 11, 59], fill=(255, 255, 255, 170))
+        pd.text((140, 24), e.get("title", ""), font=font("bold", 46), fill=(255, 255, 255, 255))
+        fr = font("med", 44)
+        for k, row in enumerate(rows):
+            v = ease((u - 0.35 - k * e.get("step", 0.45)) / 0.3)
+            if v <= 0: continue
+            ry = 120 + k * 96; ox = (1 - v) * 60
+            pd.rounded_rectangle([28 + ox, ry, pw - 28 + ox, ry + 80], radius=20, fill=(232, 234, 240, int(255 * v)))
+            pd.text((56 + ox, ry + 16), row, font=fr, fill=(30, 30, 40, int(255 * v)))
+            if e.get("toggle"):
+                on = ease((u - 0.75 - k * e.get("step", 0.45)) / 0.25)
+                tx = pw - 150 + ox; c0, c1 = (190, 190, 200), rgb(e.get("on", "#34C759"))
+                cc = tuple(int(a + (bb - a) * on) for a, bb in zip(c0, c1))
+                pd.rounded_rectangle([tx, ry + 18, tx + 96, ry + 62], radius=22, fill=cc + (int(255 * v),))
+                kx = tx + 4 + 52 * on; pd.ellipse([kx, ry + 22, kx + 36, ry + 58], fill=(255, 255, 255, int(255 * v)))
+        if e.get("button"):
+            v = ease((u - 0.5 - len(rows) * e.get("step", 0.45)) / 0.3)
+            if v > 0:
+                by = ph - 84; fb = font("bold", 42); bw = pd.textlength(e["button"], font=fb) + 70; bx = (pw - bw) / 2
+                pd.rounded_rectangle([bx, by, bx + bw, by + 64], radius=32, fill=rgb(e.get("color", "a")) + (int(255 * v),))
+                pd.text((bx + 35, by + 9), e["button"], font=fb, fill=(255, 255, 255, int(255 * v)))
+        if al < 1: P.putalpha(P.getchannel("A").point(lambda q: int(q * al)))
+        im.paste(P, (int(x0), int(yy)), P); return
     if typ == "icon":
         if t < at: return
         sz = e.get("size", 320); ic = icon_img(e["name"], sz, t - at, e.get("color", "a"))
@@ -634,10 +675,10 @@ def main():
     def draw_pop_caption(im, d, T):
         cur = [c for c in chunks if c[0] <= T < c[1] + 0.08]
         if not cur: return
-        t0, t1, txt = cur[-1]; ws = txt.split(); n = sum(len(w) for w in ws) or 1
+        t0, t1, txt = cur[-1]; ws = (txt.upper() if SPEC.get("captions_upper") else txt).split(); n = sum(len(w) for w in ws) or 1
         u = T - t0; sc = 0.8 + 0.2 * back(u / 0.18); f = font("bold", int(84 * sc / 2) * 2)
         tw = [d.textlength(w, font=f) for w in ws]; sp = d.textlength(" ", font=f)
-        x = (W - sum(tw) - sp * (len(ws) - 1)) / 2; y = 1630 + (84 - f.size) / 2; acc = t0
+        x = (W - sum(tw) - sp * (len(ws) - 1)) / 2; y = SPEC.get("caption_y", 1630) + (84 - f.size) / 2; acc = t0
         for w, wpx in zip(ws, tw):
             wd = (t1 - t0) * len(w) / n; on = acc <= T < acc + wd + 0.02; acc += wd
             d.text((x, y - (8 if on else 0)), w, font=f, fill=rgb("yellow") if on else rgb("white"),
@@ -669,6 +710,11 @@ def main():
         if MOTION and i > 0 and t < 0.14:  # destello suave al cortar de escena
             fl = Image.new("RGB", (W, H), (255, 255, 255)); im = Image.blend(im, fl, 0.22 * (1 - t / 0.14)); d = ImageDraw.Draw(im)
         d.rectangle([0, 0, W * T / total, 10], fill=rgb("yellow"))
+        if SPEC.get("banner"):  # título fijo arriba en caja blanca, como el gancho del ejemplo
+            fb = font("bold", SPEC.get("banner_size", 54)); bt = SPEC["banner"]; bw = d.textlength(bt, font=fb)
+            v = back(T / 0.35); bx = (W - bw) / 2; by = 70 - (1 - v) * 120
+            d.rounded_rectangle([bx - 30, by, bx + bw + 30, by + fb.size + 36], radius=20, fill=(255, 255, 255))
+            d.text((bx, by + 14), bt, font=fb, fill=(15, 15, 20))
         if POP and SPEC.get("subtitles", True): draw_pop_caption(im, d, T); return im
         cur = [c for c in chunks if c[0] <= T < c[1] + 0.12]
         if cur and SPEC.get("subtitles", True):
