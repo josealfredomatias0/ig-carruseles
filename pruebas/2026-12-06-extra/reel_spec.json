@@ -1,0 +1,237 @@
+{
+ "motion": "alta",
+ "background": "circuit",
+ "transition": "slide",
+ "captions": "pop",
+ "captions_upper": true,
+ "banner": "Cómo funciona el código QR",
+ "voice_timing": "/home/claude/ig-carruseles/pruebas/2026-12-06-extra/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Ese cuadrito que escaneas todos los días nació en una fábrica de piezas de carros."
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "qr",
+     "size": 300,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "QR",
+     "size": 190,
+     "color": "yellow",
+     "shake": true,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "text": "nació en una fábrica",
+     "size": 68,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    "En mil novecientos noventa y cuatro, el ingeniero japonés Masahiro Hara lo creó en la empresa Denso.",
+    "Querían rastrear piezas de carros más rápido que con el código de barras."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "¿De dónde salió?",
+     "size": 64,
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "1994",
+     "size": 180,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "panel",
+     "title": "Fábrica",
+     "color": "a",
+     "rows": [
+      "Piezas de carros",
+      "Código de barras: lento",
+      "Nuevo: código QR"
+     ],
+     "step": 0.8,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    "La idea le llegó jugando Go, un juego de mesa con fichas blancas y negras sobre una cuadrícula."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "Lo inspiró un juego",
+     "size": 64,
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "GO",
+     "size": 190,
+     "color": "yellow",
+     "shake": true,
+     "at": 0.4
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Blancas",
+      "Negras"
+     ],
+     "size": 64,
+     "step": 0.6,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Ves los tres cuadros de las esquinas? Le dicen a la cámara dónde está el código.",
+    "Por eso lo puedes leer desde cualquier ángulo."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "¿Cómo funciona?",
+     "size": 64,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "qr",
+     "size": 320,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "3 esquinas",
+      "Todo ángulo"
+     ],
+     "size": 58,
+     "step": 0.7,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y aunque esté roto o sucio hasta en un treinta por ciento, se puede leer igual.",
+    "Además, guarda más de siete mil números."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "size": 64,
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "30%",
+     "size": 190,
+     "color": "yellow",
+     "shake": true,
+     "at": 1.2
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Roto",
+      "Sucio",
+      "Igual se lee"
+     ],
+     "size": 54,
+     "step": 0.5,
+     "at": 2.4
+    },
+    {
+     "type": "big",
+     "text": "+7,000 números",
+     "size": 110,
+     "color": "white",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ojo: hay estafadores que pegan códigos falsos encima de los reales, como en parqueos.",
+    "Antes de abrirlo, mira bien el enlace."
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "text": "OJO: estafas",
+     "size": 64,
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 230,
+     "color": "b",
+     "at": 0.3
+    },
+    {
+     "type": "panel",
+     "title": "Antes de abrir",
+     "color": "d",
+     "rows": [
+      "Revisa el enlace",
+      "¿Letras cambiadas?",
+      "Si dudas, no entres"
+     ],
+     "step": 0.7,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Sabías esto del QR? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "¿Lo sabías?",
+     "size": 160,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 240,
+     "color": "b",
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "size": 60,
+     "bg": "yellow",
+     "at": "s1+0.4"
+    }
+   ]
+  }
+ ]
+}
