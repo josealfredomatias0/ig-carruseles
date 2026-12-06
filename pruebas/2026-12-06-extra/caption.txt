@@ -1,0 +1,13 @@
+Ese cuadrito que escaneas todos los días nació en una fábrica de piezas de carros 🚗 Guárdalo para después 📌
+
+📅 Lo creó en 1994 el ingeniero japonés Masahiro Hara, en la empresa Denso, para rastrear piezas de carros más rápido que con el código de barras.
+⚫⚪ La idea le llegó jugando Go, el juego de mesa de fichas blancas y negras.
+🔲 Los tres cuadros de las esquinas le dicen a la cámara dónde está el código. Por eso lo lees desde cualquier ángulo.
+💪 Se puede leer aunque esté roto o sucio hasta en un 30%, y guarda más de 7,000 números.
+⚠️ Ojo: hay estafadores que pegan códigos falsos encima de los reales (por ejemplo, en parqueos). Antes de abrir el enlace, revísalo bien y fíjate en letras cambiadas o mal escritas.
+
+¿Sabías esto del QR? 👇 Te leo en los comentarios.
+
+Fuentes: IEEE Spectrum, Uniqode, Comisión Federal de Comercio de EE. UU. (FTC).
+
+#tecnologia #tech #sabiasque #trucos #aprendeconmigo #rd #josealfredomatias1 #codigoqr #qr #ciberseguridad #estafas #datoscuriosos #historiadelatecnologia
