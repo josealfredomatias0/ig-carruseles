@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reel engine: spec.json -> vertical MP4 (1080x1920) with Kokoro voice-over, animations and synced subtitles.
 Usage: python3 reel_engine.py spec.json out.mp4 [--preview]"""
-import json, os, re, subprocess, sys
+import json, os, random, re, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -241,6 +241,25 @@ def icon_img(name, sz, u, col):
         r_ = math.sin(u * 2) * 8
         f = font("bold", int(300 * k)); w = d.textlength("?", font=f)
         d.text((200 * k - w / 2, 20 * k + r_ * k), "?", font=f, fill=C(col))
+    elif name == "qr":  # codigo QR generico: 3 cuadros de esquina + modulos que aparecen y linea de escaneo
+        n = 21; cell = 340 / n; x0 = 30; y0 = 30
+        d.rounded_rectangle(P(10, 10, 390, 390), radius=24 * k, fill=C("white"))
+        rnd = random.Random(7)
+        def fin(cx, cy):
+            return cx < 7 and cy < 7 or cx >= n - 7 and cy < 7 or cx < 7 and cy >= n - 7
+        for cy in range(n):
+            for cx in range(n):
+                if fin(cx, cy) or not rnd.random() < 0.48: continue
+                if ease((u - (cx + cy) * 0.025) / 0.2) <= 0.5: continue
+                d.rectangle(P(x0 + cx * cell, y0 + cy * cell, x0 + (cx + 1) * cell, y0 + (cy + 1) * cell), fill=C("#111118"))
+        g = 0.5 + 0.5 * math.sin(u * 5)
+        for fx, fy in ((0, 0), (n - 7, 0), (0, n - 7)):
+            X, Y = x0 + fx * cell, y0 + fy * cell
+            d.rectangle(P(X, Y, X + 7 * cell, Y + 7 * cell), fill=C(col if g > 0.5 else "#111118"))
+            d.rectangle(P(X + cell, Y + cell, X + 6 * cell, Y + 6 * cell), fill=C("white"))
+            d.rectangle(P(X + 2 * cell, Y + 2 * cell, X + 5 * cell, Y + 5 * cell), fill=C("#111118"))
+        sy = 30 + 340 * ((u * 0.6) % 1)
+        d.rectangle(P(20, sy - 4, 380, sy + 4), fill=C("yellow", 200))
     elif name == "magnifier":  # lupa que recorre: investigación, pistas, "lo que se sabe"
         ox, oy = 30 * math.sin(u * 1.6), 20 * math.sin(u * 2.3)
         cx, cy = 170 + ox, 165 + oy
