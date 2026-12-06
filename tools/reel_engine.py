@@ -675,6 +675,249 @@ def draw_el(im, d, e, y, t, at):
                     d.text((190, y + j * int(f.size * 1.22) + off), line, font=f, fill=mix("white", b))
             y += max(1, len(lines)) * int(f.size * 1.22) + 70
 
+# ---------- 2b. estilo "split" ----------
+# Arriba (fondo crema): tarjetas tipo app que "se usan" solas (ventana con checklist, terminal que escribe,
+# interruptores, tarjeta de dato, tablero, cámara que escanea, botones de seguir). Abajo (oscuro): etiqueta blanca,
+# chips de colores con borde y subtítulo blanco en caja negra. Se activa con "layout": "split".
+from PIL import ImageFilter
+SPLIT = SPEC.get("layout") == "split"
+SPLIT_Y = 1005
+CREAM, INK, ORANGE, GREEN = (243, 239, 232), (28, 28, 34), (217, 119, 87), (52, 199, 89)
+FBLK = find_font(["InterDisplay-Black.otf", "Inter-Black.otf"]) or FB
+FSERIF = find_font(["DejaVuSerif-Bold.ttf"]) or FB
+FREG = find_font(["Inter-Regular.otf", "InterDisplay-Regular.otf"]) or FM
+FSEMI = find_font(["Inter-SemiBold.otf", "InterDisplay-SemiBold.otf"]) or FB
+FMONOR = find_font(["DejaVuSansMono.ttf"]) or FMONO
+def sfont(kind, size):
+    k = ("s" + kind, size)
+    if k not in _fc:
+        _fc[k] = ImageFont.truetype({"black": FBLK, "serif": FSERIF, "reg": FREG, "semi": FSEMI, "mono": FMONOR,
+                                     "monob": FMONO, "bold": FB, "med": FM}[kind], size)
+    return _fc[k]
+SCOL = {"a": (79, 209, 197), "b": (232, 131, 95), "c": (139, 124, 246), "yellow": (233, 196, 64),
+        "d": (96, 165, 250), "green": GREEN, "orange": ORANGE, "red": (230, 72, 72)}
+def scol(c): return SCOL[c] if c in SCOL else rgb(c)
+CHIP_S = ["a", "b", "c", "yellow", "d"]
+CX0, CX1 = 70, 1010; CW = CX1 - CX0; TB = 66  # tarjeta: x, ancho, alto de la barra de título
+_shadow = {}
+
+def card(h, title="", dark=False, crumb=False):
+    """Ventana de app (3 puntos + título). Devuelve imagen RGBA (con margen para sombra) y su draw; el contenido
+    empieza en (OX, OY + TB)."""
+    im = Image.new("RGBA", (CW + 60, h + 60), (0, 0, 0, 0))
+    if h not in _shadow:
+        s = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(s).rounded_rectangle([30, 34, CW + 30, h + 34], radius=30, fill=(90, 60, 30, 46))
+        _shadow[h] = s.filter(ImageFilter.GaussianBlur(16))
+    im.alpha_composite(_shadow[h]); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([OX, OY, OX + CW, OY + h], radius=26, fill=(255, 255, 255, 255))
+    if dark:
+        d.rounded_rectangle([OX, OY + TB - 26, OX + CW, OY + h], radius=26, fill=(24, 24, 29, 255))
+        d.rectangle([OX, OY + TB, OX + CW, OY + TB + 30], fill=(24, 24, 29, 255))
+    for k, c in enumerate([(255, 95, 87), (254, 188, 46), (40, 200, 64)]):
+        cx = OX + 38 + k * 30; d.ellipse([cx - 10, OY + 23, cx + 10, OY + 43], fill=c + (255,))
+    d.text((OX + 140, OY + 16), title, font=sfont("reg", 30), fill=(140, 140, 150, 255))
+    if not dark: d.line([OX, OY + TB, OX + CW, OY + TB], fill=(232, 229, 224, 255), width=2)
+    return im, d
+OX, OY = 30, 24
+
+def check_mark(d, cx, cy, r, done):
+    c = tuple(int(a + (b - a) * done) for a, b in zip((205, 205, 210), GREEN))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c + (255,))
+    if done > 0.4:
+        d.line([(cx - r * .45, cy + r * .02), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=(255, 255, 255, 255), width=max(3, int(r * .28)))
+
+def star(d, cx, cy, r, u):
+    for k in range(8):
+        a = math.radians(k * 22.5 + u * 40)
+        d.line([(cx - r * math.cos(a), cy - r * math.sin(a)), (cx + r * math.cos(a), cy + r * math.sin(a))], fill=ORANGE + (255,), width=6)
+
+def s_height(e):
+    t = e["type"]
+    if t == "window":
+        return max(e.get("min_h", 0), TB + 36 + (116 if e.get("heading") else 0) + (108 if e.get("url") else 0) + (118 if e.get("bubble") else 0)
+                + 96 * len(e.get("items", [])) + (130 if e.get("input", True) else 10) + 24)
+    if t == "terminal": return max(560, TB + 56 + 56 * len(e["lines"]) + (130 if e.get("progress") else 0) + 40)
+    if t == "toggles": return TB + 30 + 112 * len(e["rows"]) + 30
+    if t == "stat": return TB + 50 + int(e.get("size", 280) * 1.05) + 84 + (120 if "bar" in e else 0) + 40
+    if t == "board": return TB + 50 + 660 + 50
+    if t == "scan": return TB + 30 + e.get("size", 560) + 60 + (120 if e.get("result") else 0) + 24
+    if t == "cta": return TB + 40 + 150 * len(e["rows"]) + (90 if e.get("note") else 0) + 40
+    if t == "badge": return e.get("size", 52) + 40
+    if t == "chips": return 70
+    return el_height(e)
+
+def s_draw(L, e, y, t, at, subs_start=0):
+    """Dibuja un elemento del estilo split en la capa L con su animación de entrada."""
+    typ = e["type"]; u = t - at
+    if u < 0: return
+    d0 = ImageDraw.Draw(L)
+    if typ == "badge":
+        f0 = e.get("size", 52); sc = 0.6 + 0.4 * back(u / 0.3); f = sfont("black", max(12, int(f0 * sc / 2) * 2))
+        w = d0.textlength(e["text"], font=f); h = f.size + 40; x = (W - w) / 2; yy = y + (f0 + 40 - h) / 2
+        d0.rounded_rectangle([x - 30, yy, x + w + 30, yy + h], radius=20, fill=scol(e.get("bg", "white")) if e.get("bg") else (255, 255, 255))
+        d0.text((x, yy + 17 * sc), e["text"], font=f, fill=INK); return
+    if typ == "chips":
+        f = sfont("bold", e.get("size", 36)); gap, pad = 16, 26
+        ws = [d0.textlength(p, font=f) + pad * 2 for p in e["pieces"]]; x = (W - sum(ws) - gap * (len(ws) - 1)) / 2
+        ats = e.get("ats") or [i * e.get("step", 0.25) for i in range(len(ws))]
+        for i, (p, w) in enumerate(zip(e["pieces"], ws)):
+            v = ease((u - _chip_t(ats[i], at, subs_start)) / 0.3)
+            if v > 0:
+                c = scol(CHIP_S[i % 5] if "colors" not in e else e["colors"][i]); yy = y + (1 - v) * 24
+                fill = tuple(int(16 + (cc - 16) * .22) for cc in c)
+                d0.rounded_rectangle([x, yy, x + w, yy + 64], radius=32, fill=fill, outline=c, width=4)
+                d0.text((x + pad, yy + 12), p, font=f, fill=(255, 255, 255))
+            x += w + gap
+        return
+    # --- tarjetas de la zona de arriba ---
+    h = s_height(e); dark = typ == "terminal"
+    im, d = card(h, e.get("title", ""), dark=dark)
+    X0, Y = OX, OY + TB
+    if typ == "window":
+        Y += 30
+        if e.get("url"):  # barra de direcciones que se escribe sola; letras "bad" se marcan en rojo
+            n = int(max(0, u - 0.2) * 22); txt = e["url"][:n]; f = sfont("mono", 42)
+            d.rounded_rectangle([X0 + 36, Y, X0 + CW - 36, Y + 80], radius=40, fill=(240, 238, 234, 255))
+            d.text((X0 + 70, Y + 16), "https://", font=f, fill=(150, 150, 158, 255)); x = X0 + 70 + d.textlength("https://", font=f)
+            warn = n >= len(e["url"]) and u > 0.2 + len(e["url"]) / 22 + 0.4
+            for k, ch in enumerate(txt):
+                bad = k in e.get("bad", []) and warn
+                if bad: d.rounded_rectangle([x - 3, Y + 10, x + d.textlength(ch, font=f) + 3, Y + 70], radius=8, fill=(255, 215, 215, 255))
+                d.text((x, Y + 16), ch, font=f, fill=((220, 50, 50, 255) if bad else (40, 40, 46, 255))); x += d.textlength(ch, font=f)
+            Y += 108
+        if e.get("heading"):
+            f = sfont("serif", 56); tw = d.textlength(e["heading"], font=f); x = X0 + (CW - tw - 76) / 2
+            star(d, x + 26, Y + 36, 26, u); d.text((x + 76, Y), e["heading"], font=f, fill=INK + (255,)); Y += 116
+        if e.get("bubble"):
+            v = ease((u - 0.25) / 0.3); f = sfont("med", 34); bw = d.textlength(e["bubble"], font=f) + 60; bx = X0 + CW - 40 - bw
+            if v > 0:
+                d.rounded_rectangle([bx, Y + (1 - v) * 20, bx + bw, Y + 76 + (1 - v) * 20], radius=24, fill=(237, 231, 221, int(255 * v)))
+                d.text((bx + 30, Y + 18 + (1 - v) * 20), e["bubble"], font=f, fill=(40, 40, 46, int(255 * v)))
+            Y += 110
+        step = e.get("step", 0.6); fi = sfont("med", 46)
+        for k, it in enumerate(e.get("items", [])):
+            t0 = _chip_t(e["item_at"][k], at, subs_start) if e.get("item_at") else e.get("t0", 0.6) + k * step
+            v = ease((u - t0) / 0.25)
+            if v > 0:
+                done = ease((u - t0 - min(0.5, step * 0.7)) / 0.2); cy = Y + 40
+                check_mark(d, X0 + 70, cy, 24, done)
+                d.text((X0 + 116 + (1 - v) * 30, cy - 28), it, font=fi, fill=(40, 40, 46, int(255 * v)))
+            Y += 96
+        if e.get("input", True):
+            yb = OY + h - 100
+            d.rounded_rectangle([X0 + 36, yb, X0 + CW - 36, yb + 70], radius=20, outline=(220, 217, 212, 255), width=3)
+            d.text((X0 + 66, yb + 18), e.get("placeholder", "Responder..."), font=sfont("reg", 30), fill=(160, 160, 166, 255))
+    elif typ == "terminal":  # escribe línea por línea como si alguien tecleara
+        f = sfont("mono", 34); Y += 40; cps = e.get("cps", 26); n = max(0, u - 0.3) * cps; shown = 0
+        for k, ln in enumerate(e["lines"]):
+            m = int(min(len(ln), max(0, n - shown))); shown += len(ln) + 4
+            col = (125, 125, 135) if ln.startswith("#") else (95, 211, 160) if ln.startswith("$") or ln.startswith("✓") else (235, 235, 240)
+            d.text((X0 + 34, Y), ln[:m], font=f, fill=col + (255,))
+            if 0 < m < len(ln) or (m == len(ln) and k == len(e["lines"]) - 1 and n < shown + 8):
+                if int(u * 3) % 2 == 0: cx = X0 + 34 + d.textlength(ln[:m], font=f); d.rectangle([cx + 2, Y + 4, cx + 20, Y + 40], fill=(235, 235, 240, 255))
+            Y += 56
+        if e.get("progress"):
+            tot = sum(len(l) + 4 for l in e["lines"]) / cps + 0.4; v = ease((u - tot) / e.get("progress_dur", 1.4))
+            if u > tot:
+                d.text((X0 + 34, Y + 10), e.get("progress", "") + f"  {int(v * 100)}%", font=sfont("mono", 26), fill=(150, 150, 160, 255))
+                d.rounded_rectangle([X0 + 34, Y + 54, X0 + CW - 34, Y + 72], radius=9, fill=(50, 50, 58, 255))
+                d.rounded_rectangle([X0 + 34, Y + 54, X0 + 34 + max(18, (CW - 68) * v), Y + 72], radius=9, fill=GREEN + (255,))
+    elif typ == "toggles":  # ajustes con interruptores que se encienden uno a uno
+        Y += 20; f = sfont("semi", 44); step = e.get("step", 0.7)
+        for k, r in enumerate(e["rows"]):
+            r = {"name": r} if isinstance(r, str) else r; c = scol(r.get("color", CHIP_S[k % 5]))
+            t0 = e.get("t0", 0.6) + k * step; on = 1.0 if k in e.get("on", []) else ease((u - t0) / 0.25)
+            if 0 < u - t0 < 0.9 and k not in e.get("on", []): d.rounded_rectangle([X0 + 18, Y + 4, X0 + CW - 18, Y + 88], radius=16, fill=(252, 236, 228, 255))
+            d.rounded_rectangle([X0 + 40, Y + 22, X0 + 90, Y + 72], radius=12, fill=c + (255,))
+            lt = r.get("letter", r["name"][0]); fl = sfont("black", 30); d.text((X0 + 65 - d.textlength(lt, font=fl) / 2, Y + 28), lt, font=fl, fill=(255, 255, 255, 255))
+            d.text((X0 + 112, Y + 24), r["name"], font=f, fill=INK + (255,))
+            tx = X0 + CW - 140; cc = tuple(int(a + (b - a) * on) for a, b in zip((205, 205, 212), GREEN))
+            d.rounded_rectangle([tx, Y + 26, tx + 96, Y + 72], radius=23, fill=cc + (255,)); kx = tx + 4 + 50 * on
+            d.ellipse([kx, Y + 30, kx + 38, Y + 68], fill=(255, 255, 255, 255)); Y += 112
+    elif typ == "stat":  # tarjeta con un número grande (puede contar) y una barra que se llena
+        size = e.get("size", 280); Y += 40
+        txt = e["text"]
+        if "count_to" in e:
+            v = ease((u - 0.2) / e.get("count_dur", 1.3)); nn = int(round(e.get("count_from", 0) + (e["count_to"] - e.get("count_from", 0)) * v))
+            txt = e.get("prefix", "") + (f"{nn:,}" if e.get("sep") else str(nn)) + e.get("suffix", "")
+        sc = 0.6 + 0.4 * back(u / 0.4); f = sfont("black", max(12, int(size * sc / 2) * 2)); tw = d.textlength(txt, font=f)
+        d.text((X0 + (CW - tw) / 2, Y + (size - f.size) * 0.5), txt, font=f, fill=scol(e.get("color", "orange")) + (255,)); Y += int(size * 1.05)
+        fl = sfont("semi", 50); lw = d.textlength(e.get("label", ""), font=fl)
+        d.text((X0 + (CW - lw) / 2, Y), e.get("label", ""), font=fl, fill=(70, 70, 78, int(255 * ease((u - 0.3) / 0.3)))); Y += 84
+        if "bar" in e:
+            v = ease((u - e.get("bar_at", 0.6)) / 1.0) * e["bar"] / 100
+            d.rounded_rectangle([X0 + 60, Y + 24, X0 + CW - 60, Y + 76], radius=26, fill=(236, 232, 225, 255))
+            d.rounded_rectangle([X0 + 60, Y + 24, X0 + 60 + max(52, (CW - 120) * v), Y + 76], radius=26, fill=scol(e.get("bar_color", "orange")) + (255,))
+    elif typ == "board":  # tablero de Go: fichas blancas y negras que caen una a una
+        bs = 660; bx = X0 + (CW - bs) / 2; by = Y + 50; n = 9; cell = bs / (n + 1)
+        d.rounded_rectangle([bx, by, bx + bs, by + bs], radius=18, fill=(222, 184, 120, 255))
+        for k in range(1, n + 1):
+            d.line([bx + cell, by + k * cell, bx + bs - cell, by + k * cell], fill=(90, 60, 30, 255), width=3)
+            d.line([bx + k * cell, by + cell, bx + k * cell, by + bs - cell], fill=(90, 60, 30, 255), width=3)
+        rnd = random.Random(3); spots = []
+        while len(spots) < 22:
+            p = (rnd.randint(1, n), rnd.randint(1, n))
+            if p not in spots: spots.append(p)
+        for k, (i, j) in enumerate(spots):
+            v = back((u - 0.4 - k * e.get("step", 0.22)) / 0.25)
+            if (u - 0.4 - k * e.get("step", 0.22)) <= 0: continue
+            r = cell * 0.44 * max(0.0, v); cx, cy = bx + i * cell, by + j * cell
+            fill = (25, 25, 30, 255) if k % 2 == 0 else (250, 250, 250, 255)
+            d.ellipse([cx - r + 3, cy - r + 5, cx + r + 3, cy + r + 5], fill=(60, 40, 20, 90))
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill, outline=(40, 40, 40, 255), width=2)
+    elif typ == "scan":  # visor de cámara que encuadra y lee un ícono (p. ej. "qr"), opcionalmente girando
+        sz = e.get("size", 560); vx0 = X0 + 60; vx1 = X0 + CW - 60; vy0 = Y + 30; vy1 = vy0 + sz + 40
+        d.rounded_rectangle([vx0, vy0, vx1, vy1], radius=22, fill=(38, 40, 48, 255))
+        ic = icon_img(e.get("icon", "qr"), int(sz * 0.8), u, e.get("color", "b"))
+        if e.get("rotate"): ic = ic.rotate(18 * math.sin(u * 1.4), resample=Image.BICUBIC, expand=True)
+        im.alpha_composite(ic, (int((vx0 + vx1 - ic.width) / 2), int((vy0 + vy1 - ic.height) / 2)))
+        lk = ease((u - 0.6) / 0.4); m = 40 + (1 - lk) * 50; L_ = 70; cc = (255, 255, 255, 255) if lk < 1 else GREEN + (255,)
+        cx0, cy0 = (vx0 + vx1) / 2 - sz * 0.45 - m + 40, (vy0 + vy1) / 2 - sz * 0.45 - m + 40
+        cx1, cy1 = (vx0 + vx1) / 2 + sz * 0.45 + m - 40, (vy0 + vy1) / 2 + sz * 0.45 + m - 40
+        for (px, py, sx, sy) in ((cx0, cy0, 1, 1), (cx1, cy0, -1, 1), (cx0, cy1, 1, -1), (cx1, cy1, -1, -1)):
+            d.line([(px, py), (px + sx * L_, py)], fill=cc, width=8); d.line([(px, py), (px, py + sy * L_)], fill=cc, width=8)
+        if e.get("result"):
+            v = ease((u - _chip_t(e.get("result_at", 1.3), at, subs_start)) / 0.3)
+            if v > 0:
+                f = sfont("semi", 42); tw = d.textlength(e["result"], font=f); ry = vy1 + 30 + (1 - v) * 20
+                d.rounded_rectangle([X0 + (CW - tw) / 2 - 80, ry, X0 + (CW + tw) / 2 + 36, ry + 84], radius=42, fill=(236, 247, 239, int(255 * v)))
+                check_mark(d, X0 + (CW - tw) / 2 - 36, ry + 42, 22, 1.0)
+                d.text((X0 + (CW - tw) / 2, ry + 17), e["result"], font=f, fill=(30, 90, 50, int(255 * v)))
+    elif typ == "cta":  # filas numeradas con botón que cambia (Guardar -> Guardado, Seguir -> Siguiendo)
+        Y += 40; f = sfont("black", 62); fb = sfont("semi", 38)
+        for k, r in enumerate(e["rows"]):
+            t0 = _chip_t(r.get("at", 0.4 + k * 0.8), at, subs_start); v = ease((u - t0) / 0.3)
+            if v > 0:
+                d.ellipse([X0 + 40, Y + 34, X0 + 104, Y + 98], fill=ORANGE + (int(255 * v),))
+                n = str(k + 1); fn = sfont("black", 38); d.text((X0 + 72 - d.textlength(n, font=fn) / 2, Y + 42), n, font=fn, fill=(255, 255, 255, 255))
+                d.text((X0 + 128, Y + 26), r["label"], font=f, fill=INK + (int(255 * v),))
+                done = u - t0 > r.get("delay", 0.9); bt = r["done"] if done else r["btn"]; bw = d.textlength(bt, font=fb) + 56; bx = X0 + CW - 40 - bw
+                d.rounded_rectangle([bx, Y + 28, bx + bw, Y + 104], radius=18, fill=((238, 236, 232, 255) if done else ORANGE + (255,)))
+                d.text((bx + 28, Y + 43), bt, font=fb, fill=((60, 60, 66, 255) if done else (255, 255, 255, 255)))
+            Y += 150
+        if e.get("note"):
+            v = ease((u - _chip_t(e.get("note_at", 1.2), at, subs_start)) / 0.3); d.text((X0 + 44, Y + 14), e["note"], font=sfont("reg", 38), fill=(130, 130, 138, int(255 * v)))
+    b = back(u / 0.45); al = min(1.0, u / 0.15)
+    if al < 1: im.putalpha(im.getchannel("A").point(lambda q: int(q * al)))
+    L.alpha_composite(im, (CX0 - OX, int(y - OY + (1 - b) * 90)))
+
+def _chip_t(v, at, subs):
+    """Tiempo relativo al elemento: número = segundos después del 'at' del elemento; 's1+0.5' = absoluto en la escena."""
+    if isinstance(v, (int, float)): return float(v)
+    return resolve_at(v, subs) - at
+
+_SPLIT_BG = None
+def split_background():
+    global _SPLIT_BG
+    if _SPLIT_BG is None:
+        im = Image.new("RGB", (W, H), CREAM); d = ImageDraw.Draw(im)
+        for yy in range(SPLIT_Y, H):
+            k = (yy - SPLIT_Y) / (H - SPLIT_Y); c = tuple(int(a + (b - a) * k) for a, b in zip((24, 24, 32), (10, 10, 13)))
+            d.line([0, yy, W, yy], fill=c)
+        d.rectangle([0, SPLIT_Y - 4, W, SPLIT_Y + 4], fill=ORANGE)
+        _SPLIT_BG = im
+    return _SPLIT_BG.copy()
+
 # ---------- 3. render ----------
 LEAD, TOP, BOTTOM = 0.25, 230, 1560
 POP = SPEC.get("captions") == "pop" or (MOTION and SPEC.get("captions") != "box")
@@ -683,13 +926,21 @@ def main():
     durs = [max(sc.get("min", 3.0), v[1] + LEAD + 0.45) for sc, v in zip(SPEC["scenes"], voice)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
     # layout per scene: vertical centering within safe area
-    layouts = []
+    layouts = []; subs_of = []
     for sc, (_, _, subs) in zip(SPEC["scenes"], voice):
         els, h = sc["elements"], 0
         hs = [el_height(e) for e in els]; gaps = [e.get("space", 36) for e in els]
         tot = sum(hs) + sum(gaps[:-1]); y = TOP + max(0, (BOTTOM - TOP - tot) / 2); ys = []
         for hh, g in zip(hs, gaps): ys.append(y); y += hh + g
         auto = [resolve_at(e["at"], subs) if "at" in e else i * 0.5 for i, e in enumerate(els)]
+        if SPLIT:  # arriba: tarjetas centradas en la zona clara; abajo: etiqueta y chips en posiciones fijas
+            top = [e for e in els if e["type"] not in ("badge", "chips")]; bot = [e for e in els if e["type"] in ("badge", "chips")]
+            hs = [s_height(e) for e in top]; tot = sum(hs) + 40 * max(0, len(top) - 1)
+            y = 40 + max(0, (SPLIT_Y - 60 - tot) / 2); ys = {}
+            for e, hh in zip(top, hs): ys[id(e)] = y; y += hh + 40
+            y = 1080
+            for e in bot: ys[id(e)] = y; y += s_height(e) + 70
+            ys = [ys[id(e)] for e in els]; subs_of.append(subs)
         layouts.append(list(zip(els, ys, auto)))
     # subtitle chunks
     chunks = []
@@ -697,7 +948,7 @@ def main():
         for s0, s1, txt in subs:
             gs, cur = [], ""
             for w in txt.split():
-                if cur and len(cur) + 1 + len(w) > (14 if POP else 20): gs.append(cur); cur = w
+                if cur and len(cur) + 1 + len(w) > (SPEC.get("caption_chars", 14) if POP or SPLIT else 20): gs.append(cur); cur = w
                 else: cur = (cur + " " + w).strip()
             gs.append(cur); n = sum(len(g) for g in gs); t0 = st + LEAD + s0
             for g in gs:
@@ -729,7 +980,24 @@ def main():
         L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
         for e, y, at in layouts[i]: draw_el(L, d, e, y, t, at)
         return L
+    def split_caption(im, d, T):
+        cur = [c for c in chunks if c[0] <= T < c[1] + 0.08]
+        if not cur: return
+        t0, t1, txt = cur[-1]; txt = txt.upper() if SPEC.get("captions_upper", True) else txt
+        u = T - t0; sc = 0.85 + 0.15 * back(u / 0.16); f = sfont("black", int(SPEC.get("caption_size", 70) * sc / 2) * 2)
+        w = d.textlength(txt, font=f); cy = SPEC.get("caption_y", 1495); x = (W - w) / 2
+        d.rounded_rectangle([x - 26, cy - f.size / 2 - 18, x + w + 26, cy + f.size / 2 + 20], radius=12, fill=(6, 6, 8))
+        d.text((x, cy - f.size / 2 - 4), txt, font=f, fill=(255, 255, 255))
+    def split_frame(T):
+        im = split_background().convert("RGBA")
+        i = max(k for k in range(len(starts)) if starts[k] <= T); t = T - starts[i]
+        for e, y, at in layouts[i]: s_draw(im, e, y, t, at, subs_of[i])
+        im = im.convert("RGB"); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, W * T / total, 9], fill=ORANGE)
+        if SPEC.get("subtitles", True): split_caption(im, d, T)
+        return im
     def frame(T):
+        if SPLIT: return split_frame(T)
         im = background(T); d = ImageDraw.Draw(im)
         i = max(k for k in range(len(starts)) if starts[k] <= T); t = T - starts[i]
         if TR and i > 0 and t < TR:
@@ -767,6 +1035,10 @@ def main():
         sheet = Image.new("RGB", (360 * len(ims), 640))
         for k, im in enumerate(ims): sheet.paste(im, (k * 360, 0))
         sheet.save(OUT.rsplit(".", 1)[0] + "_preview.png")
+        if os.environ.get("PREVIEW_ONLY"):  # solo la hoja de muestra (para iterar rápido)
+            for k, tt in enumerate(os.environ.get("PREVIEW_T", "").split()):
+                frame(float(tt)).save(OUT.rsplit(".", 1)[0] + f"_t{k}.png")
+            return
     import soundfile as sf
     if SPEC.get("voice_timing"):
         json.dump({"total": total, "scene_audio_start": [round(st + LEAD, 3) for st in starts]},
