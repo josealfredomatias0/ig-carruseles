@@ -1,0 +1,277 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tienes una investigación científica? Es hora de presentarla.",
+     "¿Tienes una investigación científica? Es hora de presentarla."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Tienes una investigación?",
+     "size": 76,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CONVOCATORIA",
+     "size": 118,
+     "color": "d",
+     "at": 0.9
+    },
+    {
+     "type": "text",
+     "text": "abierta",
+     "size": 80,
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El MESCyT convoca al XXII Congreso Internacional de Investigación Científica,",
+     "El mescyt convoca al vigésimo segundo Congreso Internacional de Investigación Científica,"
+    ],
+    [
+     "dentro de la Semana Dominicana de la Ciencia y la Tecnología.",
+     "dentro de la Semana Dominicana de la Ciencia y la Tecnología."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "MESCyT",
+     "size": 110,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "XXII Congreso",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Internacional de",
+     "size": 70,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.3
+    },
+    {
+     "type": "text",
+     "text": "Investigación Científica",
+     "size": 70,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "text": "Semana Dominicana de la Ciencia",
+     "size": 52,
+     "color": "grey",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Será del 22 al 25 de junio de 2027, en la UNPHU, en Santo Domingo.",
+     "Será del veintidós al veinticinco de junio, de dos mil veintisiete, en la unfú, en Santo Domingo."
+    ],
+    [
+     "Habrá ponencias, carteles, simposios, paneles, cursos y talleres.",
+     "Habrá ponencias, carteles, simposios, paneles, cursos y talleres."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "22-25 JUNIO",
+     "size": 170,
+     "color": "d",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "text": "2027 · UNPHU, Santo Domingo",
+     "size": 58,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ponencias",
+      "Carteles",
+      "Talleres"
+     ],
+     "size": 50,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Recibe trabajos en áreas como ciencias biológicas, ambientales, computación e ingeniería,",
+     "Recibe trabajos en áreas como ciencias biológicas, ambientales, computación e ingeniería,"
+    ],
+    [
+     "ciencias sociales y matemática.",
+     "ciencias sociales, y matemática."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Áreas del congreso",
+     "size": 80,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ciencias biológicas y biomédicas",
+      "Ambiente, agro y Tierra",
+      "Computación e ingeniería",
+      "Ciencias sociales y humanidades",
+      "Matemática e interdisciplinarias"
+     ],
+     "size": 52,
+     "step": 1.2,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Las propuestas de simposios cierran el 15 de diciembre.",
+     "Las propuestas de simposios cierran el quince de diciembre."
+    ],
+    [
+     "Los resúmenes de ponencias y carteles, hasta el 15 de abril de 2027.",
+     "Los resúmenes de ponencias y carteles, hasta el quince de abril, de dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Simposios hasta el",
+     "size": 66,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "15 DIC",
+     "size": 220,
+     "color": "b",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Ponencias y carteles:",
+     "size": 60,
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "hasta el 15 de abril 2027",
+     "size": 66,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
