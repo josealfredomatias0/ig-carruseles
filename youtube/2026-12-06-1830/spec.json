@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Si te quedas quieto, la vida te arrastra.", "Si te quedas quieto, la vida te arrastra."]],
+   "elements": [
+    {"type":"big","text":"QUIETO","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"la vida te arrastra","size":96,"color":"white","hl":["arrastra"],"at":0}
+   ]},
+  {"say": [["Como decimos en RD:", "Como decimos en República Dominicana:"], ["camarón que se duerme…", "camarón que se duerme…"], ["se lo lleva la corriente.", "se lo lleva la corriente."]],
+   "elements": [
+    {"type":"icon","name":"moon","size":260,"color":"c","at":0},
+    {"type":"text","text":"Camarón que se duerme…","size":92,"color":"white","hl":["duerme"],"at":"s1"},
+    {"type":"text","text":"se lo lleva la corriente","size":84,"color":"c","at":"s2"}
+   ]},
+  {"say": [["El tiempo pasa igual: estudies o no, practiques o no.", "El tiempo pasa igual. Estudies o no. Practiques o no."], ["Pero aquí viene lo bueno…", "Pero aquí viene lo bueno."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"a","at":0},
+    {"type":"list","items":["Estudies o no","Practiques o no","El tiempo pasa igual"],"size":74,"step":0.6,"at":"s0+0.8"},
+    {"type":"text","text":"Pero aquí viene lo bueno…","size":70,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["La misma corriente empuja al que está nadando.", "La misma corriente empuja… al que está nadando."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":270,"color":"d","at":0},
+    {"type":"big","text":"NADANDO","size":200,"color":"d","shake":true,"at":"s0+1.4"},
+    {"type":"text","text":"y la corriente te empuja","size":80,"color":"white","hl":["empuja"],"at":"s0+1.8"}
+   ]},
+  {"say": [["No le temas a la corriente. Ponte a nadar.", "No le temas a la corriente. Ponte a nadar."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"yellow","at":0},
+    {"type":"text","text":"No le temas a la corriente.","size":86,"color":"white","at":0.2},
+    {"type":"text","text":"Ponte a nadar.","size":120,"color":"yellow","hl":["nadar"],"at":"s0+1.6"}
+   ]},
+  {"say": [["¿Hoy nadaste o dormiste? Una palabra abajo.", "¿Hoy nadaste, o dormiste? Contesta con una palabra."], ["Porque si te quedas quieto…", "Porque si te quedas quieto…"]],
+   "elements": [
+    {"type":"text","text":"¿Hoy nadaste o dormiste?","size":104,"color":"white","hl":["nadaste","dormiste"],"at":0},
+    {"type":"chips","pieces":["NADÉ","DORMÍ"],"at":0.6},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
