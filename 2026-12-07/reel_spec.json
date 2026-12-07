@@ -1,0 +1,52 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-07/voz_timing.json",
+ "scenes": [
+  {
+   "say": ["Tres trucos de WhatsApp que casi nadie usa.", "Y el segundo te puede salvar de una estafa."],
+   "elements": [
+    {"type": "window", "title": "Trucos de chat", "heading": "3 trucos ocultos", "items": ["#1 Esconder un chat", "#2 Silenciar desconocidos", "#3 Escribir en negrita"], "item_at": [0.8, "s1+0.4", "s1+1.8"], "input": false, "at": 0, "min_h": 760},
+    {"type": "badge", "text": "3 trucos de WhatsApp", "at": 0.1},
+    {"type": "chips", "pieces": ["Privacidad", "Anti-estafas", "Estilo"], "ats": [1.2, "s1+1.2", "s1+2.0"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número uno: esconde un chat.", "Mantén presionado el chat, toca los tres puntos y elige Bloquear chat.", "Se va a una carpeta que solo se abre con tu huella, tu cara o tu clave."],
+   "elements": [
+    {"type": "window", "title": "Chats", "items": ["Mantén presionado el chat", "Toca los tres puntos", "Elige: Bloquear chat"], "item_at": ["s1+0.1", "s1+2.0", "s1+3.8"], "input": false, "at": 0.2},
+    {"type": "iconcard", "title": "Chats bloqueados", "name": "lock", "size": 240, "caption": "Solo tú lo abres", "at": "s2"},
+    {"type": "badge", "text": "#1 Esconder un chat", "at": 0},
+    {"type": "chips", "pieces": ["Huella", "Cara", "Clave"], "ats": ["s2+2.5", "s2+3.2", "s2+3.9"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número dos: silencia las llamadas de desconocidos.", "Ve a Ajustes, Privacidad, Llamadas, y actívalo.", "No te van a sonar, pero las ves en tu lista de llamadas."],
+   "elements": [
+    {"type": "window", "title": "Ajustes", "items": ["Privacidad", "Llamadas"], "item_at": ["s1+1.3", "s1+2.3"], "input": false, "at": 0.2},
+    {"type": "toggles", "title": "Llamadas", "rows": [{"name": "Silenciar desconocidos", "letter": "S", "color": "b"}], "t0": 0.5, "at": "s1+2.8"},
+    {"type": "badge", "text": "#2 Silenciar desconocidos", "at": 0},
+    {"type": "chips", "pieces": ["Spam", "Estafas", "No suenan"], "ats": [1.8, 2.8, "s2+0.5"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número tres: escribe en negrita poniendo la palabra entre asteriscos.", "Con guion bajo sale en cursiva, y con la virgulilla, tachado."],
+   "elements": [
+    {"type": "window", "title": "Chat", "heading": "Formato de texto", "items": ["*hola* = negrita", "_hola_ = cursiva", "~hola~ = tachado"], "item_at": [3.9, "s1+1.2", "s1+3.4"], "input": false, "at": 0.2, "min_h": 760},
+    {"type": "badge", "text": "#3 Texto con estilo", "at": 0},
+    {"type": "chips", "pieces": ["*negrita*", "_cursiva_", "~tachado~"], "ats": [2.0, "s1+1.2", "s1+3.4"], "colors": ["a", "c", "b"], "at": 0}
+   ]
+  },
+  {
+   "say": ["¿Cuál no conocías? Te leo en los comentarios.", "Guárdalo y sígueme para aprender algo de tecnología cada día."],
+   "elements": [
+    {"type": "cta", "title": "@josealfredomatias1", "rows": [
+      {"label": "Comenta", "btn": "¿Cuál no sabías?", "done": "Comentado", "at": 0.6, "delay": 1.2},
+      {"label": "Guárdalo", "btn": "Guardar", "done": "Guardado", "at": "s1", "delay": 0.6},
+      {"label": "Sígueme", "btn": "Seguir", "done": "Siguiendo", "at": "s1+0.8", "delay": 0.8}],
+     "note": "Un truco de tecnología cada día", "note_at": "s1+2.4", "at": 0.1},
+    {"type": "badge", "text": "Guárdalo y sígueme", "bg": "yellow", "at": 0}
+   ]
+  }
+ ]
+}
