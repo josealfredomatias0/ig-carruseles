@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Le salió mal 5.126 veces.", "Le salió mal, cinco mil ciento veintiséis veces."], ["Y no paró.", "Y no paró."]],
+   "elements": [
+    {"type":"big","text":"5.126","size":250,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"veces le salió mal","size":92,"color":"white","hl":["mal"],"at":0},
+    {"type":"text","text":"y no paró","size":84,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["James Dyson quería una aspiradora sin bolsa que no perdiera fuerza.", "Yeims Dáison quería una aspiradora sin bolsa, que no perdiera fuerza."], ["Prototipo: falla. Otro: falla. Años así…", "Prototipo, falla. Otro, falla. Años así."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"a","at":0},
+    {"type":"text","text":"Una aspiradora sin bolsa","size":84,"color":"white","hl":["sin","bolsa"],"at":0.2},
+    {"type":"list","items":["Prototipo: falla","Otro: falla","Años así…"],"size":72,"step":0.55,"at":"s1"}
+   ]},
+  {"say": [["Hasta que el intento 5.127 funcionó.", "Hasta que el intento cinco mil ciento veintisiete, funcionó."], ["Pero entonces…", "Pero entonces…"]],
+   "elements": [
+    {"type":"icon","name":"trophy","size":240,"color":"d","at":0},
+    {"type":"big","count_to":5127,"prefix":"#","size":210,"color":"d","shake":true,"at":"s0+0.6"},
+    {"type":"text","text":"¡FUNCIONÓ!","size":110,"color":"d","at":"s0+2.4"},
+    {"type":"text","text":"Pero entonces…","size":70,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["Las grandes marcas le cerraron la puerta.", "Las grandes marcas, le cerraron la puerta."], ["Así que fabricó la suya. Hoy su apellido es una marca mundial.", "Así que fabricó la suya. Hoy, su apellido es una marca en todo el mundo."]],
+   "elements": [
+    {"type":"big","text":"NO","size":230,"color":"b","shake":true,"at":0.1},
+    {"type":"text","text":"le dijeron las grandes marcas","size":72,"color":"white","at":0.3},
+    {"type":"icon","name":"rocket","size":230,"color":"c","at":"s1"}
+   ]},
+  {"say": [["Él lo dice así: disfruta el fracaso y aprende de él.", "Él lo dice así: disfruta el fracaso, y aprende de él."], ["Del éxito nunca aprendes.", "Del éxito, nunca aprendes."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"Disfruta el fracaso y aprende de él.","size":88,"color":"white","hl":["fracaso"],"at":"s0+1.0"},
+    {"type":"text","text":"Del éxito nunca aprendes.","size":84,"color":"yellow","hl":["éxito"],"at":"s1"}
+   ]},
+  {"say": [["¿Cuántas veces fallas tú antes de rendirte? Pon el número.", "¿Cuántas veces fallas tú, antes de rendirte? Pon el número abajo."], ["Porque a él…", "Porque a él…"]],
+   "elements": [
+    {"type":"icon","name":"question","size":240,"color":"a","at":0},
+    {"type":"text","text":"¿Cuántas veces fallas antes de rendirte?","size":90,"color":"white","hl":["rendirte"],"at":0.1},
+    {"type":"chips","pieces":["1","10","100","NUNCA"],"at":0.7},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.9}
+   ]}
+ ]
+}
