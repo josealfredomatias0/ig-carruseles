@@ -1,0 +1,261 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Quieres aprender economía gratis y con certificado?",
+     "¿Quieres aprender economía gratis, y con certificado?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Economía y finanzas",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "GRATIS",
+     "size": 230,
+     "color": "d",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "24 cursos en línea",
+     "size": 72,
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "CAF, el Banco de Desarrollo de América Latina y el Caribe,",
+     "Caf, el Banco de Desarrollo de América Latina y el Caribe,"
+    ],
+    [
+     "tiene abierto su programa MOOC de Economía.",
+     "tiene abierto su programa muc de Economía."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CAF",
+     "size": 130,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Banco de Desarrollo de",
+     "size": 56,
+     "color": "white",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "América Latina y el Caribe",
+     "size": 56,
+     "color": "white",
+     "at": 0.8
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "MOOC de Economía",
+     "size": 88,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son veinticuatro cursos gratuitos, a tu propio ritmo.",
+     "Son veinticuatro cursos gratuitos, a tu propio ritmo."
+    ],
+    [
+     "Al aprobar las evaluaciones, puedes obtener un certificado oficial de CAF.",
+     "Al aprobar las evaluaciones, puedes obtener un certificado oficial de Caf."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "24",
+     "size": 240,
+     "color": "d",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "cursos gratis, a tu ritmo",
+     "size": 66,
+     "color": "white",
+     "at": 0.9
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Certificado oficial de CAF",
+     "size": 62,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aprendes macroeconomía, microeconomía, econometría, finanzas y matemáticas.",
+     "Aprendes macroeconomía, microeconomía, econometría, finanzas, y matemáticas."
+    ],
+    [
+     "Cada curso toma entre uno y seis meses, según tu ritmo.",
+     "Cada curso toma entre uno y seis meses, según tu ritmo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué vas a aprender?",
+     "size": 80,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Macroeconomía y microeconomía",
+      "Econometría",
+      "Finanzas",
+      "Matemáticas"
+     ],
+     "size": 56,
+     "step": 0.9,
+     "at": 0.8
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "De 1 a 6 meses por curso",
+     "size": 60,
+     "weight": "bold",
+     "color": "c",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La inscripción está abierta hasta el 31 de diciembre de 2026.",
+     "La inscripción está abierta, hasta el treinta y uno de diciembre, de dos mil veintiséis."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Inscríbete hasta el",
+     "size": 66,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "31 DIC.",
+     "size": 220,
+     "color": "b",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "2026",
+     "size": 80,
+     "weight": "bold",
+     "color": "b",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
