@@ -1,0 +1,79 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Tienes un emprendimiento social? Esto te interesa.", "¿Tienes un emprendimiento social? Esto te interesa."]],
+   "elements": [
+    {"type": "text", "text": "¿Tienes un proyecto social?", "size": 72, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "FONDOS", "size": 220, "color": "d", "at": 0.9},
+    {"type": "text", "text": "para emprendedores sociales", "size": 60, "color": "white", "at": 1.5}
+   ]
+  },
+  {
+   "say": [
+    ["Echoing Green financia a emprendedores sociales de todo el mundo.", "Ecoin Grin financia a emprendedores sociales de todo el mundo."],
+    ["Y la puerta de entrada a su Fellowship es su Plataforma de Talento.", "Y la puerta de entrada a su felouship, es su Plataforma de Talento."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Echoing Green", "size": 110, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "financia emprendedores sociales", "size": 56, "color": "grey", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Plataforma de Talento", "size": 80, "weight": "bold", "color": "yellow", "at": "s1+0.8"},
+    {"type": "text", "text": "el primer paso al Fellowship", "size": 56, "color": "white", "at": "s1+1.4"}
+   ]
+  },
+  {
+   "say": [
+    ["En el ciclo 2026, cada fellow recibió 100 mil dólares de capital semilla,", "En el ciclo dos mil veintiséis, cada félou recibió cien mil dólares de capital semilla,"],
+    ["además de acompañamiento y una comunidad global.", "además de acompañamiento, y una comunidad global."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Fellows 2026 recibieron", "size": 64, "color": "white", "at": 0},
+    {"type": "big", "text": "US$100,000", "size": 160, "color": "d", "at": 1.6},
+    {"type": "text", "text": "capital semilla", "size": 70, "weight": "bold", "color": "yellow", "at": 2.4},
+    {"type": "gap", "h": 30},
+    {"type": "chips", "pieces": ["Acompañamiento", "Red global"], "size": 50, "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["Está abierta a todas las nacionalidades.", "Está abierta a todas las nacionalidades."],
+    ["Debes ser mayor de 18 años, hablar inglés con fluidez,", "Debes ser mayor de dieciocho años, hablar inglés con fluidez,"],
+    ["dedicarte a tiempo completo, y tener un proyecto propio en etapa inicial.", "dedicarte a tiempo completo, y tener un proyecto propio en etapa inicial."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Abierta a dominicanos", "size": 76, "weight": "bold", "color": "d", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Mayor de 18 años", "Inglés fluido", "Tiempo completo", "Proyecto propio en etapa inicial"], "size": 56, "step": 1.1, "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["Unirse a la plataforma es gratis.", "Unirse a la plataforma es gratis."],
+    ["La primera ventana de selección cierra el 31 de marzo de 2027.", "La primera ventana de selección cierra el treinta y uno de marzo, de dos mil veintisiete."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Solicitud GRATIS", "size": 80, "weight": "bold", "color": "d", "at": 0},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Primera ventana cierra el", "size": 62, "color": "white", "at": "s1"},
+    {"type": "big", "text": "31 MAR", "size": 220, "color": "yellow", "at": "s1+1.4"},
+    {"type": "text", "text": "2027", "size": 80, "weight": "bold", "color": "yellow", "at": "s1+1.8"}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
