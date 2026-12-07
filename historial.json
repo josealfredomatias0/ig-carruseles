@@ -736,5 +736,36 @@
   ],
   "metricool_post_id": 456238881,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-07",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 trucos de WhatsApp: #1 bloquear/esconder un chat (mantén presionado > tres puntos > Bloquear chat; carpeta Chats bloqueados con huella, cara o clave), #2 silenciar llamadas de desconocidos (Ajustes > Privacidad > Llamadas; no suenan pero quedan en la lista de llamadas), #3 formato de texto (*negrita*, _cursiva_, ~tachado~)",
+  "categoria": "apps",
+  "palabras_clave": [
+   "WhatsApp",
+   "bloqueo de chats",
+   "silenciar desconocidos",
+   "negrita",
+   "privacidad",
+   "estafas"
+  ],
+  "datos_curiosos": [
+   "Las llamadas silenciadas no suenan pero quedan registradas en la lista de llamadas (blog oficial de WhatsApp, 20 jun. 2023)",
+   "Los chats bloqueados pueden ocultarse tras un código secreto"
+  ],
+  "fuentes": [
+   "https://blog.whatsapp.com/new-privacy-features-silence-unknown-callers-and-privacy-checkup?lang=es",
+   "https://www.xataka.com/basics/como-bloquear-llamadas-numeros-desconocidos-whatsapp-android-como-ios",
+   "https://www.xataka.com/basics/como-poner-negritas-cursivas-tachado-y-monoespaciado-en-whatsapp",
+   "https://www.lanacion.com.ar/tecnologia/como-ocultar-un-chat-de-whatsapp-nid11042024/",
+   "https://www.elgrupoinformatico.com/trucos-whatsapp/bloqueo-chats-whatsapp-como-funciona-activar/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "pnx3OkxImhjJcOxPKVDV",
+  "metricool_post_id": 457478990,
+  "formato": "reel"
  }
 ]
