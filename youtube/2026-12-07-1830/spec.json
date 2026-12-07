@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Talento sin disciplina?", "¿Talento, sin disciplina?"], ["¿O disciplina sin talento?", "¿O disciplina, sin talento?"]],
+   "elements": [
+    {"type":"big","text":"TALENTO","size":185,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"o disciplina","size":100,"color":"white","hl":["disciplina"],"at":0}
+   ]},
+  {"say": [["El talento arranca rápido.", "El talento arranca rápido."], ["Pero si no entrenas, se oxida.", "Pero si no entrenas, se oxida."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":270,"color":"a","at":0},
+    {"type":"big","text":"RÁPIDO","size":200,"color":"a","at":0.3},
+    {"type":"text","text":"pero se oxida","size":96,"color":"b","hl":["oxida"],"at":"s1+0.5"}
+   ]},
+  {"say": [["La disciplina arranca lenta.", "La disciplina arranca lenta."], ["Pero cada día suma. Y no se cansa.", "Pero cada día suma. Y no se cansa."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"list","items":["Día 1","Día 100","Día 365"],"size":76,"step":0.45,"at":"s1"}
+   ]},
+  {"say": [["Y aquí viene lo bueno:", "Y aquí viene lo bueno."], ["el talento no lo eliges. La disciplina, sí.", "El talento no lo eliges. La disciplina, sí."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"b","at":0},
+    {"type":"big","text":"TÚ","size":240,"color":"yellow","shake":true,"at":"s1+1.2"},
+    {"type":"text","text":"eliges la disciplina","size":90,"color":"white","hl":["disciplina"],"at":"s1+1.4"}
+   ]},
+  {"say": [["El talento te abre la puerta.", "El talento te abre la puerta."], ["La disciplina te mantiene adentro.", "La disciplina, te mantiene adentro."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":250,"color":"c","at":0},
+    {"type":"text","text":"El talento abre la puerta","size":84,"color":"white","hl":["puerta"],"at":0.2},
+    {"type":"text","text":"La disciplina te mantiene adentro","size":84,"color":"d","hl":["adentro"],"at":"s1"}
+   ]},
+  {"say": [["¿Cuál tienes tú? Escribe: talento o disciplina.", "¿Cuál tienes tú? Escribe: talento, o disciplina."], ["Porque todo se reduce a esto…", "Porque al final, todo se reduce a esto."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"¿Cuál tienes TÚ?","size":120,"color":"white","hl":["tú"],"at":0.2},
+    {"type":"text","text":"talento o disciplina","size":80,"color":"a","at":0.5},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
