@@ -1,0 +1,334 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-08/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "¿Dejas el celular cargando toda la noche? Dicen que eso le daña la batería.",
+    "¿Mito o realidad?"
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Batería",
+     "text": "100%",
+     "count_to": 100,
+     "count_from": 12,
+     "suffix": "%",
+     "label": "cargando toda la noche",
+     "bar": 100,
+     "bar_at": 0.4,
+     "at": 0,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "Mito o realidad: cargar de noche",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Toda la noche",
+      "Batería",
+      "¿Mito?"
+     ],
+     "ats": [
+      1.2,
+      3.4,
+      "s1"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Lo que todos dicen: si lo dejas conectado muchas horas, se sobrecarga y la batería se arruina."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Chat familiar",
+     "bubble": "¡No lo dejes cargando toda la noche!",
+     "items": [
+      "Se sobrecarga",
+      "Se arruina la batería"
+     ],
+     "item_at": [
+      3.6,
+      4.8
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 560
+    },
+    {
+     "type": "badge",
+     "text": "MITO",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Muchas horas",
+      "Sobrecarga"
+     ],
+     "ats": [
+      2.4,
+      3.6
+     ],
+     "colors": [
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Mito. Cuando llega al cien por ciento, el celular deja de cargar solo.",
+    "Apple dice que es seguro dejarlo conectado de noche."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Cargador",
+     "lines": [
+      "# batería: 98%... 99%... 100%",
+      "$ carga detenida automáticamente",
+      "✓ sin sobrecarga",
+      "✓ seguro dejarlo de noche"
+     ],
+     "cps": 22,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "REALIDAD",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "100%",
+      "Se detiene",
+      "Es seguro"
+     ],
+     "ats": [
+      1.6,
+      3.4,
+      "s1+1.2"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y hay un truco: en iPhone, la carga optimizada espera en el ochenta por ciento.",
+    "En los Pixel se llama carga adaptable."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Ajustes · Batería",
+     "rows": [
+      {
+       "name": "Carga optimizada",
+       "letter": "i",
+       "color": "a"
+      },
+      {
+       "name": "Espera en 80%",
+       "letter": "8",
+       "color": "c"
+      },
+      {
+       "name": "Carga adaptable",
+       "letter": "P",
+       "color": "yellow"
+      }
+     ],
+     "on": [],
+     "step": 1.4,
+     "t0": 1.6,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "El truco: actívalo",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "iPhone",
+      "80%",
+      "Pixel"
+     ],
+     "ats": [
+      1.6,
+      3.6,
+      "s1"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "El verdadero enemigo de la batería es el calor.",
+    "Apple recomienda no cargarlo con más de treinta y cinco grados."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Temperatura",
+     "text": "35°C",
+     "count_to": 35,
+     "count_from": 20,
+     "suffix": "°C",
+     "label": "evita cargarlo con más calor",
+     "bar": 85,
+     "bar_at": 3.6,
+     "at": 0.3,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Calor",
+      "Máx. 35°C"
+     ],
+     "ats": [
+      2.0,
+      "s1+2.0"
+     ],
+     "colors": [
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Por eso, nunca lo cargues debajo de la almohada ni tapado con la sábana.",
+    "Déjalo donde le dé el aire."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Antes de dormir",
+     "heading": "Cárgalo bien",
+     "items": [
+      "Nada de almohada",
+      "Nada de sábana encima",
+      "Donde le dé el aire"
+     ],
+     "item_at": [
+      2.0,
+      3.6,
+      "s1+0.4"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 600
+    },
+    {
+     "type": "badge",
+     "text": "OJO: no lo tapes",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Almohada",
+      "Sábana",
+      "Aire"
+     ],
+     "ats": [
+      2.0,
+      3.6,
+      "s1+0.6"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú lo cargas de noche? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿De noche?",
+       "done": "Comentado",
+       "at": 1.6,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
