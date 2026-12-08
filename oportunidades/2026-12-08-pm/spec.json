@@ -1,0 +1,273 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tienes una startup o una idea de negocio? Mira esto.",
+     "¿Tienes una estártap, o una idea de negocio? Mira esto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Tienes una startup?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "FONDOS",
+     "size": 220,
+     "color": "d",
+     "at": 0.9
+    },
+    {
+     "type": "text",
+     "text": "sin ceder acciones",
+     "size": 66,
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La Copa Mundial del Emprendimiento abrió su edición 2027,",
+     "La Copa Mundial del Emprendimiento abrió su edición dos mil veintisiete,"
+    ],
+    [
+     "una competencia global para fundadores de todo el mundo.",
+     "una competencia global, para fundadores de todo el mundo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Entrepreneurship",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "World Cup 2027",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Copa Mundial del Emprendimiento",
+     "size": 54,
+     "color": "white",
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Competencia global",
+     "size": 66,
+     "color": "c",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Reparte un millón de dólares en premios en efectivo, sin ceder acciones.",
+     "Reparte un millón de dólares en premios en efectivo, sin ceder acciones."
+    ],
+    [
+     "El gran premio de etapa temprana es de doscientos mil dólares.",
+     "El gran premio de etapa temprana, es de doscientos mil dólares."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Premios en efectivo",
+     "size": 66,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "US$1M",
+     "size": 230,
+     "color": "d",
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "list",
+     "items": [
+      "Etapa temprana: US$200K",
+      "Crecimiento: US$160K",
+      "Idea: US$30K"
+     ],
+     "size": 54,
+     "step": 0.6,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No importa tu nacionalidad.",
+     "No importa tu nacionalidad."
+    ],
+    [
+     "Debes tener dieciocho años o más, aplicar en inglés,",
+     "Debes tener dieciocho años o más, aplicar en inglés,"
+    ],
+    [
+     "y tu startup debe tener menos de diez años.",
+     "y tu estártap debe tener menos de diez años."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Abierta a dominicanos",
+     "size": 76,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "18 años o más",
+      "Solicitud en inglés",
+      "Startup de menos de 10 años",
+      "Idea, temprana o crecimiento"
+     ],
+     "size": 54,
+     "step": 1.1,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aplicar es gratis. Las solicitudes cierran el 31 de mayo de 2027,",
+     "Aplicar es gratis. Las solicitudes cierran el treinta y uno de mayo, de dos mil veintisiete,"
+    ],
+    [
+     "pero las revisan sobre la marcha, así que aplica temprano.",
+     "pero las revisan sobre la marcha, así que aplica temprano."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Aplicar es GRATIS",
+     "size": 80,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Cierra el",
+     "size": 62,
+     "color": "white",
+     "at": 1.6
+    },
+    {
+     "type": "big",
+     "text": "31 MAY",
+     "size": 220,
+     "color": "yellow",
+     "at": 2.2
+    },
+    {
+     "type": "text",
+     "text": "2027 · aplica temprano",
+     "size": 66,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
