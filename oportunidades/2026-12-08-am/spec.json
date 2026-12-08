@@ -1,0 +1,68 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Te imaginas hacer tu maestría en Suecia sin pagar matrícula?", "¿Te imaginas hacer tu maestría en Suecia, sin pagar matrícula?"]],
+   "elements": [
+    {"type": "text", "text": "Maestría en Suecia", "size": 84, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "BECA", "size": 230, "color": "d", "at": 0.8},
+    {"type": "text", "text": "Matrícula cubierta", "size": 72, "color": "white", "at": 1.6}
+   ]
+  },
+  {
+   "say": [["La Universidad de Estocolmo tiene su programa de becas para estudiantes internacionales,", "La Universidad de Estocolmo tiene su programa de becas, para estudiantes internacionales,"],
+           ["para maestrías que empiezan en otoño de 2027.", "para maestrías que empiezan en otoño, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Stockholm University", "size": 96, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Universidad de Estocolmo", "size": 58, "color": "white", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Scholarship Scheme", "size": 80, "weight": "bold", "color": "yellow", "at": 1.6},
+    {"type": "text", "text": "Maestrías otoño 2027", "size": 62, "color": "c", "at": "s1"}
+   ]
+  },
+  {
+   "say": [["La beca cubre el cien por ciento de la matrícula.", "La beca cubre el cien por ciento de la matrícula."],
+           ["Ojo: no incluye gastos de vida.", "Ojo, no incluye gastos de vida."]],
+   "elements": [
+    {"type": "big", "text": "100%", "size": 240, "color": "d", "at": 0.6},
+    {"type": "text", "text": "de la matrícula", "size": 72, "color": "white", "at": 1.0},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "No incluye gastos de vida", "size": 60, "weight": "bold", "color": "yellow", "at": "s1"}
+   ]
+  },
+  {
+   "say": [["Es para ciudadanos de fuera de la Unión Europea que pagan matrícula,", "Es para ciudadanos de fuera de la Unión Europea, que pagan matrícula,"],
+           ["admitidos en la primera ronda, por mérito académico.", "admitidos en la primera ronda, por mérito académico."],
+           ["Tiene prioridad quien elige Estocolmo como primera opción.", "Tiene prioridad quien elige Estocolmo como primera opción."]],
+   "elements": [
+    {"type": "text", "text": "Requisitos clave", "size": 80, "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Ciudadano fuera de la UE", "Admitido en 1ra ronda", "Mérito académico", "Estocolmo: 1ra opción"], "size": 56, "step": 1.1, "at": 0.8}
+   ]
+  },
+  {
+   "say": [["Primero aplica a la maestría hasta el 15 de enero de 2027.", "Primero aplica a la maestría, hasta el quince de enero, de dos mil veintisiete."],
+           ["El formulario de la beca te llega por correo.", "El formulario de la beca te llega por correo."]],
+   "elements": [
+    {"type": "text", "text": "Aplica a la maestría hasta el", "size": 60, "color": "white", "at": 0},
+    {"type": "big", "text": "15 ENE.", "size": 220, "color": "b", "at": 0.8},
+    {"type": "text", "text": "2027", "size": 80, "weight": "bold", "color": "b", "at": 1.5},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "La beca llega por correo", "size": 58, "color": "c", "at": "s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
