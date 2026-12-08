@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Lo eligieron en el puesto 402.", "Lo eligieron, en el puesto cuatrocientos dos."], ["Nadie lo quería primero.", "Nadie lo quería primero."]],
+   "elements": [
+    {"type":"big","text":"#402","size":250,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"así lo eligieron","size":90,"color":"white","at":0.15},
+    {"type":"text","text":"nadie lo quería primero","size":80,"color":"yellow","hl":["nadie"],"at":"s1"}
+   ]},
+  {"say": [["Llegó a Estados Unidos a los 16, sin hablar inglés.", "Llegó a Estados Unidos a los dieciséis, sin hablar inglés."], ["Dudaban de su cuerpo y su posición. Pero entonces…", "Dudaban de su cuerpo y de su posición. Pero entonces..."]],
+   "elements": [
+    {"type":"icon","name":"map","size":240,"color":"a","at":0},
+    {"type":"big","text":"16 AÑOS","size":200,"color":"a","at":0.2},
+    {"type":"text","text":"sin hablar inglés","size":84,"color":"white","hl":["inglés"],"at":"s0+1.6"},
+    {"type":"text","text":"y dudaban de él","size":76,"color":"b","at":"s1"}
+   ]},
+  {"say": [["Su primer año en Grandes Ligas: Novato del Año.", "Su primer año en Grandes Ligas. Novato del Año."], ["Por unanimidad.", "Por unanimidad."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":250,"color":"c","at":0},
+    {"type":"text","text":"Novato del Año","size":110,"color":"white","hl":["novato"],"at":"s0+1.2"},
+    {"type":"big","text":"UNÁNIME","size":190,"color":"c","shake":true,"at":"s1"}
+   ]},
+  {"say": [["Terminó con 703 jonrones. Un dominicano: Albert Pujols.", "Terminó con setecientos tres jonrones. Un dominicano. Albert Pujols."]],
+   "elements": [
+    {"type":"icon","name":"cup","size":230,"color":"yellow","at":0},
+    {"type":"big","count_to":703,"size":230,"color":"d","shake":true,"at":0.1},
+    {"type":"text","text":"jonrones","size":80,"color":"white","at":0.6},
+    {"type":"text","text":"Albert Pujols","size":96,"color":"d","hl":["pujols"],"at":"s0+2.4"}
+   ]},
+  {"say": [["El número en que te eligen no decide hasta dónde llegas.", "El número en que te eligen, no decide hasta dónde llegas."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"text","text":"El número en que te eligen no decide hasta dónde llegas","size":84,"color":"white","hl":["no","decide"],"at":0.2}
+   ]},
+  {"say": [["¿En qué puesto te pusieron a ti? Escribe tu número.", "¿Y a ti, en qué puesto te pusieron? Escribe tu número."], ["Porque a él lo eligieron en el 402.", "Porque a él, lo eligieron en el puesto cuatrocientos dos."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":230,"color":"b","at":0},
+    {"type":"text","text":"¿En qué puesto te pusieron?","size":80,"color":"white","at":0.2},
+    {"type":"big","text":"#402","size":220,"color":"yellow","shake":true,"at":"s1"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
