@@ -1,0 +1,219 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Los hábitos se pegan. Como un virus.",
+     "Los hábitos se pegan. Como un virus."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 220,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "SE PEGAN",
+     "size": 185,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "los hábitos se contagian",
+     "size": 80,
+     "color": "white",
+     "hl": [
+      "contagian"
+     ],
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Harvard y California siguieron a más de doce mil personas…",
+     "Investigadores de Harvard y California siguieron a más de doce mil personas,"
+    ],
+    [
+     "durante más de treinta años.",
+     "durante más de treinta años."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 250,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 12000,
+     "suffix": "+",
+     "size": 200,
+     "color": "a",
+     "at": "s0+1.8"
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1971",
+      "2003"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Si un amigo dejaba de fumar, la probabilidad de que tú fumaras bajaba un 36%.",
+     "Cuando un amigo dejaba de fumar, la probabilidad de que tú fumaras bajaba un treinta y seis por ciento."
+    ],
+    [
+     "Y si era tu pareja… 67%.",
+     "Y si era tu pareja, sesenta y siete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 180,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 36,
+     "prefix": "-",
+     "suffix": "%",
+     "size": 190,
+     "color": "d",
+     "at": "s0+3.0"
+    },
+    {
+     "type": "text",
+     "text": "si dejaba un amigo",
+     "size": 64,
+     "color": "grey",
+     "at": "s0+3.0"
+    },
+    {
+     "type": "big",
+     "count_to": 67,
+     "prefix": "-",
+     "suffix": "%",
+     "size": 210,
+     "color": "yellow",
+     "shake": true,
+     "at": "s1+0.9"
+    },
+    {
+     "type": "text",
+     "text": "si dejaba tu pareja",
+     "size": 64,
+     "color": "grey",
+     "at": "s1+0.9"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No eres solo tus decisiones.",
+     "No eres solo tus decisiones."
+    ],
+    [
+     "Eres la gente que te rodea.",
+     "Eres la gente que te rodea."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Eres la gente que te rodea",
+     "size": 104,
+     "color": "white",
+     "hl": [
+      "gente",
+      "rodea"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Quién te empuja a ser mejor? Escribe su nombre abajo.",
+     "¿Quién te empuja a ser mejor? Escribe su nombre abajo."
+    ],
+    [
+     "Porque los hábitos se pegan.",
+     "Porque los hábitos, se pegan."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Quién te empuja a ser mejor?",
+     "size": 96,
+     "color": "white",
+     "hl": [
+      "mejor"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Escribe su nombre",
+     "size": 70,
+     "color": "yellow",
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
