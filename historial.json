@@ -767,5 +767,37 @@
   "elevenlabs_flow_id": "pnx3OkxImhjJcOxPKVDV",
   "metricool_post_id": 457478990,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-08",
+  "tipo": "educativo",
+  "formato_contenido": "mito_realidad",
+  "tema": "Mito o realidad: cargar el celular toda la noche daña la batería. Realidad: al 100% deja de cargar (Apple: es seguro dejarlo conectado de noche); carga optimizada iPhone espera en 80%, carga adaptable Pixel; el enemigo real es el calor (Apple: evitar cargar con más de 35 °C); no cargarlo bajo la almohada",
+  "categoria": "celulares / batería",
+  "palabras_clave": [
+   "batería",
+   "cargar de noche",
+   "carga optimizada",
+   "carga adaptable",
+   "calor",
+   "mito"
+  ],
+  "datos_curiosos": [
+   "Al llegar al 100% el celular deja de tomar energía",
+   "Apple: seguro dejar el iPhone conectado de noche",
+   "Carga optimizada retrasa la carga pasando el 80%",
+   "Apple recomienda no cargar con más de 35 °C"
+  ],
+  "fuentes": [
+   "https://support.apple.com/108055",
+   "https://support.apple.com/en-il/105105",
+   "https://www.androidauthority.com/leave-phone-plugged-overnight-703078/",
+   "https://www.tomsguide.com/phones/does-charging-overnight-damage-your-phone-battery"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "VaqYyHR0PO2n5bK4gNqF",
+  "metricool_post_id": 459085072,
+  "formato": "reel"
  }
 ]
