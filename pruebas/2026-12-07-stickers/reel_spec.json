@@ -1,0 +1,68 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/pruebas/2026-12-07-stickers/voz_timing.json",
+ "scenes": [
+  {
+   "say": ["Te pueden robar el WhatsApp con un sticker con sonido.", "Pero no como crees."],
+   "elements": [
+    {"type": "window", "title": "Chat", "heading": "Stickers con sonido", "bubble": "¿Me pasas el pack?", "items": ["¿Traen virus?", "¿Roban tu cuenta?"], "item_at": [1.6, "s1+0.3"], "input": false, "at": 0, "min_h": 760},
+    {"type": "badge", "text": "OJO: stickers con sonido", "at": 0.1},
+    {"type": "chips", "pieces": ["Estafa", "Tu código", "Cómo evitarlo"], "ats": [1.0, 2.0, "s1+0.6"], "colors": ["b", "yellow", "a"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Primero ves un anuncio en TikTok o Facebook de paquetes de stickers con audio.", "Te meten a un grupo y alguien se hace pasar por soporte de WhatsApp."],
+   "elements": [
+    {"type": "window", "title": "Anuncio", "url": "packs-stickers-gratis.net", "heading": "Stickers con audio", "items": ["Únete al grupo", "Te escribe el soporte falso"], "item_at": ["s1+0.3", "s1+2.6"], "input": false, "at": 0.2, "min_h": 760},
+    {"type": "badge", "text": "¿Cómo funciona?", "at": 0},
+    {"type": "chips", "pieces": ["TikTok", "Facebook", "Soporte falso"], "ats": [1.5, 2.2, "s1+2.6"], "colors": ["a", "c", "b"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Te pide el código de seis dígitos que te llegó por mensaje.", "Con ese código activan tu cuenta en otro celular y piden dinero a tus contactos."],
+   "elements": [
+    {"type": "stat", "title": "Código de verificación", "text": "6 dígitos", "label": "Nunca se comparten", "at": 0.8, "size": 150},
+    {"type": "window", "title": "Lo que hacen", "items": ["Entran desde otro celular", "Piden dinero a contactos"], "item_at": ["s1+1.2", "s1+3.5"], "input": false, "at": "s1"},
+    {"type": "badge", "text": "La trampa: tu código", "at": 0},
+    {"type": "chips", "pieces": ["Código SMS", "Otro celular", "Piden dinero"], "ats": [1.4, "s1+2.4", "s1+3.5"], "colors": ["yellow", "a", "b"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Otros te mandan una app fuera de la tienda oficial para desbloquear stickers.", "Esa app puede robar tus datos."],
+   "elements": [
+    {"type": "window", "title": "Descarga", "url": "stickers-sonido-apk.net", "heading": "Instalar app", "items": ["Fuera de la tienda oficial", "Puede robar tus datos"], "item_at": [2.4, "s1+1.2"], "input": false, "at": 0.2, "min_h": 760},
+    {"type": "badge", "text": "OJO: apps falsas", "at": 0},
+    {"type": "chips", "pieces": ["APK", "Fuera de tienda", "Robo de datos"], "ats": [1.3, 2.3, "s1+1.2"], "colors": ["b", "yellow", "b"], "at": 0}
+   ]
+  },
+  {
+   "say": ["¿Y un sticker solo te puede infectar?", "Solo si tu teléfono tiene una falla sin arreglar.", "Por eso actualizar es tan importante."],
+   "elements": [
+    {"type": "iconcard", "title": "Tu celular", "name": "shield", "caption": "Actualizado = más seguro", "at": 0.2},
+    {"type": "badge", "text": "DATO CURIOSO", "bg": "yellow", "at": 0},
+    {"type": "chips", "pieces": ["Falla sin arreglar", "Actualiza"], "ats": ["s1+1.6", "s2+0.6"], "colors": ["b", "a"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Protégete: activa la verificación en dos pasos, actualiza WhatsApp y apaga la descarga automática.", "Y nunca le des tu código de seis dígitos a nadie."],
+   "elements": [
+    {"type": "toggles", "title": "Ajustes", "rows": [{"name": "Verificación en 2 pasos", "letter": "V", "color": "a"}, {"name": "WhatsApp actualizado", "letter": "W", "color": "c"}, {"name": "Sin descarga automática", "letter": "D", "color": "yellow"}], "t0": 1.7, "step": 1.95, "at": 0.2},
+    {"type": "window", "title": "Regla de oro", "items": ["Tu código: a nadie"], "item_at": ["s1+1.2"], "input": false, "at": "s1"},
+    {"type": "badge", "text": "Cómo protegerte", "at": 0},
+    {"type": "chips", "pieces": ["2 pasos", "Actualiza", "Sin descarga"], "ats": [2.4, 4.0, 5.8], "colors": ["a", "c", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Compártelo con quien siempre anda buscando stickers.", "Guárdalo y sígueme para aprender algo de tecnología cada día."],
+   "elements": [
+    {"type": "cta", "title": "@josealfredomatias1", "rows": [
+      {"label": "Compártelo", "btn": "Enviar", "done": "Enviado", "at": 0.4, "delay": 1.2},
+      {"label": "Guárdalo", "btn": "Guardar", "done": "Guardado", "at": "s1", "delay": 0.6},
+      {"label": "Sígueme", "btn": "Seguir", "done": "Siguiendo", "at": "s1+0.8", "delay": 0.8}],
+     "note": "Un truco de tecnología cada día", "note_at": "s1+2.4", "at": 0.1},
+    {"type": "badge", "text": "Guárdalo y sígueme", "bg": "yellow", "at": 0}
+   ]
+  }
+ ]
+}
