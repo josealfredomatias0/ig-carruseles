@@ -1,0 +1,321 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.3,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-09/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "El primer mensaje de texto de la historia tenía solo dos palabras.",
+    "Y no salió de un celular."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Primer SMS",
+     "text": "2",
+     "count_to": 2,
+     "count_from": 0,
+     "label": "palabras, y nada más",
+     "at": 0,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "El primer SMS de la historia",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Primer SMS",
+      "2 palabras",
+      "¿Sin celular?"
+     ],
+     "ats": [
+      1.0,
+      2.8,
+      "s1"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Tres de diciembre de mil novecientos noventa y dos, Inglaterra.",
+    "El ingeniero Neil Papworth, de veintidós años, escribió desde una computadora:",
+    "Merry Christmas. Feliz Navidad."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Computadora · 1992",
+     "lines": [
+      "# 3 dic. 1992 · Inglaterra",
+      "$ nuevo mensaje",
+      "$ Merry Christmas",
+      "✓ mensaje enviado"
+     ],
+     "cps": 9,
+     "at": 1.0
+    },
+    {
+     "type": "badge",
+     "text": "Historia en 60 segundos",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "3 dic. 1992",
+      "22 años",
+      "Computadora"
+     ],
+     "ats": [
+      1.2,
+      "s1+1.6",
+      "s1+3.2"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Por qué desde una computadora?",
+    "Porque los celulares de esa época todavía no podían enviar mensajes."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Celular de 1992",
+     "heading": "Qué podía hacer",
+     "items": [
+      "Llamar",
+      "Recibir mensajes"
+     ],
+     "item_at": [
+      "s1+0.6",
+      "s1+1.6"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 560
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué una computadora?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Llamar: sí",
+      "Enviar: todavía no"
+     ],
+     "ats": [
+      "s1+0.6",
+      "s1+2.6"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Lo recibió Richard Jarvis, un director de Vodafone, en plena fiesta de Navidad.",
+    "Y no pudo contestar por mensaje: tuvo que llamar."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Mensajes",
+     "bubble": "Merry Christmas",
+     "items": [
+      "Recibido en una fiesta",
+      "Responder: no se puede"
+     ],
+     "item_at": [
+      3.0,
+      "s1+0.8"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 600
+    },
+    {
+     "type": "badge",
+     "text": "¿Quién lo recibió?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Vodafone",
+      "Fiesta",
+      "Tuvo que llamar"
+     ],
+     "ats": [
+      2.0,
+      3.6,
+      "s1+1.4"
+     ],
+     "colors": [
+      "c",
+      "yellow",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Un año después, en mil novecientos noventa y tres, Nokia sacó el primer celular que sí podía enviar mensajes de texto."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Línea del tiempo",
+     "text": "1993",
+     "count_to": 1993,
+     "count_from": 1980,
+     "label": "primer celular que envía SMS",
+     "bar": 100,
+     "bar_at": 4.0,
+     "at": 0.3,
+     "size": 300
+    },
+    {
+     "type": "badge",
+     "text": "Un año después",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1993",
+      "Nokia",
+      "Enviar SMS"
+     ],
+     "ats": [
+      1.4,
+      3.4,
+      5.0
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y cada mensaje tenía un límite: ciento sesenta caracteres.",
+    "Por eso se llaman mensajes cortos: SMS."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Límite",
+     "text": "160",
+     "count_to": 160,
+     "count_from": 0,
+     "label": "caracteres por mensaje",
+     "bar": 100,
+     "bar_at": 1.6,
+     "at": 0.3,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "160",
+      "Mensaje corto",
+      "SMS"
+     ],
+     "ats": [
+      2.4,
+      "s1+1.0",
+      "s1+2.0"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Te acuerdas de tu primer mensaje? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Tu primero?",
+       "done": "Comentado",
+       "at": 1.6,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

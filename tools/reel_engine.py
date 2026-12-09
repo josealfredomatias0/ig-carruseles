@@ -939,11 +939,11 @@ def split_background():
     return _SPLIT_BG.copy()
 
 # ---------- 3. render ----------
-LEAD, TOP, BOTTOM = 0.25, 230, 1560
+LEAD, TOP, BOTTOM = SPEC.get("lead", 0.25), 230, 1560
 POP = SPEC.get("captions") == "pop" or (MOTION and SPEC.get("captions") != "box")
 def main():
     voice = synth()
-    durs = [max(sc.get("min", 3.0), v[1] + LEAD + 0.45) for sc, v in zip(SPEC["scenes"], voice)]
+    durs = [max(sc.get("min", 3.0), v[1] + LEAD + SPEC.get("tail", 0.45)) for sc, v in zip(SPEC["scenes"], voice)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
     # layout per scene: vertical centering within safe area
     layouts = []; subs_of = []
