@@ -799,5 +799,40 @@
   "elevenlabs_flow_id": "VaqYyHR0PO2n5bK4gNqF",
   "metricool_post_id": 459085072,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-09",
+  "tipo": "educativo",
+  "formato_contenido": "historia",
+  "tema": "Historia en 60 segundos: el primer SMS de la historia. 3 dic. 1992, Inglaterra: el ingeniero Neil Papworth (22 años) envió 'Merry Christmas' desde una computadora a Richard Jarvis, director de Vodafone, en una fiesta de Navidad (Orbitel 901); no pudo responder por mensaje; Nokia lanzó en 1993 el primer celular que enviaba SMS; límite de 160 caracteres",
+  "categoria": "historia de la tecnología / celulares",
+  "palabras_clave": [
+   "SMS",
+   "primer mensaje de texto",
+   "Merry Christmas",
+   "Neil Papworth",
+   "Vodafone",
+   "Nokia",
+   "160 caracteres"
+  ],
+  "datos_curiosos": [
+   "El primer SMS decía 'Merry Christmas' (3 dic. 1992)",
+   "Se envió desde una computadora porque los celulares aún no podían enviar mensajes",
+   "Jarvis no pudo contestar por SMS",
+   "Nokia sacó en 1993 el primer celular que enviaba SMS",
+   "Límite de 160 caracteres"
+  ],
+  "fuentes": [
+   "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+   "https://www.smithsonianmag.com/innovation/text-messaging-took-over-way-we-talk-180985964/",
+   "https://engx.theiet.org/b/blogs/posts/how-a-christmas-greeting-changed-the-world",
+   "https://www.fox5ny.com/news/first-text-message-sent-34-years-ago-today-what-said",
+   "https://www.smithsonianmag.com/smart-news/the-first-text-message-sent-twenty-years-ago-was-merry-christmas-152311567/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "sJJdiPb8LcmK8P2q5orq",
+  "metricool_post_id": 460584945,
+  "formato": "reel"
  }
 ]
