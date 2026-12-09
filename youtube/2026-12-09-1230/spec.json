@@ -1,0 +1,42 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Qué le dirías a tu yo de 15 años?", "¿Qué le dirías, a tu yo de quince años?"]],
+   "elements": [
+    {"type":"big","text":"15","size":260,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"¿Qué le dirías a tu yo de 15 años?","size":84,"color":"white","hl":["15","años"],"at":0}
+   ]},
+  {"say": [["Ese muchacho creía que ya era quien iba a ser.", "Ese muchacho creía, que ya era quien iba a ser."], ["Y tú crees lo mismo hoy.", "Y tú, crees lo mismo hoy."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":260,"color":"a","at":0},
+    {"type":"text","text":"creía que ya era quien iba a ser","size":80,"color":"white","at":"s0"},
+    {"type":"text","text":"y tú crees lo mismo HOY","size":86,"color":"b","hl":["hoy"],"at":"s1"}
+   ]},
+  {"say": [["Un estudio en la revista Science, con más de 19 mil personas…", "Un estudio en la revista Sáiens, con más de diecinueve mil personas."], ["…lo comprobó.", "lo comprobó."]],
+   "elements": [
+    {"type":"icon","name":"magnifier","size":240,"color":"c","at":0},
+    {"type":"big","count_to":19000,"prefix":"+","sep":true,"size":200,"color":"c","at":"s0+0.6"},
+    {"type":"text","text":"personas de 18 a 68 años","size":64,"color":"grey","at":"s0+1.2"}
+   ]},
+  {"say": [["Todos sentían que cambiaron mucho en diez años.", "Todos sentían que cambiaron mucho, en diez años."], ["Pero creían que en los próximos diez, casi nada.", "Pero creían, que en los próximos diez, casi nada."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":240,"color":"yellow","at":0},
+    {"type":"text","text":"Últimos 10 años: MUCHO","size":76,"color":"d","hl":["mucho"],"at":"s0"},
+    {"type":"text","text":"Próximos 10: casi nada","size":76,"color":"b","at":"s1"}
+   ]},
+  {"say": [["Lo llaman la ilusión del fin de la historia.", "Lo llaman, la ilusión del fin de la historia."], ["Todavía no eres tu versión final.", "Todavía, no eres tu versión final."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"d","at":0},
+    {"type":"text","text":"la ilusión del fin de la historia","size":72,"color":"grey","at":"s0"},
+    {"type":"big","text":"NO ERES","size":170,"color":"white","shake":true,"at":"s1"},
+    {"type":"text","text":"tu versión final","size":96,"color":"d","hl":["final"],"at":"s1+0.5"}
+   ]},
+  {"say": [["Escríbelo abajo en una frase.", "Escríbelo abajo, en una frase."], ["¿Qué le dirías a tu yo de 15 años?", "¿Qué le dirías, a tu yo de quince años?"]],
+   "elements": [
+    {"type":"icon","name":"heart","size":260,"color":"b","at":0},
+    {"type":"text","text":"Escríbelo en UNA frase","size":96,"color":"white","hl":["una","frase"],"at":"s0"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
