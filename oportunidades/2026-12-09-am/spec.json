@@ -1,0 +1,286 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Quieres hacer una maestría en Europa? Mira esta beca.",
+     "¿Quieres hacer una maestría en Europa? Mira esta beca."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Maestría en Europa?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "BECA",
+     "size": 230,
+     "color": "d",
+     "at": 0.9
+    },
+    {
+     "type": "text",
+     "text": "en Dinamarca",
+     "size": 70,
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La Universidad de Copenhague, en Dinamarca,",
+     "La Universidad de Copenhague, en Dinamarca,"
+    ],
+    [
+     "ofrece la Beca del Gobierno Danés para estudiantes de fuera de Europa.",
+     "ofrece la Beca del Gobierno Danés, para estudiantes de fuera de Europa."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Universidad de",
+     "size": 70,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Copenhague",
+     "size": 120,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.4
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Beca del Gobierno Danés",
+     "size": 66,
+     "weight": "bold",
+     "color": "c",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Danish Government Scholarship",
+     "size": 48,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Puede cubrir hasta el 100% de la matrícula, o una parte,",
+     "Puede cubrir hasta el cien por ciento de la matrícula, o una parte,"
+    ],
+    [
+     "y en algunos casos, un monto para gastos básicos de vida.",
+     "y en algunos casos, un monto para gastos básicos de vida."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Cubre hasta el",
+     "size": 66,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "100%",
+     "size": 230,
+     "color": "d",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "de la matrícula",
+     "size": 70,
+     "weight": "bold",
+     "color": "d",
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Total o parcial",
+     "size": 60,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "+ gastos de vida en algunos casos",
+     "size": 52,
+     "color": "white",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para ciudadanos de países fuera de la Unión Europea, como República Dominicana.",
+     "Es para ciudadanos de países fuera de la Unión Europea, como República Dominicana."
+    ],
+    [
+     "No aplicas aparte: si te admiten en la maestría,",
+     "No aplicas aparte: si te admiten en la maestría,"
+    ],
+    [
+     "te evalúan automáticamente por mérito académico.",
+     "te evalúan automáticamente, por mérito académico."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "RD califica",
+     "size": 90,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ciudadanos fuera de la UE",
+      "Admisión a una maestría",
+      "Sin solicitud aparte",
+      "Selección por mérito"
+     ],
+     "size": 56,
+     "step": 1.0,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aplica a la maestría antes del 15 de enero de 2027,",
+     "Aplica a la maestría antes del quince de enero, de dos mil veintisiete,"
+    ],
+    [
+     "para empezar en septiembre.",
+     "para empezar en septiembre."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "15 ENE",
+     "size": 220,
+     "color": "b",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 90,
+     "weight": "bold",
+     "color": "b",
+     "at": 2.2
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Inicio: septiembre 2027",
+     "size": 60,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
