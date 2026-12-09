@@ -1,0 +1,42 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Pesaba menos de 150 libras.", "Pesaba menos de ciento cincuenta libras."], ["Y quería dominar las Grandes Ligas.", "Y quería dominar, las Grandes Ligas."]],
+   "elements": [
+    {"type":"big","text":"-150 LB","size":230,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"y quería dominar las Grandes Ligas","size":80,"color":"white","hl":["dominar"],"at":0}
+   ]},
+  {"say": [["Pedro Martínez creció en Manoguayabo.", "Pedro Martínez creció en Manoguayabo."], ["Seis hermanos en una casa de una sola habitación.", "Seis hermanos, en una casa de una sola habitación."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":250,"color":"a","at":0},
+    {"type":"text","text":"Manoguayabo, RD","size":100,"color":"a","hl":["rd"],"at":"s0"},
+    {"type":"text","text":"6 hermanos, 1 sola habitación","size":76,"color":"white","at":"s1"}
+   ]},
+  {"say": [["En 1993, los Dodgers lo cambiaron.", "En mil novecientos noventa y tres, los Dódyers lo cambiaron."], ["Pero entonces…", "Pero entonces..."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":250,"color":"b","at":0},
+    {"type":"big","text":"1993","size":220,"color":"b","at":"s0"},
+    {"type":"text","text":"lo cambiaron","size":100,"color":"white","at":"s0+1.2"}
+   ]},
+  {"say": [["Ganó tres premios Cy Young.", "Ganó tres premios Sai Yang."], ["Y entró al Salón de la Fama en su primer intento.", "Y entró al Salón de la Fama, en su primer intento."]],
+   "elements": [
+    {"type":"icon","name":"trophy","size":250,"color":"yellow","at":0},
+    {"type":"big","count_to":3,"suffix":" CY YOUNG","size":150,"color":"yellow","at":"s0+0.3"},
+    {"type":"text","text":"Salón de la Fama, 1er intento","size":76,"color":"d","hl":["1er","intento"],"at":"s1"}
+   ]},
+  {"say": [["Tu tamaño no decide.", "Tu tamaño, no decide."], ["Lo que haces con él, sí.", "Lo que haces con él, sí."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"text","text":"Tu tamaño NO decide","size":104,"color":"white","hl":["no"],"at":"s0"},
+    {"type":"text","text":"lo que haces con él, SÍ","size":96,"color":"d","hl":["sí"],"at":"s1"}
+   ]},
+  {"say": [["¿Cuántas veces te han subestimado? Pon un número.", "¿Cuántas veces te han subestimado? Pon un número."], ["Él pesaba menos de 150 libras.", "Él, pesaba menos de ciento cincuenta libras."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":250,"color":"c","at":0},
+    {"type":"text","text":"¿Cuántas veces te subestimaron?","size":88,"color":"white","hl":["subestimaron"],"at":0.2},
+    {"type":"text","text":"Pon un número","size":96,"color":"c","at":"s0+1.5"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
