@@ -1,0 +1,52 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Tienes una startup y estás en la universidad? Mira esto.", "¿Tienes una startup, y estás en la universidad? Mira esto."]],
+   "elements": [
+    {"type": "text", "text": "¿Estudias y emprendes?", "size": 80, "color": "yellow", "at": 0},
+    {"type": "big", "text": "FONDOS", "size": 220, "color": "d", "at": 0.9},
+    {"type": "text", "text": "para startups universitarias", "size": 62, "at": 1.6}]},
+
+  {"say": [["La Universidad Rice, en Houston, Estados Unidos,", "La Universidad Rais, en Jiúston, Estados Unidos,"],
+           ["abrió la Rice Business Plan Competition 2027.", "abrió la Rais Bísnes Plan Competíshon, dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Universidad Rice", "size": 100, "color": "a", "at": 0},
+    {"type": "text", "text": "Houston, EE. UU.", "size": 56, "weight": "med", "color": "grey", "at": 0.5},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Rice Business Plan", "size": 76, "color": "c", "at": "s1"},
+    {"type": "text", "text": "Competition 2027", "size": 76, "color": "c", "at": "s1+0.3"}]},
+
+  {"say": [["Es una de las competencias de startups estudiantiles más grandes del mundo,", "Es una de las competencias de startups estudiantiles, más grandes del mundo,"],
+           ["con más de un millón de dólares en premios e inversión.", "con más de un millón de dólares, en premios e inversión."]],
+   "elements": [
+    {"type": "text", "text": "Premios e inversión", "size": 74, "at": 0},
+    {"type": "text", "text": "más de", "size": 60, "weight": "med", "color": "grey", "at": "s1"},
+    {"type": "big", "text": "US$1M", "size": 230, "color": "d", "at": "s1+0.6"},
+    {"type": "text", "text": "Final: 8 al 10 de abril de 2027", "size": 54, "color": "yellow", "at": "s1+1.6"}]},
+
+  {"say": [["Está abierta a estudiantes de cualquier país.", "Está abierta a estudiantes de cualquier país."],
+           ["El equipo debe tener de dos a cuatro estudiantes,", "El equipo debe tener de dos a cuatro estudiantes,"],
+           ["y la startup no puede haber levantado más de quinientos mil dólares.", "y la startup no puede haber levantado más de quinientos mil dólares."]],
+   "elements": [
+    {"type": "text", "text": "RD puede participar", "size": 84, "color": "d", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Estudiantes de cualquier país", "Equipo de 2 a 4 estudiantes", "Máx. US$500,000 en capital", "2 viajan a Houston si los invitan"], "size": 54, "step": 1.6, "at": "s1"}]},
+
+  {"say": [["Las solicitudes cierran el 29 de enero de 2027.", "Las solicitudes cierran, el veintinueve de enero, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 70, "at": 0},
+    {"type": "big", "text": "29 ENE", "size": 220, "color": "b", "at": 1.4},
+    {"type": "text", "text": "2027", "size": 90, "color": "b", "at": 2.0}]},
+
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}]}
+ ]
+}
