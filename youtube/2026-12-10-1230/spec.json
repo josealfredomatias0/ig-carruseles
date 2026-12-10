@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Cuántas veces doblas una hoja para llegar a la Luna?", "¿Cuántas veces doblas una hoja, para llegar a la Luna?"], ["¿Mil? ¿Un millón?", "¿Mil? ¿Un millón?"]],
+   "elements": [
+    {"type":"big","text":"¿CUÁNTAS?","size":165,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"veces doblas una hoja para llegar a la Luna","size":72,"color":"white","hl":["luna"],"at":0},
+    {"type":"chips","pieces":["¿Mil?","¿Un millón?"],"at":"s1"}
+   ]},
+  {"say": [["Dóblala diez veces: diez centímetros. Nada.", "Dóblala diez veces: diez centímetros. Nada."], ["Pero en el doblez veinte…", "Pero en el doblez veinte,"], ["ya mide como un edificio de cien metros.", "ya mide como un edificio de cien metros."]],
+   "elements": [
+    {"type":"big","count_to":10,"suffix":" cm","size":190,"color":"a","at":0.2},
+    {"type":"text","text":"10 dobleces","size":64,"color":"grey","at":0.3},
+    {"type":"big","count_to":100,"prefix":"+","suffix":" m","size":200,"color":"c","at":"s2"},
+    {"type":"text","text":"20 dobleces: un edificio","size":64,"color":"white","hl":["edificio"],"at":"s2+0.3"}
+   ]},
+  {"say": [["Doblez treinta: más de cien kilómetros.", "Doblez treinta: más de cien kilómetros."], ["Ya pasaste el borde del espacio.", "Ya pasaste el borde del espacio."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"b","at":0},
+    {"type":"big","count_to":107,"suffix":" km","size":200,"color":"b","at":0.3},
+    {"type":"text","text":"ya estás en el espacio","size":76,"color":"white","hl":["espacio"],"at":"s1"}
+   ]},
+  {"say": [["Y en el doblez cuarenta y dos…", "Y en el doblez, cuarenta y dos,"], ["llegas a la Luna. En teoría.", "llegas a la Luna. En teoría."]],
+   "elements": [
+    {"type":"icon","name":"moon","size":260,"color":"yellow","at":0},
+    {"type":"big","count_to":42,"size":250,"color":"d","shake":true,"at":0.3},
+    {"type":"text","text":"dobleces hasta la Luna","size":76,"color":"white","hl":["luna"],"at":"s1"},
+    {"type":"text","text":"en teoría: hoja de 0,1 mm","size":46,"color":"grey","at":"s1+0.8"}
+   ]},
+  {"say": [["Los primeros veinte dobleces no se notan.", "Los primeros veinte dobleces, no se notan."], ["Los últimos te llevan a la Luna.", "Los últimos, te llevan a la Luna."], ["Así crece lo que repites cada día.", "Así crece lo que repites cada día."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":250,"color":"c","at":0},
+    {"type":"text","text":"Los primeros no se notan","size":84,"color":"white","hl":["no","notan"],"at":"s0"},
+    {"type":"text","text":"Los últimos te llevan a la Luna","size":84,"color":"d","hl":["luna"],"at":"s1"}
+   ]},
+  {"say": [["¿Qué número dijiste tú? Escríbelo abajo.", "¿Qué número dijiste tú? Escríbelo abajo."], ["Y no hagas trampa la segunda vez.", "Y no hagas trampa, la segunda vez."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"a","at":0},
+    {"type":"text","text":"¿Qué número dijiste TÚ?","size":100,"color":"white","hl":["tú"],"at":0.2},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
