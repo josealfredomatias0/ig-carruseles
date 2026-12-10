@@ -1,0 +1,293 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-10/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Tu celular sabe dónde estás, y no le envía nada a ningún satélite.",
+    "Te explico cómo lo hace."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Tu celular → satélite",
+     "text": "0",
+     "count_from": 100,
+     "count_to": 0,
+     "label": "datos que le envía al satélite",
+     "at": 0,
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "Cómo funciona el GPS",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Satélites",
+      "Relojes",
+      "4 señales",
+      "Einstein"
+     ],
+     "step": 0.3,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    "Hay más de treinta satélites GPS dando vueltas a unos veinte mil kilómetros de altura.",
+    "Cada uno le da dos vueltas a la Tierra por día."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Órbita GPS",
+     "text": "20,200",
+     "count_from": 0,
+     "count_to": 20200,
+     "sep": true,
+     "suffix": "",
+     "label": "kilómetros de altura (aprox.)",
+     "at": 3.3,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "Constelación GPS",
+     "items": [
+      "Más de 30 satélites",
+      "2 vueltas a la Tierra/día"
+     ],
+     "item_at": [
+      0.9,
+      "s1+1.0"
+     ],
+     "input": false,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Allá arriba",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "+30 satélites",
+      "20,200 km",
+      "2 vueltas/día"
+     ],
+     "ats": [
+      1.1,
+      4.3,
+      "s1+1.1"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Cada satélite lleva relojes atómicos y transmite sin parar dónde está y qué hora es.",
+    "Tu celular solo escucha."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Señal del satélite",
+     "lines": [
+      "# satélite 07 transmitiendo...",
+      "$ posición del satélite: enviada",
+      "$ hora exacta (reloj atómico): enviada",
+      "# tu celular: solo escucha",
+      "✓ señal recibida"
+     ],
+     "cps": 34,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "¿Cómo funciona?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Reloj atómico",
+      "Posición",
+      "Hora",
+      "Solo escucha"
+     ],
+     "ats": [
+      1.8,
+      4.0,
+      5.2,
+      "s1+0.7"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Con lo que tarda cada señal en llegar, calcula a qué distancia está de cada satélite.",
+    "Con cuatro satélites o más, sabe exactamente dónde estás."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Ubicación",
+     "heading": "Calculando dónde estás",
+     "items": [
+      "Satélite 1: distancia",
+      "Satélite 2: distancia",
+      "Satélite 3: distancia",
+      "Satélite 4: ¡ubicado!"
+     ],
+     "item_at": [
+      1.4,
+      2.8,
+      4.4,
+      "s1+0.6"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 800
+    },
+    {
+     "type": "badge",
+     "text": "4 satélites o más",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Tiempo",
+      "Distancia",
+      "4 satélites",
+      "Tu ubicación"
+     ],
+     "ats": [
+      0.5,
+      3.4,
+      "s1+0.3",
+      "s1+3.4"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Dato curioso: allá arriba el tiempo pasa un poquito distinto, como predijo Einstein.",
+    "Si no lo corrigieran, el GPS se equivocaría unos diez kilómetros cada día."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Relatividad",
+     "items": [
+      "El tiempo pasa distinto",
+      "Einstein lo predijo"
+     ],
+     "item_at": [
+      2.4,
+      5.2
+     ],
+     "input": false,
+     "at": 0.2
+    },
+    {
+     "type": "stat",
+     "title": "Sin corregir",
+     "text": "10 km",
+     "count_from": 0,
+     "count_to": 10,
+     "suffix": " km",
+     "label": "de error cada día",
+     "at": "s1",
+     "size": 220
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Tiempo distinto",
+      "Einstein",
+      "10 km/día"
+     ],
+     "ats": [
+      2.4,
+      5.4,
+      "s1+3.2"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Sabías que tu celular solo escucha? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 1.8,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

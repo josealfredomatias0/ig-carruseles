@@ -711,7 +711,7 @@ def card(h, title="", dark=False, crumb=False):
     im.alpha_composite(_shadow[h]); d = ImageDraw.Draw(im)
     d.rounded_rectangle([OX, OY, OX + CW, OY + h], radius=26, fill=(255, 255, 255, 255))
     if dark:
-        d.rounded_rectangle([OX, OY + TB - 26, OX + CW, OY + h], radius=26, fill=(24, 24, 29, 255))
+        d.rounded_rectangle([OX, OY + TB, OX + CW, OY + h], radius=26, fill=(24, 24, 29, 255))
         d.rectangle([OX, OY + TB, OX + CW, OY + TB + 30], fill=(24, 24, 29, 255))
     for k, c in enumerate([(255, 95, 87), (254, 188, 46), (40, 200, 64)]):
         cx = OX + 38 + k * 30; d.ellipse([cx - 10, OY + 23, cx + 10, OY + 43], fill=c + (255,))
