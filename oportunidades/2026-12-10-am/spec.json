@@ -1,0 +1,56 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Maestría en Europa sin pagar matrícula? Mira esto.", "¿Maestría en Europa, sin pagar matrícula? Mira esto."]],
+   "elements": [
+    {"type": "text", "text": "¿Maestría en Europa?", "size": 80, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "BECA 100%", "size": 165, "color": "d", "at": 0.9},
+    {"type": "text", "text": "en Finlandia", "size": 70, "color": "white", "at": 1.6}
+   ]},
+  {"say": [["La Universidad Aalto, en Finlandia,", "La Universidad Aalto, en Finlandia,"],
+           ["ofrece la Beca de Excelencia para estudiantes de fuera de Europa.", "ofrece la Beca de Excelencia, para estudiantes de fuera de Europa."]],
+   "elements": [
+    {"type": "text", "text": "Universidad", "size": 70, "color": "white", "at": 0},
+    {"type": "text", "text": "Aalto", "size": 140, "weight": "bold", "color": "a", "at": 0.4},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Beca de Excelencia", "size": 70, "weight": "bold", "color": "c", "at": "s1"},
+    {"type": "text", "text": "Aalto University Excellence Scholarship", "size": 44, "weight": "med", "color": "grey", "at": "s1+0.8"}
+   ]},
+  {"say": [["Cubre el 100% de la matrícula de la maestría.", "Cubre el cien por ciento de la matrícula de la maestría."],
+           ["Ojo: no incluye los gastos de vida.", "Ojo: no incluye los gastos de vida."]],
+   "elements": [
+    {"type": "text", "text": "Cubre el", "size": 66, "color": "white", "at": 0},
+    {"type": "big", "text": "100%", "size": 230, "color": "d", "at": 0.8},
+    {"type": "text", "text": "de la matrícula", "size": 70, "weight": "bold", "color": "d", "at": 1.4},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "No incluye gastos de vida", "size": 58, "weight": "bold", "color": "yellow", "at": "s1"}
+   ]},
+  {"say": [["Es para ciudadanos de fuera de la Unión Europea, como República Dominicana.", "Es para ciudadanos de fuera de la Unión Europea, como República Dominicana."],
+           ["No aplicas aparte: la pides en el mismo formulario de la maestría.", "No aplicas aparte: la pides en el mismo formulario de la maestría."]],
+   "elements": [
+    {"type": "text", "text": "RD califica", "size": 90, "weight": "bold", "color": "d", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Ciudadanos fuera de la UE", "Maestría en inglés", "Se pide en el formulario", "Beca por excelencia"], "size": 56, "step": 1.0, "at": "s1"}
+   ]},
+  {"say": [["La aplicación cierra el 5 de enero de 2027.", "La aplicación cierra el cinco de enero, de dos mil veintisiete."],
+           ["Los documentos, hasta el 12 de enero.", "Los documentos, hasta el doce de enero."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 70, "weight": "bold", "color": "white", "at": 0},
+    {"type": "big", "text": "5 ENE", "size": 230, "color": "b", "at": 1.2},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "b", "at": 1.8},
+    {"type": "gap", "h": 20},
+    {"type": "text", "text": "Documentos: 12 de enero", "size": 60, "color": "yellow", "at": "s1"}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]}
+ ]
+}
