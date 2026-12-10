@@ -1,0 +1,275 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Pasantía pagada en un fondo internacional? Mira esto.",
+     "¿Pasantía pagada, en un fondo internacional? Mira esto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Pasantía pagada?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "PASANTÍA",
+     "size": 170,
+     "color": "d",
+     "at": 0.9
+    },
+    {
+     "type": "text",
+     "text": "internacional",
+     "size": 70,
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El Fondo Verde para el Clima (GCF)",
+     "El Fondo Verde para el Clima, ge ce efe,"
+    ],
+    [
+     "busca pasante para su unidad de gestión de riesgos.",
+     "busca pasante para su unidad de gestión de riesgos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fondo Verde",
+     "size": 110,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "para el Clima (GCF)",
+     "size": 72,
+     "color": "white",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Unidad de Riesgo Operacional",
+     "size": 60,
+     "weight": "bold",
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Green Climate Fund Internship",
+     "size": 44,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Paga mil seiscientos dólares al mes, según la convocatoria.",
+     "Paga mil seiscientos dólares al mes, según la convocatoria."
+    ],
+    [
+     "Dura seis meses, en Songdo, Corea del Sur, desde junio de 2027.",
+     "Dura seis meses, en Songdó, Corea del Sur, desde junio de dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "US$1,600",
+     "size": 190,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "al mes",
+     "size": 70,
+     "weight": "bold",
+     "color": "d",
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "6 meses en Corea del Sur",
+     "size": 62,
+     "weight": "bold",
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Inicio: junio 2027",
+     "size": 56,
+     "color": "yellow",
+     "at": "s1+1.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para estudiantes de maestría o recién graduados",
+     "Es para estudiantes de maestría, o recién graduados,"
+    ],
+    [
+     "en negocios, finanzas, cambio climático o sostenibilidad.",
+     "en negocios, finanzas, cambio climático, o sostenibilidad."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién aplica?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Maestría en curso o recién graduado",
+      "Negocios o finanzas",
+      "Cambio climático o sostenibilidad",
+      "Se anima a países en desarrollo"
+     ],
+     "size": 52,
+     "step": 1.0,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La aplicación cierra el 3 de enero de 2027.",
+     "La aplicación cierra el tres de enero, de dos mil veintisiete."
+    ],
+    [
+     "No lo dejes para última hora.",
+     "No lo dejes para última hora."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "3 ENE",
+     "size": 230,
+     "color": "b",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 90,
+     "weight": "bold",
+     "color": "b",
+     "at": 1.8
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Aplica con tiempo",
+     "size": 60,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
