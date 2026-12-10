@@ -834,5 +834,40 @@
   "elevenlabs_flow_id": "sJJdiPb8LcmK8P2q5orq",
   "metricool_post_id": 460584945,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-10",
+  "tipo": "educativo",
+  "formato_contenido": "como_funciona",
+  "tema": "Cómo funciona el GPS: el celular no le envía nada al satélite, solo escucha; más de 30 satélites GPS a ~20,200 km de altura, cada uno da 2 vueltas a la Tierra al día; llevan relojes atómicos y transmiten su posición y la hora; el receptor calcula la distancia por el tiempo que tarda la señal y necesita 4 satélites o más; por la relatividad (Einstein) el tiempo pasa distinto allá arriba: sin corregir, ~10 km de error por día",
+  "categoria": "cómo funciona / celulares y navegación",
+  "palabras_clave": [
+   "GPS",
+   "satélites",
+   "relojes atómicos",
+   "trilateración",
+   "relatividad",
+   "Einstein",
+   "ubicación"
+  ],
+  "datos_curiosos": [
+   "El celular no transmite al satélite, solo recibe",
+   "Más de 30 satélites GPS a ~20,200 km",
+   "Cada satélite da 2 vueltas a la Tierra por día",
+   "Se necesitan al menos 4 satélites",
+   "Sin corregir la relatividad, ~10 km de error por día"
+  ],
+  "fuentes": [
+   "https://www.gps.gov/systems/gps/space",
+   "https://www.gps.gov/multimedia/poster/poster.txt",
+   "https://oceanservice.noaa.gov/facts/gps.html",
+   "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+   "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "0BaSUX5kBsNglwCJNnKl",
+  "metricool_post_id": 462153169,
+  "formato": "reel"
  }
 ]
