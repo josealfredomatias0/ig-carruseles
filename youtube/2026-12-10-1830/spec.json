@@ -1,0 +1,246 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Lo que estudias hoy, mañana se te escapa.",
+     "Lo que estudias hoy, mañana se te escapa."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "SE BORRA",
+     "size": 185,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "lo que estudiaste hoy",
+     "size": 84,
+     "color": "white",
+     "hl": [
+      "hoy"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Un psicólogo alemán, Ebbinghaus, lo midió en sí mismo.",
+     "Un psicólogo alemán, Ebinjaus, lo midió en sí mismo."
+    ],
+    [
+     "Y casi todo se va en las primeras horas.",
+     "Y casi todo se va, en las primeras horas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 260,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "1880",
+     "size": 210,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "lo que olvidas se va en las primeras horas",
+     "size": 72,
+     "color": "white",
+     "hl": [
+      "primeras",
+      "horas"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "En 2015 repitieron su experimento, y salió igual.",
+     "En dos mil quince repitieron su experimento, y salió igual."
+    ],
+    [
+     "Pero hay un truco.",
+     "Pero hay un truco."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 250,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "2015",
+     "size": 210,
+     "color": "c",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "salió igual",
+     "size": 96,
+     "color": "white",
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "pero hay un truco...",
+     "size": 76,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Repasar en días separados, no todo de un tirón.",
+     "Repasar en días separados, no todo de un tirón."
+    ],
+    [
+     "Lo respaldan más de trescientos experimentos.",
+     "Lo respaldan, más de trescientos experimentos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 250,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Repasa",
+      "Descansa",
+      "Repasa"
+     ],
+     "at": 0.4
+    },
+    {
+     "type": "big",
+     "count_to": 317,
+     "size": 220,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "experimentos lo confirman",
+     "size": 72,
+     "color": "white",
+     "at": "s1+0.3"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No es cuánto estudias de un tirón.",
+     "No es cuánto estudias de un tirón."
+    ],
+    [
+     "Es cuántas veces vuelves.",
+     "Es cuántas veces vuelves."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 260,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "No es cuánto estudias",
+     "size": 88,
+     "color": "white",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Es cuántas veces VUELVES",
+     "size": 104,
+     "color": "d",
+     "hl": [
+      "vuelves"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Estudias toda la noche antes del examen? Escribe sí, o no.",
+     "¿Estudias toda la noche antes del examen? Escribe sí, o no."
+    ],
+    [
+     "Porque si no repasas...",
+     "Porque si no repasas..."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Toda la noche antes? SÍ o NO",
+     "size": 96,
+     "color": "white",
+     "hl": [
+      "sí",
+      "no"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
