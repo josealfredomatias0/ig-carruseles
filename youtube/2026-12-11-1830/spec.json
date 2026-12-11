@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Estás comparando tu capítulo 1…", "Estás comparando tu capítulo uno,"], ["con el capítulo 20 de otro.", "con el capítulo veinte de otro."]],
+   "elements": [
+    {"type":"big","text":"1 vs 20","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"tu inicio contra su final","size":80,"color":"white","hl":["inicio","final"],"at":0.2}
+   ]},
+  {"say": [["Tú ves su carro, su negocio, su cuerpo.", "Tú ves su carro, su negocio, su cuerpo."], ["Lo que no ves son los años.", "Lo que no ves, son los años."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":250,"color":"a","at":0},
+    {"type":"chips","pieces":["Carro","Negocio","Cuerpo"],"at":"s0+0.6"},
+    {"type":"big","text":"AÑOS","size":230,"color":"yellow","shake":true,"at":"s1+1.0"}
+   ]},
+  {"say": [["Los madrugones. Los rechazos. Las veces que casi lo deja.", "Los madrugones. Los rechazos. Las veces que casi lo deja."], ["Eso no se publica.", "Eso, no se publica."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":240,"color":"b","at":0},
+    {"type":"list","items":["Madrugones","Rechazos","Casi rendirse"],"size":72,"step":0.7,"at":"s0+0.2"},
+    {"type":"text","text":"Eso no se publica","size":96,"color":"b","hl":["no"],"at":"s1"}
+   ]},
+  {"say": [["Y aquí viene lo bueno:", "Y aquí viene lo bueno."], ["su capítulo 20 también empezó en el 1.", "Su capítulo veinte, también empezó en el uno."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"big","count_to":20,"prefix":"1 → ","size":220,"color":"d","at":"s1+0.2"}
+   ]},
+  {"say": [["Tu única competencia es quien eras ayer.", "Tu única competencia, es quien eras ayer."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":270,"color":"yellow","at":0},
+    {"type":"text","text":"Tu única competencia","size":96,"color":"white","at":0.2},
+    {"type":"text","text":"es quien eras AYER","size":110,"color":"c","hl":["ayer"],"at":"s0+1.0"}
+   ]},
+  {"say": [["¿En qué capítulo vas tú? Escribe el número.", "¿En qué capítulo vas tú? Escribe el número."], ["Y no lo compares con el 20 de nadie.", "Y no lo compares con el veinte de nadie."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"a","at":0},
+    {"type":"text","text":"¿En qué capítulo vas?","size":104,"color":"white","hl":["capítulo"],"at":0.2},
+    {"type":"text","text":"Escribe el número","size":80,"color":"yellow","at":"s0+1.2"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
