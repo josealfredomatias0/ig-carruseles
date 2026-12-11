@@ -869,5 +869,37 @@
   "elevenlabs_flow_id": "0BaSUX5kBsNglwCJNnKl",
   "metricool_post_id": 462153169,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-11",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 señales de que un mensaje es una estafa: #1 te mete prisa (cuenta bloqueada, movimiento sospechoso), #2 te manda un enlace a una página falsa igual a la de tu banco, #3 te pide tu clave, PIN o código de verificación (tu banco nunca lo pide por mensaje); qué hacer: no responder ni tocar nada, llamar al número detrás de la tarjeta o entrar por la app oficial",
+  "categoria": "seguridad digital",
+  "palabras_clave": [
+   "estafa",
+   "smishing",
+   "phishing",
+   "mensaje falso",
+   "banco",
+   "código de verificación",
+   "PIN",
+   "enlace"
+  ],
+  "datos_curiosos": [
+   "Las empresas legítimas no piden datos de tu cuenta por mensaje de texto (FTC)",
+   "Los bancos nunca piden PIN, contraseña o código de un solo uso por mensaje (ABA vía AARP)",
+   "Los mensajes que exigen respuesta inmediata buscan que actúes bajo presión (BBVA)"
+  ],
+  "fuentes": [
+   "https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages",
+   "https://www.bbva.com/es/innovacion/smishing-como-identificar-los-sms-falsos-y-evitar-las-estafas/",
+   "https://www.aarp.org/espanol/dinero/estafas-y-fraudes/info-2023/suplantacion-bancaria-por-mensaje-de-texto.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "m7K1y8u76ChPZI8viveu",
+  "metricool_post_id": 463694667,
+  "formato": "reel"
  }
 ]
