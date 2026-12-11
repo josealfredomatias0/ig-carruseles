@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Llegó a la prueba con dos zapatos distintos.", "Llegó a la prueba, con dos zapatos distintos."], ["Uno le quedaba grande. Le metió una media.", "Uno le quedaba grande. Le metió una media."]],
+   "elements": [
+    {"type":"big","text":"2 ZAPATOS","size":170,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"distintos, a la prueba","size":86,"color":"white","at":0},
+    {"type":"text","text":"uno grande, con una media adentro","size":64,"color":"b","hl":["media"],"at":"s1"}
+   ]},
+  {"say": [["Los Dodgers ya lo habían probado… y no lo quisieron.", "Los Dódyers ya lo habían probado, y no lo quisieron."], ["Llegó montado atrás, en el motor de un amigo.", "Llegó montado atrás, en el motor de un amigo."]],
+   "elements": [
+    {"type":"big","text":"NO","size":250,"color":"b","shake":true,"at":"s0+0.8"},
+    {"type":"text","text":"Los Dodgers lo dejaron pasar","size":70,"color":"white","at":"s0"},
+    {"type":"icon","name":"bolt","size":240,"color":"a","at":"s1"}
+   ]},
+  {"say": [["En su primer turno, se lastimó corriendo a primera.", "En su primer turno, se lastimó corriendo a primera."], ["Pero el cazatalentos de los Expos vio algo.", "Pero el cazatalentos de los Expos, vio algo."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":260,"color":"c","at":0},
+    {"type":"text","text":"Lesionado en su primer turno","size":72,"color":"b","at":"s0"},
+    {"type":"big","count_to":2000,"prefix":"US$","size":180,"color":"d","at":"s1+0.6"},
+    {"type":"text","text":"eso le pagaron al firmar","size":60,"color":"grey","at":"s1+1.4"}
+   ]},
+  {"say": [["Vladimir Guerrero. Cuatrocientos cuarenta y nueve jonrones.", "Vladímir Guerrero. Cuatrocientos cuarenta y nueve jonrones."], ["Jugador Más Valioso. Salón de la Fama.", "Jugador más valioso. Salón de la Fama."]],
+   "elements": [
+    {"type":"text","text":"Vladimir Guerrero","size":96,"color":"yellow","at":0},
+    {"type":"big","count_to":449,"suffix":" HR","size":230,"color":"a","shake":true,"at":"s0+0.9"},
+    {"type":"icon","name":"rocket","size":230,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["No necesitas estar listo. Necesitas presentarte.", "No necesitas estar listo. Necesitas presentarte."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":270,"color":"d","at":0},
+    {"type":"text","text":"No necesitas estar listo.","size":84,"color":"white","at":"s0"},
+    {"type":"text","text":"Necesitas PRESENTARTE.","size":96,"color":"d","hl":["presentarte"],"at":"s0+1.3"}
+   ]},
+  {"say": [["¿Tú te hubieras presentado así? Escribe sí o no.", "¿Tú te hubieras presentado así? Escribe sí, o no."], ["Él sí. Con dos zapatos distintos.", "Él sí. Con dos zapatos distintos."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"c","at":0},
+    {"type":"text","text":"¿Te hubieras presentado así?","size":84,"color":"white","at":0.2},
+    {"type":"big","text":"SÍ o NO","size":170,"color":"yellow","at":"s0+1.2"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
