@@ -1,0 +1,314 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-11/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Tres señales de que ese mensaje que te llegó es una estafa.",
+    "Y la tercera nunca falla."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Mensajes",
+     "heading": "3 señales de estafa",
+     "items": [
+      "#1 Te mete prisa",
+      "#2 Te manda un enlace",
+      "#3 Te pide un código"
+     ],
+     "item_at": [
+      0.9,
+      1.7,
+      2.5
+     ],
+     "input": false,
+     "at": 0,
+     "min_h": 760
+    },
+    {
+     "type": "badge",
+     "text": "3 señales de estafa",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Prisa",
+      "Enlace",
+      "Código"
+     ],
+     "ats": [
+      0.9,
+      1.7,
+      2.5
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número uno: te mete prisa.",
+    "Que tu cuenta será bloqueada hoy, o que hubo un movimiento sospechoso.",
+    "La presión es para que actúes sin pensar."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Mensajes",
+     "heading": "Aviso urgente",
+     "items": [
+      "Tu cuenta será bloqueada",
+      "Movimiento sospechoso",
+      "Responde en 1 hora"
+     ],
+     "item_at": [
+      "s1+0.3",
+      "s1+2.4",
+      "s2+0.2"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 760
+    },
+    {
+     "type": "badge",
+     "text": "#1 Te mete prisa",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Bloqueo",
+      "Urgente",
+      "Sin pensar"
+     ],
+     "ats": [
+      "s1+1.4",
+      "s1+3.0",
+      "s2+1.2"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número dos: te manda un enlace para que lo toques.",
+    "Te lleva a una página falsa que se ve igualita a la de tu banco."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Navegador",
+     "url": "banc0-ejemplo.com",
+     "bad": [
+      4
+     ],
+     "heading": "Página falsa",
+     "items": [
+      "Se ve igual a tu banco",
+      "Pide usuario y clave",
+      "Si dudas, no entres"
+     ],
+     "item_at": [
+      "s1+0.6",
+      "s1+2.0",
+      "s1+3.2"
+     ],
+     "input": false,
+     "at": 0.3,
+     "min_h": 800
+    },
+    {
+     "type": "badge",
+     "text": "#2 Te manda un enlace",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Enlace",
+      "Página falsa",
+      "No lo toques"
+     ],
+     "ats": [
+      1.6,
+      "s1+1.0",
+      "s1+2.8"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número tres: te pide tu clave, tu PIN o el código que te llegó por mensaje.",
+    "Tu banco nunca te va a pedir eso por mensaje."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Chat",
+     "bubble": "Pásame el código que te llegó",
+     "items": [
+      "Tu clave",
+      "Tu PIN",
+      "Código de verificación",
+      "Tu banco nunca lo pide"
+     ],
+     "item_at": [
+      2.0,
+      2.6,
+      3.5,
+      "s1+0.6"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 760
+    },
+    {
+     "type": "badge",
+     "text": "#3 Te pide un código",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Clave",
+      "PIN",
+      "Código"
+     ],
+     "ats": [
+      2.0,
+      2.6,
+      3.5
+     ],
+     "colors": [
+      "a",
+      "c",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Qué hacer? No respondas y no toques nada.",
+    "Llama a tu banco al número que sale detrás de tu tarjeta, o entra por su app oficial."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Modo seguro",
+     "rows": [
+      {
+       "name": "No respondo",
+       "letter": "R",
+       "color": "b"
+      },
+      {
+       "name": "No toco el enlace",
+       "letter": "E",
+       "color": "a"
+      },
+      {
+       "name": "Llamo a mi banco",
+       "letter": "B",
+       "color": "yellow"
+      }
+     ],
+     "step": 1.1,
+     "t0": 1.4,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "OJO: qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "No respondas",
+      "Tu tarjeta",
+      "App oficial"
+     ],
+     "ats": [
+      1.2,
+      "s1+2.0",
+      "s1+3.6"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Cuál de estas te ha llegado? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Te ha llegado?",
+       "done": "Comentado",
+       "at": 0.8,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.6
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.8
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.4",
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
