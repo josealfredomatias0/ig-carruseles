@@ -1,0 +1,77 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Tienes entre 15 y 26 años y una idea para cambiar tu comunidad?", "¿Tienes entre quince y veintiséis años, y una idea para cambiar tu comunidad?"]],
+   "elements": [
+    {"type": "text", "text": "¿Tienes una idea?", "size": 84, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "15 a 26", "size": 200, "color": "d", "at": 1.0},
+    {"type": "text", "text": "años", "size": 80, "weight": "bold", "color": "white", "at": 1.6}
+   ]
+  },
+  {
+   "say": [
+    ["El Learning Planet Institute abrió su Youth Design Challenge,", "El Lerning Plánet Ínstitiut abrió su Yuz Disáin Chálench,"],
+    ["un concurso internacional para jóvenes con proyectos de impacto.", "un concurso internacional, para jóvenes con proyectos de impacto."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Learning Planet", "size": 100, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "Youth Design Challenge", "size": 70, "color": "white", "at": 0.6},
+    {"type": "text", "text": "2026-2027", "size": 56, "weight": "med", "color": "grey", "at": 1.0},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Concurso internacional", "size": 64, "weight": "bold", "color": "yellow", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["El jurado elige 12 embajadores, y cada uno recibe 1,000 dólares", "El jurado elige doce embajadores, y cada uno recibe mil dólares"],
+    ["para su proyecto. Los preseleccionados reciben formación y mentoría en línea.", "para su proyecto. Los preseleccionados reciben formación, y mentoría en línea."]
+   ],
+   "elements": [
+    {"type": "big", "text": "US$1,000", "size": 200, "color": "d", "at": 1.8},
+    {"type": "text", "text": "para 12 ganadores", "size": 70, "weight": "bold", "color": "d", "at": 2.4},
+    {"type": "gap", "h": 30},
+    {"type": "chips", "pieces": ["Formación", "Mentoría", "En línea"], "at": "s1+1.5"}
+   ]
+  },
+  {
+   "say": [
+    ["Tu proyecto debe tratar uno de tres temas:", "Tu proyecto debe tratar uno de tres temas:"],
+    ["paz y democracia, salud mental y bienestar, o medio ambiente y clima.", "paz y democracia, salud mental y bienestar, o medio ambiente y clima."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Elige un tema", "size": 84, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Paz y democracia", "Salud mental y bienestar", "Medio ambiente y clima"], "size": 58, "step": 1.3, "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["La convocatoria cierra el 7 de enero de 2027.", "La convocatoria cierra el siete de enero, de dos mil veintisiete."],
+    ["No lo dejes para última hora.", "No lo dejes para última hora."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 70, "weight": "bold", "color": "white", "at": 0},
+    {"type": "big", "text": "7 ENE", "size": 230, "color": "b", "at": 1.3},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "b", "at": 1.9},
+    {"type": "gap", "h": 20},
+    {"type": "text", "text": "Aplica con tiempo", "size": 60, "color": "yellow", "at": "s1"}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
