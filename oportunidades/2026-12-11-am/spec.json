@@ -1,0 +1,263 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Estudias en la universidad? Un semestre en Estados Unidos, con beca.",
+     "¿Estudias en la universidad? Un semestre en Estados Unidos, con beca."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Estudias en la universidad?",
+     "size": 70,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "BECA",
+     "size": 220,
+     "color": "d",
+     "at": 1.4
+    },
+    {
+     "type": "text",
+     "text": "1 semestre en EE. UU.",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es el programa Global UGRAD, del Departamento de Estado de Estados Unidos.",
+     "Es el programa Glóbal Iúgrad, del Departamento de Estado de Estados Unidos."
+    ],
+    [
+     "Lo anuncia la Embajada en Santo Domingo.",
+     "Lo anuncia la Embajada en Santo Domingo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Programa",
+     "size": 66,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "Global UGRAD",
+     "size": 150,
+     "color": "a",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Departamento de Estado de EE. UU.",
+     "size": 52,
+     "weight": "med",
+     "color": "grey",
+     "at": 2.0
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Embajada de EE. UU. en RD",
+     "size": 60,
+     "weight": "bold",
+     "color": "c",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Cubre pasaje, matrícula, alojamiento y comida,",
+     "Cubre pasaje, matrícula, alojamiento y comida,"
+    ],
+    [
+     "seguro médico, un pequeño estipendio mensual y fondos para libros.",
+     "seguro médico, un pequeño estipendio mensual, y fondos para libros."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "La beca cubre",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Pasaje",
+      "Matrícula"
+     ],
+     "at": 0.6
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Alojamiento",
+      "Comida"
+     ],
+     "at": 1.4
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Seguro",
+      "Estipendio",
+      "Libros"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Requisitos: ser estudiante de grado a tiempo completo en el país,",
+     "Requisitos: ser estudiante de grado, a tiempo completo, en el país,"
+    ],
+    [
+     "tener dieciocho años o más, y hablar y escribir en inglés.",
+     "tener dieciocho años o más, y hablar y escribir en inglés."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Requisitos clave",
+     "size": 80,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudiante de grado en RD",
+      "Tiempo completo",
+      "18+ al 1 ago. 2027",
+      "Inglés hablado y escrito"
+     ],
+     "size": 56,
+     "step": 1.0,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Las solicitudes cierran el once de enero de 2027.",
+     "Las solicitudes cierran el once de enero, de dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "11 ENE",
+     "size": 230,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 90,
+     "weight": "bold",
+     "color": "b",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
