@@ -1,0 +1,249 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Entró a un restaurante de lujo…",
+     "Entró a un restaurante de lujo,"
+    ],
+    [
+     "a lavar platos.",
+     "a lavar platos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Entró a lavar",
+     "size": 96,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "PLATOS",
+     "size": 215,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en un restaurante de lujo",
+     "size": 66,
+     "color": "grey",
+     "hl": [
+      "lujo"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dominicana, de Jarabacoa.",
+     "Dominicana, de Jarabacoa."
+    ],
+    [
+     "Llegó a Madrid en 2003, sin escuela de cocina.",
+     "Llegó a Madrid en dos mil tres. Sin escuela de cocina."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "map",
+     "size": 250,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "De Jarabacoa a Madrid",
+     "size": 82,
+     "color": "white",
+     "hl": [
+      "jarabacoa"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "2003",
+     "size": 200,
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "sin escuela de cocina",
+     "size": 70,
+     "color": "b",
+     "hl": [
+      "sin"
+     ],
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pero mientras fregaba, sabía que era cocinera.",
+     "Pero mientras fregaba, sabía que era cocinera."
+    ],
+    [
+     "Pidió entrar, y pasó por cada puesto.",
+     "Pidió entrar. Y pasó por cada puesto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 260,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "sabía que era cocinera",
+     "size": 80,
+     "color": "white",
+     "hl": [
+      "cocinera"
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "list",
+     "items": [
+      "Fregar",
+      "Ayudar",
+      "Cocinar"
+     ],
+     "size": 76,
+     "step": 0.4,
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Años después, era la jefa de esa cocina.",
+     "Años después, era la jefa de esa cocina."
+    ],
+    [
+     "Con dos estrellas Michelin, y el Premio Nacional.",
+     "Con dos estrellas Michelín. Y el Premio Nacional."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "JEFA",
+     "size": 240,
+     "color": "yellow",
+     "shake": true,
+     "at": 0.3
+    },
+    {
+     "type": "big",
+     "count_to": 2,
+     "suffix": " estrellas",
+     "size": 150,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Michelin",
+     "size": 70,
+     "color": "white",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Donde empiezas, no decide dónde terminas.",
+     "Donde empiezas, no decide dónde terminas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Donde empiezas no decide dónde terminas",
+     "size": 92,
+     "color": "white",
+     "hl": [
+      "empiezas",
+      "terminas"
+     ],
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Tú empezarías desde abajo? Responde sí o no.",
+     "¿Tú empezarías desde abajo? Responde sí, o no."
+    ],
+    [
+     "Porque ella entró… a lavar platos.",
+     "Porque ella, entró a lavar platos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "¿SÍ o NO?",
+     "size": 190,
+     "color": "d",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Empezarías desde abajo?",
+     "size": 82,
+     "color": "white",
+     "hl": [
+      "abajo"
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
