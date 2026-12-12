@@ -1,0 +1,359 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "scenes": [
+  {
+   "say": [
+    "Ganar la lotería es casi imposible…",
+    "y no porque te estafen."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "¿Estafa?",
+     "name": "scales",
+     "caption": "¿Estafa o matemática?",
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿La Lotería Real es estafa?",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Estafa",
+      "Matemática",
+      "Veredicto"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "ats": [
+      0.6,
+      1.2,
+      "s1+0.4"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Mucha gente desconfía por el fraude de dos mil veintiuno.",
+    "Pero ese fue en la Lotería Nacional. De la Real, no encontré casos comprobados."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Lo que encontré",
+     "heading": "Fraude 2021",
+     "items": [
+      "Fue en la Lotería Nacional",
+      "Arrestaron al director",
+      "Lotería Real: 0 casos"
+     ],
+     "item_at": [
+      "s1+0.2",
+      "s1+1.4",
+      "s1+2.6"
+     ],
+     "input": false,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "¿Hay pruebas?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "2021",
+      "Nacional",
+      "Real: 0 casos"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "a"
+     ],
+     "ats": [
+      1.6,
+      "s1+0.8",
+      "s1+2.6"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La Quiniela Real usa tres tómbolas.",
+    "Cada una con cien bolas, del cero cero al noventa y nueve."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Quiniela Real",
+     "lines": [
+      "# cómo sale el número",
+      "$ tómbolas: 3",
+      "$ bolas en cada una: 100",
+      "# numeradas del 00 al 99",
+      "✓ 100 × 100 × 100"
+     ],
+     "cps": 26,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "¿Cómo funciona?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "3 tómbolas",
+      "100 bolas",
+      "00 al 99"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "c"
+     ],
+     "ats": [
+      1.2,
+      "s1+0.6",
+      "s1+1.8"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Cien por cien por cien…",
+    "es un millón de resultados posibles en cada sorteo."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Resultados posibles",
+     "count_from": 0,
+     "count_to": 1000000,
+     "sep": true,
+     "label": "en cada sorteo",
+     "size": 150,
+     "at": "s1",
+     "text": "1,000,000"
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "100 × 100 × 100",
+      "1 millón"
+     ],
+     "colors": [
+      "a",
+      "b"
+     ],
+     "ats": [
+      0.4,
+      "s1+0.6"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Un número a primera: uno en cien.",
+    "Dos números exactos: uno en diez mil.",
+    "La tripleta: uno en más de ciento sesenta mil."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Tus chances",
+     "heading": "Probabilidad de ganar",
+     "items": [
+      "1 número: 1 en 100",
+      "2 números: 1 en 10,000",
+      "Tripleta: 1 en 166,000"
+     ],
+     "item_at": [
+      "s0+1.0",
+      "s1+1.0",
+      "s2+1.0"
+     ],
+     "input": false,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Cada vez más difícil",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1 en 100",
+      "1 en 10 mil",
+      "1 en 166 mil"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "b"
+     ],
+     "ats": [
+      "s0+1.0",
+      "s1+1.0",
+      "s2+1.0"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Si jugaras la tripleta todos los días…",
+    "tardarías unos cuatrocientos cincuenta años en pegarla."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Tripleta a diario",
+     "count_from": 0,
+     "count_to": 450,
+     "suffix": " años",
+     "label": "en promedio para pegarla",
+     "size": 175,
+     "at": 0.3,
+     "text": "450 años"
+    },
+    {
+     "type": "badge",
+     "text": "OJO: haz la cuenta",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Todos los días",
+      "450 años"
+     ],
+     "colors": [
+      "yellow",
+      "b"
+     ],
+     "ats": [
+      0.8,
+      "s1+0.8"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "No necesitan hacer trampa: la matemática ya está de su lado.",
+    "Estafa comprobada: no. Casi imposible ganar: sí."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Veredicto",
+     "heading": "Lotería Real",
+     "items": [
+      "Estafa comprobada: NO",
+      "Casi imposible ganar: SÍ"
+     ],
+     "item_at": [
+      "s1+0.3",
+      "s1+1.8"
+     ],
+     "input": false,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "VEREDICTO",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Estafa: NO",
+      "Ganar: casi imposible"
+     ],
+     "colors": [
+      "a",
+      "b"
+     ],
+     "ats": [
+      "s1+0.3",
+      "s1+1.8"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú has pegado alguna vez? Te leo en los comentarios.",
+    "Mándaselo al que juega todos los días, y sígueme."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Has pegado?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.2
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+1.2",
+       "delay": 0.9
+      }
+     ],
+     "note": "Datos que te ahorran dinero",
+     "note_at": "s1+2.2",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Compártelo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ],
+ "voice_timing": "/home/claude/ig-carruseles/pruebas/2026-12-12-loteria/voz_timing.json"
+}

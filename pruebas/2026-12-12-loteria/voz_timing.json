@@ -1,0 +1,888 @@
+[
+ {
+  "dur": 4.48,
+  "words": [
+   {
+    "text": "Ganar",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "lotería",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "text": "casi",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "text": "imposible…",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.88
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "no",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "porque",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "te",
+    "type": "word",
+    "start": 3.56,
+    "end": 3.6
+   },
+   {
+    "text": "estafen.",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.48
+   }
+  ]
+ },
+ {
+  "dur": 9.12,
+  "words": [
+   {
+    "text": "Mucha",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "gente",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "text": "desconfía",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.36
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "fraude",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.08
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "dos",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "mil",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "veintiuno.",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.68
+   },
+   {
+    "text": "Pero",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "text": "ese",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "fue",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.56
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 4.6,
+    "end": 4.64
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 4.68,
+    "end": 4.72
+   },
+   {
+    "text": "Lotería",
+    "type": "word",
+    "start": 4.76,
+    "end": 5.12
+   },
+   {
+    "text": "Nacional.",
+    "type": "word",
+    "start": 5.2,
+    "end": 6.24
+   },
+   {
+    "text": "De",
+    "type": "word",
+    "start": 6.267,
+    "end": 6.293
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 6.32,
+    "end": 6.4
+   },
+   {
+    "text": "Real,",
+    "type": "word",
+    "start": 6.48,
+    "end": 7.12
+   },
+   {
+    "text": "no",
+    "type": "word",
+    "start": 7.2,
+    "end": 7.28
+   },
+   {
+    "text": "encontré",
+    "type": "word",
+    "start": 7.36,
+    "end": 7.76
+   },
+   {
+    "text": "casos",
+    "type": "word",
+    "start": 7.88,
+    "end": 8.08
+   },
+   {
+    "text": "comprobados.",
+    "type": "word",
+    "start": 8.16,
+    "end": 9.12
+   }
+  ]
+ },
+ {
+  "dur": 6.96,
+  "words": [
+   {
+    "text": "La",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "Quiniela",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.56
+   },
+   {
+    "text": "Real",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.04
+   },
+   {
+    "text": "usa",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "tres",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "tómbolas.",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.48
+   },
+   {
+    "text": "Cada",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.44
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "cien",
+    "type": "word",
+    "start": 3.76,
+    "end": 4.0
+   },
+   {
+    "text": "bolas,",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.8
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "cero",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.2
+   },
+   {
+    "text": "cero",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.52
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "text": "noventa",
+    "type": "word",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 6.32,
+    "end": 6.4
+   },
+   {
+    "text": "nueve.",
+    "type": "word",
+    "start": 6.44,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "dur": 5.52,
+  "words": [
+   {
+    "text": "Cien",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.08
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "text": "cien",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.72
+   },
+   {
+    "text": "cien…",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 1.467,
+    "end": 1.68
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.48
+   },
+   {
+    "text": "millón",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "resultados",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.6
+   },
+   {
+    "text": "posibles",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "text": "cada",
+    "type": "word",
+    "start": 4.52,
+    "end": 4.72
+   },
+   {
+    "text": "sorteo.",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.52
+   }
+  ]
+ },
+ {
+  "dur": 10.4,
+  "words": [
+   {
+    "text": "Un",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "número",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.56
+   },
+   {
+    "text": "primera:",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.52
+   },
+   {
+    "text": "uno",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "cien.",
+    "type": "word",
+    "start": 2.2,
+    "end": 2.64
+   },
+   {
+    "text": "Dos",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "números",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "exactos:",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.72
+   },
+   {
+    "text": "uno",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "diez",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.6
+   },
+   {
+    "text": "mil.",
+    "type": "word",
+    "start": 5.68,
+    "end": 6.48
+   },
+   {
+    "text": "La",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.64
+   },
+   {
+    "text": "tripleta:",
+    "type": "word",
+    "start": 6.72,
+    "end": 7.68
+   },
+   {
+    "text": "uno",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.0
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 8.16,
+    "end": 8.32
+   },
+   {
+    "text": "más",
+    "type": "word",
+    "start": 8.4,
+    "end": 8.56
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 8.64,
+    "end": 8.8
+   },
+   {
+    "text": "ciento",
+    "type": "word",
+    "start": 8.88,
+    "end": 9.2
+   },
+   {
+    "text": "sesenta",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.76
+   },
+   {
+    "text": "mil.",
+    "type": "word",
+    "start": 9.84,
+    "end": 10.4
+   }
+  ]
+ },
+ {
+  "dur": 6.88,
+  "words": [
+   {
+    "text": "Si",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "jugaras",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.56
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "tripleta",
+    "type": "word",
+    "start": 0.84,
+    "end": 1.28
+   },
+   {
+    "text": "todos",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "los",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "días…",
+    "type": "word",
+    "start": 2.0,
+    "end": 2.88
+   },
+   {
+    "text": "tardarías",
+    "type": "word",
+    "start": 2.933,
+    "end": 3.44
+   },
+   {
+    "text": "unos",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.76
+   },
+   {
+    "text": "cuatrocientos",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.8
+   },
+   {
+    "text": "cincuenta",
+    "type": "word",
+    "start": 4.84,
+    "end": 5.36
+   },
+   {
+    "text": "años",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.92
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 6.0,
+    "end": 6.08
+   },
+   {
+    "text": "pegarla.",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.88
+   }
+  ]
+ },
+ {
+  "dur": 9.12,
+  "words": [
+   {
+    "text": "No",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "necesitan",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.72
+   },
+   {
+    "text": "hacer",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "trampa:",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.92
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.96,
+    "end": 2.0
+   },
+   {
+    "text": "matemática",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.72
+   },
+   {
+    "text": "ya",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "está",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.36
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "su",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "lado.",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.0
+   },
+   {
+    "text": "Estafa",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.88
+   },
+   {
+    "text": "comprobada:",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.92
+   },
+   {
+    "text": "no.",
+    "type": "word",
+    "start": 6.0,
+    "end": 6.32
+   },
+   {
+    "text": "Casi",
+    "type": "word",
+    "start": 6.72,
+    "end": 7.04
+   },
+   {
+    "text": "imposible",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.68
+   },
+   {
+    "text": "ganar:",
+    "type": "word",
+    "start": 7.8,
+    "end": 8.56
+   },
+   {
+    "text": "sí.",
+    "type": "word",
+    "start": 8.64,
+    "end": 9.12
+   }
+  ]
+ },
+ {
+  "dur": 6.4,
+  "words": [
+   {
+    "text": "¿Tú",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.133
+   },
+   {
+    "text": "has",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "pegado",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "alguna",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "vez?",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "Te",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "leo",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "los",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "comentarios.",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.96
+   },
+   {
+    "text": "Mándaselo",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.68
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.76
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "juega",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "todos",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "los",
+    "type": "word",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "días,",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.52
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.6
+   },
+   {
+    "text": "sígueme.",
+    "type": "word",
+    "start": 5.68,
+    "end": 6.4
+   }
+  ]
+ }
+]
