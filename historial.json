@@ -901,5 +901,38 @@
   "elevenlabs_flow_id": "m7K1y8u76ChPZI8viveu",
   "metricool_post_id": 463694667,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "educativo",
+  "formato_contenido": "sabias_que",
+  "tema": "¿Sabías que el primer 'bug' fue un insecto de verdad? 9 sept. 1947, Harvard: ingenieros de la computadora Mark II encontraron una polilla atrapada en un relé (panel F, relé #70), la pegaron en la bitácora con la nota 'First actual case of bug being found'; la palabra bug ya existía (Edison, carta de 1878); Grace Hopper hizo famosa la historia; la bitácora con la polilla está en el Museo Nacional de Historia Estadounidense del Smithsonian; debug = depurar",
+  "categoria": "historia de la tecnología",
+  "palabras_clave": [
+   "bug",
+   "polilla",
+   "Harvard Mark II",
+   "Grace Hopper",
+   "Edison",
+   "debug",
+   "Smithsonian"
+  ],
+  "datos_curiosos": [
+   "9 sept. 1947",
+   "relé #70, panel F",
+   "'First actual case of bug being found'",
+   "Edison ya usaba 'bugs' en 1878"
+  ],
+  "fuentes": [
+   "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+   "https://www.computerhistory.org/tdih/September/9/",
+   "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+   "https://education.nationalgeographic.org/resource/worlds-first-computer-bug"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "INbA0d85kpnuWVdkEA3I",
+  "metricool_post_id": "465027745",
+  "formato": "reel"
  }
 ]
