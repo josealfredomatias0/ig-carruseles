@@ -447,6 +447,20 @@ def icon_img(name, sz, u, col):
         def H_(x, y): return (200 + (x - 200) * s_, 210 + (y - 210) * s_)
         pts = [H_(200 + 160 * math.sin(th) ** 3 * 0.95, 200 - (130 * math.cos(th) - 50 * math.cos(2 * th) - 20 * math.cos(3 * th) - 10 * math.cos(4 * th)) * 0.9) for th in [i * 2 * math.pi / 60 for i in range(60)]]
         d.polygon(P(*[v for p in pts for v in p]), fill=C(col), outline=C("white"), width=int(5 * k))
+    elif name == "moth":  # polilla que aletea: el "bug" original, errores, fallas
+        fl = 0.55 + 0.45 * abs(math.sin(u * 5))  # apertura de alas
+        by = 200 + 6 * math.sin(u * 2.5)
+        for sgn in (-1, 1):
+            # ala superior (grande) e inferior (chica), escaladas en x por el aleteo
+            up = [(200 + sgn * fl * dx, by + dy) for dx, dy in ((10, -30), (80, -120), (150, -110), (165, -40), (120, 5), (10, 10))]
+            lo = [(200 + sgn * fl * dx, by + dy) for dx, dy in ((10, 10), (110, 15), (130, 80), (80, 130), (20, 70))]
+            d.polygon(P(*[v for p in up for v in p]), fill=C(col), outline=C("white"), width=int(5 * k))
+            d.polygon(P(*[v for p in lo for v in p]), fill=C(col, 210), outline=C("white"), width=int(5 * k))
+            cx = 200 + sgn * fl * 95
+            d.ellipse(P(cx - 18, by - 75, cx + 18, by - 39), fill=C("white", 220))
+            d.line(P(200 + sgn * 6, by - 75, 200 + sgn * 40, by - 140), fill=C("#3A2E22"), width=int(6 * k))
+            d.ellipse(P(200 + sgn * 40 - 8, by - 148, 200 + sgn * 40 + 8, by - 132), fill=C("#3A2E22"))
+        d.ellipse(P(182, by - 85, 218, by + 120), fill=C("#3A2E22"), outline=C("white"), width=int(5 * k))
     out = im.resize((sz, sz), Image.LANCZOS)
     if a < 1:
         al = out.getchannel("A").point(lambda v: int(v * a)); out.putalpha(al)

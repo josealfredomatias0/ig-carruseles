@@ -1,0 +1,331 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-12/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Cuando una app falla, decimos que tiene un bug.",
+    "Pero una vez, el bug fue un insecto de verdad."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "bug = bicho",
+     "name": "moth",
+     "caption": "Bug: bicho, en inglés",
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "El bug que era un insecto",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1947",
+      "Harvard",
+      "Una polilla"
+     ],
+     "ats": [
+      0.8,
+      1.3,
+      "s1+1.2"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Nueve de septiembre de mil novecientos cuarenta y siete, Universidad de Harvard.",
+    "Los ingenieros de una computadora gigante, la Mark dos, buscan una falla."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Harvard",
+     "text": "1947",
+     "count_from": 1900,
+     "count_to": 1947,
+     "label": "9 de septiembre",
+     "at": 0.2,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "Computadora Mark II",
+     "items": [
+      "Máquina enorme de relés",
+      "Estado: con fallas"
+     ],
+     "item_at": [
+      "s1+0.6",
+      "s1+2.6"
+     ],
+     "input": false,
+     "at": 0.4
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1947",
+      "Harvard",
+      "Mark II"
+     ],
+     "ats": [
+      3.0,
+      4.6,
+      "s1+2.4"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Revisan pieza por pieza y encuentran al culpable: una polilla atrapada en un relé.",
+    "La sacan y la pegan en el cuaderno de la máquina."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Buscando el error",
+     "lines": [
+      "# revisando la Mark II...",
+      "$ panel F, relé #70",
+      "✓ culpable: una polilla",
+      "# acción: pegarla en la bitácora",
+      "✓ falla resuelta"
+     ],
+     "cps": 30,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "El culpable",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Pieza por pieza",
+      "Polilla",
+      "Relé",
+      "Cuaderno"
+     ],
+     "ats": [
+      0.6,
+      3.6,
+      4.6,
+      "s1+2.2"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y al lado escriben: primer caso real de un bug encontrado.",
+    "La gracia: la palabra bug ya se usaba para hablar de fallas."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Bitácora del Mark II",
+     "heading": "9 de septiembre de 1947",
+     "bubble": "First actual case of bug being found.",
+     "items": [
+      "Primer caso real",
+      "de un bug encontrado"
+     ],
+     "item_at": [
+      1.6,
+      2.6
+     ],
+     "input": false,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "La nota",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Primer caso",
+      "Bug real",
+      "Chiste"
+     ],
+     "ats": [
+      1.6,
+      2.8,
+      "s1+0.4"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Thomas Edison ya llamaba bugs a las fallas en mil ochocientos setenta y ocho.",
+    "Pero Grace Hopper, programadora del equipo, hizo famosa esta historia."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Carta de Edison",
+     "text": "1878",
+     "count_from": 1800,
+     "count_to": 1878,
+     "label": "ya hablaba de \"bugs\"",
+     "at": 0.3,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "La que la hizo famosa",
+     "items": [
+      "Grace Hopper",
+      "Programadora del Mark II"
+     ],
+     "item_at": [
+      "s1+0.5",
+      "s1+1.6"
+     ],
+     "input": false,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Edison",
+      "1878",
+      "Grace Hopper"
+     ],
+     "ats": [
+      0.4,
+      3.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Hoy, a arreglar errores se le dice debug: depurar.",
+    "Y la polilla sigue pegada en ese cuaderno, guardado en el museo Smithsonian."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Hoy",
+     "heading": "Dónde está la polilla",
+     "items": [
+      "Bug = error",
+      "Debug = arreglarlo",
+      "Cuaderno con la polilla",
+      "Museo Smithsonian"
+     ],
+     "item_at": [
+      1.2,
+      2.6,
+      "s1+1.0",
+      "s1+3.0"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 800
+    },
+    {
+     "type": "badge",
+     "text": "Bug y debug",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Debug",
+      "Depurar",
+      "Smithsonian"
+     ],
+     "ats": [
+      2.4,
+      3.2,
+      "s1+3.0"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Lo sabías? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 0.6,
+       "delay": 1.2
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
