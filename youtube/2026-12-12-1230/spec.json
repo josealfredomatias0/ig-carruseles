@@ -1,0 +1,46 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Qué duele más?", "¿Qué duele más?"], ["¿Intentarlo y fallar… o nunca intentarlo?", "¿Intentarlo y fallar, o nunca intentarlo?"]],
+   "elements": [
+    {"type":"big","text":"FALLAR","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"o nunca intentarlo","size":90,"color":"white","hl":["nunca"],"at":0.2},
+    {"type":"text","text":"¿Qué duele más?","size":76,"color":"a","at":"s1"}
+   ]},
+  {"say": [["Un psicólogo de Cornell lo estudió.", "Un psicólogo de Córnel, lo estudió."], ["Al principio, duele más lo que hiciste y salió mal.", "Al principio, duele más lo que hiciste y salió mal."]],
+   "elements": [
+    {"type":"icon","name":"magnifier","size":250,"color":"a","at":0},
+    {"type":"text","text":"Cornell lo estudió","size":90,"color":"white","hl":["cornell"],"at":0.2},
+    {"type":"big","text":"ERROR","size":220,"color":"b","at":"s1+0.6"},
+    {"type":"text","text":"duele más al principio","size":70,"color":"grey","at":"s1+1.2"}
+   ]},
+  {"say": [["Pero con los años, pasa al revés.", "Pero con los años, pasa al revés."], ["Lo que más pesa es lo que nunca hiciste.", "Lo que más pesa, es lo que nunca hiciste."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"c","at":0},
+    {"type":"text","text":"con los años…","size":90,"color":"white","at":0.2},
+    {"type":"big","text":"NUNCA","size":240,"color":"c","shake":true,"at":"s1+0.8"},
+    {"type":"text","text":"lo que nunca hiciste","size":76,"color":"white","hl":["nunca"],"at":"s1+1.2"}
+   ]},
+  {"say": [["El fallo pasa. El “¿y si…?” se queda.", "El fallo pasa. El, y si, se queda."]],
+   "elements": [
+    {"type":"icon","name":"moon","size":240,"color":"yellow","at":0},
+    {"type":"text","text":"El fallo pasa","size":96,"color":"grey","at":"s0+0.1"},
+    {"type":"big","text":"¿Y SI…?","size":230,"color":"yellow","at":"s0+1.2"},
+    {"type":"text","text":"se queda","size":90,"color":"white","at":"s0+1.6"}
+   ]},
+  {"say": [["Mejor un “no salió”, que un “nunca lo intenté”.", "Mejor un, no salió, que un, nunca lo intenté."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"d","at":0},
+    {"type":"text","text":"Mejor un “no salió”","size":100,"color":"d","hl":["salió"],"at":0.2},
+    {"type":"text","text":"que un “nunca lo intenté”","size":80,"color":"white","at":"s0+1.4"}
+   ]},
+  {"say": [["¿Qué no has intentado todavía? Escríbelo en una palabra.", "¿Qué no has intentado todavía? Escríbelo en una palabra."], ["Y piénsalo: ¿qué duele más?", "Y piénsalo. ¿Qué duele más?"]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":250,"color":"a","at":0},
+    {"type":"text","text":"¿Qué no has intentado?","size":100,"color":"white","hl":["intentado"],"at":0.2},
+    {"type":"text","text":"Escríbelo en una palabra","size":76,"color":"yellow","at":"s0+1.6"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
