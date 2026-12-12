@@ -1,0 +1,88 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Sueñas con una maestría en Europa? Mira esta beca en Bélgica.",
+            "¿Sueñas con una maestría en Europa? Mira esta beca en Bélgica."]],
+   "elements": [
+    {"type":"text","text":"¿Maestría en Europa?","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":230,"color":"d","at":1.3},
+    {"type":"text","text":"Bélgica 2027-2028","size":76,"weight":"bold","color":"white","at":2.2}
+   ]
+  },
+  {
+   "say": [["Es la beca Master Mind, de la universidad KU Leuven,",
+            "Es la beca Máster Máind, de la universidad ka u Lóven,"],
+           ["una de las más prestigiosas de Europa. Abierta a todas las nacionalidades.",
+            "una de las más prestigiosas de Europa. Abierta a todas las nacionalidades."]],
+   "elements": [
+    {"type":"text","text":"Universidad","size":62,"color":"white","at":0},
+    {"type":"big","text":"KU Leuven","size":170,"color":"a","at":0.5},
+    {"type":"text","text":"Beca Master Mind","size":70,"weight":"bold","color":"c","at":1.6},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Abierta a todas las nacionalidades","size":54,"weight":"med","color":"d","at":"s1+1.0"}
+   ]
+  },
+  {
+   "say": [["Ofrece diez mil setecientos cincuenta euros para todo el programa,",
+            "Ofrece diez mil setecientos cincuenta euros, para todo el programa,"],
+           ["y pagas la matrícula europea, de unos mil doscientos euros al año.",
+            "y pagas la matrícula europea, de unos mil doscientos euros al año."]],
+   "elements": [
+    {"type":"text","text":"La beca ofrece","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"€10,750","size":210,"color":"d","at":0.9},
+    {"type":"text","text":"para todo el programa","size":60,"weight":"med","color":"grey","at":2.0},
+    {"type":"gap","h":30},
+    {"type":"text","text":"+ matrícula europea (~€1,200/año)","size":54,"weight":"bold","color":"a","at":"s1"}
+   ]
+  },
+  {
+   "say": [["Con la misma solicitud también compites por la beca regional para Centro y Sudamérica,",
+            "Con la misma solicitud, también compites por la beca regional para Centro y Sudamérica,"],
+           ["que incluye a República Dominicana.",
+            "que incluye a República Dominicana."]],
+   "elements": [
+    {"type":"text","text":"Con la misma solicitud","size":66,"weight":"bold","color":"white","at":0},
+    {"type":"text","text":"Beca regional","size":96,"weight":"bold","color":"c","at":1.2},
+    {"type":"text","text":"Centro y Sudamérica","size":70,"weight":"bold","color":"a","at":2.0},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["Incluye RD"],"at":"s1"}
+   ]
+  },
+  {
+   "say": [["Requisitos: aplicar a una maestría elegible, tener buen índice académico,",
+            "Requisitos: aplicar a una maestría elegible, tener buen índice académico,"],
+           ["hacer una prueba de inglés y llenar el formulario de candidatura.",
+            "hacer una prueba de inglés, y llenar el formulario de candidatura."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":80,"weight":"bold","color":"d","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Maestría elegible en KU Leuven","Buen índice académico","Prueba de inglés","Formulario de candidatura"],"size":56,"step":1.0,"at":0.6}
+   ]
+  },
+  {
+   "say": [["La fecha límite es el quince de enero de 2027.",
+            "La fecha límite es el quince de enero, de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ENE","size":230,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"b","at":1.6}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
