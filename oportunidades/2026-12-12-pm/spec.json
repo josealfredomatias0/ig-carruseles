@@ -1,0 +1,273 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tienes entre 18 y 25 años y quieres trabajar en tecnología?",
+     "¿Tienes entre dieciocho y veinticinco años, y quieres trabajar en tecnología?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quieres entrar a tech?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "GRATIS",
+     "size": 220,
+     "color": "d",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "18 a 25 años",
+     "size": 80,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Makers Fellowship abrió su convocatoria 2027,",
+     "Méikers Félouship abrió su convocatoria dos mil veintisiete,"
+    ],
+    [
+     "un programa para jóvenes de toda Latinoamérica.",
+     "un programa para jóvenes de toda Latinoamérica."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Makers Fellowship",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Convocatoria 2027",
+     "size": 64,
+     "weight": "med",
+     "color": "grey",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Para jóvenes de toda Latinoamérica",
+     "size": 62,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es cien por ciento gratis y remoto.",
+     "Es cien por ciento gratis, y remoto."
+    ],
+    [
+     "Construyes un producto real junto a fundadores de startups,",
+     "Construyes un producto real, junto a fundadores de estártaps,"
+    ],
+    [
+     "y a los graduados les ofrecen una pasantía en una startup.",
+     "y a los graduados les ofrecen una pasantía en una estártap."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "100%",
+     "size": 220,
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "gratis y remoto",
+     "size": 76,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.9
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Producto real con fundadores",
+     "size": 58,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Mentoría",
+      "Pasantía"
+     ],
+     "at": "s2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aceptan perfiles de todas las carreras y niveles.",
+     "Aceptan perfiles de todas las carreras, y niveles."
+    ],
+    [
+     "Puedes enfocarte en inteligencia artificial, negocios, ingeniería, producto o diseño.",
+     "Puedes enfocarte en inteligencia artificial, negocios, ingeniería, producto, o diseño."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Todas las carreras",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Inteligencia artificial",
+      "Negocios e ingeniería",
+      "Producto y diseño"
+     ],
+     "size": 58,
+     "step": 1.2,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Las aplicaciones cierran en enero de 2027,",
+     "Las aplicaciones cierran en enero, de dos mil veintisiete,"
+    ],
+    [
+     "y las revisan cada semana. Aplica cuanto antes.",
+     "y las revisan cada semana. Aplica cuanto antes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Cierra en",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ENERO",
+     "size": 220,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 90,
+     "weight": "bold",
+     "color": "b",
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Revisión semanal: aplica ya",
+     "size": 60,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
