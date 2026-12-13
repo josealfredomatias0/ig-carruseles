@@ -967,5 +967,37 @@
   "elevenlabs_flow_id": "icebBBvlYG6pBxeyKRlk",
   "metricool_post_id": "466070399",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-13",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "mito_realidad",
+  "tema": "Mito o realidad: el modo incógnito te hace invisible. Mito: la ayuda de Chrome dice que no te hace invisible; al cerrarlo no guarda historial ni cookies/datos de sitios; las páginas que visitas (incluido Google), la escuela, el trabajo o el proveedor de internet pueden ver tu actividad; descargas y marcadores se quedan; en 2024 Google aceptó borrar miles de millones de registros para cerrar una demanda colectiva de 2020 por el modo incógnito",
+  "categoria": "privacidad y seguridad",
+  "palabras_clave": [
+   "modo incognito",
+   "chrome",
+   "privacidad",
+   "navegacion privada",
+   "google",
+   "cookies",
+   "historial"
+  ],
+  "datos_curiosos": [
+   "El modo incógnito no te hace invisible (según la ayuda oficial de Chrome)",
+   "Descargas y marcadores se quedan en tu equipo",
+   "En 2024 Google aceptó borrar miles de millones de registros por una demanda de 2020"
+  ],
+  "fuentes": [
+   "https://support.google.com/chrome/answer/95464",
+   "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881",
+   "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "wXxzrDJKIW6ygnMRB4dM",
+  "metricool_post_id": "466757799",
+  "formato": "reel"
  }
 ]
