@@ -1,0 +1,74 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Estudiar en Europa sin pagar matrícula? Mira esta beca.",
+            "¿Estudiar en Europa, sin pagar matrícula? Mira esta beca."]],
+   "elements": [
+    {"type":"text","text":"¿Estudiar en Europa?","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA 100%","size":165,"color":"d","at":1.3},
+    {"type":"text","text":"Hungría 2027-2028","size":76,"weight":"bold","color":"white","at":2.2}
+   ]
+  },
+  {
+   "say": [["Es la beca Stipendium Hungaricum, del Gobierno de Hungría,",
+            "Es la beca Estipendium Júngaricum, del Gobierno de Hungría,"],
+           ["para grado, maestría y estudios sin título. República Dominicana es país socio.",
+            "para grado, maestría, y estudios sin título. República Dominicana es país socio."]],
+   "elements": [
+    {"type":"text","text":"Gobierno de Hungría","size":62,"color":"white","at":0},
+    {"type":"text","text":"Stipendium","size":130,"weight":"bold","color":"a","at":0.5},
+    {"type":"text","text":"Hungaricum","size":130,"weight":"bold","color":"a","at":0.8},
+    {"type":"chips","pieces":["Grado","Maestría","No-grado"],"at":"s1"},
+    {"type":"text","text":"RD es país socio","size":60,"weight":"bold","color":"d","at":"s1+2.0"}
+   ]
+  },
+  {
+   "say": [["Cubre el cien por ciento de la matrícula,",
+            "Cubre el cien por ciento de la matrícula,"],
+           ["más un estipendio mensual, residencia o ayuda para vivienda, y seguro médico.",
+            "más un estipendio mensual, residencia o ayuda para vivienda, y seguro médico."]],
+   "elements": [
+    {"type":"text","text":"Matrícula cubierta","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"100%","size":230,"color":"d","at":0.8},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Estipendio mensual","Residencia o ayuda de vivienda","Seguro médico"],"size":56,"step":1.0,"at":"s1"}
+   ]
+  },
+  {
+   "say": [["Para aplicar: ser dominicano, llenar la solicitud en línea,",
+            "Para aplicar: ser dominicano, llenar la solicitud en línea,"],
+           ["y ser nominado por el mescyt. Revisa los requisitos de tu programa.",
+            "y ser nominado por el mescyt. Revisa los requisitos de tu programa."]],
+   "elements": [
+    {"type":"text","text":"Para aplicar","size":80,"weight":"bold","color":"d","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Nacionalidad dominicana","Solicitud en línea","Nominación del MESCYT","Requisitos del programa"],"size":56,"step":1.0,"at":0.6}
+   ]
+  },
+  {
+   "say": [["La fecha límite es el quince de enero de 2027. No lo dejes para última hora.",
+            "La fecha límite es el quince de enero, de dos mil veintisiete. No lo dejes para última hora."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ENE","size":230,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"b","at":1.6}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
