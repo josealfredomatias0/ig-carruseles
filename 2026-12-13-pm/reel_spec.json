@@ -1,0 +1,354 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-13-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "¿Usas el modo incógnito pensando que nadie ve lo que haces?",
+    "Tengo malas noticias."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Ventana de incógnito",
+     "heading": "Nadie me ve... ¿o sí?",
+     "input": false,
+     "at": 0,
+     "bubble": "Buscando regalos de Navidad"
+    },
+    {
+     "type": "iconcard",
+     "title": "Alguien sí mira",
+     "name": "eye",
+     "caption": "No eres invisible",
+     "at": "s1-0.3",
+     "size": 260
+    },
+    {
+     "type": "badge",
+     "text": "Mito o realidad: incógnito",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Chrome",
+      "Privacidad",
+      "Mito"
+     ],
+     "ats": [
+      0.9,
+      2.3,
+      "s1+0.4"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "El mito: el modo incógnito te hace invisible.",
+    "Pero la propia Google lo aclara: no es así."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Lo que muchos creen",
+     "lines": [
+      "# creencia popular:",
+      "$ incógnito = invisible",
+      "# lo que dice la ayuda de Chrome:",
+      "✓ no te hace invisible",
+      "✓ las páginas aún pueden verte"
+     ],
+     "cps": 20,
+     "at": 0.4,
+     "progress": "Mito desmentido"
+    },
+    {
+     "type": "badge",
+     "text": "MITO",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Invisible",
+      "Falso"
+     ],
+     "ats": [
+      2.9,
+      "s1+2.2"
+     ],
+     "colors": [
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Lo que sí hace: al cerrarlo, Chrome no guarda tu historial ni las cookies de las páginas."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Al cerrar incógnito",
+     "items": [
+      "Historial: no se guarda",
+      "Cookies: se borran",
+      "Datos de páginas: fuera"
+     ],
+     "item_at": [
+      3.7,
+      4.7,
+      5.4
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 420
+    },
+    {
+     "type": "iconcard",
+     "title": "Tu equipo",
+     "name": "lock",
+     "caption": "Guarda menos datos",
+     "at": 2.4,
+     "size": 230
+    },
+    {
+     "type": "badge",
+     "text": "Lo que sí hace",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Historial",
+      "Cookies"
+     ],
+     "ats": [
+      3.7,
+      4.7
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La realidad: las páginas que visitas pueden ver lo que haces.",
+    "Y también tu escuela, tu trabajo o tu proveedor de internet."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Quién puede verte",
+     "items": [
+      "Las páginas que visitas",
+      "Tu escuela",
+      "Tu trabajo",
+      "Tu proveedor de internet"
+     ],
+     "item_at": [
+      1.6,
+      "s1+0.6",
+      "s1+1.5",
+      "s1+2.7"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 900
+    },
+    {
+     "type": "badge",
+     "text": "REALIDAD",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Páginas web",
+      "Tu red",
+      "Proveedor"
+     ],
+     "ats": [
+      1.6,
+      "s1+0.9",
+      "s1+2.7"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y ojo: lo que descargas y los marcadores que guardas se quedan en tu equipo."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Se queda en tu equipo",
+     "rows": [
+      {
+       "name": "Descargas",
+       "letter": "D",
+       "color": "a"
+      },
+      {
+       "name": "Marcadores",
+       "letter": "M",
+       "color": "c"
+      }
+     ],
+     "step": 1.0,
+     "t0": 1.2,
+     "at": 0
+    },
+    {
+     "type": "iconcard",
+     "title": "Aunque cierres",
+     "name": "docs",
+     "caption": "Siguen ahí",
+     "at": 3.4,
+     "size": 240
+    },
+    {
+     "type": "badge",
+     "text": "OJO: esto sí se queda",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Descargas",
+      "Marcadores"
+     ],
+     "ats": [
+      1.4,
+      2.4
+     ],
+     "colors": [
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Dato curioso: en dos mil veinticuatro, Google aceptó borrar miles de millones de registros.",
+    "Todo para cerrar una demanda por el modo incógnito."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Demanda desde 2020",
+     "text": "2024",
+     "count_from": 2000,
+     "count_to": 2024,
+     "label": "Google acepta borrar registros",
+     "at": 0.8,
+     "size": 220
+    },
+    {
+     "type": "iconcard",
+     "title": "Acuerdo en la corte",
+     "name": "gavel",
+     "caption": "Miles de millones de registros",
+     "at": "s1-0.2",
+     "size": 190
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "2024",
+      "Registros",
+      "Demanda"
+     ],
+     "ats": [
+      2.0,
+      5.4,
+      "s1+0.9"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú lo sabías? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 1.2,
+       "delay": 1.0
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

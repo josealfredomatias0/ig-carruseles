@@ -1,0 +1,662 @@
+[
+ {
+  "dur": 5.68,
+  "words": [
+   {
+    "text": "¿Usas",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "el",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "modo",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "incógnito",
+    "start": 0.84,
+    "end": 1.36
+   },
+   {
+    "text": "pensando",
+    "start": 1.44,
+    "end": 1.92
+   },
+   {
+    "text": "que",
+    "start": 2.0,
+    "end": 2.16
+   },
+   {
+    "text": "nadie",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "text": "ve",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "lo",
+    "start": 2.76,
+    "end": 2.8
+   },
+   {
+    "text": "que",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "haces?",
+    "start": 3.04,
+    "end": 3.52
+   },
+   {
+    "text": "Tengo",
+    "start": 4.0,
+    "end": 4.24
+   },
+   {
+    "text": "malas",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "noticias.",
+    "start": 4.72,
+    "end": 5.68
+   }
+  ]
+ },
+ {
+  "dur": 6.96,
+  "words": [
+   {
+    "text": "El",
+    "start": 0.0,
+    "end": 0.08
+   },
+   {
+    "text": "mito:",
+    "start": 0.08,
+    "end": 0.12
+   },
+   {
+    "text": "el",
+    "start": 0.12,
+    "end": 0.16
+   },
+   {
+    "text": "modo",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "incógnito",
+    "start": 1.44,
+    "end": 2.08
+   },
+   {
+    "text": "te",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "hace",
+    "start": 2.36,
+    "end": 2.56
+   },
+   {
+    "text": "invisible.",
+    "start": 2.92,
+    "end": 3.52
+   },
+   {
+    "text": "Pero",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "text": "la",
+    "start": 4.0,
+    "end": 4.08
+   },
+   {
+    "text": "propia",
+    "start": 4.16,
+    "end": 4.48
+   },
+   {
+    "text": "Google",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "text": "lo",
+    "start": 4.92,
+    "end": 4.96
+   },
+   {
+    "text": "aclara:",
+    "start": 5.08,
+    "end": 5.84
+   },
+   {
+    "text": "no",
+    "start": 5.92,
+    "end": 6.08
+   },
+   {
+    "text": "es",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "así.",
+    "start": 6.4,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "dur": 6.0,
+  "words": [
+   {
+    "text": "Lo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "que",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "sí",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "hace:",
+    "start": 0.6,
+    "end": 1.36
+   },
+   {
+    "text": "al",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "cerrarlo,",
+    "start": 1.64,
+    "end": 2.4
+   },
+   {
+    "text": "Chrome",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "no",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "guarda",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "text": "tu",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "historial",
+    "start": 3.6,
+    "end": 4.0
+   },
+   {
+    "text": "ni",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "las",
+    "start": 4.36,
+    "end": 4.48
+   },
+   {
+    "text": "cookies",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "text": "de",
+    "start": 4.92,
+    "end": 4.96
+   },
+   {
+    "text": "las",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "páginas.",
+    "start": 5.2,
+    "end": 6.0
+   }
+  ]
+ },
+ {
+  "dur": 8.56,
+  "words": [
+   {
+    "text": "La",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "realidad:",
+    "start": 0.28,
+    "end": 1.2
+   },
+   {
+    "text": "las",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "text": "páginas",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "que",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "visitas",
+    "start": 2.12,
+    "end": 2.64
+   },
+   {
+    "text": "pueden",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "ver",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "lo",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "que",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "haces.",
+    "start": 3.64,
+    "end": 4.4
+   },
+   {
+    "text": "Y",
+    "start": 4.44,
+    "end": 4.48
+   },
+   {
+    "text": "también",
+    "start": 4.52,
+    "end": 4.88
+   },
+   {
+    "text": "tu",
+    "start": 4.92,
+    "end": 4.96
+   },
+   {
+    "text": "escuela,",
+    "start": 5.04,
+    "end": 5.76
+   },
+   {
+    "text": "tu",
+    "start": 5.8,
+    "end": 5.84
+   },
+   {
+    "text": "trabajo",
+    "start": 5.92,
+    "end": 6.56
+   },
+   {
+    "text": "o",
+    "start": 6.72,
+    "end": 6.88
+   },
+   {
+    "text": "tu",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "proveedor",
+    "start": 7.12,
+    "end": 7.6
+   },
+   {
+    "text": "de",
+    "start": 7.64,
+    "end": 7.68
+   },
+   {
+    "text": "internet.",
+    "start": 7.96,
+    "end": 8.56
+   }
+  ]
+ },
+ {
+  "dur": 5.12,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "ojo:",
+    "start": 0.24,
+    "end": 0.88
+   },
+   {
+    "text": "lo",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "que",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "descargas",
+    "start": 1.28,
+    "end": 1.84
+   },
+   {
+    "text": "y",
+    "start": 2.0,
+    "end": 2.04
+   },
+   {
+    "text": "los",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "marcadores",
+    "start": 2.32,
+    "end": 2.88
+   },
+   {
+    "text": "que",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "guardas",
+    "start": 3.04,
+    "end": 3.6
+   },
+   {
+    "text": "se",
+    "start": 3.72,
+    "end": 3.84
+   },
+   {
+    "text": "quedan",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "en",
+    "start": 4.28,
+    "end": 4.32
+   },
+   {
+    "text": "tu",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "equipo.",
+    "start": 4.56,
+    "end": 5.12
+   }
+  ]
+ },
+ {
+  "dur": 9.2,
+  "words": [
+   {
+    "text": "Dato",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "curioso:",
+    "start": 0.32,
+    "end": 1.2
+   },
+   {
+    "text": "en",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "dos",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "mil",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "veinticuatro,",
+    "start": 1.68,
+    "end": 2.56
+   },
+   {
+    "text": "Google",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "aceptó",
+    "start": 3.0,
+    "end": 3.32
+   },
+   {
+    "text": "borrar",
+    "start": 3.36,
+    "end": 3.76
+   },
+   {
+    "text": "miles",
+    "start": 4.0,
+    "end": 4.32
+   },
+   {
+    "text": "de",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "millones",
+    "start": 4.64,
+    "end": 4.96
+   },
+   {
+    "text": "de",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "registros.",
+    "start": 5.32,
+    "end": 6.24
+   },
+   {
+    "text": "Todo",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "text": "para",
+    "start": 6.64,
+    "end": 6.8
+   },
+   {
+    "text": "cerrar",
+    "start": 6.88,
+    "end": 7.12
+   },
+   {
+    "text": "una",
+    "start": 7.2,
+    "end": 7.28
+   },
+   {
+    "text": "demanda",
+    "start": 7.36,
+    "end": 7.84
+   },
+   {
+    "text": "por",
+    "start": 7.88,
+    "end": 7.92
+   },
+   {
+    "text": "el",
+    "start": 8.0,
+    "end": 8.08
+   },
+   {
+    "text": "modo",
+    "start": 8.16,
+    "end": 8.32
+   },
+   {
+    "text": "incógnito.",
+    "start": 8.4,
+    "end": 9.2
+   }
+  ]
+ },
+ {
+  "dur": 7.04,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "lo",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "sabías?",
+    "start": 0.32,
+    "end": 1.12
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "en",
+    "start": 1.8,
+    "end": 1.84
+   },
+   {
+    "text": "los",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "comentarios.",
+    "start": 2.04,
+    "end": 2.84
+   },
+   {
+    "text": "Guárdalo",
+    "start": 3.04,
+    "end": 3.52
+   },
+   {
+    "text": "y",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "sígueme",
+    "start": 3.84,
+    "end": 4.24
+   },
+   {
+    "text": "para",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "aprender",
+    "start": 4.48,
+    "end": 4.88
+   },
+   {
+    "text": "algo",
+    "start": 4.96,
+    "end": 5.2
+   },
+   {
+    "text": "de",
+    "start": 5.24,
+    "end": 5.28
+   },
+   {
+    "text": "tecnología",
+    "start": 5.36,
+    "end": 6.0
+   },
+   {
+    "text": "cada",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "text": "día.",
+    "start": 6.48,
+    "end": 7.04
+   }
+  ]
+ }
+]
