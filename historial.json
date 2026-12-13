@@ -934,5 +934,38 @@
   "elevenlabs_flow_id": "INbA0d85kpnuWVdkEA3I",
   "metricool_post_id": "465027745",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-13",
+  "tipo": "educativo",
+  "formato_contenido": "historia",
+  "tema": "Historia en 60 segundos: por qué se llama Bluetooth. En 1996 Intel, Ericsson y Nokia se reunieron para estandarizar una conexión inalámbrica de corto alcance; Jim Kardach (Intel) propuso 'Bluetooth' como nombre temporal por el rey danés Harald 'Bluetooth' Gormsson, que unió Dinamarca y Noruega (como la tecnología uniría PC y celulares); apodo por un diente muerto azul grisáceo (según la tradición); alternativas PAN (ya muy usado) y RadioWire (búsqueda de marca no terminada a tiempo); el logo une las runas Hagall (H) y Bjarkan (B), sus iniciales",
+  "categoria": "historia de la tecnología",
+  "palabras_clave": [
+   "bluetooth",
+   "harald bluetooth",
+   "vikingos",
+   "runas",
+   "jim kardach",
+   "intel",
+   "ericsson",
+   "nokia"
+  ],
+  "datos_curiosos": [
+   "Bluetooth iba a ser un nombre provisional",
+   "El logo son las runas H y B de Harald Bluetooth",
+   "Las alternativas eran PAN y RadioWire"
+  ],
+  "fuentes": [
+   "https://www.bluetooth.com/about-us/bluetooth-origin/",
+   "https://www.mentalfloss.com/technology/why-we-call-it-bluetooth",
+   "https://www.windowscentral.com/where-did-bluetooth-name-and-logo-come",
+   "https://www.snopes.com/bluetooth-etymology/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "icebBBvlYG6pBxeyKRlk",
+  "metricool_post_id": "466070399",
+  "formato": "reel"
  }
 ]
