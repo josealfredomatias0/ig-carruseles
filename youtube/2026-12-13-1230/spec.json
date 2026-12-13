@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Cada mañana te depositan 86.400.", "Cada mañana, te depositan ochenta y seis mil cuatrocientos."], ["Y a medianoche, lo que no usaste, se borra.", "Y a medianoche, lo que no usaste, se borra."]],
+   "elements": [
+    {"type":"big","text":"86.400","size":240,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"cada mañana en tu cuenta","size":80,"color":"white","at":0},
+    {"type":"text","text":"a medianoche, se borra","size":84,"color":"b","hl":["borra"],"at":"s1"}
+   ]},
+  {"say": [["No son pesos. Son segundos.", "No son pesos. Son segundos."], ["Eso dura un día: 24 horas exactas.", "Eso dura un día. Veinticuatro horas exactas."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":270,"color":"a","at":0},
+    {"type":"big","text":"SEGUNDOS","size":165,"color":"a","shake":true,"at":"s0+0.9"},
+    {"type":"text","text":"24 h × 60 min × 60 s","size":70,"color":"white","at":"s1"}
+   ]},
+  {"say": [["No se guardan. No se prestan. No se devuelven.", "No se guardan. No se prestan. No se devuelven."], ["Pero aquí viene lo bueno…", "Pero aquí viene lo bueno."]],
+   "elements": [
+    {"type":"icon","name":"moon","size":240,"color":"b","at":0},
+    {"type":"list","items":["No se guardan","No se prestan","No se devuelven"],"size":78,"step":0.8,"at":"s0"},
+    {"type":"text","text":"pero aquí viene lo bueno…","size":64,"color":"yellow","at":"s1"}
+   ]},
+  {"say": [["Tú decides en qué se van.", "Tú decides en qué se van."], ["Con solo 1.800, media hora al día, ya cambias algo.", "Con solo mil ochocientos, media hora al día, ya cambias algo."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":250,"color":"d","at":0},
+    {"type":"big","count_to":1800,"size":220,"color":"d","at":"s1"},
+    {"type":"text","text":"= media hora al día","size":80,"color":"white","at":"s1+0.8"}
+   ]},
+  {"say": [["El tiempo no se ahorra. Se invierte.", "El tiempo no se ahorra. Se invierte."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"c","at":0},
+    {"type":"text","text":"El tiempo no se ahorra.","size":92,"color":"white","at":0.1},
+    {"type":"text","text":"Se invierte.","size":130,"color":"c","hl":["invierte"],"at":"s0+1.3"}
+   ]},
+  {"say": [["¿En qué gastas tus primeros 1.800? Dímelo abajo.", "¿En qué gastas tus primeros mil ochocientos? Dímelo abajo."], ["Porque mañana te depositan otros 86.400.", "Porque mañana, te depositan otros ochenta y seis mil cuatrocientos."]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"¿En qué gastas tus primeros 1.800?","size":90,"color":"white","hl":["1800"],"at":0.1},
+    {"type":"text","text":"Una palabra, abajo","size":64,"color":"a","at":0.4},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
