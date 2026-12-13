@@ -1,0 +1,42 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Cinco cosas a la semana.", "Cinco cosas, a la semana."], ["Y te sientes mejor con tu vida.", "Y te sientes mejor con tu vida."]],
+   "elements": [
+    {"type":"big","text":"5","size":260,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"cosas a la semana","size":90,"color":"white","at":0.1},
+    {"type":"text","text":"y te sientes mejor","size":78,"color":"d","hl":["mejor"],"at":"s1"}
+   ]},
+  {"say": [["Casi doscientos estudiantes, diez semanas.", "Casi doscientos estudiantes, diez semanas."], ["Unos anotaban lo que agradecían. Otros, lo que les molestaba.", "Unos anotaban lo que agradecían. Otros, lo que les molestaba."]],
+   "elements": [
+    {"type":"big","count_to":10,"suffix":" semanas","size":170,"color":"a","at":0.1},
+    {"type":"chips","pieces":["Gracias","Molestias"],"at":"s1"},
+    {"type":"text","text":"¿Y el resultado?","size":80,"color":"grey","at":"s1+2.2"}
+   ]},
+  {"say": [["Los que agradecían se sentían mejor con su vida,", "Los que agradecían, se sentían mejor con su vida."], ["y más optimistas con la semana.", "y más optimistas con la semana."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":270,"color":"b","at":0},
+    {"type":"text","text":"mejor con su vida","size":96,"color":"white","hl":["vida"],"at":"s0+0.8"},
+    {"type":"text","text":"más optimistas","size":96,"color":"d","at":"s1"}
+   ]},
+  {"say": [["Pero aquí viene lo bueno: hacían casi hora y media más de ejercicio.", "Pero aquí viene lo bueno. Hacían casi hora y media más de ejercicio, por semana."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":250,"color":"yellow","at":0},
+    {"type":"big","text":"+1.5 h","size":220,"color":"c","shake":true,"at":"s0+1.6"},
+    {"type":"text","text":"de ejercicio por semana","size":72,"color":"white","at":"s0+2.2"}
+   ]},
+  {"say": [["No cambia lo que tienes. Cambia lo que miras.", "No cambia lo que tienes. Cambia lo que miras."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":260,"color":"a","at":0},
+    {"type":"text","text":"No cambia lo que tienes","size":84,"color":"white","at":0.2},
+    {"type":"text","text":"Cambia lo que MIRAS","size":100,"color":"yellow","hl":["miras"],"at":"s0+1.4"}
+   ]},
+  {"say": [["Dime una cosa que agradeces hoy.", "Dime una cosa que agradeces hoy, aquí abajo."], ["Empieza con una. Luego, cinco.", "Empieza con una. Luego, cinco."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"text","text":"¿Qué agradeces HOY?","size":104,"color":"white","hl":["hoy"],"at":0.2},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
