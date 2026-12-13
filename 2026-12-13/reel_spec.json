@@ -1,0 +1,361 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-13/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Cada vez que conectas tus audífonos, dices el nombre de un rey vikingo.",
+    "Y su símbolo esconde sus iniciales."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Ajustes",
+     "rows": [
+      {
+       "name": "Bluetooth",
+       "letter": "B",
+       "color": "a"
+      },
+      {
+       "name": "Audífonos",
+       "letter": "A",
+       "color": "c"
+      }
+     ],
+     "step": 0.8,
+     "t0": 0.6,
+     "at": 0
+    },
+    {
+     "type": "iconcard",
+     "title": "Un rey de verdad",
+     "name": "crown",
+     "caption": "Rey hace más de mil años",
+     "at": 2.6,
+     "size": 280
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué se llama Bluetooth?",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Rey vikingo",
+      "Un diente",
+      "Runas"
+     ],
+     "ats": [
+      3.3,
+      "s1+0.3",
+      "s1+1.4"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "En mil novecientos noventa y seis, Intel, Ericsson y Nokia se unieron para crear una conexión sin cables.",
+    "Pero no tenía nombre."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "El comienzo",
+     "text": "1996",
+     "count_from": 1960,
+     "count_to": 1996,
+     "label": "Se reúnen tres empresas",
+     "at": 0.2,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "Proyecto sin cables",
+     "items": [
+      "Intel",
+      "Ericsson",
+      "Nokia",
+      "Nombre: ???"
+     ],
+     "item_at": [
+      2.6,
+      3.2,
+      3.9,
+      "s1+0.4"
+     ],
+     "input": false,
+     "at": 0.4
+    },
+    {
+     "type": "badge",
+     "text": "¿De dónde salió?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1996",
+      "Sin cables",
+      "Corto alcance"
+     ],
+     "ats": [
+      1.2,
+      6.4,
+      7.0
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Jim Kardach, ingeniero de Intel, propuso Bluetooth como nombre temporal.",
+    "Por el rey Harald Bluetooth, que unió a Dinamarca y Noruega."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Reunión de nombres",
+     "heading": "Propuesta de Jim Kardach",
+     "bubble": "¿Y si le decimos Bluetooth?",
+     "items": [
+      "Nombre: temporal",
+      "Por: el rey Harald",
+      "Unió Dinamarca y Noruega"
+     ],
+     "item_at": [
+      4.0,
+      "s1+0.6",
+      "s1+2.4"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 720
+    },
+    {
+     "type": "badge",
+     "text": "La idea",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Intel",
+      "Temporal",
+      "Harald"
+     ],
+     "ats": [
+      2.0,
+      4.2,
+      "s1+0.8"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Él unió dos reinos; esta tecnología uniría computadoras y celulares.",
+    "¿Y lo de diente azul? Dicen que tenía un diente muerto, azul grisáceo."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "La idea",
+     "items": [
+      "Harald: unió 2 reinos",
+      "Bluetooth: une aparatos"
+     ],
+     "item_at": [
+      0.6,
+      3.0
+     ],
+     "input": false,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "Blue tooth = diente azul",
+     "name": "tooth",
+     "caption": "Un diente azul grisáceo",
+     "at": "s1",
+     "size": 330
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Computadoras",
+      "Celulares",
+      "Diente azul"
+     ],
+     "ats": [
+      3.6,
+      4.4,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Las otras opciones eran PAN y RadioWire.",
+    "PAN ya se usaba mucho y RadioWire no se pudo revisar como marca a tiempo.",
+    "Así que Bluetooth se quedó."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Nombre final",
+     "lines": [
+      "# opciones para el nombre...",
+      "$ PAN",
+      "# ya se usaba demasiado",
+      "$ RadioWire",
+      "# marca sin revisar a tiempo",
+      "✓ se queda: Bluetooth"
+     ],
+     "cps": 24,
+     "at": 0.6,
+     "progress": "Nombre elegido"
+    },
+    {
+     "type": "badge",
+     "text": "Iba a ser temporal",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "PAN",
+      "RadioWire",
+      "Bluetooth"
+     ],
+     "ats": [
+      1.6,
+      2.3,
+      "s2+0.6"
+     ],
+     "colors": [
+      "b",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Y el símbolo? Son dos runas vikingas: la H y la B.",
+    "Las iniciales de Harald Bluetooth, unidas en una."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Runas vikingas",
+     "name": "runes",
+     "caption": "H + B = Harald Bluetooth",
+     "at": 1.0,
+     "size": 620
+    },
+    {
+     "type": "badge",
+     "text": "El símbolo",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Runa H",
+      "Runa B",
+      "Iniciales"
+     ],
+     "ats": [
+      3.3,
+      4.0,
+      "s1+0.3"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Lo sabías? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 1.2,
+       "delay": 1.0
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

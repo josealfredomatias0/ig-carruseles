@@ -461,6 +461,42 @@ def icon_img(name, sz, u, col):
             d.line(P(200 + sgn * 6, by - 75, 200 + sgn * 40, by - 140), fill=C("#3A2E22"), width=int(6 * k))
             d.ellipse(P(200 + sgn * 40 - 8, by - 148, 200 + sgn * 40 + 8, by - 132), fill=C("#3A2E22"))
         d.ellipse(P(182, by - 85, 218, by + 120), fill=C("#3A2E22"), outline=C("white"), width=int(5 * k))
+    elif name == "crown":  # corona que baja y brilla: reyes, historia, "el mejor"
+        dy = -60 * (1 - ease(u / 0.7)) + 5 * math.sin(u * 2)
+        g = 0.5 + 0.5 * math.sin(u * 3)
+        pts = [(70, 300), (70, 140), (135, 215), (200, 100), (265, 215), (330, 140), (330, 300)]
+        d.polygon(P(*[v for x, y in pts for v in (x, y + dy)]), fill=C(col), outline=C("white"), width=int(6 * k))
+        d.rounded_rectangle(P(60, 290 + dy, 340, 335 + dy), radius=10 * k, fill=C(col), outline=C("white"), width=int(6 * k))
+        for i, (x, y) in enumerate(((70, 130), (200, 88), (330, 130))):
+            r = 18 + 5 * g
+            d.ellipse(P(x - r, y + dy - r, x + r, y + dy + r), fill=C("yellow"), outline=C("white"), width=int(4 * k))
+        for i, x in enumerate((130, 200, 270)):
+            d.ellipse(P(x - 14, 312 + dy - 14, x + 14, 312 + dy + 14), fill=C(("#3B82F6", "yellow", "#EF4444")[i]))
+    elif name == "tooth":  # muela que se pone azul poco a poco: el "diente azul" de Harald
+        b = ease((u - 0.4) / 1.6)
+        c0, c1 = (250, 248, 240), (70, 110, 200)
+        cc = tuple(int(c0[i] + (c1[i] - c0[i]) * b) for i in range(3)) + (255,)
+        sw = 6 * math.sin(u * 2.2)
+        pts = [(110, 90), (160, 70), (200, 90), (240, 70), (290, 90), (310, 170), (285, 250), (265, 345), (235, 345), (215, 260), (185, 260), (165, 345), (135, 345), (115, 250), (90, 170)]
+        d.polygon(P(*[v for x, y in pts for v in (x + sw, y)]), fill=cc, outline=C("#1B1B28"), width=int(8 * k))
+        d.arc(P(140 + sw, 105, 200 + sw, 165), 200, 300, fill=C("white", 200), width=int(8 * k))
+    elif name == "runes":  # dos runas vikingas (Hagall y Bjarkan) que aparecen y se trazan
+        f = font("bold", int(64 * k))
+        for j, (cx, lab) in enumerate(((115, "H"), (285, "B"))):
+            b = ease((u - j * 0.6) / 0.6)
+            if b <= 0: continue
+            d.rounded_rectangle(P(cx - 85, 40, cx + 85, 300), radius=24 * k, fill=C("#1B1B28", int(255 * b)), outline=C(col, int(255 * b)), width=int(6 * k))
+            lw = int(14 * k); lc = C("yellow" if j == 0 else "white", int(255 * b))
+            d.line(P(cx, 70, cx, 270), fill=lc, width=lw)
+            if j == 0:  # Hagall: asterisco de 6 brazos
+                d.line(P(cx - 55, 110, cx + 55, 230), fill=lc, width=lw); d.line(P(cx + 55, 110, cx - 55, 230), fill=lc, width=lw)
+            else:  # Bjarkan: dos triangulos a la derecha
+                d.line(P(cx, 70, cx + 55, 120, cx, 170, cx + 55, 220, cx, 270), fill=lc, width=lw, joint="curve")
+            w = d.textlength(lab, font=f)
+            d.text((cx * k - w / 2, 320 * k), lab, font=f, fill=C(col, int(255 * b)))
+        if u > 1.4:
+            f2 = font("bold", int(70 * k)); w = d.textlength("+", font=f2)
+            d.text((200 * k - w / 2, 130 * k), "+", font=f2, fill=C("white", int(255 * ease((u - 1.4) / 0.4))))
     out = im.resize((sz, sz), Image.LANCZOS)
     if a < 1:
         al = out.getchannel("A").point(lambda v: int(v * a)); out.putalpha(al)
