@@ -1,0 +1,273 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Hiciste un documental? Llévalo a un festival en Japón.",
+     "¿Hiciste un documental? Llévalo a un festival en Japón."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Hiciste un documental?",
+     "size": 72,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CONVOCATORIA",
+     "size": 112,
+     "color": "a",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "text": "Festival en Japón",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "DGCINE y la Embajada dominicana en Japón invitan a postular",
+     "De ge cine, y la Embajada dominicana en Japón, invitan a postular"
+    ],
+    [
+     "al Festival Internacional de Cine Documental de Yamagata 2027.",
+     "al Festival Internacional de Cine Documental de Yamagata, dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "DGCINE + Embajada RD en Japón",
+     "size": 56,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Festival de Yamagata",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "YIDFF 2027",
+     "size": 120,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1+0.8"
+    },
+    {
+     "type": "text",
+     "text": "7 al 14 de octubre, Japón",
+     "size": 58,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es la Competencia Internacional. Si te seleccionan, el festival puede cubrir",
+     "Es la Competencia Internacional. Si te seleccionan, el festival puede cubrir"
+    ],
+    [
+     "los subtítulos, el envío de la copia, y la invitación de un director por película.",
+     "los subtítulos, el envío de la copia, y la invitación de un director por película."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Competencia Internacional",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Si te seleccionan:",
+     "size": 60,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Subtítulos cubiertos",
+      "Envío de la copia",
+      "Invitación al director"
+     ],
+     "size": 56,
+     "step": 1.0,
+     "at": "s2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Requisitos: documental de cuarenta minutos o más, terminado después de abril de 2025,",
+     "Requisitos: documental de cuarenta minutos o más, terminado después de abril, de dos mil veinticinco,"
+    ],
+    [
+     "subtítulos en inglés, y una cuota de mil yenes.",
+     "subtítulos en inglés, y una cuota de mil yenes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Requisitos",
+     "size": 80,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "40 minutos o más",
+      "Terminado desde abril 2025",
+      "Subtítulos en inglés",
+      "Cuota: 1,000 yenes"
+     ],
+     "size": 56,
+     "step": 1.2,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Obras terminadas hasta octubre: plazo, quince de diciembre.",
+     "Obras terminadas hasta octubre: plazo, quince de diciembre."
+    ],
+    [
+     "Obras más nuevas: hasta el quince de abril de 2027.",
+     "Obras más nuevas: hasta el quince de abril, de dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "15 DIC",
+     "size": 210,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Obras terminadas hasta oct. 2026",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": 1.6
+    },
+    {
+     "type": "big",
+     "text": "15 ABR 2027",
+     "size": 150,
+     "color": "yellow",
+     "at": "s2"
+    },
+    {
+     "type": "text",
+     "text": "Obras terminadas desde nov. 2026",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s2+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
