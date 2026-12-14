@@ -1034,5 +1034,38 @@
   "elevenlabs_flow_id": "zstJs8GbJWZUohkSDJQd",
   "metricool_post_id": 467403278,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-14",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 atajos de teclado: #1 Ctrl+Shift+T reabre la pestaña cerrada en Chrome (Cmd+Shift+T en Mac), #2 Windows+V abre el historial del portapapeles (la primera vez hay que activarlo; guarda hasta 25 elementos; se borra al reiniciar salvo lo fijado), #3 Windows+Shift+S recorta cualquier parte de la pantalla y la copia al portapapeles (Recortes)",
+  "categoria": "productividad",
+  "palabras_clave": [
+   "atajos de teclado",
+   "windows",
+   "chrome",
+   "portapapeles",
+   "captura de pantalla",
+   "productividad"
+  ],
+  "datos_curiosos": [
+   "El historial del portapapeles de Windows guarda hasta 25 elementos y se borra al reiniciar, salvo los fijados",
+   "Windows+Shift+S copia el recorte al portapapeles y lo guarda en la carpeta Capturas de pantalla"
+  ],
+  "fuentes": [
+   "https://support.google.com/chrome/answer/157179",
+   "https://blog.google/products/chrome/restore-browser-tabs/",
+   "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+   "https://www.microsoft.com/en-us/windows/tips/clipboard-history/",
+   "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
+   "https://www.microsoft.com/en-us/windows/tips/snipping-tool"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "ResXdkCy3ODFjygvgN7p",
+  "metricool_post_id": "468484248",
+  "formato": "reel"
  }
 ]
