@@ -1,0 +1,42 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Cuántas cosas tienes guardadas en ahorita?", "¿Cuántas cosas tienes guardadas en ahorita?"]],
+   "elements": [
+    {"type":"big","text":"AHORITA","size":230,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"¿cuántas cosas tienes ahí?","size":80,"color":"white","hl":["cuántas"],"at":0}
+   ]},
+  {"say": [["Porque aquí, ahorita puede ser en cinco minutos…", "Porque aquí, ahorita puede ser en cinco minutos."], ["o nunca.", "O nunca."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":260,"color":"a","at":0},
+    {"type":"big","count_to":5,"suffix":" MIN","size":200,"color":"a","at":"s0+1.2"},
+    {"type":"big","text":"O NUNCA","size":190,"color":"b","shake":true,"at":"s1"}
+   ]},
+  {"say": [["El gimnasio, ahorita. El negocio, ahorita.", "El gimnasio, ahorita. El negocio, ahorita."], ["Llamar a tu mamá… ahorita.", "Llamar a tu mamá, ahorita."]],
+   "elements": [
+    {"type":"text","text":"Tu lista de ahorita","size":84,"color":"c","at":0},
+    {"type":"list","items":["El gimnasio","El negocio","Estudiar inglés","Llamar a tu mamá"],"size":72,"step":0.55,"at":0.3},
+    {"type":"icon","name":"heart","size":200,"color":"b","at":"s1+0.6"}
+   ]},
+  {"say": [["Y aquí está el problema: el ahorita no tiene fecha.", "Y aquí está el problema. El ahorita no tiene fecha."], ["Pero tu vida sí.", "Pero tu vida, sí."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":240,"color":"yellow","at":0},
+    {"type":"text","text":"El ahorita no tiene fecha","size":96,"color":"white","hl":["fecha"],"at":"s0+1.0"},
+    {"type":"big","text":"TU VIDA SÍ","size":180,"color":"b","shake":true,"at":"s1"}
+   ]},
+  {"say": [["Lo que no tiene fecha, no pasa. Ponle día.", "Lo que no tiene fecha, no pasa. Ponle día."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":260,"color":"d","at":0},
+    {"type":"text","text":"Lo que no tiene fecha, no pasa","size":92,"color":"white","hl":["fecha"],"at":0.2},
+    {"type":"big","text":"PONLE DÍA","size":190,"color":"d","at":"s0+1.8"}
+   ]},
+  {"say": [["Escribe abajo una cosa que vas a sacar de tu ahorita.", "Escribe abajo una cosa que vas a sacar de tu ahorita."], ["Porque, ¿cuántas cosas tienes guardadas en ahorita?", "Porque, ¿cuántas cosas tienes guardadas en ahorita?"]],
+   "elements": [
+    {"type":"icon","name":"flame","size":240,"color":"b","at":0},
+    {"type":"text","text":"¿Qué sacas de tu AHORITA?","size":100,"color":"white","hl":["ahorita"],"at":0.2},
+    {"type":"text","text":"Escríbelo abajo","size":70,"color":"yellow","at":0.5},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
