@@ -1,0 +1,727 @@
+[
+ {
+  "dur": 7.2,
+  "words": [
+   {
+    "text": "Si",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "anoche",
+    "start": 0.28,
+    "end": 0.56
+   },
+   {
+    "text": "WhatsApp",
+    "start": 0.64,
+    "end": 1.12
+   },
+   {
+    "text": "no",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "te",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "mandaba",
+    "start": 1.48,
+    "end": 1.84
+   },
+   {
+    "text": "ni",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "un",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "mensaje,",
+    "start": 2.32,
+    "end": 3.2
+   },
+   {
+    "text": "no",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "era",
+    "start": 3.6,
+    "end": 3.76
+   },
+   {
+    "text": "tu",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "celular.",
+    "start": 4.0,
+    "end": 4.6
+   },
+   {
+    "text": "Se",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "cayó",
+    "start": 5.0,
+    "end": 5.28
+   },
+   {
+    "text": "Meta",
+    "start": 5.36,
+    "end": 5.76
+   },
+   {
+    "text": "en",
+    "start": 5.84,
+    "end": 6.08
+   },
+   {
+    "text": "medio",
+    "start": 6.16,
+    "end": 6.48
+   },
+   {
+    "text": "mundo.",
+    "start": 6.56,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "dur": 12.72,
+  "words": [
+   {
+    "text": "Pasada",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "la",
+    "start": 0.44,
+    "end": 0.48
+   },
+   {
+    "text": "medianoche,",
+    "start": 0.56,
+    "end": 1.44
+   },
+   {
+    "text": "hora",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "dominicana,",
+    "start": 1.76,
+    "end": 2.72
+   },
+   {
+    "text": "Instagram,",
+    "start": 2.8,
+    "end": 3.52
+   },
+   {
+    "text": "Facebook",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "y",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "WhatsApp",
+    "start": 4.4,
+    "end": 4.88
+   },
+   {
+    "text": "empezaron",
+    "start": 5.04,
+    "end": 5.6
+   },
+   {
+    "text": "a",
+    "start": 5.68,
+    "end": 5.72
+   },
+   {
+    "text": "fallar",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "a",
+    "start": 6.12,
+    "end": 6.16
+   },
+   {
+    "text": "la",
+    "start": 6.2,
+    "end": 6.24
+   },
+   {
+    "text": "vez.",
+    "start": 6.32,
+    "end": 6.96
+   },
+   {
+    "text": "Solo",
+    "start": 7.28,
+    "end": 7.44
+   },
+   {
+    "text": "en",
+    "start": 7.52,
+    "end": 7.56
+   },
+   {
+    "text": "Estados",
+    "start": 7.6,
+    "end": 8.0
+   },
+   {
+    "text": "Unidos,",
+    "start": 8.08,
+    "end": 8.64
+   },
+   {
+    "text": "más",
+    "start": 8.68,
+    "end": 8.8
+   },
+   {
+    "text": "de",
+    "start": 8.84,
+    "end": 8.88
+   },
+   {
+    "text": "treinta",
+    "start": 9.04,
+    "end": 9.28
+   },
+   {
+    "text": "y",
+    "start": 9.36,
+    "end": 9.44
+   },
+   {
+    "text": "dos",
+    "start": 9.52,
+    "end": 9.6
+   },
+   {
+    "text": "mil",
+    "start": 9.76,
+    "end": 9.92
+   },
+   {
+    "text": "personas",
+    "start": 10.0,
+    "end": 10.64
+   },
+   {
+    "text": "reportaron",
+    "start": 10.84,
+    "end": 11.2
+   },
+   {
+    "text": "fallas",
+    "start": 11.36,
+    "end": 11.68
+   },
+   {
+    "text": "en",
+    "start": 11.76,
+    "end": 11.84
+   },
+   {
+    "text": "Instagram.",
+    "start": 11.92,
+    "end": 12.72
+   }
+  ]
+ },
+ {
+  "dur": 9.12,
+  "words": [
+   {
+    "text": "Mensajes",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "que",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "no",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "salían,",
+    "start": 0.8,
+    "end": 1.6
+   },
+   {
+    "text": "fotos",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "y",
+    "start": 2.24,
+    "end": 2.28
+   },
+   {
+    "text": "notas",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "de",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "voz",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "que",
+    "start": 3.04,
+    "end": 3.12
+   },
+   {
+    "text": "no",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "cargaban.",
+    "start": 3.36,
+    "end": 4.0
+   },
+   {
+    "text": "Y",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "pasó",
+    "start": 4.48,
+    "end": 4.667
+   },
+   {
+    "text": "en",
+    "start": 4.693,
+    "end": 4.72
+   },
+   {
+    "text": "Estados",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "Unidos,",
+    "start": 5.2,
+    "end": 5.84
+   },
+   {
+    "text": "España,",
+    "start": 5.92,
+    "end": 6.8
+   },
+   {
+    "text": "India,",
+    "start": 6.88,
+    "end": 7.44
+   },
+   {
+    "text": "Argentina",
+    "start": 7.52,
+    "end": 8.16
+   },
+   {
+    "text": "y",
+    "start": 8.32,
+    "end": 8.4
+   },
+   {
+    "text": "más.",
+    "start": 8.48,
+    "end": 9.12
+   }
+  ]
+ },
+ {
+  "dur": 7.6,
+  "words": [
+   {
+    "text": "Meta",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "todavía",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "no",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "ha",
+    "start": 1.067,
+    "end": 1.093
+   },
+   {
+    "text": "explicado",
+    "start": 1.12,
+    "end": 1.76
+   },
+   {
+    "text": "qué",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "lo",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "causó.",
+    "start": 2.24,
+    "end": 2.72
+   },
+   {
+    "text": "Y",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "hasta",
+    "start": 3.28,
+    "end": 3.44
+   },
+   {
+    "text": "los",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "negocios",
+    "start": 3.72,
+    "end": 4.08
+   },
+   {
+    "text": "que",
+    "start": 4.16,
+    "end": 4.2
+   },
+   {
+    "text": "atienden",
+    "start": 4.24,
+    "end": 4.64
+   },
+   {
+    "text": "por",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "WhatsApp",
+    "start": 4.88,
+    "end": 5.36
+   },
+   {
+    "text": "se",
+    "start": 5.44,
+    "end": 5.6
+   },
+   {
+    "text": "quedaron",
+    "start": 5.68,
+    "end": 6.0
+   },
+   {
+    "text": "sin",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "poder",
+    "start": 6.48,
+    "end": 6.72
+   },
+   {
+    "text": "responder.",
+    "start": 6.84,
+    "end": 7.6
+   }
+  ]
+ },
+ {
+  "dur": 10.4,
+  "words": [
+   {
+    "text": "De",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "madrugada,",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "las",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "text": "apps",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "text": "empezaron",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "a",
+    "start": 2.2,
+    "end": 2.24
+   },
+   {
+    "text": "recuperarse.",
+    "start": 2.32,
+    "end": 3.36
+   },
+   {
+    "text": "Si",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "te",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "vuelve",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "a",
+    "start": 3.88,
+    "end": 3.92
+   },
+   {
+    "text": "pasar:",
+    "start": 4.0,
+    "end": 4.8
+   },
+   {
+    "text": "no",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "borres",
+    "start": 5.04,
+    "end": 5.36
+   },
+   {
+    "text": "la",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "text": "app,",
+    "start": 5.6,
+    "end": 6.16
+   },
+   {
+    "text": "revisa",
+    "start": 6.24,
+    "end": 6.64
+   },
+   {
+    "text": "si",
+    "start": 6.72,
+    "end": 6.8
+   },
+   {
+    "text": "es",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "una",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "caída",
+    "start": 7.2,
+    "end": 7.44
+   },
+   {
+    "text": "general",
+    "start": 7.52,
+    "end": 8.0
+   },
+   {
+    "text": "y",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "text": "usa",
+    "start": 8.24,
+    "end": 8.48
+   },
+   {
+    "text": "llamadas",
+    "start": 8.52,
+    "end": 9.12
+   },
+   {
+    "text": "o",
+    "start": 9.2,
+    "end": 9.28
+   },
+   {
+    "text": "SMS.",
+    "start": 9.36,
+    "end": 10.4
+   }
+  ]
+ },
+ {
+  "dur": 7.84,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "te",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "diste",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "text": "cuenta",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "anoche?",
+    "start": 1.0,
+    "end": 1.6
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "text": "en",
+    "start": 2.28,
+    "end": 2.32
+   },
+   {
+    "text": "los",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "comentarios.",
+    "start": 2.56,
+    "end": 3.4
+   },
+   {
+    "text": "Sígueme",
+    "start": 3.6,
+    "end": 4.0
+   },
+   {
+    "text": "para",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "enterarte",
+    "start": 4.24,
+    "end": 4.72
+   },
+   {
+    "text": "de",
+    "start": 4.76,
+    "end": 4.8
+   },
+   {
+    "text": "lo",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "más",
+    "start": 5.04,
+    "end": 5.28
+   },
+   {
+    "text": "importante",
+    "start": 5.36,
+    "end": 5.92
+   },
+   {
+    "text": "de",
+    "start": 5.96,
+    "end": 6.0
+   },
+   {
+    "text": "tecnología",
+    "start": 6.08,
+    "end": 6.8
+   },
+   {
+    "text": "cada",
+    "start": 6.96,
+    "end": 7.2
+   },
+   {
+    "text": "mañana.",
+    "start": 7.28,
+    "end": 7.84
+   }
+  ]
+ }
+]

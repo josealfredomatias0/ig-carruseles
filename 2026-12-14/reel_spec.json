@@ -1,0 +1,296 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-14/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Si anoche WhatsApp no te mandaba ni un mensaje, no era tu celular.",
+    "Se cayó Meta en medio mundo."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Estado de las apps",
+     "lines": [
+      "$ abrir WhatsApp",
+      "# sin conexión...",
+      "$ abrir Instagram",
+      "# no carga el feed",
+      "$ abrir Facebook",
+      "# error al conectar"
+     ],
+     "cps": 30,
+     "at": 0.1,
+     "progress": "Buscando señal"
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: SE CAYÓ META",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "WhatsApp",
+      "Instagram",
+      "Facebook"
+     ],
+     "ats": [
+      1.0,
+      1.7,
+      2.4
+     ],
+     "colors": [
+      "a",
+      "c",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Pasada la medianoche, hora dominicana, Instagram, Facebook y WhatsApp empezaron a fallar a la vez.",
+    "Solo en Estados Unidos, más de treinta y dos mil personas reportaron fallas en Instagram."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Reportes en Downdetector, lunes 14",
+     "count_from": 0,
+     "count_to": 32900,
+     "sep": true,
+     "prefix": "+",
+     "label": "fallas en Instagram (EE. UU.)",
+     "bar": 95,
+     "bar_at": 3.0,
+     "at": 0.3,
+     "size": 200,
+     "text": "+32,900"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "12:08 a. m. RD",
+      "A la vez",
+      "Solo en EE. UU."
+     ],
+     "ats": [
+      1.0,
+      4.2,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Mensajes que no salían, fotos y notas de voz que no cargaban.",
+    "Y pasó en Estados Unidos, España, India, Argentina y más."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "WhatsApp",
+     "items": [
+      "Mensajes sin enviar",
+      "Fotos y notas de voz"
+     ],
+     "item_at": [
+      0.6,
+      2.0
+     ],
+     "input": false,
+     "at": 0.1
+    },
+    {
+     "type": "toggles",
+     "title": "Países con fallas",
+     "rows": [
+      {
+       "name": "Estados Unidos",
+       "letter": "U",
+       "color": "a"
+      },
+      {
+       "name": "España",
+       "letter": "E",
+       "color": "c"
+      },
+      {
+       "name": "India",
+       "letter": "I",
+       "color": "b"
+      },
+      {
+       "name": "Argentina",
+       "letter": "A",
+       "color": "d"
+      }
+     ],
+     "step": 0.6,
+     "t0": 0.4,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Te afectó?",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Meta todavía no ha explicado qué lo causó.",
+    "Y hasta los negocios que atienden por WhatsApp se quedaron sin poder responder."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "¿La causa?",
+     "name": "question",
+     "caption": "Meta no lo ha explicado",
+     "at": 0.2,
+     "size": 400
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Sin explicación",
+      "Negocios",
+      "Anuncios"
+     ],
+     "ats": [
+      1.2,
+      "s1+0.4",
+      "s1+1.6"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "De madrugada, las apps empezaron a recuperarse.",
+    "Si te vuelve a pasar: no borres la app, revisa si es una caída general y usa llamadas o SMS."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Volviendo a la normalidad",
+     "name": "trend_down",
+     "caption": "Los reportes van bajando",
+     "at": 0.2,
+     "size": 220
+    },
+    {
+     "type": "window",
+     "title": "Si se vuelve a caer",
+     "items": [
+      "#1 No borres la app",
+      "#2 Mira si es general",
+      "#3 Usa llamadas o SMS"
+     ],
+     "item_at": [
+      "s1+1.0",
+      "s1+2.0",
+      "s1+3.6"
+     ],
+     "input": false,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Recuperándose",
+      "Calma"
+     ],
+     "ats": [
+      1.0,
+      "s1+0.5"
+     ],
+     "colors": [
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú te diste cuenta anoche? Cuéntamelo en los comentarios.",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Te pasó?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
