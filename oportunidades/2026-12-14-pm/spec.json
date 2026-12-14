@@ -1,0 +1,83 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg": "#0A1A2F", "yellow": "#FFD23F", "a": "#4FC3F7", "b": "#FF6B6B", "c": "#B39DDB", "d": "#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Eres artista? Esta residencia en Londres es para ti.", "¿Eres artista? Esta residencia en Londres es para ti."]],
+   "elements": [
+    {"type": "text", "text": "¿Eres artista?", "size": 80, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "RESIDENCIA", "size": 150, "color": "a", "at": 1.0},
+    {"type": "text", "text": "en Londres", "size": 90, "weight": "bold", "color": "white", "at": 1.8}
+   ]
+  },
+  {
+   "say": [
+    ["Delfina Foundation abrió su convocatoria para artistas", "Delfina Faundéishon, abrió su convocatoria para artistas"],
+    ["de América Latina y el Caribe, junto a El Espacio 23.", "de América Latina y el Caribe, junto a El Espacio veintitrés."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Delfina Foundation", "size": 96, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "+ El Espacio 23", "size": 64, "weight": "med", "color": "grey", "at": 0.8},
+    {"type": "gap", "h": 30},
+    {"type": "text", "text": "Artistas de América Latina", "size": 64, "weight": "bold", "color": "white", "at": "s2"},
+    {"type": "text", "text": "y el Caribe", "size": 64, "weight": "bold", "color": "white", "at": "s2+0.4"}
+   ]
+  },
+  {
+   "say": [
+    ["Ofrece residencias totalmente financiadas", "Ofrece residencias totalmente financiadas,"],
+    ["de ocho semanas en Londres, para dos artistas en esta ronda.", "de ocho semanas en Londres, para dos artistas en esta ronda."]
+   ],
+   "elements": [
+    {"type": "text", "text": "100% financiada", "size": 96, "weight": "bold", "color": "d", "at": 0},
+    {"type": "big", "text": "8 SEMANAS", "size": 190, "color": "yellow", "at": "s2"},
+    {"type": "text", "text": "2 artistas seleccionados", "size": 64, "weight": "med", "color": "white", "at": "s2+1.5"}
+   ]
+  },
+  {
+   "say": [
+    ["Es para artistas latinoamericanos y caribeños que viven en la región,", "Es para artistas latinoamericanos y caribeños que viven en la región,"],
+    ["República Dominicana incluida, o en la diáspora en Estados Unidos.", "República Dominicana incluida, o en la diáspora, en Estados Unidos."]
+   ],
+   "elements": [
+    {"type": "text", "text": "¿Quién puede aplicar?", "size": 76, "weight": "bold", "color": "d", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Artistas de LatAm y el Caribe", "Que vivan en la región", "RD incluida", "O diáspora en EE. UU."], "size": 56, "step": 1.0, "at": 0.8}
+   ]
+  },
+  {
+   "say": [
+    ["La primera residencia va de septiembre a noviembre de 2027,", "La primera residencia va de septiembre a noviembre, de dos mil veintisiete,"],
+    ["y la segunda, de enero a marzo de 2028.", "y la segunda, de enero a marzo, de dos mil veintiocho."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Fechas de la residencia", "size": 70, "weight": "bold", "color": "white", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "chips", "pieces": ["Sep - Nov 2027"], "size": 64, "at": 0.8},
+    {"type": "chips", "pieces": ["Ene - Mar 2028"], "size": 64, "at": "s2"}
+   ]
+  },
+  {
+   "say": [["Fecha límite: doce de febrero de 2027.", "Fecha límite: doce de febrero, de dos mil veintisiete."]],
+   "elements": [
+    {"type": "text", "text": "Fecha límite", "size": 76, "weight": "bold", "color": "white", "at": 0},
+    {"type": "big", "text": "12 FEB", "size": 230, "color": "b", "at": 1.0},
+    {"type": "text", "text": "2027", "size": 90, "weight": "bold", "color": "yellow", "at": 1.6}
+   ]
+  },
+  {
+   "say": [
+    ["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+    ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]
+   ],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
