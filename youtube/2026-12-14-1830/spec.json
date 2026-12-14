@@ -1,0 +1,258 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Doce editoriales le dijeron que no.",
+     "Doce editoriales le dijeron que no."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "12 NO",
+     "size": 250,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Doce editoriales le dijeron que no",
+     "size": 84,
+     "color": "white",
+     "hl": [
+      "no"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Madre soltera. Viviendo de la ayuda del gobierno.",
+     "Madre soltera. Viviendo de la ayuda del gobierno."
+    ],
+    [
+     "Escribiendo un libro… de un niño mago.",
+     "Escribiendo un libro, de un niño mago."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "scroll",
+     "size": 260,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "Madre soltera",
+      "Ayuda del gobierno"
+     ],
+     "size": 72,
+     "step": 0.5,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "un libro de un niño mago",
+     "size": 92,
+     "color": "a",
+     "hl": [
+      "mago"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pero entonces, una niña leyó el primer capítulo…",
+     "Pero entonces, una niña leyó el primer capítulo."
+    ],
+    [
+     "y pidió el resto.",
+     "Y pidió el resto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Una niña leyó el capítulo uno",
+     "size": 86,
+     "color": "white",
+     "hl": [
+      "niña"
+     ],
+     "at": "s0+0.6"
+    },
+    {
+     "type": "big",
+     "text": "QUISO MÁS",
+     "size": 165,
+     "color": "c",
+     "shake": true,
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ese libro era Harry Potter.",
+     "Ese libro era Jari Póter."
+    ],
+    [
+     "Hoy la saga pasa de quinientos millones de libros.",
+     "Hoy, la saga pasa de quinientos millones de libros."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 250,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Ese libro era Harry Potter",
+     "size": 90,
+     "color": "white",
+     "hl": [
+      "harry",
+      "potter"
+     ],
+     "at": 0.1
+    },
+    {
+     "type": "big",
+     "count_to": 500,
+     "prefix": "+",
+     "suffix": " M",
+     "size": 220,
+     "color": "yellow",
+     "at": "s1+0.3"
+    },
+    {
+     "type": "text",
+     "text": "de libros vendidos",
+     "size": 64,
+     "color": "grey",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Un no, no es el final.",
+     "Un no, no es el final."
+    ],
+    [
+     "Es solo una puerta que no era la tuya.",
+     "Es solo una puerta, que no era la tuya."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "size": 260,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Un NO no es el final",
+     "size": 110,
+     "color": "white",
+     "hl": [
+      "final"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Es una puerta que no era la tuya",
+     "size": 76,
+     "color": "d",
+     "hl": [
+      "puerta"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Cuántos no aguantarías tú antes de rendirte? Pon el número.",
+     "¿Cuántos no aguantarías tú, antes de rendirte? Pon el número."
+    ],
+    [
+     "Porque a ella, doce editoriales le dijeron que no.",
+     "Porque a ella, doce editoriales le dijeron que no."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 240,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Cuántos NO aguantarías?",
+     "size": 100,
+     "color": "white",
+     "hl": [
+      "no"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Pon el número abajo",
+     "size": 70,
+     "color": "yellow",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}
