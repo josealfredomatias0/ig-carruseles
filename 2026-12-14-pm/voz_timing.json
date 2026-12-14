@@ -1,0 +1,537 @@
+[
+ {
+  "dur": 6.96,
+  "words": [
+   {
+    "text": "¿Usas",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "computadora",
+    "start": 0.48,
+    "end": 0.96
+   },
+   {
+    "text": "para",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "trabajar",
+    "start": 1.28,
+    "end": 1.84
+   },
+   {
+    "text": "o",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "estudiar?",
+    "start": 2.0,
+    "end": 2.56
+   },
+   {
+    "text": "Estos",
+    "start": 3.04,
+    "end": 3.36
+   },
+   {
+    "text": "tres",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "text": "atajos",
+    "start": 3.68,
+    "end": 4.08
+   },
+   {
+    "text": "de",
+    "start": 4.12,
+    "end": 4.16
+   },
+   {
+    "text": "teclado",
+    "start": 4.24,
+    "end": 4.64
+   },
+   {
+    "text": "te",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "van",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "a",
+    "start": 5.04,
+    "end": 5.067
+   },
+   {
+    "text": "ahorrar",
+    "start": 5.093,
+    "end": 5.44
+   },
+   {
+    "text": "muchísimo",
+    "start": 5.52,
+    "end": 6.16
+   },
+   {
+    "text": "tiempo.",
+    "start": 6.24,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "dur": 7.04,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "uno:",
+    "start": 0.4,
+    "end": 1.12
+   },
+   {
+    "text": "¿cerraste",
+    "start": 1.2,
+    "end": 1.6
+   },
+   {
+    "text": "una",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "pestaña",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "text": "sin",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "querer?",
+    "start": 2.48,
+    "end": 3.28
+   },
+   {
+    "text": "Aprieta",
+    "start": 3.36,
+    "end": 3.76
+   },
+   {
+    "text": "Control,",
+    "start": 3.84,
+    "end": 4.48
+   },
+   {
+    "text": "Shift",
+    "start": 4.56,
+    "end": 4.96
+   },
+   {
+    "text": "y",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "T,",
+    "start": 5.2,
+    "end": 5.68
+   },
+   {
+    "text": "y",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "vuelve",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "text": "a",
+    "start": 6.2,
+    "end": 6.24
+   },
+   {
+    "text": "aparecer.",
+    "start": 6.32,
+    "end": 7.04
+   }
+  ]
+ },
+ {
+  "dur": 8.16,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "dos:",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "Windows",
+    "start": 1.28,
+    "end": 1.76
+   },
+   {
+    "text": "más",
+    "start": 1.84,
+    "end": 2.0
+   },
+   {
+    "text": "V",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "text": "abre",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "tu",
+    "start": 3.04,
+    "end": 3.12
+   },
+   {
+    "text": "historial",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "del",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "portapapeles.",
+    "start": 3.84,
+    "end": 4.84
+   },
+   {
+    "text": "Ves",
+    "start": 5.04,
+    "end": 5.36
+   },
+   {
+    "text": "todo",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "text": "lo",
+    "start": 5.72,
+    "end": 5.76
+   },
+   {
+    "text": "que",
+    "start": 5.84,
+    "end": 5.88
+   },
+   {
+    "text": "copiaste,",
+    "start": 5.92,
+    "end": 6.8
+   },
+   {
+    "text": "no",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "solo",
+    "start": 7.04,
+    "end": 7.28
+   },
+   {
+    "text": "lo",
+    "start": 7.32,
+    "end": 7.36
+   },
+   {
+    "text": "último.",
+    "start": 7.44,
+    "end": 8.16
+   }
+  ]
+ },
+ {
+  "dur": 6.96,
+  "words": [
+   {
+    "text": "Guarda",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "hasta",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "text": "veinticinco",
+    "start": 0.72,
+    "end": 1.44
+   },
+   {
+    "text": "cosas",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "copiadas.",
+    "start": 1.92,
+    "end": 2.76
+   },
+   {
+    "text": "Ojo:",
+    "start": 2.96,
+    "end": 3.68
+   },
+   {
+    "text": "se",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "borra",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "al",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "reiniciar,",
+    "start": 4.48,
+    "end": 5.44
+   },
+   {
+    "text": "menos",
+    "start": 5.52,
+    "end": 5.84
+   },
+   {
+    "text": "lo",
+    "start": 5.92,
+    "end": 6.0
+   },
+   {
+    "text": "que",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "fijes.",
+    "start": 6.24,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "dur": 8.56,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "tres:",
+    "start": 0.4,
+    "end": 1.2
+   },
+   {
+    "text": "Windows,",
+    "start": 1.28,
+    "end": 2.08
+   },
+   {
+    "text": "Shift",
+    "start": 2.16,
+    "end": 2.56
+   },
+   {
+    "text": "y",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "S.",
+    "start": 3.04,
+    "end": 3.36
+   },
+   {
+    "text": "Recortas",
+    "start": 3.76,
+    "end": 4.24
+   },
+   {
+    "text": "cualquier",
+    "start": 4.32,
+    "end": 4.8
+   },
+   {
+    "text": "parte",
+    "start": 4.88,
+    "end": 5.2
+   },
+   {
+    "text": "de",
+    "start": 5.24,
+    "end": 5.28
+   },
+   {
+    "text": "la",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "text": "pantalla",
+    "start": 5.44,
+    "end": 6.0
+   },
+   {
+    "text": "y",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "queda",
+    "start": 6.28,
+    "end": 6.4
+   },
+   {
+    "text": "copiada,",
+    "start": 6.48,
+    "end": 7.28
+   },
+   {
+    "text": "lista",
+    "start": 7.36,
+    "end": 7.68
+   },
+   {
+    "text": "para",
+    "start": 7.76,
+    "end": 7.92
+   },
+   {
+    "text": "pegar.",
+    "start": 8.0,
+    "end": 8.56
+   }
+  ]
+ },
+ {
+  "dur": 6.96,
+  "words": [
+   {
+    "text": "¿Cuál",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "no",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "conocías?",
+    "start": 0.48,
+    "end": 1.36
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 1.4,
+    "end": 1.84
+   },
+   {
+    "text": "en",
+    "start": 1.867,
+    "end": 1.893
+   },
+   {
+    "text": "los",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "comentarios.",
+    "start": 2.08,
+    "end": 3.04
+   },
+   {
+    "text": "Guárdalo",
+    "start": 3.08,
+    "end": 3.6
+   },
+   {
+    "text": "y",
+    "start": 3.64,
+    "end": 3.68
+   },
+   {
+    "text": "sígueme",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "para",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "aprender",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "algo",
+    "start": 4.88,
+    "end": 5.12
+   },
+   {
+    "text": "de",
+    "start": 5.2,
+    "end": 5.24
+   },
+   {
+    "text": "tecnología",
+    "start": 5.28,
+    "end": 6.0
+   },
+   {
+    "text": "cada",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "text": "día.",
+    "start": 6.48,
+    "end": 6.96
+   }
+  ]
+ }
+]

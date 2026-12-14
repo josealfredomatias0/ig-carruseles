@@ -1,0 +1,61 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-14-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": ["¿Usas computadora para trabajar o estudiar?", "Estos tres atajos de teclado te van a ahorrar muchísimo tiempo."],
+   "elements": [
+    {"type": "terminal", "title": "Atajos de teclado", "lines": ["# los 3 que casi nadie usa:", "$ Ctrl + Shift + T", "$ Windows + V", "$ Windows + Shift + S"], "cps": 22, "at": 0, "progress": "Tiempo ahorrado"},
+    {"type": "badge", "text": "TOP 3 atajos de teclado", "at": 0.1},
+    {"type": "chips", "pieces": ["Trabajo", "Estudio", "Windows"], "ats": [0.9, 1.8, "s1+0.5"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número uno: ¿cerraste una pestaña sin querer?", "Aprieta Control, Shift y T, y vuelve a aparecer."],
+   "elements": [
+    {"type": "window", "title": "Navegador", "url": "www.ejemplo.com/noticias", "heading": "¡Pestaña recuperada!", "items": ["Ctrl + Shift + T", "Vuelve la pestaña", "En Mac: Cmd + Shift + T"], "item_at": ["s1+0.3", "s1+2.0", "s1+2.8"], "input": false, "at": 0.2, "min_h": 620},
+    {"type": "badge", "text": "#1 Reabrir pestaña", "at": 0},
+    {"type": "chips", "pieces": ["Ctrl", "Shift", "T"], "ats": ["s1+0.5", "s1+1.0", "s1+1.5"], "colors": ["a", "b", "c"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número dos: Windows más V abre tu historial del portapapeles.", "Ves todo lo que copiaste, no solo lo último."],
+   "elements": [
+    {"type": "window", "title": "Portapapeles", "heading": "Historial", "items": ["Correo del cliente", "Número de factura", "Dirección de la oficina"], "item_at": [2.4, 3.0, 3.6], "input": false, "at": 0.2, "min_h": 520},
+    {"type": "toggles", "title": "La primera vez", "rows": [{"name": "Activar historial", "letter": "V", "color": "a"}], "step": 1.0, "t0": 0.6, "at": "s1"},
+    {"type": "badge", "text": "#2 Historial de copiado", "at": 0},
+    {"type": "chips", "pieces": ["Windows", "V"], "ats": [1.0, 1.6], "colors": ["a", "c"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Guarda hasta veinticinco cosas copiadas.", "Ojo: se borra al reiniciar, menos lo que fijes."],
+   "elements": [
+    {"type": "stat", "title": "Historial de Windows", "text": "25", "count_from": 0, "count_to": 25, "label": "elementos copiados", "bar": 100, "bar_at": 1.5, "at": 0.2, "size": 300},
+    {"type": "badge", "text": "DATO CURIOSO", "bg": "yellow", "at": 0},
+    {"type": "chips", "pieces": ["25 elementos", "Fijar", "Reiniciar"], "ats": [1.4, "s1+0.8", "s1+1.6"], "colors": ["yellow", "a", "b"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Número tres: Windows, Shift y S.", "Recortas cualquier parte de la pantalla y queda copiada, lista para pegar."],
+   "elements": [
+    {"type": "scan", "title": "Recorte de pantalla", "icon": "magnifier", "result": "Copiado: listo para pegar", "result_at": "s1+2.4", "at": 0.1},
+    {"type": "badge", "text": "#3 Captura en segundos", "at": 0},
+    {"type": "chips", "pieces": ["Windows", "Shift", "S"], "ats": [0.9, 1.5, 2.1], "colors": ["a", "b", "c"], "at": 0}
+   ]
+  },
+  {
+   "say": ["¿Cuál no conocías? Cuéntamelo en los comentarios.", "Guárdalo y sígueme para aprender algo de tecnología cada día."],
+   "elements": [
+    {"type": "cta", "title": "@josealfredomatias1", "rows": [
+      {"label": "Comenta", "btn": "¿Cuál no conocías?", "done": "Comentado", "at": 1.2, "delay": 1.0},
+      {"label": "Guárdalo", "btn": "Guardar", "done": "Guardado", "at": "s1", "delay": 0.8},
+      {"label": "Sígueme", "btn": "Seguir", "done": "Siguiendo", "at": "s1+0.8", "delay": 0.9}],
+     "note": "Un dato de tecnología cada día", "note_at": "s1+2.6", "at": 0.2},
+    {"type": "badge", "text": "Guárdalo y sígueme", "bg": "yellow", "at": 0}
+   ]
+  }
+ ]
+}
