@@ -1,0 +1,78 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Una maestría en Finlandia sin pagar matrícula? Pon atención.",
+            "¿Una maestría en Finlandia, sin pagar matrícula? Pon atención."]],
+   "elements": [
+    {"type":"text","text":"¿Maestría en Finlandia?","size":72,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":220,"color":"d","at":1.3},
+    {"type":"text","text":"hasta 100% de la matrícula","size":64,"weight":"bold","color":"white","at":2.0}
+   ]
+  },
+  {
+   "say": [["La Universidad de Helsinki tiene su programa de becas",
+            "La Universidad de Jélsinki, tiene su programa de becas"],
+           ["para estudiantes de fuera de la Unión Europea que paguen matrícula.",
+            "para estudiantes de fuera de la Unión Europea, que paguen matrícula."]],
+   "elements": [
+    {"type":"text","text":"Universidad de","size":62,"color":"white","at":0},
+    {"type":"text","text":"Helsinki","size":150,"weight":"bold","color":"a","at":0.4},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Para estudiantes de","size":56,"color":"white","at":"s1"},
+    {"type":"text","text":"fuera de la UE / EEE","size":70,"weight":"bold","color":"d","at":"s1+0.8"}
+   ]
+  },
+  {
+   "say": [["La beca cubre el cincuenta o el cien por ciento de la matrícula,",
+            "La beca cubre el cincuenta, o el cien por ciento de la matrícula,"],
+           ["durante los dos años de la maestría. Ojo: no cubre gastos de vida.",
+            "durante los dos años de la maestría. Ojo: no cubre gastos de vida."]],
+   "elements": [
+    {"type":"text","text":"Exención de matrícula","size":66,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"50% o 100%","size":170,"color":"d","at":0.9},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["2 años","Maestría en inglés"],"at":"s1"},
+    {"type":"text","text":"No cubre gastos de vida","size":54,"weight":"med","color":"grey","at":"s1+2.2"}
+   ]
+  },
+  {
+   "say": [["Se otorga por excelencia académica y carta de motivación.",
+            "Se otorga por excelencia académica, y carta de motivación."],
+           ["Y la pides en el mismo formulario de admisión, sin trámite aparte.",
+            "Y la pides en el mismo formulario de admisión, sin trámite aparte."]],
+   "elements": [
+    {"type":"text","text":"Cómo se gana","size":80,"weight":"bold","color":"d","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Excelencia académica","Carta de motivación","Mismo formulario de admisión","Cupos limitados"],"size":56,"step":1.0,"at":0.6}
+   ]
+  },
+  {
+   "say": [["La aplicación abre el cinco de enero y cierra el diecinueve de enero de 2027.",
+            "La aplicación abre el cinco de enero, y cierra el diecinueve de enero, de dos mil veintisiete."],
+           ["No se aceptan solicitudes tardías.",
+            "No se aceptan solicitudes tardías."]],
+   "elements": [
+    {"type":"text","text":"Aplica del 5 al","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"19 ENE","size":230,"color":"b","at":1.6},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"b","at":2.2},
+    {"type":"text","text":"Sin prórrogas","size":56,"weight":"med","color":"grey","at":"s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
