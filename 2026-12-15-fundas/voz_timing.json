@@ -1,0 +1,719 @@
+[
+ {
+  "dur": 5.92,
+  "node": "wzB6yx9hjKmF7pv5V22W",
+  "words": [
+   {
+    "text": "¿Desde",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "mañana",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "te",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "van",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "a",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "cobrar",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "las",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "fundas",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "en",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "el",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "súper?",
+    "start": 2.16,
+    "end": 2.76
+   },
+   {
+    "text": "Sí,",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "text": "es",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "verdad.",
+    "start": 3.68,
+    "end": 4.28
+   },
+   {
+    "text": "Te",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "explico",
+    "start": 4.68,
+    "end": 4.96
+   },
+   {
+    "text": "qué",
+    "start": 5.04,
+    "end": 5.2
+   },
+   {
+    "text": "cambia.",
+    "start": 5.333,
+    "end": 5.92
+   }
+  ]
+ },
+ {
+  "dur": 9.28,
+  "node": "IcFeIaBy6QiWQUALdlGK",
+  "words": [
+   {
+    "text": "Desde",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "este",
+    "start": 0.44,
+    "end": 0.56
+   },
+   {
+    "text": "miércoles",
+    "start": 0.64,
+    "end": 1.12
+   },
+   {
+    "text": "dieciséis",
+    "start": 1.2,
+    "end": 1.76
+   },
+   {
+    "text": "de",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "diciembre,",
+    "start": 1.96,
+    "end": 2.8
+   },
+   {
+    "text": "los",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "comercios",
+    "start": 3.04,
+    "end": 3.6
+   },
+   {
+    "text": "ya",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "no",
+    "start": 3.84,
+    "end": 4.0
+   },
+   {
+    "text": "pueden",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "regalar",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "las",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "fundas",
+    "start": 5.04,
+    "end": 5.36
+   },
+   {
+    "text": "plásticas",
+    "start": 5.44,
+    "end": 6.0
+   },
+   {
+    "text": "de",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "un",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "text": "solo",
+    "start": 6.4,
+    "end": 6.64
+   },
+   {
+    "text": "uso.",
+    "start": 6.72,
+    "end": 7.44
+   },
+   {
+    "text": "Lo",
+    "start": 7.48,
+    "end": 7.52
+   },
+   {
+    "text": "dispuso",
+    "start": 7.6,
+    "end": 8.08
+   },
+   {
+    "text": "Medio",
+    "start": 8.16,
+    "end": 8.48
+   },
+   {
+    "text": "Ambiente.",
+    "start": 8.56,
+    "end": 9.28
+   }
+  ]
+ },
+ {
+  "dur": 6.64,
+  "node": "6lTpvZQAvg8QVZV0KfwA",
+  "words": [
+   {
+    "text": "Aplica",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "en",
+    "start": 0.44,
+    "end": 0.48
+   },
+   {
+    "text": "supermercados,",
+    "start": 0.56,
+    "end": 1.6
+   },
+   {
+    "text": "colmados,",
+    "start": 1.68,
+    "end": 2.48
+   },
+   {
+    "text": "farmacias,",
+    "start": 2.56,
+    "end": 3.52
+   },
+   {
+    "text": "tiendas",
+    "start": 3.6,
+    "end": 4.0
+   },
+   {
+    "text": "y",
+    "start": 4.08,
+    "end": 4.12
+   },
+   {
+    "text": "ferreterías,",
+    "start": 4.16,
+    "end": 5.12
+   },
+   {
+    "text": "sin",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "importar",
+    "start": 5.48,
+    "end": 5.76
+   },
+   {
+    "text": "el",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "tamaño.",
+    "start": 6.0,
+    "end": 6.64
+   }
+  ]
+ },
+ {
+  "dur": 8.0,
+  "node": "wrrWDj23VcGiiqPFllu8",
+  "words": [
+   {
+    "text": "¿Cuánto",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "cuesta?",
+    "start": 0.32,
+    "end": 0.8
+   },
+   {
+    "text": "No",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "hay",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "precio",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "fijo.",
+    "start": 1.92,
+    "end": 2.48
+   },
+   {
+    "text": "Medio",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "Ambiente",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "text": "sugiere",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "text": "un",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "mínimo",
+    "start": 3.973,
+    "end": 4.24
+   },
+   {
+    "text": "de",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "dos",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "pesos",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "por",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "funda,",
+    "start": 5.36,
+    "end": 6.08
+   },
+   {
+    "text": "y",
+    "start": 6.12,
+    "end": 6.16
+   },
+   {
+    "text": "un",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "text": "peso",
+    "start": 6.4,
+    "end": 6.72
+   },
+   {
+    "text": "si",
+    "start": 6.8,
+    "end": 6.88
+   },
+   {
+    "text": "es",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "reciclada.",
+    "start": 7.12,
+    "end": 8.0
+   }
+  ]
+ },
+ {
+  "dur": 7.44,
+  "node": "Gtbr7aSNQwiFVVccirfD",
+  "words": [
+   {
+    "text": "Ojo:",
+    "start": 0.0,
+    "end": 0.8
+   },
+   {
+    "text": "las",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "funditas",
+    "start": 1.04,
+    "end": 1.44
+   },
+   {
+    "text": "para",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "frutas,",
+    "start": 1.76,
+    "end": 2.4
+   },
+   {
+    "text": "vegetales,",
+    "start": 2.6,
+    "end": 3.44
+   },
+   {
+    "text": "carnes,",
+    "start": 3.48,
+    "end": 4.08
+   },
+   {
+    "text": "pescados",
+    "start": 4.12,
+    "end": 4.8
+   },
+   {
+    "text": "y",
+    "start": 4.88,
+    "end": 4.92
+   },
+   {
+    "text": "productos",
+    "start": 4.96,
+    "end": 5.44
+   },
+   {
+    "text": "a",
+    "start": 5.48,
+    "end": 5.52
+   },
+   {
+    "text": "granel",
+    "start": 5.56,
+    "end": 5.92
+   },
+   {
+    "text": "siguen",
+    "start": 6.16,
+    "end": 6.48
+   },
+   {
+    "text": "permitidas.",
+    "start": 6.64,
+    "end": 7.44
+   }
+  ]
+ },
+ {
+  "dur": 9.68,
+  "node": "7Xdlcp49569OtCXsl5FE",
+  "words": [
+   {
+    "text": "Hasta",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "febrero",
+    "start": 0.32,
+    "end": 0.8
+   },
+   {
+    "text": "es",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "período",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "de",
+    "start": 1.52,
+    "end": 1.56
+   },
+   {
+    "text": "orientación,",
+    "start": 1.6,
+    "end": 2.64
+   },
+   {
+    "text": "y",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "las",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "inspecciones",
+    "start": 2.96,
+    "end": 3.44
+   },
+   {
+    "text": "formales",
+    "start": 3.52,
+    "end": 4.08
+   },
+   {
+    "text": "empiezan",
+    "start": 4.2,
+    "end": 4.64
+   },
+   {
+    "text": "el",
+    "start": 4.68,
+    "end": 4.72
+   },
+   {
+    "text": "diecisiete",
+    "start": 4.8,
+    "end": 5.44
+   },
+   {
+    "text": "de",
+    "start": 5.52,
+    "end": 5.6
+   },
+   {
+    "text": "febrero.",
+    "start": 5.68,
+    "end": 6.24
+   },
+   {
+    "text": "Mi",
+    "start": 6.56,
+    "end": 6.64
+   },
+   {
+    "text": "consejo:",
+    "start": 6.72,
+    "end": 7.44
+   },
+   {
+    "text": "lleva",
+    "start": 7.68,
+    "end": 8.0
+   },
+   {
+    "text": "tu",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "text": "bolsa",
+    "start": 8.24,
+    "end": 8.56
+   },
+   {
+    "text": "reutilizable.",
+    "start": 8.64,
+    "end": 9.68
+   }
+  ]
+ },
+ {
+  "dur": 8.64,
+  "node": "GFnQX8UeOZd7PHb3oTVT",
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "vas",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "a",
+    "start": 0.347,
+    "end": 0.373
+   },
+   {
+    "text": "pagar",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "la",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "funda",
+    "start": 0.88,
+    "end": 1.28
+   },
+   {
+    "text": "o",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "vas",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "a",
+    "start": 1.96,
+    "end": 2.0
+   },
+   {
+    "text": "llevar",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "tu",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "bolsa?",
+    "start": 2.48,
+    "end": 2.88
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 3.28,
+    "end": 3.76
+   },
+   {
+    "text": "en",
+    "start": 3.787,
+    "end": 3.813
+   },
+   {
+    "text": "los",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "comentarios.",
+    "start": 4.0,
+    "end": 4.88
+   },
+   {
+    "text": "Sígueme",
+    "start": 5.12,
+    "end": 5.44
+   },
+   {
+    "text": "para",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "text": "enterarte",
+    "start": 5.8,
+    "end": 6.16
+   },
+   {
+    "text": "de",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "text": "lo",
+    "start": 6.36,
+    "end": 6.4
+   },
+   {
+    "text": "más",
+    "start": 6.56,
+    "end": 6.72
+   },
+   {
+    "text": "importante",
+    "start": 6.8,
+    "end": 7.52
+   },
+   {
+    "text": "cada",
+    "start": 7.68,
+    "end": 7.92
+   },
+   {
+    "text": "mañana.",
+    "start": 8.0,
+    "end": 8.64
+   }
+  ]
+ }
+]

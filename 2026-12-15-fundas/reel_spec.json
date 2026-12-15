@@ -1,0 +1,332 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-15-fundas/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "¿Desde mañana te van a cobrar las fundas en el súper?",
+    "Sí, es verdad. Te explico qué cambia."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Caja del súper",
+     "items": [
+      "Arroz",
+      "Pollo",
+      "Funda plástica: ya no es gratis"
+     ],
+     "item_at": [
+      0.4,
+      1.0,
+      1.8
+     ],
+     "input": false,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿TE COBRARÁN LAS FUNDAS?",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Sí, es cierto",
+      "Desde el 16 dic."
+     ],
+     "ats": [
+      "s1",
+      "s1+0.9"
+     ],
+     "colors": [
+      "yellow",
+      "a"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Desde este miércoles dieciséis de diciembre, los comercios ya no pueden regalar las fundas plásticas de un solo uso.",
+    "Lo dispuso Medio Ambiente."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Fundas gratis: se acabaron",
+     "count_from": 1,
+     "count_to": 16,
+     "label": "de diciembre de 2026",
+     "at": 0.2,
+     "size": 300,
+     "text": "16"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ya no es gratis",
+      "Un solo uso",
+      "Medio Ambiente"
+     ],
+     "ats": [
+      2.0,
+      5.2,
+      "s1+0.2"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Aplica en supermercados, colmados, farmacias, tiendas y ferreterías, sin importar el tamaño."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "¿Dónde aplica?",
+     "rows": [
+      {
+       "name": "Supermercados",
+       "letter": "S",
+       "color": "a"
+      },
+      {
+       "name": "Colmados",
+       "letter": "C",
+       "color": "c"
+      },
+      {
+       "name": "Farmacias",
+       "letter": "F",
+       "color": "b"
+      },
+      {
+       "name": "Tiendas y ferreterías",
+       "letter": "T",
+       "color": "d"
+      }
+     ],
+     "step": 0.9,
+     "t0": 0.5,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Te afecta?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Grandes",
+      "Pequeños"
+     ],
+     "ats": [
+      5.0,
+      5.6
+     ],
+     "colors": [
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Cuánto cuesta? No hay precio fijo.",
+    "Medio Ambiente sugiere un mínimo de dos pesos por funda, y un peso si es reciclada."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Precio mínimo sugerido",
+     "count_from": 0,
+     "count_to": 2,
+     "prefix": "RD$",
+     "label": "mínimo sugerido (no es fijo)",
+     "at": 0.2,
+     "size": 280,
+     "text": "RD$2"
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "No es fijo",
+      "RD$2 común",
+      "RD$1 reciclada"
+     ],
+     "ats": [
+      1.3,
+      "s1+2.0",
+      "s1+3.8"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ojo: las funditas para frutas, vegetales, carnes, pescados y productos a granel siguen permitidas."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Siguen permitidas",
+     "items": [
+      "Frutas y vegetales",
+      "Carnes y pescados",
+      "Productos a granel"
+     ],
+     "item_at": [
+      1.8,
+      3.5,
+      5.0
+     ],
+     "input": false,
+     "at": 0.1,
+     "min_h": 460
+    },
+    {
+     "type": "badge",
+     "text": "Lo que no cambia",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Por higiene",
+      "Sin envasar"
+     ],
+     "ats": [
+      2.4,
+      5.4
+     ],
+     "colors": [
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Hasta febrero es período de orientación, y las inspecciones formales empiezan el diecisiete de febrero.",
+    "Mi consejo: lleva tu bolsa reutilizable."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Qué hacer",
+     "items": [
+      "#1 Orientación hasta feb.",
+      "#2 Inspecciones: 17 feb.",
+      "#3 Lleva tu bolsa"
+     ],
+     "item_at": [
+      1.2,
+      4.6,
+      "s1+0.6"
+     ],
+     "input": false,
+     "at": 0.1,
+     "min_h": 460
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "17 feb. 2027",
+      "Reutilizable"
+     ],
+     "ats": [
+      5.0,
+      "s1+1.4"
+     ],
+     "colors": [
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú vas a pagar la funda o vas a llevar tu bolsa? Cuéntamelo en los comentarios.",
+    "Sígueme para enterarte de lo más importante cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Pagas o llevas?",
+       "done": "Comentado",
+       "at": 1.2,
+       "delay": 1.0
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Lo más importante, cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
