@@ -1100,5 +1100,38 @@
   "elevenlabs_flow_id": "otMOrc9IlDJnTgKPbKJP",
   "metricool_post_id": "469180056",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-15",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "como_funciona",
+  "tema": "Cómo funciona pagar con el celular (NFC): celular y maquinita de cobro se comunican por ondas de radio (NFC) a unos 4 cm o menos; la tienda no recibe el número real de la tarjeta: el banco crea un número propio del dispositivo (Device Account Number en Apple Pay, número virtual/token en Google Wallet); cada compra lleva un código único que no sirve para otra; sin cara, huella o clave no se puede pagar y el celular se puede borrar a distancia",
+  "categoria": "pagos / seguridad",
+  "palabras_clave": [
+   "NFC",
+   "pagos sin contacto",
+   "Apple Pay",
+   "Google Wallet",
+   "token",
+   "seguridad"
+  ],
+  "datos_curiosos": [
+   "NFC funciona a unos 4 cm o menos",
+   "La tienda no ve el número real de tu tarjeta",
+   "Cada compra lleva un código de un solo uso"
+  ],
+  "fuentes": [
+   "https://support.apple.com/en-us/101554",
+   "https://blog.google/products/google-pay/device-tokens-google-wallet/",
+   "https://support.google.com/googlepay/answer/7643925?hl=en",
+   "https://stripe.com/en-se/resources/more/nfc-security-101-a-guide-for-businesses-using-contactless-payments",
+   "https://www.shopify.com/blog/near-field-communication"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "N5syPGgJi31qQvfibGnc",
+  "metricool_post_id": "470213544",
+  "formato": "reel"
  }
 ]
