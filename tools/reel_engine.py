@@ -816,7 +816,10 @@ def s_draw(L, e, y, t, at, subs_start=0):
             if v > 0:
                 c = scol(CHIP_S[i % 5] if "colors" not in e else e["colors"][i]); yy = y + (1 - v) * 24
                 fill = tuple(int(16 + (cc - 16) * .22) for cc in c)
-                d0.rounded_rectangle([x, yy, x + w, yy + 64], radius=32, fill=fill, outline=c, width=4)
+                if e.get("border", True):
+                    d0.rounded_rectangle([x, yy, x + w, yy + 64], radius=32, fill=fill, outline=c, width=4)
+                else:  # "border": false -> mismo relleno, sin borde
+                    d0.rounded_rectangle([x, yy, x + w, yy + 64], radius=32, fill=fill)
                 d0.text((x + pad, yy + 12), p, font=f, fill=(255, 255, 255))
             x += w + gap
         return

@@ -46,7 +46,8 @@
       "yellow",
       "a"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
@@ -88,7 +89,8 @@
       "c",
       "yellow"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
@@ -145,7 +147,8 @@
       "a",
       "c"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
@@ -189,7 +192,8 @@
       "yellow",
       "c"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
@@ -234,7 +238,8 @@
       "a",
       "c"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
@@ -280,7 +285,8 @@
       "yellow",
       "c"
      ],
-     "at": 0
+     "at": 0,
+     "border": false
     }
    ]
   },
