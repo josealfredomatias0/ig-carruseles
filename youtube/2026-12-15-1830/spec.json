@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Árbol que nace torcido, jamás su tronco endereza.", "Árbol que nace torcido, jamás su tronco endereza."], ["Mentira.", "Mentira."]],
+   "elements": [
+    {"type":"big","text":"TORCIDO","size":195,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"jamás su tronco endereza","size":84,"color":"white","at":0},
+    {"type":"big","text":"MENTIRA","size":200,"color":"yellow","shake":true,"at":"s1"}
+   ]},
+  {"say": [["Lo oíste en casa, en el barrio, en la escuela.", "Lo oíste en casa, en el barrio, en la escuela."], ["Pero hay un detalle…", "Pero hay un detalle."]],
+   "elements": [
+    {"type":"icon","name":"eye","size":250,"color":"a","at":0},
+    {"type":"list","items":["En casa","En el barrio","En la escuela"],"size":76,"step":0.45,"at":0.2},
+    {"type":"text","text":"pero hay un detalle…","size":84,"color":"a","hl":["detalle"],"at":"s1"}
+   ]},
+  {"say": [["Tú no eres un árbol.", "Tú no eres un árbol."], ["Un árbol no se puede mover. Tú sí.", "Un árbol no se puede mover. Tú sí."]],
+   "elements": [
+    {"type":"text","text":"Tú no eres un árbol","size":100,"color":"white","hl":["no"],"at":0},
+    {"type":"icon","name":"bolt","size":260,"color":"yellow","at":"s1"},
+    {"type":"big","text":"TÚ SÍ","size":240,"color":"yellow","shake":true,"at":"s1+1.3"}
+   ]},
+  {"say": [["Puedes cambiar de hábitos, de amigos, de camino.", "Puedes cambiar de hábitos, de amigos, de camino."], ["Y aquí viene lo bueno…", "Y aquí viene lo bueno."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":250,"color":"c","at":0},
+    {"type":"list","items":["Hábitos","Amigos","Camino"],"size":80,"step":0.45,"at":"s0+0.8"},
+    {"type":"text","text":"y aquí viene lo bueno…","size":80,"color":"c","at":"s1"}
+   ]},
+  {"say": [["Naciste donde naciste. Pero creces hacia donde tú decides.", "Naciste donde naciste. Pero creces hacia donde tú decides."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":270,"color":"d","at":0},
+    {"type":"text","text":"Naciste donde naciste","size":84,"color":"white","at":0.2},
+    {"type":"text","text":"creces hacia donde TÚ DECIDES","size":96,"color":"d","hl":["tú","decides"],"at":"s0+1.8"}
+   ]},
+  {"say": [["¿Qué vas a enderezar tú? Dímelo en una palabra.", "¿Qué vas a enderezar tú? Dímelo en una palabra."], ["Y si alguien te repite ese refrán, dile esto.", "Y si alguien te repite ese refrán, dile esto."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"b","at":0},
+    {"type":"text","text":"¿Qué vas a ENDEREZAR?","size":100,"color":"white","hl":["enderezar"],"at":0.2},
+    {"type":"text","text":"Una palabra en comentarios","size":64,"color":"yellow","at":"s0+1.2"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
