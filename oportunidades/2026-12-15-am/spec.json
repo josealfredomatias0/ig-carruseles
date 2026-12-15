@@ -1,0 +1,90 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Quieres formarte en temas que pesan en el mundo? Hay 100 becas.",
+            "¿Quieres formarte en temas que pesan en el mundo? Hay cien becas."]],
+   "elements": [
+    {"type":"text","text":"Formación internacional","size":70,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"100 BECAS","size":170,"color":"d","at":1.6},
+    {"type":"text","text":"virtuales y en vivo","size":64,"weight":"bold","color":"white","at":2.4}
+   ]
+  },
+  {
+   "say": [["CAESCO, el Centro de Análisis y Estudio de la Comunicación,",
+            "Caesco, el Centro de Análisis y Estudio de la Comunicación,"],
+           ["abrió su primera convocatoria de becas de 2027.",
+            "abrió su primera convocatoria de becas de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"CAESCO","size":150,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"Centro de Análisis y","size":56,"color":"white","at":0.6},
+    {"type":"text","text":"Estudio de la Comunicación","size":56,"color":"white","at":0.8},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Convocatoria 2027","size":72,"weight":"bold","color":"d","at":"s1"}
+   ]
+  },
+  {
+   "say": [["Son cuatro microcredenciales: geopolítica, medios digitales,",
+            "Son cuatro microcredenciales: geopolítica, medios digitales,"],
+           ["criterios E S G, y gobierno local.",
+            "criterios, e, ese, ge, y gobierno local."]],
+   "elements": [
+    {"type":"text","text":"4 microcredenciales","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Geopolítica y Orden Mundial","Medios y Ecosistema Digital","Criterios ESG y Gobernanza","Gobierno Local y Municipal"],"size":54,"step":0.9,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Cada una dura veinte horas, en línea y en vivo,",
+            "Cada una dura veinte horas, en línea y en vivo,"],
+           ["con certificado e insignia digital verificable al aprobar.",
+            "con certificado, e insignia digital verificable, al aprobar."]],
+   "elements": [
+    {"type":"big","text":"20 HORAS","size":200,"color":"d","at":0.3},
+    {"type":"chips","pieces":["En línea","En vivo"],"at":1.4},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Certificado + insignia digital","size":60,"weight":"bold","color":"white","at":"s1"}
+   ]
+  },
+  {
+   "say": [["Hay becas completas y parciales para estudiantes, desempleados y profesionales,",
+            "Hay becas completas y parciales, para estudiantes, desempleados, y profesionales,"],
+           ["y está abierta a participantes de cualquier país.",
+            "y está abierta a participantes de cualquier país."]],
+   "elements": [
+    {"type":"text","text":"Becas completas y parciales","size":64,"weight":"bold","color":"d","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Estudiantes","Desempleados","Profesionales"],"size":60,"step":0.8,"at":1.6},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Abierta a cualquier país","size":58,"weight":"med","color":"a","at":"s1"}
+   ]
+  },
+  {
+   "say": [["Para los programas de enero, aplica hasta el tres de enero.",
+            "Para los programas de enero, aplica hasta el tres de enero."],
+           ["Para los de febrero, hasta el veinticuatro de enero de 2027.",
+            "Para los de febrero, hasta el veinticuatro de enero, de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"Programas de enero","size":60,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"3 ENE","size":200,"color":"b","at":1.2},
+    {"type":"text","text":"Programas de febrero","size":60,"weight":"bold","color":"white","at":"s1"},
+    {"type":"text","text":"24 ENE 2027","size":110,"weight":"bold","color":"yellow","at":"s1+1.4"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
