@@ -1,0 +1,60 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-15-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": ["Cuando pagas con el celular, la tienda nunca ve el número de tu tarjeta.", "Te explico por qué."],
+   "elements": [
+    {"type": "window", "title": "Pago en tienda", "heading": "Total: RD$ 850.00", "items": ["Acerca el celular", "Número real: oculto", "Pago aprobado"], "item_at": [0.8, 2.6, "s1+0.2"], "input": false, "at": 0, "min_h": 540},
+    {"type": "badge", "text": "Pagar con el celular", "at": 0.1},
+    {"type": "chips", "pieces": ["Sin tocar", "NFC", "Seguro"], "ats": [1.0, 2.0, "s1+0.3"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["El celular y la maquinita de cobro hablan por ondas de radio: se llama NFC.", "Solo funciona a unos cuatro centímetros."],
+   "elements": [
+    {"type": "stat", "title": "Distancia del NFC", "text": "4 cm", "count_from": 0, "count_to": 4, "suffix": " cm", "label": "o menos para conectar", "bar": 100, "bar_at": 6.6, "at": 0.2, "size": 300},
+    {"type": "badge", "text": "¿Cómo funciona?", "at": 0},
+    {"type": "chips", "pieces": ["Ondas de radio", "NFC", "4 cm"], "ats": [2.7, 4.6, "s1+1.6"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Aquí está el truco: tu banco crea un número especial solo para tu celular.", "Ese es el que viaja, no el de tu tarjeta."],
+   "elements": [
+    {"type": "terminal", "title": "Lo que viaja al pagar", "lines": ["# tarjeta real: 4532 **** **** 1234", "$ banco crea número del celular", "$ enviando: 9871 **** **** 5520", "✓ la tienda solo ve este número"], "cps": 24, "at": 0.2, "progress": "Protegiendo tu tarjeta"},
+    {"type": "badge", "text": "El truco: otro número", "at": 0},
+    {"type": "chips", "pieces": ["Tu banco", "Número del cel", "Tarjeta oculta"], "ats": [1.7, 2.9, "s1+1.3"], "colors": ["a", "b", "c"], "at": 0}
+   ]
+  },
+  {
+   "say": ["Y cada compra lleva un código único.", "Si alguien lo copia, no le sirve para otra compra."],
+   "elements": [
+    {"type": "scan", "title": "Código de esta compra", "icon": "shield", "result": "Código usado: no sirve otra vez", "result_at": "s1+1.2", "at": 0.1},
+    {"type": "badge", "text": "Código de un solo uso", "at": 0},
+    {"type": "chips", "pieces": ["1 compra", "1 código", "Copiarlo: inútil"], "ats": [0.6, 1.6, "s1+1.0"], "colors": ["a", "b", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["¿Y si te roban el celular?", "Sin tu cara, tu huella o tu clave, no paga. Y lo puedes borrar a distancia."],
+   "elements": [
+    {"type": "toggles", "title": "Para poder pagar", "rows": [{"name": "Reconocer tu cara", "letter": "C", "color": "a"}, {"name": "Tu huella", "letter": "H", "color": "b"}, {"name": "Tu clave o PIN", "letter": "P", "color": "c"}], "step": 0.6, "t0": 2.0, "at": 0.1},
+    {"type": "badge", "text": "OJO: si te lo roban", "at": 0},
+    {"type": "chips", "pieces": ["Bloqueo", "Borrar a distancia"], "ats": ["s1+1.0", "s1+3.6"], "colors": ["a", "yellow"], "at": 0}
+   ]
+  },
+  {
+   "say": ["¿Tú ya pagas con el celular? Cuéntamelo en los comentarios.", "Guárdalo y sígueme para aprender algo de tecnología cada día."],
+   "elements": [
+    {"type": "cta", "title": "@josealfredomatias1", "rows": [
+      {"label": "Comenta", "btn": "¿Ya pagas así?", "done": "Comentado", "at": 1.0, "delay": 1.0},
+      {"label": "Guárdalo", "btn": "Guardar", "done": "Guardado", "at": "s1", "delay": 0.8},
+      {"label": "Sígueme", "btn": "Seguir", "done": "Siguiendo", "at": "s1+0.8", "delay": 0.9}],
+     "note": "Un dato de tecnología cada día", "note_at": "s1+2.4", "at": 0.2},
+    {"type": "badge", "text": "Guárdalo y sígueme", "bg": "yellow", "at": 0}
+   ]
+  }
+ ]
+}

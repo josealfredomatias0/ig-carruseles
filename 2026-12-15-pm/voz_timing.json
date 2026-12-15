@@ -1,0 +1,642 @@
+[
+ {
+  "dur": 5.68,
+  "words": [
+   {
+    "text": "Cuando",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "pagas",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "con",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "el",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "celular,",
+    "start": 0.96,
+    "end": 1.68
+   },
+   {
+    "text": "la",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "tienda",
+    "start": 1.92,
+    "end": 2.32
+   },
+   {
+    "text": "nunca",
+    "start": 2.4,
+    "end": 2.72
+   },
+   {
+    "text": "ve",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "el",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "número",
+    "start": 3.08,
+    "end": 3.36
+   },
+   {
+    "text": "de",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "tu",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "tarjeta.",
+    "start": 3.68,
+    "end": 4.48
+   },
+   {
+    "text": "Te",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "explico",
+    "start": 4.68,
+    "end": 5.04
+   },
+   {
+    "text": "por",
+    "start": 5.08,
+    "end": 5.12
+   },
+   {
+    "text": "qué.",
+    "start": 5.2,
+    "end": 5.68
+   }
+  ]
+ },
+ {
+  "dur": 9.04,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "celular",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "y",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "la",
+    "start": 0.88,
+    "end": 0.92
+   },
+   {
+    "text": "maquinita",
+    "start": 0.96,
+    "end": 1.4
+   },
+   {
+    "text": "de",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "cobro",
+    "start": 1.6,
+    "end": 2
+   },
+   {
+    "text": "hablan",
+    "start": 2.16,
+    "end": 2.48
+   },
+   {
+    "text": "por",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "ondas",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "de",
+    "start": 3.04,
+    "end": 3.08
+   },
+   {
+    "text": "radio:",
+    "start": 3.12,
+    "end": 3.84
+   },
+   {
+    "text": "se",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "llama",
+    "start": 4.08,
+    "end": 4.4
+   },
+   {
+    "text": "NFC.",
+    "start": 4.64,
+    "end": 5.68
+   },
+   {
+    "text": "Solo",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "funciona",
+    "start": 6.4,
+    "end": 6.96
+   },
+   {
+    "text": "a",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "unos",
+    "start": 7.2,
+    "end": 7.52
+   },
+   {
+    "text": "cuatro",
+    "start": 7.68,
+    "end": 7.92
+   },
+   {
+    "text": "centímetros.",
+    "start": 8,
+    "end": 9.04
+   }
+  ]
+ },
+ {
+  "dur": 8.08,
+  "words": [
+   {
+    "text": "Aquí",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "está",
+    "start": 0.32,
+    "end": 0.507
+   },
+   {
+    "text": "el",
+    "start": 0.533,
+    "end": 0.56
+   },
+   {
+    "text": "truco:",
+    "start": 0.64,
+    "end": 1.44
+   },
+   {
+    "text": "tu",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "banco",
+    "start": 1.72,
+    "end": 2
+   },
+   {
+    "text": "crea",
+    "start": 2.08,
+    "end": 2.28
+   },
+   {
+    "text": "un",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "número",
+    "start": 2.48,
+    "end": 2.72
+   },
+   {
+    "text": "especial",
+    "start": 2.8,
+    "end": 3.36
+   },
+   {
+    "text": "solo",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "text": "para",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "tu",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "celular.",
+    "start": 4.24,
+    "end": 4.72
+   },
+   {
+    "text": "Ese",
+    "start": 5.2,
+    "end": 5.52
+   },
+   {
+    "text": "es",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "text": "el",
+    "start": 5.72,
+    "end": 5.76
+   },
+   {
+    "text": "que",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "viaja,",
+    "start": 6,
+    "end": 6.64
+   },
+   {
+    "text": "no",
+    "start": 6.72,
+    "end": 6.88
+   },
+   {
+    "text": "el",
+    "start": 6.92,
+    "end": 6.96
+   },
+   {
+    "text": "de",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "tu",
+    "start": 7.16,
+    "end": 7.2
+   },
+   {
+    "text": "tarjeta.",
+    "start": 7.28,
+    "end": 8.08
+   }
+  ]
+ },
+ {
+  "dur": 5.92,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "cada",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "text": "compra",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "lleva",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "un",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "código",
+    "start": 1.4,
+    "end": 1.76
+   },
+   {
+    "text": "único.",
+    "start": 1.92,
+    "end": 2.72
+   },
+   {
+    "text": "Si",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "alguien",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "lo",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "text": "copia,",
+    "start": 3.493,
+    "end": 4
+   },
+   {
+    "text": "no",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "le",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "sirve",
+    "start": 4.4,
+    "end": 4.72
+   },
+   {
+    "text": "para",
+    "start": 4.84,
+    "end": 4.96
+   },
+   {
+    "text": "otra",
+    "start": 5.04,
+    "end": 5.2
+   },
+   {
+    "text": "compra.",
+    "start": 5.28,
+    "end": 5.92
+   }
+  ]
+ },
+ {
+  "dur": 6.88,
+  "words": [
+   {
+    "text": "¿Y",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "si",
+    "start": 0.12,
+    "end": 0.16
+   },
+   {
+    "text": "te",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "roban",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "el",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "celular?",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "Sin",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "tu",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "cara,",
+    "start": 2.04,
+    "end": 2.56
+   },
+   {
+    "text": "tu",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "huella",
+    "start": 2.72,
+    "end": 3.12
+   },
+   {
+    "text": "o",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "tu",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "clave,",
+    "start": 3.52,
+    "end": 4.08
+   },
+   {
+    "text": "no",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "paga.",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "Y",
+    "start": 5.12,
+    "end": 5.2
+   },
+   {
+    "text": "lo",
+    "start": 5.24,
+    "end": 5.28
+   },
+   {
+    "text": "puedes",
+    "start": 5.36,
+    "end": 5.6
+   },
+   {
+    "text": "borrar",
+    "start": 5.68,
+    "end": 5.92
+   },
+   {
+    "text": "a",
+    "start": 5.96,
+    "end": 6
+   },
+   {
+    "text": "distancia.",
+    "start": 6.12,
+    "end": 6.88
+   }
+  ]
+ },
+ {
+  "dur": 7.52,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "ya",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "pagas",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "con",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "el",
+    "start": 0.88,
+    "end": 0.92
+   },
+   {
+    "text": "celular?",
+    "start": 0.96,
+    "end": 1.68
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 1.92,
+    "end": 2.4
+   },
+   {
+    "text": "en",
+    "start": 2.427,
+    "end": 2.453
+   },
+   {
+    "text": "los",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "comentarios.",
+    "start": 2.64,
+    "end": 3.6
+   },
+   {
+    "text": "Guárdalo",
+    "start": 3.64,
+    "end": 4.08
+   },
+   {
+    "text": "y",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "sígueme",
+    "start": 4.32,
+    "end": 4.8
+   },
+   {
+    "text": "para",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "aprender",
+    "start": 5.04,
+    "end": 5.36
+   },
+   {
+    "text": "algo",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "text": "de",
+    "start": 5.8,
+    "end": 5.84
+   },
+   {
+    "text": "tecnología",
+    "start": 5.92,
+    "end": 6.56
+   },
+   {
+    "text": "cada",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "día.",
+    "start": 7.04,
+    "end": 7.52
+   }
+  ]
+ }
+]
