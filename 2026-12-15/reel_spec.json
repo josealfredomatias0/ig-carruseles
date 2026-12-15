@@ -1,0 +1,295 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-15/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Siri ya no solo pone alarmas: ahora puede ordenar mil correos de una sola vez.",
+    "Llegó iOS veintisiete punto tres."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Mail",
+     "bubble": "Siri, mueve los correos de la escuela a Familia",
+     "items": [
+      "Correos de la escuela",
+      "Movidos a Familia",
+      "Hasta 1,000 a la vez"
+     ],
+     "item_at": [
+      1.6,
+      2.8,
+      3.6
+     ],
+     "input": false,
+     "at": 0.1,
+     "min_h": 520
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: SIRI AI CRECE",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "iOS 27.3",
+      "Gratis",
+      "Siri AI"
+     ],
+     "ats": [
+      "s1",
+      "s1+0.6",
+      "s1+1.2"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Este lunes catorce de diciembre, Apple lanzó gratis la actualización.",
+    "Y Siri AI ahora hace acciones con hasta mil elementos a la vez."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Siri AI en iOS 27.3",
+     "count_from": 0,
+     "count_to": 1000,
+     "sep": false,
+     "label": "elementos en una sola orden",
+     "bar": 100,
+     "bar_at": 6.5,
+     "at": 0.3,
+     "size": 280,
+     "text": "1000"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Lunes 14 dic.",
+      "Gratis",
+      "Hasta 1,000"
+     ],
+     "ats": [
+      0.6,
+      3.0,
+      "s1+2.6"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Pídele que ordene las fotos de tu viaje en un álbum.",
+    "O que mueva tu reunión a cuando estés libre."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Pídele a Siri",
+     "rows": [
+      {
+       "name": "Fotos del viaje al álbum",
+       "letter": "F",
+       "color": "a"
+      },
+      {
+       "name": "Mover tu reunión",
+       "letter": "C",
+       "color": "c"
+      },
+      {
+       "name": "Buscar en una web",
+       "letter": "S",
+       "color": "b"
+      },
+      {
+       "name": "Datos de Salud",
+       "letter": "H",
+       "color": "d"
+      }
+     ],
+     "step": 0.9,
+     "t0": 0.6,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué importa?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Fotos",
+      "Calendario"
+     ],
+     "ats": [
+      1.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y entiende español: ya funciona en diez idiomas.",
+    "Pero ojo, sigue en beta y tiene límites de uso diarios."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Idiomas de Siri AI",
+     "count_from": 0,
+     "count_to": 10,
+     "label": "idiomas, incluido el español",
+     "at": 0.2,
+     "size": 300,
+     "text": "10"
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Español",
+      "En beta",
+      "Límite diario"
+     ],
+     "ats": [
+      0.6,
+      "s1+1.0",
+      "s1+2.4"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Para probarla, actualiza tu iPhone y ponle Siri en español.",
+    "Necesitas un modelo con Apple Intelligence, y no todo llega a todos los países."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Para probarla",
+     "items": [
+      "#1 Actualiza a iOS 27.3",
+      "#2 Siri en español",
+      "#3 iPhone compatible"
+     ],
+     "item_at": [
+      1.2,
+      2.8,
+      "s1+0.4"
+     ],
+     "input": false,
+     "at": 0.1,
+     "min_h": 480
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Apple Intelligence",
+      "Según el país"
+     ],
+     "ats": [
+      "s1+1.2",
+      "s1+3.0"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú le dejarías tu correo a Siri? Cuéntamelo en los comentarios.",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Le dejarías?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
