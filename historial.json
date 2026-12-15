@@ -1067,5 +1067,38 @@
   "elevenlabs_flow_id": "ResXdkCy3ODFjygvgN7p",
   "metricool_post_id": "468484248",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-15",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Apple lanza iOS 27.3 (lunes 14 dic., gratis) y amplía Siri AI (en beta): acciones en lote con hasta 1,000 elementos (p. ej. mover correos de la escuela a la carpeta Familia), organizar fotos en álbumes, proponer nueva hora de reunión, buscar en páginas de Safari, datos de Salud; funciona en 10 idiomas incluido el español (4 nuevos: chino tradicional, noruego, turco, vietnamita); requiere dispositivo con Apple Intelligence; límites de uso diarios; no todo disponible en todos los países (no en iPhone en la UE)",
+  "categoria": "apple / ia",
+  "palabras_clave": [
+   "Apple",
+   "iOS 27.3",
+   "Siri AI",
+   "Apple Intelligence",
+   "iPhone",
+   "español"
+  ],
+  "datos_curiosos": [
+   "Hasta 1,000 elementos por orden",
+   "10 idiomas de Siri AI",
+   "Sigue en beta y con límites diarios"
+  ],
+  "fuentes": [
+   "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+   "https://www.business-standard.com/technology/tech-news/apple-s-siri-ai-can-now-cleanup-inbox-organise-photos-more-what-s-new-126121500635_1.html",
+   "https://www.theapplepost.com/2026/12/15/74891/apple-gives-siri-ai-a-major-upgrade-with-the-ability-to-handle-up-to-1000-items-at-once/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "otMOrc9IlDJnTgKPbKJP",
+  "metricool_post_id": "469180056",
+  "formato": "reel"
  }
 ]
