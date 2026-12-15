@@ -1,0 +1,230 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Más dinero, o más tiempo?",
+     "¿Más dinero, o más tiempo?"
+    ],
+    [
+     "Contesta rápido.",
+     "Contesta rápido."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "¿DINERO",
+     "size": 205,
+     "color": "yellow",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "o TIEMPO?",
+     "size": 175,
+     "color": "a",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Contesta rápido",
+     "size": 80,
+     "color": "white",
+     "hl": [
+      "rápido"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se lo preguntaron a más de 4.600 personas.",
+     "Se lo preguntaron a más de cuatro mil seiscientas personas."
+    ],
+    [
+     "Y quedaron casi mitad y mitad.",
+     "Y quedaron, casi mitad y mitad."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Le preguntaron a",
+     "size": 72,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 4600,
+     "prefix": "+",
+     "size": 220,
+     "color": "c",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "text": "personas",
+     "size": 80,
+     "color": "white",
+     "at": 0.4
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "DINERO",
+      "TIEMPO"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pero los que escogieron tiempo…",
+     "Pero los que escogieron tiempo..."
+    ],
+    [
+     "en promedio, eran más felices.",
+     "en promedio, eran más felices."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "hourglass",
+     "size": 280,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "eran más",
+     "size": 90,
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "FELICES",
+     "size": 210,
+     "color": "d",
+     "shake": true,
+     "at": "s1+0.2"
+    },
+    {
+     "type": "text",
+     "text": "en promedio",
+     "size": 64,
+     "color": "grey",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ojo: el dinero importa. Pero el dinero vuelve…",
+     "Ojo: el dinero importa. Pero el dinero, vuelve."
+    ],
+    [
+     "El tiempo, no.",
+     "El tiempo, no."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 260,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "El dinero vuelve.",
+     "size": 100,
+     "color": "white",
+     "hl": [
+      "vuelve"
+     ],
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "El tiempo, NO.",
+     "size": 120,
+     "color": "b",
+     "hl": [
+      "no"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Y tú? Escribe abajo: dinero o tiempo.",
+     "¿Y tú? Escribe abajo: dinero, o tiempo."
+    ],
+    [
+     "Piénsalo bien: ¿más dinero, o más tiempo?",
+     "Piénsalo bien. ¿Más dinero, o más tiempo?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿DINERO o TIEMPO?",
+     "size": 104,
+     "color": "white",
+     "hl": [
+      "dinero",
+      "tiempo"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Escríbelo abajo",
+     "size": 70,
+     "color": "c",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}
