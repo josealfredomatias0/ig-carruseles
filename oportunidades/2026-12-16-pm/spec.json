@@ -1,0 +1,323 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tocas piano y tienes 22 años o menos? Esto es para ti.",
+     "¿Tocas piano, y tienes veintidós años o menos? Esto es para ti."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Tocas piano?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CONCURSO",
+     "size": 160,
+     "color": "a",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Inscripción gratis",
+     "size": 66,
+     "weight": "bold",
+     "color": "d",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La Fundación Sinfonía abrió la sexta edición de",
+     "La Fundación Sinfonía abrió la sexta edición de"
+    ],
+    [
+     "ProPiano Hispaniola 2027.",
+     "Pro piano Hispaniola, dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fundación Sinfonía",
+     "size": 90,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "abrió la 6ta edición de",
+     "size": 56,
+     "color": "white",
+     "at": 0.8
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "ProPiano Hispaniola",
+     "size": 84,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 110,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Premios en efectivo para los tres primeros lugares de cada categoría.",
+     "Premios en efectivo, para los tres primeros lugares de cada categoría."
+    ],
+    [
+     "La competencia será del 10 al 13 de febrero en Santo Domingo.",
+     "La competencia será del diez al trece de febrero, en Santo Domingo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Premios en",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "EFECTIVO",
+     "size": 190,
+     "color": "d",
+     "at": 0.8
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1ro",
+      "2do",
+      "3ro"
+     ],
+     "at": 2.0
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Competencia: 10 al 13 de febrero",
+     "size": 54,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "en Santo Domingo",
+     "size": 54,
+     "color": "white",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son cuatro categorías: inicial hasta 9 años, elemental hasta 13,",
+     "Son cuatro categorías: inicial, hasta nueve años, elemental, hasta trece,"
+    ],
+    [
+     "intermedio hasta 17 y superior hasta 22.",
+     "intermedio, hasta diecisiete, y superior, hasta veintidós."
+    ],
+    [
+     "Para residentes en RD, de cualquier nacionalidad.",
+     "Para residentes en República Dominicana, de cualquier nacionalidad."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "4 categorías",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Inicial: hasta 9 años",
+      "Elemental: hasta 13",
+      "Intermedio: hasta 17",
+      "Superior: hasta 22"
+     ],
+     "size": 54,
+     "step": 1.0,
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Residentes en RD",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Para aplicar necesitas un video de audición,",
+     "Para aplicar, necesitas un video de audición,"
+    ],
+    [
+     "una carta de tu profesor de piano y tu identificación.",
+     "una carta de tu profesor de piano, y tu identificación."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Qué necesitas",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Video de audición",
+      "Carta de tu profesor",
+      "Identificación"
+     ],
+     "size": 56,
+     "step": 1.0,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ojo: las inscripciones cierran el 16 de enero.",
+     "Ojo, las inscripciones cierran el dieciséis de enero."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "16 ENE",
+     "size": 230,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 70,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
