@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["La mañana de su carrera, se enteró de que su abuela había muerto.", "La mañana de su carrera, se enteró de que su abuela había muerto."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":250,"color":"b","at":0},
+    {"type":"big","text":"SU ABUELA","size":165,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"murió el día de su carrera","size":82,"color":"white","hl":["carrera"],"at":0}
+   ]},
+  {"say": [["Juegos Olímpicos de Pekín, 2008.", "Juegos Olímpicos de Pekín, dos mil ocho."], ["Corrió llorando… y quedó entre los últimos.", "Corrió llorando, y quedó entre los últimos."]],
+   "elements": [
+    {"type":"text","text":"Pekín 2008","size":96,"color":"a","at":0.1},
+    {"type":"big","count_to":22,"suffix":" de 25","size":200,"color":"b","at":"s1"},
+    {"type":"text","text":"Corrió llorando","size":80,"color":"white","hl":["llorando"],"at":"s1+0.3"}
+   ]},
+  {"say": [["Ese día le hizo una promesa:", "Ese día, le hizo una promesa."], ["una medalla para ella. Pero entonces…", "Una medalla para ella. Pero entonces."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"c","at":0},
+    {"type":"text","text":"Una promesa","size":120,"color":"c","hl":["promesa"],"at":0.2},
+    {"type":"text","text":"una medalla para ella","size":80,"color":"white","hl":["medalla"],"at":"s1"}
+   ]},
+  {"say": [["Londres 2012. Ya tenía 34 años.", "Londres, dos mil doce. Ya tenía treinta y cuatro años."], ["Corrió con la foto de ella debajo de su número.", "Corrió con la foto de ella, debajo de su número."]],
+   "elements": [
+    {"type":"text","text":"Londres 2012","size":96,"color":"a","at":0.1},
+    {"type":"big","count_to":34,"suffix":" AÑOS","size":210,"color":"yellow","at":0.4},
+    {"type":"text","text":"con su foto bajo el número","size":78,"color":"white","hl":["foto"],"at":"s1"}
+   ]},
+  {"say": [["Félix Sánchez ganó el oro. Y lloró en el podio.", "Félix Sánchez ganó el oro. Y lloró en el podio."], ["El dolor no te para. Te da una razón.", "El dolor no te para. Te da una razón."]],
+   "elements": [
+    {"type":"icon","name":"trophy","size":250,"color":"yellow","at":0},
+    {"type":"big","text":"ORO","size":230,"color":"yellow","shake":true,"at":0.2},
+    {"type":"text","text":"El dolor no te para. Te da una razón.","size":78,"color":"d","hl":["razón"],"at":"s1"}
+   ]},
+  {"say": [["¿Por quién corres tú? Escribe su nombre.", "¿Por quién corres tú? Escribe su nombre."], ["Él corrió por la abuela que perdió esa mañana.", "Él corrió por la abuela que perdió esa mañana."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":240,"color":"b","at":0},
+    {"type":"text","text":"¿Por quién corres tú?","size":104,"color":"white","hl":["tú"],"at":0.2},
+    {"type":"text","text":"Escribe su nombre abajo","size":70,"color":"yellow","at":0.5},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.8}
+   ]}
+ ]
+}
