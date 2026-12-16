@@ -1,0 +1,291 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-16/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Unos hackers usaron inteligencia artificial para meterse en la NASA.",
+    "Y en casi ochenta agencias de Estados Unidos."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Agente de IA · ataque",
+     "lines": [
+      "# servidor de gobierno · EE. UU.",
+      "$ buscar falla en Microsoft IIS",
+      "✓ acceso conseguido: NASA",
+      "✓ ~80 agencias afectadas"
+     ],
+     "cps": 30,
+     "at": 0.0
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: HACKEO CON IA",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "NASA",
+      "IA",
+      "~80 agencias"
+     ],
+     "ats": [
+      1.2,
+      2.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Lo reveló Reuters este catorce de diciembre.",
+    "En la NASA se llevaron credenciales y archivos de correo."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Reuters · 14 dic.",
+     "count_from": 0,
+     "count_to": 80,
+     "prefix": "~",
+     "label": "agencias de gobierno de EE. UU.",
+     "bar": 80,
+     "bar_at": 1.5,
+     "at": 0.2,
+     "size": 300,
+     "text": "~80"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Reuters",
+      "14 dic.",
+      "Credenciales",
+      "Correos"
+     ],
+     "ats": [
+      0.6,
+      1.6,
+      "s1+1.2",
+      "s1+2.2"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow",
+      "d"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Entraron por una falla de Microsoft que ya tenía arreglo.",
+    "En menos de un día ya la estaban aprovechando."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Microsoft IIS",
+     "heading": "La falla, paso a paso",
+     "items": [
+      "8 dic.: sale el arreglo",
+      "9 dic.: empiezan ataques",
+      "Servidores sin actualizar"
+     ],
+     "item_at": [
+      1.6,
+      "s1+0.3",
+      "s1+1.5"
+     ],
+     "input": false,
+     "at": 0.1,
+     "min_h": 520
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué importa?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ya había parche",
+      "< 1 día"
+     ],
+     "ats": [
+      2.6,
+      "s1+0.8"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Según SOCRadar, la IA hace a los atacantes hasta cien veces más rápidos.",
+    "Y aún no se sabe quién está detrás."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Ataques con IA",
+     "count_from": 1,
+     "count_to": 100,
+     "suffix": "x",
+     "label": "más rápidos, según SOCRadar",
+     "bar": 100,
+     "bar_at": 4.0,
+     "at": 0.2,
+     "size": 300,
+     "text": "100x"
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "SOCRadar",
+      "Hasta 100x",
+      "¿Quién fue?"
+     ],
+     "ats": [
+      0.6,
+      3.4,
+      "s1+0.4"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La lección: actualiza tu celular y tu computadora apenas puedas.",
+    "Y activa la verificación en dos pasos."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Protégete hoy",
+     "rows": [
+      {
+       "name": "#1 Actualiza el celular",
+       "letter": "1",
+       "color": "a"
+      },
+      {
+       "name": "#2 Actualiza la computadora",
+       "letter": "2",
+       "color": "c"
+      },
+      {
+       "name": "#3 Verificación en 2 pasos",
+       "letter": "3",
+       "color": "b"
+      }
+     ],
+     "step": 1.3,
+     "t0": 1.6,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Actualiza",
+      "2 pasos"
+     ],
+     "ats": [
+      1.4,
+      "s1+0.8"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Te preocupa que la IA ayude a los hackers? Cuéntamelo en los comentarios.",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Te preocupa?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": 3.4,
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
