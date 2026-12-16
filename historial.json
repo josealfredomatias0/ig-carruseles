@@ -1168,5 +1168,38 @@
   "elevenlabs_flow_id": "WxuZjiAJgqf5OypYwBUK",
   "metricool_post_id": 470882465,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-16",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 trucos para buscar en Google: #1 comillas para la frase exacta (\"habichuelas con dulce\"), #2 signo menos pegado a la palabra para excluirla (jaguar velocidad -carro), #3 site: sin espacio para buscar dentro de una sola web (site:youtube.com gatos); bonus filetype:pdf para solo documentos PDF",
+  "categoria": "trucos / productividad",
+  "palabras_clave": [
+   "google",
+   "búsqueda",
+   "operadores",
+   "comillas",
+   "site:",
+   "filetype:pdf"
+  ],
+  "datos_curiosos": [
+   "Comillas = solo páginas con la frase exacta",
+   "El - va pegado a la palabra que quieres quitar",
+   "site: sin espacio después de los dos puntos",
+   "filetype:pdf trae solo PDF"
+  ],
+  "fuentes": [
+   "https://support.google.com/websearch/answer/2466433?hl=en",
+   "https://guides.lib.berkeley.edu/GoogleTips",
+   "https://www.pcworld.com/article/3207363/search-google-like-a-pro-with-these-simple-shortcuts.html",
+   "https://search.unm.edu/refine_search.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "IEIkfxo6clxg3FtKJIlJ",
+  "metricool_post_id": 471888113,
+  "formato": "reel"
  }
 ]
