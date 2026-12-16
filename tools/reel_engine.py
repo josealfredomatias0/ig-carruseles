@@ -832,7 +832,8 @@ def s_draw(L, e, y, t, at, subs_start=0):
         if e.get("url"):  # barra de direcciones que se escribe sola; letras "bad" se marcan en rojo
             n = int(max(0, u - 0.2) * 22); txt = e["url"][:n]; f = sfont("mono", 42)
             d.rounded_rectangle([X0 + 36, Y, X0 + CW - 36, Y + 80], radius=40, fill=(240, 238, 234, 255))
-            d.text((X0 + 70, Y + 16), "https://", font=f, fill=(150, 150, 158, 255)); x = X0 + 70 + d.textlength("https://", font=f)
+            pre = e.get("prefix", "https://")  # "prefix": "" o "Buscar: " para barras de búsqueda
+            d.text((X0 + 70, Y + 16), pre, font=f, fill=(150, 150, 158, 255)); x = X0 + 70 + (d.textlength(pre, font=f) if pre else 0)
             warn = n >= len(e["url"]) and u > 0.2 + len(e["url"]) / 22 + 0.4
             for k, ch in enumerate(txt):
                 bad = k in e.get("bad", []) and warn

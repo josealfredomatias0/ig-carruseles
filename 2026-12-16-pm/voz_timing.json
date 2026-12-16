@@ -1,0 +1,532 @@
+[
+ {
+  "dur": 6.0,
+  "words": [
+   {
+    "text": "¿Google",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "te",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "da",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "mil",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "text": "resultados",
+    "start": 1.04,
+    "end": 1.6
+   },
+   {
+    "text": "que",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "no",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "querías?",
+    "start": 1.92,
+    "end": 2.4
+   },
+   {
+    "text": "Estos",
+    "start": 2.8,
+    "end": 3.2
+   },
+   {
+    "text": "tres",
+    "start": 3.28,
+    "end": 3.44
+   },
+   {
+    "text": "trucos",
+    "start": 3.52,
+    "end": 3.92
+   },
+   {
+    "text": "te",
+    "start": 4.0,
+    "end": 4.08
+   },
+   {
+    "text": "llevan",
+    "start": 4.133,
+    "end": 4.4
+   },
+   {
+    "text": "directo",
+    "start": 4.48,
+    "end": 4.92
+   },
+   {
+    "text": "a",
+    "start": 4.96,
+    "end": 5.0
+   },
+   {
+    "text": "lo",
+    "start": 5.04,
+    "end": 5.08
+   },
+   {
+    "text": "que",
+    "start": 5.12,
+    "end": 5.2
+   },
+   {
+    "text": "buscas.",
+    "start": 5.28,
+    "end": 6.0
+   }
+  ]
+ },
+ {
+  "dur": 7.2,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "uno:",
+    "start": 0.4,
+    "end": 1.12
+   },
+   {
+    "text": "pon",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "las",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "palabras",
+    "start": 1.52,
+    "end": 2.0
+   },
+   {
+    "text": "entre",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "comillas.",
+    "start": 2.4,
+    "end": 3.2
+   },
+   {
+    "text": "Google",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "text": "te",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "muestra",
+    "start": 3.92,
+    "end": 4.32
+   },
+   {
+    "text": "solo",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "las",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "páginas",
+    "start": 5.04,
+    "end": 5.44
+   },
+   {
+    "text": "con",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "text": "esa",
+    "start": 5.8,
+    "end": 5.92
+   },
+   {
+    "text": "frase",
+    "start": 6.0,
+    "end": 6.32
+   },
+   {
+    "text": "exacta.",
+    "start": 6.56,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "dur": 8.48,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "dos:",
+    "start": 0.4,
+    "end": 1.04
+   },
+   {
+    "text": "el",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "signo",
+    "start": 1.28,
+    "end": 1.6
+   },
+   {
+    "text": "menos.",
+    "start": 1.76,
+    "end": 2.44
+   },
+   {
+    "text": "Escribe",
+    "start": 2.64,
+    "end": 3.12
+   },
+   {
+    "text": "jaguar",
+    "start": 3.36,
+    "end": 3.76
+   },
+   {
+    "text": "velocidad,",
+    "start": 3.84,
+    "end": 4.64
+   },
+   {
+    "text": "menos",
+    "start": 4.8,
+    "end": 5.2
+   },
+   {
+    "text": "carro,",
+    "start": 5.36,
+    "end": 6.08
+   },
+   {
+    "text": "y",
+    "start": 6.12,
+    "end": 6.16
+   },
+   {
+    "text": "Google",
+    "start": 6.24,
+    "end": 6.56
+   },
+   {
+    "text": "quita",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "lo",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "que",
+    "start": 7.2,
+    "end": 7.28
+   },
+   {
+    "text": "hable",
+    "start": 7.36,
+    "end": 7.52
+   },
+   {
+    "text": "de",
+    "start": 7.56,
+    "end": 7.6
+   },
+   {
+    "text": "carros.",
+    "start": 7.68,
+    "end": 8.48
+   }
+  ]
+ },
+ {
+  "dur": 7.68,
+  "words": [
+   {
+    "text": "Número",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "tres:",
+    "start": 0.4,
+    "end": 1.2
+   },
+   {
+    "text": "site,",
+    "start": 1.28,
+    "end": 2.0
+   },
+   {
+    "text": "dos",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "puntos,",
+    "start": 2.24,
+    "end": 2.96
+   },
+   {
+    "text": "y",
+    "start": 3.0,
+    "end": 3.04
+   },
+   {
+    "text": "la",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "página.",
+    "start": 3.28,
+    "end": 4.08
+   },
+   {
+    "text": "Así",
+    "start": 4.2,
+    "end": 4.36
+   },
+   {
+    "text": "buscas",
+    "start": 4.4,
+    "end": 4.88
+   },
+   {
+    "text": "solo",
+    "start": 4.92,
+    "end": 5.2
+   },
+   {
+    "text": "dentro",
+    "start": 5.28,
+    "end": 5.6
+   },
+   {
+    "text": "de",
+    "start": 5.64,
+    "end": 5.68
+   },
+   {
+    "text": "esa",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "text": "web,",
+    "start": 6.0,
+    "end": 6.56
+   },
+   {
+    "text": "como",
+    "start": 6.72,
+    "end": 6.88
+   },
+   {
+    "text": "YouTube.",
+    "start": 6.96,
+    "end": 7.68
+   }
+  ]
+ },
+ {
+  "dur": 6.72,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0.0,
+    "end": 0.08
+   },
+   {
+    "text": "de",
+    "start": 0.12,
+    "end": 0.16
+   },
+   {
+    "text": "regalo:",
+    "start": 0.24,
+    "end": 0.88
+   },
+   {
+    "text": "filetype,",
+    "start": 1.04,
+    "end": 1.92
+   },
+   {
+    "text": "dos",
+    "start": 2.0,
+    "end": 2.08
+   },
+   {
+    "text": "puntos,",
+    "start": 2.24,
+    "end": 2.88
+   },
+   {
+    "text": "pdf.",
+    "start": 2.96,
+    "end": 3.84
+   },
+   {
+    "text": "Te",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "trae",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "solo",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "documentos",
+    "start": 5.28,
+    "end": 5.68
+   },
+   {
+    "text": "en",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "PDF.",
+    "start": 5.92,
+    "end": 6.72
+   }
+  ]
+ },
+ {
+  "dur": 7.2,
+  "words": [
+   {
+    "text": "¿Cuál",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "no",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "conocías?",
+    "start": 0.48,
+    "end": 1.28
+   },
+   {
+    "text": "Cuéntamelo",
+    "start": 1.44,
+    "end": 1.92
+   },
+   {
+    "text": "en",
+    "start": 1.96,
+    "end": 2.0
+   },
+   {
+    "text": "los",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "comentarios.",
+    "start": 2.16,
+    "end": 3.0
+   },
+   {
+    "text": "Guárdalo",
+    "start": 3.2,
+    "end": 3.76
+   },
+   {
+    "text": "y",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "sígueme",
+    "start": 4.0,
+    "end": 4.4
+   },
+   {
+    "text": "para",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "aprender",
+    "start": 4.64,
+    "end": 4.96
+   },
+   {
+    "text": "algo",
+    "start": 5.12,
+    "end": 5.36
+   },
+   {
+    "text": "de",
+    "start": 5.4,
+    "end": 5.44
+   },
+   {
+    "text": "tecnología",
+    "start": 5.52,
+    "end": 6.24
+   },
+   {
+    "text": "cada",
+    "start": 6.32,
+    "end": 6.56
+   },
+   {
+    "text": "día.",
+    "start": 6.64,
+    "end": 7.2
+   }
+  ]
+ }
+]

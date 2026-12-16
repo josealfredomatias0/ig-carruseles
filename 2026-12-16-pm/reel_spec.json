@@ -1,0 +1,288 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-16-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "¿Google te da mil resultados que no querías?",
+    "Estos tres trucos te llevan directo a lo que buscas."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Buscador",
+     "url": "cómo buscar mejor",
+     "heading": "Resultados: demasiados",
+     "items": [
+      "Trucos que casi nadie usa",
+      "Funcionan en cualquier PC",
+      "También en el celular"
+     ],
+     "item_at": [
+      1.2,
+      "s1+0.4",
+      "s1+1.6"
+     ],
+     "input": false,
+     "at": 0,
+     "min_h": 640,
+     "prefix": ""
+    },
+    {
+     "type": "badge",
+     "text": "TOP 3 trucos de Google",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "\"Comillas\"",
+      "Signo -",
+      "site:"
+     ],
+     "ats": [
+      "s1+0.3",
+      "s1+1.0",
+      "s1+1.7"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número uno: pon las palabras entre comillas.",
+    "Google te muestra solo las páginas con esa frase exacta."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Buscador",
+     "url": "\"habichuelas con dulce\"",
+     "heading": "Frase exacta",
+     "items": [
+      "Solo esa frase exacta",
+      "Nada de palabras sueltas"
+     ],
+     "item_at": [
+      "s1+0.8",
+      "s1+2.0"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 640,
+     "prefix": ""
+    },
+    {
+     "type": "badge",
+     "text": "#1 Comillas",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "\" \" comillas",
+      "Frase exacta"
+     ],
+     "ats": [
+      1.6,
+      "s1+1.6"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número dos: el signo menos.",
+    "Escribe jaguar velocidad, menos carro, y Google quita lo que hable de carros."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Quitar lo que no quieres",
+     "lines": [
+      "$ jaguar velocidad -carro",
+      "# el - va pegado a la palabra",
+      "✓ fuera los resultados de carros",
+      "✓ quedan los del animal"
+     ],
+     "cps": 22,
+     "at": 0.2,
+     "progress": "Filtrando resultados"
+    },
+    {
+     "type": "badge",
+     "text": "#2 Signo menos",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "-carro",
+      "Sin espacio",
+      "Menos basura"
+     ],
+     "ats": [
+      "s1+1.4",
+      "s1+2.4",
+      "s1+3.4"
+     ],
+     "colors": [
+      "b",
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Número tres: site, dos puntos, y la página.",
+    "Así buscas solo dentro de esa web, como YouTube."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Buscador",
+     "url": "site:youtube.com gatos",
+     "heading": "Solo de esa web",
+     "items": [
+      "Todo viene de youtube.com",
+      "Sin espacio tras los dos puntos"
+     ],
+     "item_at": [
+      "s1+0.8",
+      "s1+2.0"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 640,
+     "prefix": ""
+    },
+    {
+     "type": "badge",
+     "text": "#3 site:",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "site:",
+      "youtube.com",
+      "Una sola web"
+     ],
+     "ats": [
+      1.0,
+      2.6,
+      "s1+1.4"
+     ],
+     "colors": [
+      "c",
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y de regalo: filetype, dos puntos, pdf.",
+    "Te trae solo documentos en PDF."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "filetype:pdf",
+     "name": "docs",
+     "size": 280,
+     "caption": "Solo archivos PDF",
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "BONUS: solo PDF",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "filetype:pdf",
+      "Guías",
+      "Manuales"
+     ],
+     "ats": [
+      1.2,
+      "s1+0.4",
+      "s1+1.0"
+     ],
+     "colors": [
+      "d",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Cuál no conocías? Cuéntamelo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Cuál no sabías?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
