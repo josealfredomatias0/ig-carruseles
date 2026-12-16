@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Empiezas hoy… o esperas al 1 de enero?", "¿Empiezas hoy, o esperas al uno de enero?"], ["Tu respuesta dice mucho.", "Tu respuesta dice mucho."]],
+   "elements": [
+    {"type":"big","text":"1 ENE","size":240,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"¿o empiezas HOY?","size":100,"color":"white","hl":["hoy"],"at":0},
+    {"type":"text","text":"tu respuesta dice mucho","size":64,"color":"grey","at":"s1"}
+   ]},
+  {"say": [["Investigadores de Wharton lo llamaron: efecto nuevo comienzo.", "Investigadores de Guárton lo llamaron: efecto nuevo comienzo."], ["Las búsquedas de 'dieta' suben al empezar la semana, el mes y el año.", "Las búsquedas de dieta suben al empezar la semana, el mes, y el año."]],
+   "elements": [
+    {"type":"icon","name":"magnifier","size":250,"color":"a","at":0},
+    {"type":"text","text":"Efecto NUEVO COMIENZO","size":88,"color":"white","hl":["nuevo","comienzo"],"at":"s0+0.8"},
+    {"type":"list","items":["Lunes","Día 1 del mes","1 de enero"],"size":70,"step":0.4,"at":"s1+1.0"}
+   ]},
+  {"say": [["Un calendario nuevo te da ganas.", "Un calendario nuevo te da ganas."], ["Pero aquí viene lo duro: las ganas no hacen el trabajo.", "Pero aquí viene lo duro: las ganas no hacen el trabajo."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"c","at":0},
+    {"type":"big","text":"GANAS","size":220,"color":"c","at":"s0+0.8"},
+    {"type":"text","text":"no hacen el trabajo","size":90,"color":"b","hl":["trabajo"],"at":"s1+1.4"}
+   ]},
+  {"say": [["Si empiezas hoy, llegas a enero con ventaja…", "Si empiezas hoy, llegas a enero con ventaja."], ["no con promesas.", "No con promesas."]],
+   "elements": [
+    {"type":"icon","name":"rocket","size":260,"color":"a","at":0},
+    {"type":"text","text":"llegas a enero con VENTAJA","size":90,"color":"white","hl":["ventaja"],"at":"s0+0.6"},
+    {"type":"text","text":"no con promesas","size":80,"color":"b","at":"s1"}
+   ]},
+  {"say": [["Enero no te va a cambiar. Lo que hagas hoy, sí.", "Enero no te va a cambiar. Lo que hagas hoy, sí."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"d","at":0},
+    {"type":"text","text":"Enero no te cambia.","size":86,"color":"white","at":0.2},
+    {"type":"big","text":"HOY","size":250,"color":"d","shake":true,"at":"s0+1.6"}
+   ]},
+  {"say": [["Escribe abajo: hoy o enero.", "Escribe abajo: hoy, o enero."], ["¿Empiezas hoy… o esperas al 1 de enero?", "¿Empiezas hoy, o esperas al uno de enero?"]],
+   "elements": [
+    {"type":"icon","name":"question","size":250,"color":"yellow","at":0},
+    {"type":"chips","pieces":["HOY","ENERO"],"size":80,"at":0.3},
+    {"type":"text","text":"Escribe tu respuesta abajo","size":64,"color":"white","hl":["abajo"],"at":"s0"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
