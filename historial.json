@@ -1133,5 +1133,40 @@
   "elevenlabs_flow_id": "N5syPGgJi31qQvfibGnc",
   "metricool_post_id": "470213544",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-16",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Ola de hackeos con IA (Reuters, 14 dic.): NASA, Departamento de Energía, Oficina de Patentes y casi 80 agencias federales, estatales y locales de EE. UU. vulneradas por una falla de Microsoft IIS (parche del 8 dic.; explotada en menos de un día); en la NASA se llevaron credenciales y archivos de correo; SOCRadar: la IA hace a los atacantes hasta 100 veces más rápidos; autoría sin confirmar; consejo: actualizar celular y computadora y activar verificación en dos pasos",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "hackeo",
+   "IA",
+   "NASA",
+   "Microsoft IIS",
+   "Reuters",
+   "SOCRadar",
+   "actualizaciones",
+   "verificación en dos pasos"
+  ],
+  "datos_curiosos": [
+   "Los hackers se delataron al dejar sus datos expuestos en internet",
+   "Firmas de seguridad hablan de más de 300 posibles víctimas",
+   "Usaron un agente de IA que hacía casi una tarea por minuto (Infrawatch)"
+  ],
+  "fuentes": [
+   "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
+   "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
+   "https://www.latintimes.com/ai-hackers-exploit-microsoft-iis-flaw-government-agencies-602702",
+   "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+   "https://www.businesstoday.in/technology/news/story/ai-assisted-hackers-exploit-microsoft-iis-flaw-to-target-nasa-and-other-80-us-government-agencies-report-573309-2026-12-15"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "WxuZjiAJgqf5OypYwBUK",
+  "metricool_post_id": 470882465,
+  "formato": "reel"
  }
 ]
