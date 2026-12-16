@@ -1,0 +1,77 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Te imaginas estudiar en Suecia sin pagar la matrícula?",
+            "¿Te imaginas estudiar en Suecia, sin pagar la matrícula?"]],
+   "elements": [
+    {"type":"text","text":"Estudia en Suecia","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":230,"color":"d","at":1.2},
+    {"type":"text","text":"matrícula cubierta","size":64,"weight":"bold","color":"white","at":2.0}
+   ]
+  },
+  {
+   "say": [["La Universidad de Gotemburgo ofrece la beca Axel Adler",
+            "La Universidad de Gotemburgo, ofrece la beca Áxel Ádler,"],
+           ["para estudiantes que pagan matrícula en Suecia.",
+            "para estudiantes que pagan matrícula en Suecia."]],
+   "elements": [
+    {"type":"text","text":"Universidad de","size":60,"color":"white","at":0},
+    {"type":"text","text":"Gotemburgo","size":130,"weight":"bold","color":"a","at":0.3},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Beca Axel Adler 2027","size":76,"weight":"bold","color":"yellow","at":1.6}
+   ]
+  },
+  {
+   "say": [["Cubre el cien por ciento de la matrícula de todo el programa,",
+            "Cubre el cien por ciento de la matrícula, de todo el programa,"],
+           ["de maestría o de grado, en el campus de Gotemburgo.",
+            "de maestría o de grado, en el campus de Gotemburgo."]],
+   "elements": [
+    {"type":"big","text":"100%","size":230,"color":"d","at":0.5},
+    {"type":"text","text":"de la matrícula","size":64,"weight":"bold","color":"white","at":1.2},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["Maestría","Grado"],"at":"s1"},
+    {"type":"text","text":"No cubre gastos de vida","size":50,"weight":"med","color":"grey","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["No cubre gastos de vida. Para optar, aplica al programa",
+            "No cubre gastos de vida. Para optar, aplica al programa,"],
+           ["con Gotemburgo como primera opción, y envía tu currículum y carta de motivación.",
+            "con Gotemburgo como primera opción, y envía tu currículum, y carta de motivación."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Pagar matrícula en Suecia","Gotemburgo como 1ra opción","Programa presencial","CV y carta de motivación"],"size":54,"step":1.0,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Ojo: la solicitud al programa cierra el quince de enero de 2027.",
+            "Ojo: la solicitud al programa, cierra el quince de enero, de dos mil veintisiete."],
+           ["Luego te invitan a pedir la beca, del diez de febrero al ocho de marzo.",
+            "Luego te invitan a pedir la beca, del diez de febrero, al ocho de marzo."]],
+   "elements": [
+    {"type":"text","text":"Aplica al programa hasta","size":60,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ENE","size":220,"color":"b","at":1.6},
+    {"type":"text","text":"Solicitud de beca","size":60,"weight":"bold","color":"white","at":"s1"},
+    {"type":"text","text":"10 FEB - 8 MAR 2027","size":80,"weight":"bold","color":"yellow","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
