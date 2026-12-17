@@ -1237,5 +1237,39 @@
   "elevenlabs_flow_id": "0y0J6aSch5ZUevjnp4SV",
   "metricool_post_id": "472561569",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-17",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "como_funciona",
+  "tema": "Cómo funciona Face ID: una luz infrarroja ilumina la cara (funciona a oscuras) y un proyector lanza más de 30,000 puntos invisibles; una cámara infrarroja los lee y arma un mapa en 3D, por eso una foto plana no lo engaña; probabilidad de que un extraño lo desbloquee: menos de 1 en 1,000,000 (Touch ID: 1 en 50,000); los datos de la cara no salen del iPhone (no van a iCloud ni a Apple); menos seguro con gemelos, hermanos parecidos y niños menores de 13: usar código",
+  "categoria": "cómo funciona / seguridad del celular",
+  "palabras_clave": [
+   "face id",
+   "iphone",
+   "reconocimiento facial",
+   "infrarrojo",
+   "mapa 3d",
+   "seguridad"
+  ],
+  "datos_curiosos": [
+   "Más de 30,000 puntos infrarrojos invisibles",
+   "Funciona en total oscuridad",
+   "1 en 1,000,000 con Face ID vs 1 en 50,000 con huella",
+   "Una foto 2D no tiene profundidad y no lo engaña",
+   "La cara nunca sale del iPhone ni va a iCloud"
+  ],
+  "fuentes": [
+   "https://support.apple.com/102381",
+   "https://www.macrumors.com/2017/09/13/how-iphone-x-face-id-works/",
+   "https://www.popsci.com/apple-face-ID/",
+   "https://www.computerworld.com/article/3235140/apple-ios/apples-face-id-the-iphone-xs-facial-recognition-tech-explained.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "88Ejf4UNzFaDqW4OoVM2",
+  "metricool_post_id": 473566390,
+  "formato": "reel"
  }
 ]
