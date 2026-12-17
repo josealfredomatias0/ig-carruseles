@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Deja de decir \"yo\" cuando te hablas.", "Deja de decir yo, cuando te hablas."], ["Te está saboteando.", "Te está saboteando."]],
+   "elements": [
+    {"type":"big","text":"\"YO\"","size":250,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"te está saboteando","size":90,"color":"white","hl":["saboteando"],"at":0}
+   ]},
+  {"say": [["En la Universidad de Michigan, pusieron a gente a dar un discurso…", "En la Universidad de Míchigan, pusieron a gente a dar un discurso."], ["con solo cinco minutos para prepararse.", "con solo cinco minutos para prepararse."]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"a","at":0},
+    {"type":"text","text":"Un discurso","size":100,"color":"white","at":"s0+1.5"},
+    {"type":"big","count_to":5,"suffix":" MIN","size":220,"color":"a","at":"s1"}
+   ]},
+  {"say": [["Unos se hablaban así: \"yo no puedo\".", "Unos se hablaban así: yo no puedo."], ["Otros, con su nombre: \"tú puedes, Juan\".", "Otros, con su nombre: tú puedes, Juan."], ["¿Adivina quién lo hizo mejor?", "¿Adivina quién lo hizo mejor?"]],
+   "elements": [
+    {"type":"text","text":"\"Yo no puedo\"","size":100,"color":"b","at":"s0"},
+    {"type":"text","text":"\"Tú puedes, Juan\"","size":100,"color":"d","hl":["juan"],"at":"s1"},
+    {"type":"icon","name":"question","size":260,"color":"yellow","at":"s2"}
+   ]},
+  {"say": [["Los que usaron su nombre: menos ansiedad.", "Los que usaron su nombre: menos ansiedad."], ["Y los jueces dijeron que hablaron mejor.", "Y los jueces dijeron que hablaron mejor."]],
+   "elements": [
+    {"type":"icon","name":"cup","size":260,"color":"yellow","at":0},
+    {"type":"list","items":["Menos ansiedad","Mejor discurso"],"size":80,"step":0.35,"at":"s0+0.6"}
+   ]},
+  {"say": [["Háblate como le hablarías a un amigo.", "Háblate como le hablarías a un amigo."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":260,"color":"c","at":0},
+    {"type":"text","text":"Háblate como","size":110,"color":"white","at":"s0"},
+    {"type":"text","text":"a un amigo","size":130,"color":"d","hl":["amigo"],"at":"s0+0.8"}
+   ]},
+  {"say": [["Cuando fallas, ¿cómo te hablas? Dilo en una palabra.", "Cuando fallas, ¿cómo te hablas? Dilo en una palabra."], ["Porque la voz que más escuchas… es la tuya.", "Porque la voz que más escuchas, es la tuya."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":250,"color":"b","at":0},
+    {"type":"text","text":"¿Cómo te hablas?","size":110,"color":"white","hl":["hablas"],"at":0.2},
+    {"type":"text","text":"Una palabra abajo","size":72,"color":"yellow","at":"s0+1.8"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
