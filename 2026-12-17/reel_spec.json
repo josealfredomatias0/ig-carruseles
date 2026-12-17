@@ -1,0 +1,323 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-17/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Cuatro estados de Estados Unidos demandaron a OpenAI, Google, Meta y Anthropic.",
+    "Quieren frenar la IA más peligrosa."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Demanda contra la IA",
+     "name": "gavel",
+     "caption": "4 estados vs. 9 empresas",
+     "size": 300,
+     "at": 0.0
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: DEMANDAN A LA IA",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "OpenAI",
+      "Google",
+      "Meta",
+      "Anthropic"
+     ],
+     "ats": [
+      1.6,
+      2.3,
+      2.9,
+      3.6
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Fue este miércoles.",
+    "Kentucky, New Hampshire, Nuevo México y Rhode Island acusan a nueve empresas."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Demanda · 16 dic.",
+     "count_from": 0,
+     "count_to": 9,
+     "text": "9",
+     "label": "empresas de IA demandadas",
+     "bar": 90,
+     "bar_at": 1.8,
+     "size": 320,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "4 estados",
+      "9 empresas",
+      "Miércoles 16"
+     ],
+     "ats": [
+      "s1",
+      "s1+1.2",
+      "s1+2.2"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Cinco son de Estados Unidos, como SpaceX.",
+    "Y cuatro son chinas, como DeepSeek."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Lista de demandadas",
+     "heading": "Las 9 empresas",
+     "items": [
+      "EE. UU.: OpenAI, Meta",
+      "Google, Anthropic, SpaceX",
+      "China: DeepSeek, Alibaba",
+      "Moonshot AI y Z.ai"
+     ],
+     "item_at": [
+      0.6,
+      1.6,
+      "s1+0.2",
+      "s1+1.0"
+     ],
+     "input": false,
+     "min_h": 560,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿A quiénes?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "5 de EE. UU.",
+      "4 de China"
+     ],
+     "ats": [
+      0.6,
+      "s1+0.2"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Piden a un juez pausar los modelos nuevos de alto riesgo.",
+    "Hasta que monitores independientes digan que son seguros."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Lo que piden",
+     "rows": [
+      {
+       "name": "Pausa a modelos nuevos",
+       "letter": "1",
+       "color": "a"
+      },
+      {
+       "name": "Solo los de alto riesgo",
+       "letter": "2",
+       "color": "c"
+      },
+      {
+       "name": "Monitor independiente",
+       "letter": "3",
+       "color": "b"
+      }
+     ],
+     "step": 1.5,
+     "t0": 1.0,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué piden?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Pausa",
+      "Alto riesgo",
+      "Monitores"
+     ],
+     "ats": [
+      0.8,
+      2.4,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La llaman una actividad ultrapeligrosa.",
+    "Y dicen que juegan a la ruleta rusa con la vida de la gente."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "La demanda dice",
+     "name": "flame",
+     "caption": "Actividad ultrapeligrosa",
+     "size": 300,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ultrapeligrosa",
+      "Ruleta rusa"
+     ],
+     "ats": [
+      1.0,
+      "s1+1.4"
+     ],
+     "colors": [
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ahora decide un juez federal.",
+    "Por ahora nada cambia para ti: es una demanda, no una prohibición."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "¿Qué sigue?",
+     "name": "scales",
+     "caption": "Decide un juez federal",
+     "size": 300,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué sigue?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Juez federal",
+      "Aún no cambia",
+      "No es prohibición"
+     ],
+     "ats": [
+      1.0,
+      "s1+0.6",
+      "s1+2.2"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú qué crees: frenar la IA o dejarla avanzar?",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Frenar o no?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": 2.6,
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

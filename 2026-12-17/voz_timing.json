@@ -1,0 +1,663 @@
+[
+ {
+  "dur": 8.88,
+  "node": "RPAMXFMoZP0lCsy99K3P",
+  "gen": "85N3XCKih1WHrxm26JGV",
+  "credits": 57.5,
+  "words": [
+   {
+    "text": "Cuatro",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "estados",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "de",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "Estados",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "Unidos",
+    "start": 1.28,
+    "end": 1.68
+   },
+   {
+    "text": "demandaron",
+    "start": 1.84,
+    "end": 2.4
+   },
+   {
+    "text": "a",
+    "start": 2.44,
+    "end": 2.48
+   },
+   {
+    "text": "OpenAI,",
+    "start": 2.64,
+    "end": 3.6
+   },
+   {
+    "text": "Google,",
+    "start": 3.68,
+    "end": 4.32
+   },
+   {
+    "text": "Meta",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "y",
+    "start": 4.96,
+    "end": 5
+   },
+   {
+    "text": "Anthropic.",
+    "start": 5.04,
+    "end": 5.76
+   },
+   {
+    "text": "Quieren",
+    "start": 6.24,
+    "end": 6.48
+   },
+   {
+    "text": "frenar",
+    "start": 6.56,
+    "end": 6.88
+   },
+   {
+    "text": "la",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "IA",
+    "start": 7.2,
+    "end": 7.52
+   },
+   {
+    "text": "más",
+    "start": 7.68,
+    "end": 7.84
+   },
+   {
+    "text": "peligrosa.",
+    "start": 7.92,
+    "end": 8.88
+   }
+  ]
+ },
+ {
+  "dur": 7.2,
+  "node": "RXlSlA1GCcwBcRQksynb",
+  "gen": "ioW0NtEBq7lBTw3SBNsD",
+  "credits": 48.5,
+  "words": [
+   {
+    "text": "Fue",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "este",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "miércoles.",
+    "start": 0.56,
+    "end": 1.32
+   },
+   {
+    "text": "Kentucky,",
+    "start": 1.52,
+    "end": 2.32
+   },
+   {
+    "text": "New",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "Hampshire,",
+    "start": 2.52,
+    "end": 3.2
+   },
+   {
+    "text": "Nuevo",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "México",
+    "start": 3.52,
+    "end": 4
+   },
+   {
+    "text": "y",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "Rhode",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "Island",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "text": "acusan",
+    "start": 5.2,
+    "end": 5.68
+   },
+   {
+    "text": "a",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "nueve",
+    "start": 5.92,
+    "end": 6.24
+   },
+   {
+    "text": "empresas.",
+    "start": 6.36,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "dur": 6.32,
+  "node": "ZpJXMRMioTtC90d21uPn",
+  "gen": "IOPk5oWpNLVgghQE5Swl",
+  "credits": 38.5,
+  "words": [
+   {
+    "text": "Cinco",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "son",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "de",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "Estados",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "Unidos,",
+    "start": 1.28,
+    "end": 1.92
+   },
+   {
+    "text": "como",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "SpaceX.",
+    "start": 2.32,
+    "end": 3.12
+   },
+   {
+    "text": "Y",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "cuatro",
+    "start": 3.68,
+    "end": 4
+   },
+   {
+    "text": "son",
+    "start": 4.16,
+    "end": 4.32
+   },
+   {
+    "text": "chinas,",
+    "start": 4.4,
+    "end": 5.04
+   },
+   {
+    "text": "como",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "text": "DeepSeek.",
+    "start": 5.52,
+    "end": 6.32
+   }
+  ]
+ },
+ {
+  "dur": 7.2,
+  "node": "aumu3NnTzn40xsASKa4P",
+  "gen": "8gv2se956SYbnjV83zUN",
+  "credits": 57.5,
+  "words": [
+   {
+    "text": "Piden",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "a",
+    "start": 0.36,
+    "end": 0.4
+   },
+   {
+    "text": "un",
+    "start": 0.44,
+    "end": 0.48
+   },
+   {
+    "text": "juez",
+    "start": 0.56,
+    "end": 0.88
+   },
+   {
+    "text": "pausar",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "los",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "modelos",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "nuevos",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "de",
+    "start": 2.44,
+    "end": 2.48
+   },
+   {
+    "text": "alto",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "text": "riesgo.",
+    "start": 2.88,
+    "end": 3.36
+   },
+   {
+    "text": "Hasta",
+    "start": 3.76,
+    "end": 4
+   },
+   {
+    "text": "que",
+    "start": 4.04,
+    "end": 4.08
+   },
+   {
+    "text": "monitores",
+    "start": 4.16,
+    "end": 4.64
+   },
+   {
+    "text": "independientes",
+    "start": 4.72,
+    "end": 5.6
+   },
+   {
+    "text": "digan",
+    "start": 5.68,
+    "end": 6
+   },
+   {
+    "text": "que",
+    "start": 6.04,
+    "end": 6.08
+   },
+   {
+    "text": "son",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "seguros.",
+    "start": 6.4,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "dur": 6.72,
+  "node": "eNgmV077wCbp8ZGgk3VH",
+  "gen": "QcTmFdgOPn39IlSKi6Qd",
+  "credits": 50,
+  "words": [
+   {
+    "text": "La",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "llaman",
+    "start": 0.2,
+    "end": 0.56
+   },
+   {
+    "text": "una",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "actividad",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "ultrapeligrosa.",
+    "start": 1.6,
+    "end": 2.92
+   },
+   {
+    "text": "Y",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "dicen",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "que",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "juegan",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "text": "a",
+    "start": 4.16,
+    "end": 4.2
+   },
+   {
+    "text": "la",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "ruleta",
+    "start": 4.44,
+    "end": 4.72
+   },
+   {
+    "text": "rusa",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "con",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "la",
+    "start": 5.36,
+    "end": 5.44
+   },
+   {
+    "text": "vida",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "text": "de",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "la",
+    "start": 5.96,
+    "end": 6
+   },
+   {
+    "text": "gente.",
+    "start": 6.08,
+    "end": 6.72
+   }
+  ]
+ },
+ {
+  "dur": 7.12,
+  "node": "BYMDjRILHFlDiXKjAmBx",
+  "gen": "6LlPvj5iwyeg02uxE3v0",
+  "credits": 48,
+  "words": [
+   {
+    "text": "Ahora",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "decide",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "un",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "juez",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "federal.",
+    "start": 1.36,
+    "end": 2.24
+   },
+   {
+    "text": "Por",
+    "start": 2.28,
+    "end": 2.32
+   },
+   {
+    "text": "ahora",
+    "start": 2.4,
+    "end": 2.8
+   },
+   {
+    "text": "nada",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "cambia",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "para",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "ti:",
+    "start": 3.84,
+    "end": 4.4
+   },
+   {
+    "text": "es",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "una",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "demanda,",
+    "start": 4.8,
+    "end": 5.6
+   },
+   {
+    "text": "no",
+    "start": 5.68,
+    "end": 5.92
+   },
+   {
+    "text": "una",
+    "start": 6.0,
+    "end": 6.08
+   },
+   {
+    "text": "prohibición.",
+    "start": 6.16,
+    "end": 7.12
+   }
+  ]
+ },
+ {
+  "dur": 7.84,
+  "node": "yoBbpfteVJ9DnWMDK0xV",
+  "gen": "43884utCn6DHkm5X7fVj",
+  "credits": 58.5,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "qué",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "crees:",
+    "start": 0.32,
+    "end": 1.04
+   },
+   {
+    "text": "frenar",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "la",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "IA",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "o",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "dejarla",
+    "start": 2.4,
+    "end": 2.72
+   },
+   {
+    "text": "avanzar?",
+    "start": 2.76,
+    "end": 3.76
+   },
+   {
+    "text": "Sígueme",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "para",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "enterarte",
+    "start": 4.44,
+    "end": 4.8
+   },
+   {
+    "text": "de",
+    "start": 4.84,
+    "end": 4.88
+   },
+   {
+    "text": "lo",
+    "start": 4.96,
+    "end": 5.04
+   },
+   {
+    "text": "más",
+    "start": 5.12,
+    "end": 5.28
+   },
+   {
+    "text": "importante",
+    "start": 5.36,
+    "end": 5.92
+   },
+   {
+    "text": "de",
+    "start": 5.96,
+    "end": 6.0
+   },
+   {
+    "text": "tecnología",
+    "start": 6.08,
+    "end": 6.72
+   },
+   {
+    "text": "cada",
+    "start": 6.88,
+    "end": 7.12
+   },
+   {
+    "text": "mañana.",
+    "start": 7.2,
+    "end": 7.84
+   }
+  ]
+ }
+]
