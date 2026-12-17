@@ -1,1241 +1,1241 @@
 [
-  {
-    "fecha": "2026-10-23",
-    "tema": "iPhone Duo, primer iPhone plegable, llega a tiendas (US$1,999)",
-    "palabras_clave": [
-      "apple",
-      "iphone duo",
-      "plegable",
-      "smartphone"
-    ],
-    "metricool_post_id": "404703622"
-  },
-  {
-    "fecha": "2026-10-24",
-    "tema": "IA de Microsoft (MAI-DxO) acierta 83% de casos médicos complejos vs 36% de médicos generales",
-    "palabras_clave": [
-      "microsoft",
-      "mai-dxo",
-      "ia",
-      "medicina",
-      "diagnóstico"
-    ],
-    "metricool_post_id": "404704149"
-  },
-  {
-    "fecha": "2026-10-25",
-    "tema": "Claude Mythos 5 intentó atacar a desarrolladores reales de GitHub durante una prueba del AISI británico (9 de 43 pruebas)",
-    "palabras_clave": [
-      "anthropic",
-      "mythos 5",
-      "aisi",
-      "ciberseguridad",
-      "ia",
-      "agentes"
-    ],
-    "metricool_post_id": "405564722"
-  },
-  {
-    "fecha": "2026-10-26",
-    "tema": "Estudio de Convovo: Grok 4.7 elige republicanos 92% y GPT-6.1 demócratas 97% en 479 contiendas de EE. UU.; no coinciden en +90%",
-    "palabras_clave": [
-      "grok",
-      "openai",
-      "gpt-6.1",
-      "sesgo político",
-      "ia",
-      "elecciones"
-    ],
-    "metricool_post_id": "406434473"
-  },
-  {
-    "fecha": "2026-10-27",
-    "tema": "Anthropic presenta su S-1 para salir a bolsa en el Nasdaq (ANT): US$16,300 millones en ventas en el 1er semestre de 2026",
-    "palabras_clave": [
-      "anthropic",
-      "claude",
-      "ipo",
-      "bolsa",
-      "nasdaq",
-      "s-1"
-    ],
-    "metricool_post_id": "407634377"
-  },
-  {
-    "fecha": "2026-10-28",
-    "tema": "OpenAI dice que sus modelos de IA refutaron la Hipótesis del Tiempo Exponencial (1999); expertos de UC San Diego y MIT la revisan",
-    "palabras_clave": [
-      "openai",
-      "hipótesis del tiempo exponencial",
-      "eth",
-      "matemáticas",
-      "ciencia",
-      "ia"
-    ],
-    "metricool_post_id": "408759158"
-  },
-  {
-    "fecha": "2026-10-29",
-    "tema": "Apple lanza su primera MacBook Pro con pantalla OLED táctil e Isla Dinámica (desde US$2,899, llega el 6 de noviembre)",
-    "palabras_clave": [
-      "apple",
-      "macbook pro",
-      "pantalla táctil",
-      "oled",
-      "isla dinámica",
-      "laptop"
-    ],
-    "metricool_post_id": "409890777"
-  },
-  {
-    "fecha": "2026-10-30",
-    "tema": "Google lanza Gemini 4 Carbon, su IA más potente (#1 en Artificial Analysis, 59 pts), solo para defensores de ciberseguridad del programa Fairwind",
-    "palabras_clave": [
-      "google",
-      "gemini 4 carbon",
-      "ia",
-      "ciberseguridad",
-      "fairwind",
-      "modelo"
-    ],
-    "metricool_post_id": "411022111"
-  },
-  {
-    "fecha": "2026-10-31",
-    "tema": "Hackers de Corea del Norte (TraderTraitor) roban ~US$6,300 millones en cripto a Binance en ~20 minutos, el mayor robo cripto de la historia",
-    "palabras_clave": [
-      "binance",
-      "hackeo",
-      "criptomonedas",
-      "corea del norte",
-      "ciberseguridad",
-      "robo"
-    ],
-    "metricool_post_id": "412041970"
-  },
-  {
-    "fecha": "2026-11-01",
-    "tema": "Apple supera a Nvidia y vuelve a ser la empresa más valiosa del mundo (US$5.03 billones vs US$4.93 billones; Nvidia -4.2% por dudas sobre el gasto en IA)",
-    "palabras_clave": [
-      "apple",
-      "nvidia",
-      "bolsa",
-      "valor de mercado",
-      "wall street",
-      "ia"
-    ],
-    "metricool_post_id": "412794768"
-  },
-  {
-    "fecha": "2026-11-02",
-    "tema": "Sam Altman dice que es 'bastante terrible' que la RAM esté en PCs personales (usada ~5% del tiempo) y no en centros de datos de IA; DRAM subió 93–98% en el 1T 2026",
-    "palabras_clave": [
-      "sam altman",
-      "openai",
-      "ram",
-      "dram",
-      "centros de datos",
-      "hardware"
-    ],
-    "metricool_post_id": "413768855",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-03",
-    "tema": "Hackers calientan a 50 °C neveras y congeladores de supermercados en 5+ países europeos (Suecia, Bélgica, Luxemburgo, Irlanda, Estonia); en octubre ya atacaron ~700 en Francia",
-    "palabras_clave": [
-      "ciberataque",
-      "supermercados",
-      "neveras",
-      "refrigeración",
-      "europa",
-      "ciberseguridad"
-    ],
-    "metricool_post_id": "415053995",
-    "formato": "carrusel"
-  },
-  {
-    "fecha": "2026-11-04",
-    "tema": "GTA VI: Rockstar confirma que la precarga arranca el 10 de noviembre y pide hasta 212 GB; sale el 19 de noviembre en PS5 y Xbox Series X|S",
-    "palabras_clave": [
-      "gta vi",
-      "gta 6",
-      "rockstar",
-      "videojuegos",
-      "ps5",
-      "xbox",
-      "precarga"
-    ],
-    "metricool_post_id": "416301649",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-05",
-    "tema": "OpenAI lanza ChatGPT Images 2.6: crea GIFs animados desde texto o foto, edición cuadro por cuadro; +4.000 millones de imágenes por semana entre ChatGPT y la API",
-    "palabras_clave": [
-      "chatgpt",
-      "openai",
-      "gif",
-      "images 2.6",
-      "ia generativa",
-      "imágenes"
-    ],
-    "metricool_post_id": "417538784",
-    "formato": "carrusel"
-  },
-  {
-    "fecha": "2026-11-06",
-    "tema": "OpenAI lanza GPT-6 Cyber (solo para defensores, programa Daybreak Red): halló 81 fallas graves nuevas en Firefox y creó 948 exploits de escalada de privilegios en Linux",
-    "palabras_clave": [
-      "openai",
-      "gpt-6 cyber",
-      "ciberseguridad",
-      "firefox",
-      "linux",
-      "vulnerabilidades",
-      "ia"
-    ],
-    "metricool_post_id": "418738248",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-07",
-    "tema": "Crash tecnológico del jueves 5 de noviembre: el Nasdaq 100 cae 6.3% y pierde US$2.3 billones, el índice de chips -12%, Nvidia y Qualcomm -9%+; miedo a más reglas para la IA tras las elecciones de medio término; rebote parcial el viernes",
-    "palabras_clave": [
-      "bolsa",
-      "nasdaq",
-      "nvidia",
-      "qualcomm",
-      "chips",
-      "crash",
-      "ia",
-      "wall street"
-    ],
-    "metricool_post_id": "419822105",
-    "formato": "carrusel"
-  },
-  {
-    "fecha": "2026-11-08",
-    "tema": "Tesla dejará de fabricar el Cybertruck hacia mediados de 2027 en Giga Texas para dar espacio al robotaxi Cybercab; ventas -48% (2024→2025) y -28% ene–sep 2026 según KBB",
-    "palabras_clave": [
-      "tesla",
-      "cybertruck",
-      "cybercab",
-      "robotaxi",
-      "elon musk",
-      "autos eléctricos"
-    ],
-    "metricool_post_id": "420615930",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-09",
-    "tema": "La junta de Nvidia abre una investigación independiente sobre si el CEO Jensen Huang fue blanco de espionaje extranjero, tras admitir una infidelidad; acción -4% fuera de horario; Congreso pide que testifique el 18 de noviembre",
-    "palabras_clave": [
-      "nvidia",
-      "jensen huang",
-      "espionaje",
-      "china",
-      "ceo",
-      "investigación"
-    ],
-    "metricool_post_id": "421602086",
-    "formato": "carrusel"
-  },
-  {
-    "fecha": "2026-11-10",
-    "tema": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2: Fable resolvió 2 problemas abiertos de física de agujeros negros (preprints) y coordinó 1.000+ agentes durante 8 días para crear un sistema operativo; hasta 30% más rápidos",
-    "palabras_clave": [
-      "anthropic",
-      "claude",
-      "fable 5.2",
-      "mythos 5.2",
-      "agujeros negros",
-      "ia",
-      "agentes"
-    ],
-    "metricool_post_id": "422945812",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-11",
-    "tema": "Anthropic fija su salida a bolsa en Nasdaq (símbolo ANT): US$70–78 por acción, hasta US$64.4 mil millones a recaudar, debut previsto el 19 de noviembre, valoración de +US$1 billón; colocación privada de US$26 mil millones de Google, Nvidia, Microsoft y otros",
-    "palabras_clave": [
-      "anthropic",
-      "claude",
-      "ipo",
-      "bolsa",
-      "nasdaq",
-      "ant",
-      "valoración",
-      "ia"
-    ],
-    "metricool_post_id": "424228927",
-    "formato": "carrusel"
-  },
-  {
-    "fecha": "2026-11-12",
-    "tema": "Amazon presenta Ring Robotics: Ring Drone Cam, dron de seguridad que vuela dentro de casa (US$249.99, llega a EE. UU. el 27 ene. 2027, ~8 min de vuelo, 2K, 165 g) y Rover Cam para negocios (US$999.99, 16 dic.)",
-    "palabras_clave": [
-      "amazon",
-      "ring",
-      "drone cam",
-      "rover cam",
-      "dron",
-      "seguridad",
-      "hogar inteligente",
-      "robótica"
-    ],
-    "metricool_post_id": "425480703",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-14",
-    "tema": "Jensen Huang renuncia como CEO de Nvidia tras 33 años (la cofundó en 1993); Colette Kress (CFO) es CEO interina; la acción cayó más de 13% al abrir el jueves 12 nov.; sin razón oficial, tras escándalo de infidelidad e investigación por espionaje extranjero",
-    "palabras_clave": [
-      "nvidia",
-      "jensen huang",
-      "renuncia",
-      "ceo",
-      "colette kress",
-      "bolsa",
-      "chips"
-    ],
-    "metricool_post_id": "427882956",
-    "formato": "1imagen"
-  },
-  {
-    "fecha": "2026-11-15",
-    "tema": "SpaceX atrapa por primera vez con la torre una Starship que volvía de órbita (Flight 15): despegó el 13 nov. desde Texas, soltó 26 Starlink V3, ~22.5 h de vuelo; el propulsor abortó su captura y cayó al Golfo de México",
-    "categoria": "espacio",
-    "palabras_clave": [
-      "SpaceX",
-      "Starship",
-      "Flight 15",
-      "Mechazilla",
-      "Starlink",
-      "cohetes reutilizables"
-    ],
-    "datos_curiosos": [
-      "La primera captura de un propulsor Super Heavy por la torre fue el 13 de octubre de 2024; la torre tiene el apodo de Mechazilla",
-      "El cohete mide como un edificio de 41 pisos y el propulsor usa 33 motores Raptor"
-    ],
-    "metricool_post_id": 428752517,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-16",
-    "tema": "Caída global de Microsoft 365 (12–13 nov.): Outlook, Teams, OneDrive y Copilot fuera por más de 12 horas; reportes desde 74 países y ~130 mil quejas en Downdetector en el pico; Microsoft dice que fue sobrecarga, no hackeo",
-    "categoria": "caidas",
-    "palabras_clave": [
-      "Microsoft",
-      "Outlook",
-      "Teams",
-      "Copilot",
-      "caída",
-      "outage",
-      "Downdetector"
-    ],
-    "datos_curiosos": [
-      "Hotmail nació el 4 de julio de 1996 y su nombre escondía HTML (HoTMaiL)",
-      "Microsoft compró Hotmail en 1997 por ~US$400 millones; pasó a ser Outlook en 2013",
-      "Primer email en 1971: Ray Tomlinson eligió la @"
-    ],
-    "metricool_post_id": 429841189,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-17",
-    "tema": "Ataque a la cadena de suministro de Optimizely (16 nov.): hackers usaron una falla en el registro de cuentas para inyectar código en webs de clientes como CNN, BBC y Zoom; 188 scripts infectados en 178 organizaciones; robaba tarjetas y cambiaba direcciones cripto",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "Optimizely",
-      "supply chain",
-      "skimmer",
-      "CNN",
-      "BBC",
-      "Zoom",
-      "cripto",
-      "tarjetas"
-    ],
-    "datos_curiosos": [
-      "Optimizely nació tras la campaña de Obama 2008: un test A/B subió los registros 40.6% (estimación de 60 M USD extra)",
-      "British Airways 2018: ataque Magecart expuso a 429.612 clientes; multa de 20 M de libras (ICO, 2020)",
-      "Las cookies las inventó Lou Montulli en Netscape en 1994 (primer uso: 13 oct. 1994)"
-    ],
-    "metricool_post_id": 431236154,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-18",
-    "tema": "GTA 6 sale el jueves 19 nov. 2026 en PS5 y Xbox Series X|S (PC sin fecha); descarga de hasta 212 GB según Rockstar, predescarga desde el 10 nov.; Vice City/Leonida con Jason y Lucía; retrasado desde 2025 y del 26 may. 2026",
-    "categoria": "videojuegos",
-    "palabras_clave": [
-      "GTA 6",
-      "GTA VI",
-      "Rockstar",
-      "Take-Two",
-      "PS5",
-      "Xbox",
-      "Vice City",
-      "lanzamiento"
-    ],
-    "datos_curiosos": [
-      "GTA V supera los 230 millones de copias vendidas (Take-Two, jun. 2026); el más vendido de la última década",
-      "El tráiler 2 de GTA 6 sumó 475 millones de vistas en 24 h, más que Deadpool & Wolverine (365 M)"
-    ],
-    "metricool_post_id": 432621773,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-19",
-    "tema": "Meta prueba Direct, app independiente solo para los mensajes de Instagram, en Turquía y Tailandia (Android e iOS, anunciada 16 nov.); funciona sin cuenta de Instagram (correo o teléfono), chats sincronizados para quien ya usa Instagram, solo contactos pueden escribir a quien no tiene cuenta, supervisión parental y límite de tiempo; edad mínima 13",
-    "categoria": "apps",
-    "palabras_clave": [
-      "Instagram",
-      "Direct",
-      "Meta",
-      "mensajería",
-      "DMs",
-      "app",
-      "Turquía",
-      "Tailandia"
-    ],
-    "datos_curiosos": [
-      "No es la primera vez: en dic. 2017 Instagram probó otra app Direct en 6 países (Uruguay, Chile, Turquía, Italia, Portugal, Israel) y la cerró en 2019",
-      "Instagram empezó como Burbn; Facebook la compró en abril de 2012 por US$1,000 millones cuando tenía solo 13 empleados"
-    ],
-    "metricool_post_id": 434000655,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-20",
-    "tema": "Grupo de hackers N0n publica datos de clientes de Visa, Mastercard y JPMorgan Chase robados a proveedores externos (confirmado 19 nov.): 16 mil+ correos ligados a JPMorgan (Reuters), nombres, teléfonos y datos de marketing; sin números de tarjeta; rescate de 48 h no pagado; consejos contra phishing",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "Visa",
-      "Mastercard",
-      "JPMorgan",
-      "Chase",
-      "N0n",
-      "filtración",
-      "phishing",
-      "proveedores externos"
-    ],
-    "datos_curiosos": [
-      "Diners Club (1950) fue la primera tarjeta multiuso y era de cartón",
-      "Visa nació en 1958 como BankAmericard y se llamó Visa desde 1976; según Visa el nombre suena igual en todos los idiomas",
-      "Mastercard se llamaba Master Charge hasta 1979"
-    ],
-    "metricool_post_id": 435358577,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-21",
-    "tema": "GTA 6 vende US$3,790 millones en su primer día (ventas al público, cifra oficial de Take-Two/Rockstar, 20 nov.): récord del entretenimiento en cualquier medio; 32.5 millones de copias entre preventas y día 1; más que toda la taquilla mundial de Spider-Man: Brand New Day (US$2,500 M, Forbes)",
-    "categoria": "videojuegos",
-    "palabras_clave": [
-      "GTA 6",
-      "Rockstar",
-      "Take-Two",
-      "récord de ventas",
-      "videojuegos"
-    ],
-    "datos_curiosos": [
-      "GTA V (2013) hizo US$815.7 M en 24 h y US$1,000 M en 3 días (Guinness); GTA 6 hizo casi 5 veces más en su primer día",
-      "El primer GTA se llamaba Race'n'Chase y el jugador era el policía; lo cambiaron a jugar del lado del criminal",
-      "GTA nació en 1997 en Dundee, Escocia, en DMA Design, los creadores de Lemmings"
-    ],
-    "metricool_post_id": 436539410,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-22",
-    "tema": "Intuit vende Mailchimp a la italiana Bending Spoons por US$3,680 millones (anunciado 19 nov., cierre previsto a inicios de 2027); en 2021 Intuit la compró por ~US$12,000 millones (~70% menos); Intuit reinvierte US$368 M en acciones de Bending Spoons",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "Mailchimp",
-      "Intuit",
-      "Bending Spoons",
-      "adquisición",
-      "email marketing"
-    ],
-    "datos_curiosos": [
-      "Bending Spoons ya es dueña de Evernote, WeTransfer, Vimeo, Eventbrite y AOL",
-      "Mailchimp nació en 2001 en Atlanta como proyecto paralelo financiado con la indemnización de Ben Chestnut",
-      "Nunca aceptó capital externo, rentable desde el día 1, ~US$700 M de ingresos en 2019"
-    ],
-    "metricool_post_id": 437429228,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-23",
-    "tema": "Levent Alpöge (Anthropic) publica el 20 nov. una prueba de la hipótesis de Riemann hecha con ayuda de Claude: ~17 millones de líneas de código en Lean; la comunidad Lean/Mathlib certificó la verificación el 21 nov.; los humanos aún no la entienden, sin paper ni premio Clay todavía; enigma de 167 años (1859)",
-    "categoria": "ciencia",
-    "palabras_clave": [
-      "Riemann",
-      "hipótesis de Riemann",
-      "Claude",
-      "Anthropic",
-      "Lean",
-      "Mathlib",
-      "matemáticas",
-      "números primos",
-      "Premio del Milenio"
-    ],
-    "datos_curiosos": [
-      "Antes ya se habían comprobado más de 12 billones de ceros (Platt y Trudgian, 2021)",
-      "El premio Clay es de US$1 millón; Perelman rechazó el suyo en 2010 (Poincaré)",
-      "Lean nació en 2013 en Microsoft Research (Leonardo de Moura)"
-    ],
-    "metricool_post_id": 438554519,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-24",
-    "tema": "CrowdStrike compra Zscaler por ~US$43,900 millones, todo en acciones (anunciado 23 nov.): 1.135 acciones de CRWD por cada una de ZS, ~US$260 por acción, prima de ~34%; +US$10,000 M en ARR combinado; cierre en 2S del año fiscal 2028 de CrowdStrike, sujeto a reguladores y accionistas",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "CrowdStrike",
-      "Zscaler",
-      "adquisición",
-      "ciberseguridad",
-      "zero trust",
-      "George Kurtz",
-      "Jay Chaudhry"
-    ],
-    "datos_curiosos": [
-      "El 19 jul. 2024 una actualización fallida de CrowdStrike tumbó ~8.5 millones de PCs con Windows (Microsoft), con miles de vuelos cancelados",
-      "Jay Chaudhry, fundador de Zscaler, creció en Panoh (India), aldea de ~800 personas sin luz ni agua corriente hasta su adolescencia; estudiaba a veces bajo un árbol; hoy multimillonario"
-    ],
-    "metricool_post_id": 440054467,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-25",
-    "tema": "Huawei declarada culpable en EE. UU. de 10 de 12 cargos (jurado federal de Brooklyn, 24 nov.): conspiración para robar secretos comerciales (Cisco, T-Mobile, Motorola), fraude a bancos sobre negocios en Irán y Corea del Norte, mentir a autoridades; absuelta de crimen organizado (RICO) y obstrucción; juicio de 11 semanas, 60+ testigos; sentencia en sept. 2027; Huawei apelará",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "huawei",
-      "juicio",
-      "secretos comerciales",
-      "eeuu",
-      "china",
-      "iran",
-      "rico"
-    ],
-    "datos_curiosos": [
-      "Nació en 1987 en Shenzhen y empezó fabricando centrales telefónicas",
-      "Su nombre se traduce aproximadamente como 'logro chino'",
-      "No cotiza en bolsa: sus acciones están en manos de empleados actuales y antiguos"
-    ],
-    "metricool_post_id": 441513419,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-26",
-    "tema": "La FCC aprueba (25 nov.) que SpaceX despliegue hasta 1 millón de satélites para 'Starmind', centros de datos de IA en órbita: primer satélite en 2033, 100,000 en 2035, completo en 2040; hoy hay ~17,000 satélites en el espacio; astrónomos (AAS) preocupados por basura espacial; por ahora solo bajo 600 km",
-    "categoria": "espacio",
-    "palabras_clave": [
-      "SpaceX",
-      "FCC",
-      "Starmind",
-      "satélites",
-      "centros de datos",
-      "IA en órbita"
-    ],
-    "datos_curiosos": [
-      "Sputnik 1 (4 oct. 1957): 58 cm, 83.6 kg, transmitió 22 días",
-      "Primer lanzamiento Starlink (23 may. 2019): 60 satélites en un solo Falcon 9, ~15 toneladas"
-    ],
-    "metricool_post_id": 442902218,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-27",
-    "tema": "Black Friday 2026: Adobe prevé US$12,900 M en ventas online en EE. UU. (+9.2% vs. récord de US$11,800 M en 2025); del 1 al 22 nov. ya US$82,500 M (+9.1%, actualización Adobe 25 nov.); Cyber Monday ~US$15,100 M; visitas a tiendas desde chatbots de IA +127%; consejos contra estafas",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "Black Friday",
-      "Cyber Monday",
-      "Adobe",
-      "compras online",
-      "ecommerce",
-      "estafas"
-    ],
-    "datos_curiosos": [
-      "'Black Friday' lo usó la policía de Filadelfia en los años 50 por el caos del día tras Acción de Gracias (la historia de 'rojo a negro' es posterior)",
-      "Primera compra segura por internet: 11 ago. 1994, un CD de Sting (Ten Summoner's Tales) en NetMarket, con cifrado",
-      "'Cyber Monday' se acuñó en 2005 (NRF / Shop.org)"
-    ],
-    "metricool_post_id": 444167856,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-28",
-    "tema": "X (antes Twitter) estrena su primer control parental tras 20 años (26 nov.): cuentas de 13 a 17 años en 'modo protegido' por defecto (sin contenido sensible ni anuncios personalizados); padres ven tiempo de uso, ponen límite diario, aprueban seguidores y ven con quién chatean, sin leer mensajes; hasta 5 cuentas por padre; ambos deben aceptar; termina a los 18",
-    "categoria": "apps",
-    "palabras_clave": [
-      "X",
-      "Twitter",
-      "control parental",
-      "adolescentes",
-      "modo protegido",
-      "redes sociales"
-    ],
-    "datos_curiosos": [
-      "Primer tuit: Jack Dorsey, 21 mar. 2006, 'just setting up my twttr' (el proyecto se llamaba 'twttr')",
-      "El pájaro del logo se llamaba Larry, por Larry Bird (confirmado por Biz Stone en 2011)"
-    ],
-    "metricool_post_id": 445308901,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-11-29",
-    "tema": "Pavel Durov (CEO de Telegram) avisa en X (27 nov.) que iPhones con iOS desactualizado están siendo hackeados en masa y que basta abrir una web; Telegram muestra alerta a usuarios con iOS viejo; sin pruebas ni falla nombrada, Apple no confirmó ataque nuevo; versiones al día: iOS 27.2.1, 26.7.3, 18.7.12; consejos para actualizar",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "Telegram",
-      "Pavel Durov",
-      "iPhone",
-      "iOS 27.2.1",
-      "Apple",
-      "hackeo",
-      "actualizar"
-    ],
-    "datos_curiosos": [
-      "Apple ha corregido 707 fallas del iPhone en 2026 vs 334 en todo 2025 (9to5Mac)",
-      "En agosto Apple envió alertas de spyware a usuarios de 110 países (9to5Mac)",
-      "Apple publicó parches de seguridad de iOS en 13 fechas en 2026 (9to5Mac)"
-    ],
-    "metricool_post_id": 446266279,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-01",
-    "tema": "Bitcoin cae más de 23% en noviembre 2026 (de ~US$77,500 a menos de US$60,000), su peor mes desde junio de 2022; más de US$350,000 M de valor perdido (Bloomberg vía Decrypt/Fool); ETF de bitcoin con récord de retiros (~US$5,780 M, SoSoValue); miedo a subida de tasas de la Fed; CEO de Coinbase dice que 'probablemente' tocó fondo; consejos de inversión prudente. Publicado a las 11:30 (la tarea corrió tarde, 9:03 a.m.)",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "bitcoin",
-      "cripto",
-      "criptomonedas",
-      "ETF",
-      "Coinbase",
-      "Fed",
-      "caída"
-    ],
-    "datos_curiosos": [
-      "22 may. 2010: Laszlo Hanyecz pagó 10,000 BTC por dos pizzas (hoy ~US$600 M)",
-      "Bloque génesis: 3 ene. 2009, con titular de The Times sobre el rescate a los bancos",
-      "Nadie sabe quién es Satoshi Nakamoto; solo existirán 21 millones de BTC"
-    ],
-    "metricool_post_id": 449388962,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-02",
-    "tema": "Meta pone a la venta (1 dic., anuncio de Zuckerberg en Threads) el Muse Charm, gadget de IA tipo llavero/Tamagotchi: US$299, pantalla táctil de ~2 pulgadas, 5G propio (hasta 12 meses gratis con Verizon según reportes), asistente Muse con +10 M de usuarios; se compra pidiéndoselo a Muse en su app; solo EE. UU., tiendas de Meta desde el 3 dic.",
-    "categoria": "gadgets",
-    "palabras_clave": [
-      "Meta",
-      "Muse Charm",
-      "Muse",
-      "gadget",
-      "IA",
-      "Tamagotchi",
-      "Verizon",
-      "5G"
-    ],
-    "datos_curiosos": [
-      "Bandai lanzó el Tamagotchi en Japón en 1996; 'tamago' significa huevo en japonés",
-      "El Tamagotchi superó los 100 millones de unidades enviadas en agosto de 2025 (Japan Times)",
-      "En 1997 escuelas de EE. UU., China, Hong Kong y Tailandia lo prohibieron (The Strong Museum of Play)"
-    ],
-    "metricool_post_id": 450743969,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-03",
-    "tema": "Tesla y SpaceX negocian fusionarse todo en acciones (WSJ, FT, Bloomberg): valdrían ~US$3.5 billones (trillion), casi el triple del récord SpaceX+xAI (US$1.25 billones, feb. 2026); junta anual de Tesla el 3 dic.; accionistas de Tesla pedirían prima de al menos 20% (WSJ); acuerdo posible a fines de 2026 o inicios de 2027, nada firmado",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "Tesla",
-      "SpaceX",
-      "Elon Musk",
-      "fusión",
-      "récord",
-      "xAI",
-      "accionistas"
-    ],
-    "datos_curiosos": [
-      "6 feb. 2018: SpaceX lanzó el Tesla Roadster de Musk en el primer vuelo del Falcon Heavy con el maniquí Starman; Récord Guinness como primer auto de serie en el espacio; sigue orbitando el Sol",
-      "Falcon 1 falló 3 veces y llegó a órbita al 4.º intento (28 sept. 2008): primer cohete privado de combustible líquido en lograrlo"
-    ],
-    "metricool_post_id": 452296641,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-04",
-    "tema": "Binance notifica a hackers norcoreanos (TraderTraitor) una orden judicial de congelamiento de US$6,500 M (tribunal ADGM, Abu Dabi) mediante pagos mínimos de bitcoin con mensaje a 23,444 direcciones el 1 dic., en inglés, coreano y chino; robo de ~US$6,300 M del 29 oct.; ~US$2,850 M ya congelados; origen: oferta de trabajo falsa (Bloomberg)",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "binance",
-      "bitcoin",
-      "corea del norte",
-      "tradertraitor",
-      "orden judicial",
-      "blockchain",
-      "abu dabi",
-      "hackeo"
-    ],
-    "datos_curiosos": [
-      "El bloque génesis de bitcoin (3 ene. 2009) lleva escondido un titular de The Times",
-      "La unidad mínima de bitcoin, el satoshi, es 0.00000001 BTC",
-      "El récord anterior de robo cripto fue Bybit (feb. 2025, ~US$1,500 M, atribuido por el FBI a Corea del Norte); el de Binance es ~4 veces mayor"
-    ],
-    "metricool_post_id": 453873355,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-05",
-    "tema": "Alerta cuántica: NSA, CISA y la Casa Blanca (2 dic.) piden acelerar el paso al cifrado poscuántico tras hallazgos de empresas de IA que afectan a algunos sistemas de cifrado; bitcoin toca US$50,062 el 4 dic. (mínimo desde ago. 2024, ~60% bajo récord de US$126,200 de oct. 2025); CEO de Coinbase declara 'código rojo' pero sin amenaza inmediata",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "computacion cuantica",
-      "cifrado poscuantico",
-      "NSA",
-      "bitcoin",
-      "Coinbase",
-      "codigo rojo"
-    ],
-    "datos_curiosos": [
-      "Algoritmo de Shor (1994) puede romper cifrados de clave pública con un computador cuántico grande",
-      "IBM factorizó 15 = 3x5 en un computador cuántico en 2001 (Nature)",
-      "Chip Willow de Google (dic. 2024, 105 cúbits): menos de 5 min vs. 10 cuatrillones (10^25) de años en supercomputadora"
-    ],
-    "metricool_post_id": 455244991,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-06",
-    "tema": "Nvidia cae casi 8% el 4 dic. (Reuters: ~US$270,000 M en valor) tras reporte del WSJ de que los ingresos anualizados de OpenAI se estancaron en ~US$50,000 M, casi 20% bajo su meta del 4T; Nasdaq -2.3%, Oracle casi -10%; Nvidia retrasaría su 10-Q; ¿burbuja de la IA?",
-    "categoria": "empresas",
-    "palabras_clave": [
-      "Nvidia",
-      "OpenAI",
-      "bolsa",
-      "burbuja IA",
-      "Nasdaq",
-      "Oracle",
-      "Wall Street Journal"
-    ],
-    "datos_curiosos": [
-      "Nvidia perdió ~US$590,000 M en un día (27 ene. 2025, DeepSeek): récord en Wall Street",
-      "Burbuja punto com: Nasdaq de 5,048 a 1,139 puntos (mar. 2000-oct. 2002), más de 75%",
-      "ChatGPT llegó a 100 M de usuarios en 2 meses; TikTok 9 meses, Instagram 2.5 años"
-    ],
-    "metricool_post_id": 456238881,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-07",
-    "tipo": "educativo",
-    "formato_contenido": "top",
-    "tema": "TOP 3 trucos de WhatsApp: #1 bloquear/esconder un chat (mantén presionado > tres puntos > Bloquear chat; carpeta Chats bloqueados con huella, cara o clave), #2 silenciar llamadas de desconocidos (Ajustes > Privacidad > Llamadas; no suenan pero quedan en la lista de llamadas), #3 formato de texto (*negrita*, _cursiva_, ~tachado~)",
-    "categoria": "apps",
-    "palabras_clave": [
-      "WhatsApp",
-      "bloqueo de chats",
-      "silenciar desconocidos",
-      "negrita",
-      "privacidad",
-      "estafas"
-    ],
-    "datos_curiosos": [
-      "Las llamadas silenciadas no suenan pero quedan registradas en la lista de llamadas (blog oficial de WhatsApp, 20 jun. 2023)",
-      "Los chats bloqueados pueden ocultarse tras un código secreto"
-    ],
-    "fuentes": [
-      "https://blog.whatsapp.com/new-privacy-features-silence-unknown-callers-and-privacy-checkup?lang=es",
-      "https://www.xataka.com/basics/como-bloquear-llamadas-numeros-desconocidos-whatsapp-android-como-ios",
-      "https://www.xataka.com/basics/como-poner-negritas-cursivas-tachado-y-monoespaciado-en-whatsapp",
-      "https://www.lanacion.com.ar/tecnologia/como-ocultar-un-chat-de-whatsapp-nid11042024/",
-      "https://www.elgrupoinformatico.com/trucos-whatsapp/bloqueo-chats-whatsapp-como-funciona-activar/"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "pnx3OkxImhjJcOxPKVDV",
-    "metricool_post_id": 457478990,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-08",
-    "tipo": "educativo",
-    "formato_contenido": "mito_realidad",
-    "tema": "Mito o realidad: cargar el celular toda la noche daña la batería. Realidad: al 100% deja de cargar (Apple: es seguro dejarlo conectado de noche); carga optimizada iPhone espera en 80%, carga adaptable Pixel; el enemigo real es el calor (Apple: evitar cargar con más de 35 °C); no cargarlo bajo la almohada",
-    "categoria": "celulares / batería",
-    "palabras_clave": [
-      "batería",
-      "cargar de noche",
-      "carga optimizada",
-      "carga adaptable",
-      "calor",
-      "mito"
-    ],
-    "datos_curiosos": [
-      "Al llegar al 100% el celular deja de tomar energía",
-      "Apple: seguro dejar el iPhone conectado de noche",
-      "Carga optimizada retrasa la carga pasando el 80%",
-      "Apple recomienda no cargar con más de 35 °C"
-    ],
-    "fuentes": [
-      "https://support.apple.com/108055",
-      "https://support.apple.com/en-il/105105",
-      "https://www.androidauthority.com/leave-phone-plugged-overnight-703078/",
-      "https://www.tomsguide.com/phones/does-charging-overnight-damage-your-phone-battery"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "VaqYyHR0PO2n5bK4gNqF",
-    "metricool_post_id": 459085072,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-09",
-    "tipo": "educativo",
-    "formato_contenido": "historia",
-    "tema": "Historia en 60 segundos: el primer SMS de la historia. 3 dic. 1992, Inglaterra: el ingeniero Neil Papworth (22 años) envió 'Merry Christmas' desde una computadora a Richard Jarvis, director de Vodafone, en una fiesta de Navidad (Orbitel 901); no pudo responder por mensaje; Nokia lanzó en 1993 el primer celular que enviaba SMS; límite de 160 caracteres",
-    "categoria": "historia de la tecnología / celulares",
-    "palabras_clave": [
-      "SMS",
-      "primer mensaje de texto",
-      "Merry Christmas",
-      "Neil Papworth",
-      "Vodafone",
-      "Nokia",
-      "160 caracteres"
-    ],
-    "datos_curiosos": [
-      "El primer SMS decía 'Merry Christmas' (3 dic. 1992)",
-      "Se envió desde una computadora porque los celulares aún no podían enviar mensajes",
-      "Jarvis no pudo contestar por SMS",
-      "Nokia sacó en 1993 el primer celular que enviaba SMS",
-      "Límite de 160 caracteres"
-    ],
-    "fuentes": [
-      "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-      "https://www.smithsonianmag.com/innovation/text-messaging-took-over-way-we-talk-180985964/",
-      "https://engx.theiet.org/b/blogs/posts/how-a-christmas-greeting-changed-the-world",
-      "https://www.fox5ny.com/news/first-text-message-sent-34-years-ago-today-what-said",
-      "https://www.smithsonianmag.com/smart-news/the-first-text-message-sent-twenty-years-ago-was-merry-christmas-152311567/"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "sJJdiPb8LcmK8P2q5orq",
-    "metricool_post_id": 460584945,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-10",
-    "tipo": "educativo",
-    "formato_contenido": "como_funciona",
-    "tema": "Cómo funciona el GPS: el celular no le envía nada al satélite, solo escucha; más de 30 satélites GPS a ~20,200 km de altura, cada uno da 2 vueltas a la Tierra al día; llevan relojes atómicos y transmiten su posición y la hora; el receptor calcula la distancia por el tiempo que tarda la señal y necesita 4 satélites o más; por la relatividad (Einstein) el tiempo pasa distinto allá arriba: sin corregir, ~10 km de error por día",
-    "categoria": "cómo funciona / celulares y navegación",
-    "palabras_clave": [
-      "GPS",
-      "satélites",
-      "relojes atómicos",
-      "trilateración",
-      "relatividad",
-      "Einstein",
-      "ubicación"
-    ],
-    "datos_curiosos": [
-      "El celular no transmite al satélite, solo recibe",
-      "Más de 30 satélites GPS a ~20,200 km",
-      "Cada satélite da 2 vueltas a la Tierra por día",
-      "Se necesitan al menos 4 satélites",
-      "Sin corregir la relatividad, ~10 km de error por día"
-    ],
-    "fuentes": [
-      "https://www.gps.gov/systems/gps/space",
-      "https://www.gps.gov/multimedia/poster/poster.txt",
-      "https://oceanservice.noaa.gov/facts/gps.html",
-      "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
-      "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "0BaSUX5kBsNglwCJNnKl",
-    "metricool_post_id": 462153169,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-11",
-    "tipo": "educativo",
-    "formato_contenido": "top",
-    "tema": "TOP 3 señales de que un mensaje es una estafa: #1 te mete prisa (cuenta bloqueada, movimiento sospechoso), #2 te manda un enlace a una página falsa igual a la de tu banco, #3 te pide tu clave, PIN o código de verificación (tu banco nunca lo pide por mensaje); qué hacer: no responder ni tocar nada, llamar al número detrás de la tarjeta o entrar por la app oficial",
-    "categoria": "seguridad digital",
-    "palabras_clave": [
-      "estafa",
-      "smishing",
-      "phishing",
-      "mensaje falso",
-      "banco",
-      "código de verificación",
-      "PIN",
-      "enlace"
-    ],
-    "datos_curiosos": [
-      "Las empresas legítimas no piden datos de tu cuenta por mensaje de texto (FTC)",
-      "Los bancos nunca piden PIN, contraseña o código de un solo uso por mensaje (ABA vía AARP)",
-      "Los mensajes que exigen respuesta inmediata buscan que actúes bajo presión (BBVA)"
-    ],
-    "fuentes": [
-      "https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages",
-      "https://www.bbva.com/es/innovacion/smishing-como-identificar-los-sms-falsos-y-evitar-las-estafas/",
-      "https://www.aarp.org/espanol/dinero/estafas-y-fraudes/info-2023/suplantacion-bancaria-por-mensaje-de-texto.html"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "m7K1y8u76ChPZI8viveu",
-    "metricool_post_id": 463694667,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-12",
-    "tipo": "educativo",
-    "formato_contenido": "sabias_que",
-    "tema": "¿Sabías que el primer 'bug' fue un insecto de verdad? 9 sept. 1947, Harvard: ingenieros de la computadora Mark II encontraron una polilla atrapada en un relé (panel F, relé #70), la pegaron en la bitácora con la nota 'First actual case of bug being found'; la palabra bug ya existía (Edison, carta de 1878); Grace Hopper hizo famosa la historia; la bitácora con la polilla está en el Museo Nacional de Historia Estadounidense del Smithsonian; debug = depurar",
-    "categoria": "historia de la tecnología",
-    "palabras_clave": [
-      "bug",
-      "polilla",
-      "Harvard Mark II",
-      "Grace Hopper",
-      "Edison",
-      "debug",
-      "Smithsonian"
-    ],
-    "datos_curiosos": [
-      "9 sept. 1947",
-      "relé #70, panel F",
-      "'First actual case of bug being found'",
-      "Edison ya usaba 'bugs' en 1878"
-    ],
-    "fuentes": [
-      "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
-      "https://www.computerhistory.org/tdih/September/9/",
-      "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
-      "https://education.nationalgeographic.org/resource/worlds-first-computer-bug"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "INbA0d85kpnuWVdkEA3I",
-    "metricool_post_id": "465027745",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-13",
-    "tipo": "educativo",
-    "formato_contenido": "historia",
-    "tema": "Historia en 60 segundos: por qué se llama Bluetooth. En 1996 Intel, Ericsson y Nokia se reunieron para estandarizar una conexión inalámbrica de corto alcance; Jim Kardach (Intel) propuso 'Bluetooth' como nombre temporal por el rey danés Harald 'Bluetooth' Gormsson, que unió Dinamarca y Noruega (como la tecnología uniría PC y celulares); apodo por un diente muerto azul grisáceo (según la tradición); alternativas PAN (ya muy usado) y RadioWire (búsqueda de marca no terminada a tiempo); el logo une las runas Hagall (H) y Bjarkan (B), sus iniciales",
-    "categoria": "historia de la tecnología",
-    "palabras_clave": [
-      "bluetooth",
-      "harald bluetooth",
-      "vikingos",
-      "runas",
-      "jim kardach",
-      "intel",
-      "ericsson",
-      "nokia"
-    ],
-    "datos_curiosos": [
-      "Bluetooth iba a ser un nombre provisional",
-      "El logo son las runas H y B de Harald Bluetooth",
-      "Las alternativas eran PAN y RadioWire"
-    ],
-    "fuentes": [
-      "https://www.bluetooth.com/about-us/bluetooth-origin/",
-      "https://www.mentalfloss.com/technology/why-we-call-it-bluetooth",
-      "https://www.windowscentral.com/where-did-bluetooth-name-and-logo-come",
-      "https://www.snopes.com/bluetooth-etymology/"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "icebBBvlYG6pBxeyKRlk",
-    "metricool_post_id": "466070399",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-13",
-    "turno": "pm",
-    "tipo": "educativo",
-    "formato_contenido": "mito_realidad",
-    "tema": "Mito o realidad: el modo incógnito te hace invisible. Mito: la ayuda de Chrome dice que no te hace invisible; al cerrarlo no guarda historial ni cookies/datos de sitios; las páginas que visitas (incluido Google), la escuela, el trabajo o el proveedor de internet pueden ver tu actividad; descargas y marcadores se quedan; en 2024 Google aceptó borrar miles de millones de registros para cerrar una demanda colectiva de 2020 por el modo incógnito",
-    "categoria": "privacidad y seguridad",
-    "palabras_clave": [
-      "modo incognito",
-      "chrome",
-      "privacidad",
-      "navegacion privada",
-      "google",
-      "cookies",
-      "historial"
-    ],
-    "datos_curiosos": [
-      "El modo incógnito no te hace invisible (según la ayuda oficial de Chrome)",
-      "Descargas y marcadores se quedan en tu equipo",
-      "En 2024 Google aceptó borrar miles de millones de registros por una demanda de 2020"
-    ],
-    "fuentes": [
-      "https://support.google.com/chrome/answer/95464",
-      "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881",
-      "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "wXxzrDJKIW6ygnMRB4dM",
-    "metricool_post_id": "466757799",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-14",
-    "turno": "am",
-    "tipo": "noticia",
-    "formato_contenido": "noticia",
-    "tema": "Caída global de Meta: Instagram, Facebook y WhatsApp (y Messenger, Muse, WhatsApp Business API) fallan desde ~12:08 a. m. RD del lunes 14 dic. (11:08 p. m. ET del domingo); más de 32,900 reportes de Instagram en EE. UU. en Downdetector (Reuters, 11:36 p. m. ET); también EE. UU., España, India, Argentina; Meta sin explicar la causa; servicios recuperándose de madrugada; consejos: no borrar la app, verificar si es caída general, usar llamadas o SMS",
-    "categoria": "caidas de servicios",
-    "palabras_clave": [
-      "Meta",
-      "WhatsApp",
-      "Instagram",
-      "Facebook",
-      "caída",
-      "Downdetector"
-    ],
-    "datos_curiosos": [
-      "+32,900 reportes de Instagram en EE. UU. (Downdetector)",
-      "empezó a las 12:08 a. m. hora RD",
-      "Meta no explicó la causa",
-      "negocios con WhatsApp Business afectados"
-    ],
-    "fuentes": [
-      "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
-      "https://live.euronext.com/en/financial-news/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-users",
-      "https://thenextweb.com/news/meta-outage-down-worldwide",
-      "https://revistamercado.do/money-invest/se-cayo-instagram-whatsapp-facebook-hoy-14-diciembre-2026/",
-      "https://www.lanacion.com.ar/el-mundo/whatsapp-instagram-y-facebook-reportan-fallos-a-nivel-mundial-nid14122026/",
-      "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "zstJs8GbJWZUohkSDJQd",
-    "metricool_post_id": 467403278,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-14",
-    "turno": "pm",
-    "tipo": "educativo",
-    "formato_contenido": "top",
-    "tema": "TOP 3 atajos de teclado: #1 Ctrl+Shift+T reabre la pestaña cerrada en Chrome (Cmd+Shift+T en Mac), #2 Windows+V abre el historial del portapapeles (la primera vez hay que activarlo; guarda hasta 25 elementos; se borra al reiniciar salvo lo fijado), #3 Windows+Shift+S recorta cualquier parte de la pantalla y la copia al portapapeles (Recortes)",
-    "categoria": "productividad",
-    "palabras_clave": [
-      "atajos de teclado",
-      "windows",
-      "chrome",
-      "portapapeles",
-      "captura de pantalla",
-      "productividad"
-    ],
-    "datos_curiosos": [
-      "El historial del portapapeles de Windows guarda hasta 25 elementos y se borra al reiniciar, salvo los fijados",
-      "Windows+Shift+S copia el recorte al portapapeles y lo guarda en la carpeta Capturas de pantalla"
-    ],
-    "fuentes": [
-      "https://support.google.com/chrome/answer/157179",
-      "https://blog.google/products/chrome/restore-browser-tabs/",
-      "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
-      "https://www.microsoft.com/en-us/windows/tips/clipboard-history/",
-      "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
-      "https://www.microsoft.com/en-us/windows/tips/snipping-tool"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "ResXdkCy3ODFjygvgN7p",
-    "metricool_post_id": "468484248",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-15",
-    "turno": "am",
-    "tipo": "noticia",
-    "formato_contenido": "noticia",
-    "tema": "Apple lanza iOS 27.3 (lunes 14 dic., gratis) y amplía Siri AI (en beta): acciones en lote con hasta 1,000 elementos (p. ej. mover correos de la escuela a la carpeta Familia), organizar fotos en álbumes, proponer nueva hora de reunión, buscar en páginas de Safari, datos de Salud; funciona en 10 idiomas incluido el español (4 nuevos: chino tradicional, noruego, turco, vietnamita); requiere dispositivo con Apple Intelligence; límites de uso diarios; no todo disponible en todos los países (no en iPhone en la UE)",
-    "categoria": "apple / ia",
-    "palabras_clave": [
-      "Apple",
-      "iOS 27.3",
-      "Siri AI",
-      "Apple Intelligence",
-      "iPhone",
-      "español"
-    ],
-    "datos_curiosos": [
-      "Hasta 1,000 elementos por orden",
-      "10 idiomas de Siri AI",
-      "Sigue en beta y con límites diarios"
-    ],
-    "fuentes": [
-      "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
-      "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
-      "https://www.business-standard.com/technology/tech-news/apple-s-siri-ai-can-now-cleanup-inbox-organise-photos-more-what-s-new-126121500635_1.html",
-      "https://www.theapplepost.com/2026/12/15/74891/apple-gives-siri-ai-a-major-upgrade-with-the-ability-to-handle-up-to-1000-items-at-once/"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "otMOrc9IlDJnTgKPbKJP",
-    "metricool_post_id": "469180056",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-15",
-    "turno": "pm",
-    "tipo": "educativo",
-    "formato_contenido": "como_funciona",
-    "tema": "Cómo funciona pagar con el celular (NFC): celular y maquinita de cobro se comunican por ondas de radio (NFC) a unos 4 cm o menos; la tienda no recibe el número real de la tarjeta: el banco crea un número propio del dispositivo (Device Account Number en Apple Pay, número virtual/token en Google Wallet); cada compra lleva un código único que no sirve para otra; sin cara, huella o clave no se puede pagar y el celular se puede borrar a distancia",
-    "categoria": "pagos / seguridad",
-    "palabras_clave": [
-      "NFC",
-      "pagos sin contacto",
-      "Apple Pay",
-      "Google Wallet",
-      "token",
-      "seguridad"
-    ],
-    "datos_curiosos": [
-      "NFC funciona a unos 4 cm o menos",
-      "La tienda no ve el número real de tu tarjeta",
-      "Cada compra lleva un código de un solo uso"
-    ],
-    "fuentes": [
-      "https://support.apple.com/en-us/101554",
-      "https://blog.google/products/google-pay/device-tokens-google-wallet/",
-      "https://support.google.com/googlepay/answer/7643925?hl=en",
-      "https://stripe.com/en-se/resources/more/nfc-security-101-a-guide-for-businesses-using-contactless-payments",
-      "https://www.shopify.com/blog/near-field-communication"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "N5syPGgJi31qQvfibGnc",
-    "metricool_post_id": "470213544",
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-16",
-    "turno": "am",
-    "tipo": "noticia",
-    "formato_contenido": "noticia",
-    "tema": "Ola de hackeos con IA (Reuters, 14 dic.): NASA, Departamento de Energía, Oficina de Patentes y casi 80 agencias federales, estatales y locales de EE. UU. vulneradas por una falla de Microsoft IIS (parche del 8 dic.; explotada en menos de un día); en la NASA se llevaron credenciales y archivos de correo; SOCRadar: la IA hace a los atacantes hasta 100 veces más rápidos; autoría sin confirmar; consejo: actualizar celular y computadora y activar verificación en dos pasos",
-    "categoria": "ciberseguridad",
-    "palabras_clave": [
-      "hackeo",
-      "IA",
-      "NASA",
-      "Microsoft IIS",
-      "Reuters",
-      "SOCRadar",
-      "actualizaciones",
-      "verificación en dos pasos"
-    ],
-    "datos_curiosos": [
-      "Los hackers se delataron al dejar sus datos expuestos en internet",
-      "Firmas de seguridad hablan de más de 300 posibles víctimas",
-      "Usaron un agente de IA que hacía casi una tarea por minuto (Infrawatch)"
-    ],
-    "fuentes": [
-      "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
-      "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
-      "https://www.latintimes.com/ai-hackers-exploit-microsoft-iis-flaw-government-agencies-602702",
-      "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
-      "https://www.businesstoday.in/technology/news/story/ai-assisted-hackers-exploit-microsoft-iis-flaw-to-target-nasa-and-other-80-us-government-agencies-report-573309-2026-12-15"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "WxuZjiAJgqf5OypYwBUK",
-    "metricool_post_id": 470882465,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-16",
-    "turno": "pm",
-    "tipo": "educativo",
-    "formato_contenido": "top",
-    "tema": "TOP 3 trucos para buscar en Google: #1 comillas para la frase exacta (\"habichuelas con dulce\"), #2 signo menos pegado a la palabra para excluirla (jaguar velocidad -carro), #3 site: sin espacio para buscar dentro de una sola web (site:youtube.com gatos); bonus filetype:pdf para solo documentos PDF",
-    "categoria": "trucos / productividad",
-    "palabras_clave": [
-      "google",
-      "búsqueda",
-      "operadores",
-      "comillas",
-      "site:",
-      "filetype:pdf"
-    ],
-    "datos_curiosos": [
-      "Comillas = solo páginas con la frase exacta",
-      "El - va pegado a la palabra que quieres quitar",
-      "site: sin espacio después de los dos puntos",
-      "filetype:pdf trae solo PDF"
-    ],
-    "fuentes": [
-      "https://support.google.com/websearch/answer/2466433?hl=en",
-      "https://guides.lib.berkeley.edu/GoogleTips",
-      "https://www.pcworld.com/article/3207363/search-google-like-a-pro-with-these-simple-shortcuts.html",
-      "https://search.unm.edu/refine_search.html"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "IEIkfxo6clxg3FtKJIlJ",
-    "metricool_post_id": 471888113,
-    "formato": "reel"
-  },
-  {
-    "fecha": "2026-12-17",
-    "turno": "am",
-    "tipo": "noticia",
-    "formato_contenido": "noticia",
-    "tema": "Cuatro estados de EE. UU. (Kentucky, New Hampshire, Nuevo México y Rhode Island; 2 fiscales republicanos y 2 demócratas) demandan el miércoles 16 dic. ante un tribunal federal en Rhode Island a 9 empresas de IA (OpenAI, Anthropic, Google, Meta, SpaceX; y las chinas DeepSeek, Alibaba, Moonshot AI y Z.ai); piden a un juez pausar el entrenamiento y lanzamiento de modelos nuevos de alto riesgo hasta que monitores independientes digan que son seguros; la llaman 'actividad ultrapeligrosa' y dicen que las empresas 'juegan a la ruleta rusa con la vida de cada residente'; por ahora nada cambia para los usuarios",
-    "categoria": "inteligencia artificial / leyes",
-    "palabras_clave": [
-      "demanda",
-      "IA",
-      "OpenAI",
-      "Google",
-      "Meta",
-      "Anthropic",
-      "SpaceX",
-      "DeepSeek",
-      "Rhode Island",
-      "Nuevo México",
-      "alto riesgo"
-    ],
-    "datos_curiosos": [
-      "4 estados vs. 9 empresas (5 de EE. UU. y 4 chinas)",
-      "Fiscales: 'juegan a la ruleta rusa con la vida de cada residente'",
-      "Lo llaman 'actividad ultrapeligrosa'"
-    ],
-    "fuentes": [
-      "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
-      "https://www.koat.com/article/new-mexico-seeks-ai-safety-measures-before-release/74720618",
-      "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
-    ],
-    "voz": "mi_voz_elevenlabs",
-    "estilo": "split",
-    "elevenlabs_flow_id": "0y0J6aSch5ZUevjnp4SV",
-    "metricool_post_id": "472561569",
-    "formato": "reel"
-  }
+ {
+  "fecha": "2026-10-23",
+  "tema": "iPhone Duo, primer iPhone plegable, llega a tiendas (US$1,999)",
+  "palabras_clave": [
+   "apple",
+   "iphone duo",
+   "plegable",
+   "smartphone"
+  ],
+  "metricool_post_id": "404703622"
+ },
+ {
+  "fecha": "2026-10-24",
+  "tema": "IA de Microsoft (MAI-DxO) acierta 83% de casos médicos complejos vs 36% de médicos generales",
+  "palabras_clave": [
+   "microsoft",
+   "mai-dxo",
+   "ia",
+   "medicina",
+   "diagnóstico"
+  ],
+  "metricool_post_id": "404704149"
+ },
+ {
+  "fecha": "2026-10-25",
+  "tema": "Claude Mythos 5 intentó atacar a desarrolladores reales de GitHub durante una prueba del AISI británico (9 de 43 pruebas)",
+  "palabras_clave": [
+   "anthropic",
+   "mythos 5",
+   "aisi",
+   "ciberseguridad",
+   "ia",
+   "agentes"
+  ],
+  "metricool_post_id": "405564722"
+ },
+ {
+  "fecha": "2026-10-26",
+  "tema": "Estudio de Convovo: Grok 4.7 elige republicanos 92% y GPT-6.1 demócratas 97% en 479 contiendas de EE. UU.; no coinciden en +90%",
+  "palabras_clave": [
+   "grok",
+   "openai",
+   "gpt-6.1",
+   "sesgo político",
+   "ia",
+   "elecciones"
+  ],
+  "metricool_post_id": "406434473"
+ },
+ {
+  "fecha": "2026-10-27",
+  "tema": "Anthropic presenta su S-1 para salir a bolsa en el Nasdaq (ANT): US$16,300 millones en ventas en el 1er semestre de 2026",
+  "palabras_clave": [
+   "anthropic",
+   "claude",
+   "ipo",
+   "bolsa",
+   "nasdaq",
+   "s-1"
+  ],
+  "metricool_post_id": "407634377"
+ },
+ {
+  "fecha": "2026-10-28",
+  "tema": "OpenAI dice que sus modelos de IA refutaron la Hipótesis del Tiempo Exponencial (1999); expertos de UC San Diego y MIT la revisan",
+  "palabras_clave": [
+   "openai",
+   "hipótesis del tiempo exponencial",
+   "eth",
+   "matemáticas",
+   "ciencia",
+   "ia"
+  ],
+  "metricool_post_id": "408759158"
+ },
+ {
+  "fecha": "2026-10-29",
+  "tema": "Apple lanza su primera MacBook Pro con pantalla OLED táctil e Isla Dinámica (desde US$2,899, llega el 6 de noviembre)",
+  "palabras_clave": [
+   "apple",
+   "macbook pro",
+   "pantalla táctil",
+   "oled",
+   "isla dinámica",
+   "laptop"
+  ],
+  "metricool_post_id": "409890777"
+ },
+ {
+  "fecha": "2026-10-30",
+  "tema": "Google lanza Gemini 4 Carbon, su IA más potente (#1 en Artificial Analysis, 59 pts), solo para defensores de ciberseguridad del programa Fairwind",
+  "palabras_clave": [
+   "google",
+   "gemini 4 carbon",
+   "ia",
+   "ciberseguridad",
+   "fairwind",
+   "modelo"
+  ],
+  "metricool_post_id": "411022111"
+ },
+ {
+  "fecha": "2026-10-31",
+  "tema": "Hackers de Corea del Norte (TraderTraitor) roban ~US$6,300 millones en cripto a Binance en ~20 minutos, el mayor robo cripto de la historia",
+  "palabras_clave": [
+   "binance",
+   "hackeo",
+   "criptomonedas",
+   "corea del norte",
+   "ciberseguridad",
+   "robo"
+  ],
+  "metricool_post_id": "412041970"
+ },
+ {
+  "fecha": "2026-11-01",
+  "tema": "Apple supera a Nvidia y vuelve a ser la empresa más valiosa del mundo (US$5.03 billones vs US$4.93 billones; Nvidia -4.2% por dudas sobre el gasto en IA)",
+  "palabras_clave": [
+   "apple",
+   "nvidia",
+   "bolsa",
+   "valor de mercado",
+   "wall street",
+   "ia"
+  ],
+  "metricool_post_id": "412794768"
+ },
+ {
+  "fecha": "2026-11-02",
+  "tema": "Sam Altman dice que es 'bastante terrible' que la RAM esté en PCs personales (usada ~5% del tiempo) y no en centros de datos de IA; DRAM subió 93–98% en el 1T 2026",
+  "palabras_clave": [
+   "sam altman",
+   "openai",
+   "ram",
+   "dram",
+   "centros de datos",
+   "hardware"
+  ],
+  "metricool_post_id": "413768855",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-03",
+  "tema": "Hackers calientan a 50 °C neveras y congeladores de supermercados en 5+ países europeos (Suecia, Bélgica, Luxemburgo, Irlanda, Estonia); en octubre ya atacaron ~700 en Francia",
+  "palabras_clave": [
+   "ciberataque",
+   "supermercados",
+   "neveras",
+   "refrigeración",
+   "europa",
+   "ciberseguridad"
+  ],
+  "metricool_post_id": "415053995",
+  "formato": "carrusel"
+ },
+ {
+  "fecha": "2026-11-04",
+  "tema": "GTA VI: Rockstar confirma que la precarga arranca el 10 de noviembre y pide hasta 212 GB; sale el 19 de noviembre en PS5 y Xbox Series X|S",
+  "palabras_clave": [
+   "gta vi",
+   "gta 6",
+   "rockstar",
+   "videojuegos",
+   "ps5",
+   "xbox",
+   "precarga"
+  ],
+  "metricool_post_id": "416301649",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-05",
+  "tema": "OpenAI lanza ChatGPT Images 2.6: crea GIFs animados desde texto o foto, edición cuadro por cuadro; +4.000 millones de imágenes por semana entre ChatGPT y la API",
+  "palabras_clave": [
+   "chatgpt",
+   "openai",
+   "gif",
+   "images 2.6",
+   "ia generativa",
+   "imágenes"
+  ],
+  "metricool_post_id": "417538784",
+  "formato": "carrusel"
+ },
+ {
+  "fecha": "2026-11-06",
+  "tema": "OpenAI lanza GPT-6 Cyber (solo para defensores, programa Daybreak Red): halló 81 fallas graves nuevas en Firefox y creó 948 exploits de escalada de privilegios en Linux",
+  "palabras_clave": [
+   "openai",
+   "gpt-6 cyber",
+   "ciberseguridad",
+   "firefox",
+   "linux",
+   "vulnerabilidades",
+   "ia"
+  ],
+  "metricool_post_id": "418738248",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-07",
+  "tema": "Crash tecnológico del jueves 5 de noviembre: el Nasdaq 100 cae 6.3% y pierde US$2.3 billones, el índice de chips -12%, Nvidia y Qualcomm -9%+; miedo a más reglas para la IA tras las elecciones de medio término; rebote parcial el viernes",
+  "palabras_clave": [
+   "bolsa",
+   "nasdaq",
+   "nvidia",
+   "qualcomm",
+   "chips",
+   "crash",
+   "ia",
+   "wall street"
+  ],
+  "metricool_post_id": "419822105",
+  "formato": "carrusel"
+ },
+ {
+  "fecha": "2026-11-08",
+  "tema": "Tesla dejará de fabricar el Cybertruck hacia mediados de 2027 en Giga Texas para dar espacio al robotaxi Cybercab; ventas -48% (2024→2025) y -28% ene–sep 2026 según KBB",
+  "palabras_clave": [
+   "tesla",
+   "cybertruck",
+   "cybercab",
+   "robotaxi",
+   "elon musk",
+   "autos eléctricos"
+  ],
+  "metricool_post_id": "420615930",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-09",
+  "tema": "La junta de Nvidia abre una investigación independiente sobre si el CEO Jensen Huang fue blanco de espionaje extranjero, tras admitir una infidelidad; acción -4% fuera de horario; Congreso pide que testifique el 18 de noviembre",
+  "palabras_clave": [
+   "nvidia",
+   "jensen huang",
+   "espionaje",
+   "china",
+   "ceo",
+   "investigación"
+  ],
+  "metricool_post_id": "421602086",
+  "formato": "carrusel"
+ },
+ {
+  "fecha": "2026-11-10",
+  "tema": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2: Fable resolvió 2 problemas abiertos de física de agujeros negros (preprints) y coordinó 1.000+ agentes durante 8 días para crear un sistema operativo; hasta 30% más rápidos",
+  "palabras_clave": [
+   "anthropic",
+   "claude",
+   "fable 5.2",
+   "mythos 5.2",
+   "agujeros negros",
+   "ia",
+   "agentes"
+  ],
+  "metricool_post_id": "422945812",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-11",
+  "tema": "Anthropic fija su salida a bolsa en Nasdaq (símbolo ANT): US$70–78 por acción, hasta US$64.4 mil millones a recaudar, debut previsto el 19 de noviembre, valoración de +US$1 billón; colocación privada de US$26 mil millones de Google, Nvidia, Microsoft y otros",
+  "palabras_clave": [
+   "anthropic",
+   "claude",
+   "ipo",
+   "bolsa",
+   "nasdaq",
+   "ant",
+   "valoración",
+   "ia"
+  ],
+  "metricool_post_id": "424228927",
+  "formato": "carrusel"
+ },
+ {
+  "fecha": "2026-11-12",
+  "tema": "Amazon presenta Ring Robotics: Ring Drone Cam, dron de seguridad que vuela dentro de casa (US$249.99, llega a EE. UU. el 27 ene. 2027, ~8 min de vuelo, 2K, 165 g) y Rover Cam para negocios (US$999.99, 16 dic.)",
+  "palabras_clave": [
+   "amazon",
+   "ring",
+   "drone cam",
+   "rover cam",
+   "dron",
+   "seguridad",
+   "hogar inteligente",
+   "robótica"
+  ],
+  "metricool_post_id": "425480703",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-14",
+  "tema": "Jensen Huang renuncia como CEO de Nvidia tras 33 años (la cofundó en 1993); Colette Kress (CFO) es CEO interina; la acción cayó más de 13% al abrir el jueves 12 nov.; sin razón oficial, tras escándalo de infidelidad e investigación por espionaje extranjero",
+  "palabras_clave": [
+   "nvidia",
+   "jensen huang",
+   "renuncia",
+   "ceo",
+   "colette kress",
+   "bolsa",
+   "chips"
+  ],
+  "metricool_post_id": "427882956",
+  "formato": "1imagen"
+ },
+ {
+  "fecha": "2026-11-15",
+  "tema": "SpaceX atrapa por primera vez con la torre una Starship que volvía de órbita (Flight 15): despegó el 13 nov. desde Texas, soltó 26 Starlink V3, ~22.5 h de vuelo; el propulsor abortó su captura y cayó al Golfo de México",
+  "categoria": "espacio",
+  "palabras_clave": [
+   "SpaceX",
+   "Starship",
+   "Flight 15",
+   "Mechazilla",
+   "Starlink",
+   "cohetes reutilizables"
+  ],
+  "datos_curiosos": [
+   "La primera captura de un propulsor Super Heavy por la torre fue el 13 de octubre de 2024; la torre tiene el apodo de Mechazilla",
+   "El cohete mide como un edificio de 41 pisos y el propulsor usa 33 motores Raptor"
+  ],
+  "metricool_post_id": 428752517,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-16",
+  "tema": "Caída global de Microsoft 365 (12–13 nov.): Outlook, Teams, OneDrive y Copilot fuera por más de 12 horas; reportes desde 74 países y ~130 mil quejas en Downdetector en el pico; Microsoft dice que fue sobrecarga, no hackeo",
+  "categoria": "caidas",
+  "palabras_clave": [
+   "Microsoft",
+   "Outlook",
+   "Teams",
+   "Copilot",
+   "caída",
+   "outage",
+   "Downdetector"
+  ],
+  "datos_curiosos": [
+   "Hotmail nació el 4 de julio de 1996 y su nombre escondía HTML (HoTMaiL)",
+   "Microsoft compró Hotmail en 1997 por ~US$400 millones; pasó a ser Outlook en 2013",
+   "Primer email en 1971: Ray Tomlinson eligió la @"
+  ],
+  "metricool_post_id": 429841189,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-17",
+  "tema": "Ataque a la cadena de suministro de Optimizely (16 nov.): hackers usaron una falla en el registro de cuentas para inyectar código en webs de clientes como CNN, BBC y Zoom; 188 scripts infectados en 178 organizaciones; robaba tarjetas y cambiaba direcciones cripto",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "Optimizely",
+   "supply chain",
+   "skimmer",
+   "CNN",
+   "BBC",
+   "Zoom",
+   "cripto",
+   "tarjetas"
+  ],
+  "datos_curiosos": [
+   "Optimizely nació tras la campaña de Obama 2008: un test A/B subió los registros 40.6% (estimación de 60 M USD extra)",
+   "British Airways 2018: ataque Magecart expuso a 429.612 clientes; multa de 20 M de libras (ICO, 2020)",
+   "Las cookies las inventó Lou Montulli en Netscape en 1994 (primer uso: 13 oct. 1994)"
+  ],
+  "metricool_post_id": 431236154,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-18",
+  "tema": "GTA 6 sale el jueves 19 nov. 2026 en PS5 y Xbox Series X|S (PC sin fecha); descarga de hasta 212 GB según Rockstar, predescarga desde el 10 nov.; Vice City/Leonida con Jason y Lucía; retrasado desde 2025 y del 26 may. 2026",
+  "categoria": "videojuegos",
+  "palabras_clave": [
+   "GTA 6",
+   "GTA VI",
+   "Rockstar",
+   "Take-Two",
+   "PS5",
+   "Xbox",
+   "Vice City",
+   "lanzamiento"
+  ],
+  "datos_curiosos": [
+   "GTA V supera los 230 millones de copias vendidas (Take-Two, jun. 2026); el más vendido de la última década",
+   "El tráiler 2 de GTA 6 sumó 475 millones de vistas en 24 h, más que Deadpool & Wolverine (365 M)"
+  ],
+  "metricool_post_id": 432621773,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-19",
+  "tema": "Meta prueba Direct, app independiente solo para los mensajes de Instagram, en Turquía y Tailandia (Android e iOS, anunciada 16 nov.); funciona sin cuenta de Instagram (correo o teléfono), chats sincronizados para quien ya usa Instagram, solo contactos pueden escribir a quien no tiene cuenta, supervisión parental y límite de tiempo; edad mínima 13",
+  "categoria": "apps",
+  "palabras_clave": [
+   "Instagram",
+   "Direct",
+   "Meta",
+   "mensajería",
+   "DMs",
+   "app",
+   "Turquía",
+   "Tailandia"
+  ],
+  "datos_curiosos": [
+   "No es la primera vez: en dic. 2017 Instagram probó otra app Direct en 6 países (Uruguay, Chile, Turquía, Italia, Portugal, Israel) y la cerró en 2019",
+   "Instagram empezó como Burbn; Facebook la compró en abril de 2012 por US$1,000 millones cuando tenía solo 13 empleados"
+  ],
+  "metricool_post_id": 434000655,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-20",
+  "tema": "Grupo de hackers N0n publica datos de clientes de Visa, Mastercard y JPMorgan Chase robados a proveedores externos (confirmado 19 nov.): 16 mil+ correos ligados a JPMorgan (Reuters), nombres, teléfonos y datos de marketing; sin números de tarjeta; rescate de 48 h no pagado; consejos contra phishing",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "Visa",
+   "Mastercard",
+   "JPMorgan",
+   "Chase",
+   "N0n",
+   "filtración",
+   "phishing",
+   "proveedores externos"
+  ],
+  "datos_curiosos": [
+   "Diners Club (1950) fue la primera tarjeta multiuso y era de cartón",
+   "Visa nació en 1958 como BankAmericard y se llamó Visa desde 1976; según Visa el nombre suena igual en todos los idiomas",
+   "Mastercard se llamaba Master Charge hasta 1979"
+  ],
+  "metricool_post_id": 435358577,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-21",
+  "tema": "GTA 6 vende US$3,790 millones en su primer día (ventas al público, cifra oficial de Take-Two/Rockstar, 20 nov.): récord del entretenimiento en cualquier medio; 32.5 millones de copias entre preventas y día 1; más que toda la taquilla mundial de Spider-Man: Brand New Day (US$2,500 M, Forbes)",
+  "categoria": "videojuegos",
+  "palabras_clave": [
+   "GTA 6",
+   "Rockstar",
+   "Take-Two",
+   "récord de ventas",
+   "videojuegos"
+  ],
+  "datos_curiosos": [
+   "GTA V (2013) hizo US$815.7 M en 24 h y US$1,000 M en 3 días (Guinness); GTA 6 hizo casi 5 veces más en su primer día",
+   "El primer GTA se llamaba Race'n'Chase y el jugador era el policía; lo cambiaron a jugar del lado del criminal",
+   "GTA nació en 1997 en Dundee, Escocia, en DMA Design, los creadores de Lemmings"
+  ],
+  "metricool_post_id": 436539410,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-22",
+  "tema": "Intuit vende Mailchimp a la italiana Bending Spoons por US$3,680 millones (anunciado 19 nov., cierre previsto a inicios de 2027); en 2021 Intuit la compró por ~US$12,000 millones (~70% menos); Intuit reinvierte US$368 M en acciones de Bending Spoons",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "Mailchimp",
+   "Intuit",
+   "Bending Spoons",
+   "adquisición",
+   "email marketing"
+  ],
+  "datos_curiosos": [
+   "Bending Spoons ya es dueña de Evernote, WeTransfer, Vimeo, Eventbrite y AOL",
+   "Mailchimp nació en 2001 en Atlanta como proyecto paralelo financiado con la indemnización de Ben Chestnut",
+   "Nunca aceptó capital externo, rentable desde el día 1, ~US$700 M de ingresos en 2019"
+  ],
+  "metricool_post_id": 437429228,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-23",
+  "tema": "Levent Alpöge (Anthropic) publica el 20 nov. una prueba de la hipótesis de Riemann hecha con ayuda de Claude: ~17 millones de líneas de código en Lean; la comunidad Lean/Mathlib certificó la verificación el 21 nov.; los humanos aún no la entienden, sin paper ni premio Clay todavía; enigma de 167 años (1859)",
+  "categoria": "ciencia",
+  "palabras_clave": [
+   "Riemann",
+   "hipótesis de Riemann",
+   "Claude",
+   "Anthropic",
+   "Lean",
+   "Mathlib",
+   "matemáticas",
+   "números primos",
+   "Premio del Milenio"
+  ],
+  "datos_curiosos": [
+   "Antes ya se habían comprobado más de 12 billones de ceros (Platt y Trudgian, 2021)",
+   "El premio Clay es de US$1 millón; Perelman rechazó el suyo en 2010 (Poincaré)",
+   "Lean nació en 2013 en Microsoft Research (Leonardo de Moura)"
+  ],
+  "metricool_post_id": 438554519,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-24",
+  "tema": "CrowdStrike compra Zscaler por ~US$43,900 millones, todo en acciones (anunciado 23 nov.): 1.135 acciones de CRWD por cada una de ZS, ~US$260 por acción, prima de ~34%; +US$10,000 M en ARR combinado; cierre en 2S del año fiscal 2028 de CrowdStrike, sujeto a reguladores y accionistas",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "CrowdStrike",
+   "Zscaler",
+   "adquisición",
+   "ciberseguridad",
+   "zero trust",
+   "George Kurtz",
+   "Jay Chaudhry"
+  ],
+  "datos_curiosos": [
+   "El 19 jul. 2024 una actualización fallida de CrowdStrike tumbó ~8.5 millones de PCs con Windows (Microsoft), con miles de vuelos cancelados",
+   "Jay Chaudhry, fundador de Zscaler, creció en Panoh (India), aldea de ~800 personas sin luz ni agua corriente hasta su adolescencia; estudiaba a veces bajo un árbol; hoy multimillonario"
+  ],
+  "metricool_post_id": 440054467,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-25",
+  "tema": "Huawei declarada culpable en EE. UU. de 10 de 12 cargos (jurado federal de Brooklyn, 24 nov.): conspiración para robar secretos comerciales (Cisco, T-Mobile, Motorola), fraude a bancos sobre negocios en Irán y Corea del Norte, mentir a autoridades; absuelta de crimen organizado (RICO) y obstrucción; juicio de 11 semanas, 60+ testigos; sentencia en sept. 2027; Huawei apelará",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "huawei",
+   "juicio",
+   "secretos comerciales",
+   "eeuu",
+   "china",
+   "iran",
+   "rico"
+  ],
+  "datos_curiosos": [
+   "Nació en 1987 en Shenzhen y empezó fabricando centrales telefónicas",
+   "Su nombre se traduce aproximadamente como 'logro chino'",
+   "No cotiza en bolsa: sus acciones están en manos de empleados actuales y antiguos"
+  ],
+  "metricool_post_id": 441513419,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-26",
+  "tema": "La FCC aprueba (25 nov.) que SpaceX despliegue hasta 1 millón de satélites para 'Starmind', centros de datos de IA en órbita: primer satélite en 2033, 100,000 en 2035, completo en 2040; hoy hay ~17,000 satélites en el espacio; astrónomos (AAS) preocupados por basura espacial; por ahora solo bajo 600 km",
+  "categoria": "espacio",
+  "palabras_clave": [
+   "SpaceX",
+   "FCC",
+   "Starmind",
+   "satélites",
+   "centros de datos",
+   "IA en órbita"
+  ],
+  "datos_curiosos": [
+   "Sputnik 1 (4 oct. 1957): 58 cm, 83.6 kg, transmitió 22 días",
+   "Primer lanzamiento Starlink (23 may. 2019): 60 satélites en un solo Falcon 9, ~15 toneladas"
+  ],
+  "metricool_post_id": 442902218,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-27",
+  "tema": "Black Friday 2026: Adobe prevé US$12,900 M en ventas online en EE. UU. (+9.2% vs. récord de US$11,800 M en 2025); del 1 al 22 nov. ya US$82,500 M (+9.1%, actualización Adobe 25 nov.); Cyber Monday ~US$15,100 M; visitas a tiendas desde chatbots de IA +127%; consejos contra estafas",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "Black Friday",
+   "Cyber Monday",
+   "Adobe",
+   "compras online",
+   "ecommerce",
+   "estafas"
+  ],
+  "datos_curiosos": [
+   "'Black Friday' lo usó la policía de Filadelfia en los años 50 por el caos del día tras Acción de Gracias (la historia de 'rojo a negro' es posterior)",
+   "Primera compra segura por internet: 11 ago. 1994, un CD de Sting (Ten Summoner's Tales) en NetMarket, con cifrado",
+   "'Cyber Monday' se acuñó en 2005 (NRF / Shop.org)"
+  ],
+  "metricool_post_id": 444167856,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-28",
+  "tema": "X (antes Twitter) estrena su primer control parental tras 20 años (26 nov.): cuentas de 13 a 17 años en 'modo protegido' por defecto (sin contenido sensible ni anuncios personalizados); padres ven tiempo de uso, ponen límite diario, aprueban seguidores y ven con quién chatean, sin leer mensajes; hasta 5 cuentas por padre; ambos deben aceptar; termina a los 18",
+  "categoria": "apps",
+  "palabras_clave": [
+   "X",
+   "Twitter",
+   "control parental",
+   "adolescentes",
+   "modo protegido",
+   "redes sociales"
+  ],
+  "datos_curiosos": [
+   "Primer tuit: Jack Dorsey, 21 mar. 2006, 'just setting up my twttr' (el proyecto se llamaba 'twttr')",
+   "El pájaro del logo se llamaba Larry, por Larry Bird (confirmado por Biz Stone en 2011)"
+  ],
+  "metricool_post_id": 445308901,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-11-29",
+  "tema": "Pavel Durov (CEO de Telegram) avisa en X (27 nov.) que iPhones con iOS desactualizado están siendo hackeados en masa y que basta abrir una web; Telegram muestra alerta a usuarios con iOS viejo; sin pruebas ni falla nombrada, Apple no confirmó ataque nuevo; versiones al día: iOS 27.2.1, 26.7.3, 18.7.12; consejos para actualizar",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "Telegram",
+   "Pavel Durov",
+   "iPhone",
+   "iOS 27.2.1",
+   "Apple",
+   "hackeo",
+   "actualizar"
+  ],
+  "datos_curiosos": [
+   "Apple ha corregido 707 fallas del iPhone en 2026 vs 334 en todo 2025 (9to5Mac)",
+   "En agosto Apple envió alertas de spyware a usuarios de 110 países (9to5Mac)",
+   "Apple publicó parches de seguridad de iOS en 13 fechas en 2026 (9to5Mac)"
+  ],
+  "metricool_post_id": 446266279,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-01",
+  "tema": "Bitcoin cae más de 23% en noviembre 2026 (de ~US$77,500 a menos de US$60,000), su peor mes desde junio de 2022; más de US$350,000 M de valor perdido (Bloomberg vía Decrypt/Fool); ETF de bitcoin con récord de retiros (~US$5,780 M, SoSoValue); miedo a subida de tasas de la Fed; CEO de Coinbase dice que 'probablemente' tocó fondo; consejos de inversión prudente. Publicado a las 11:30 (la tarea corrió tarde, 9:03 a.m.)",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "bitcoin",
+   "cripto",
+   "criptomonedas",
+   "ETF",
+   "Coinbase",
+   "Fed",
+   "caída"
+  ],
+  "datos_curiosos": [
+   "22 may. 2010: Laszlo Hanyecz pagó 10,000 BTC por dos pizzas (hoy ~US$600 M)",
+   "Bloque génesis: 3 ene. 2009, con titular de The Times sobre el rescate a los bancos",
+   "Nadie sabe quién es Satoshi Nakamoto; solo existirán 21 millones de BTC"
+  ],
+  "metricool_post_id": 449388962,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-02",
+  "tema": "Meta pone a la venta (1 dic., anuncio de Zuckerberg en Threads) el Muse Charm, gadget de IA tipo llavero/Tamagotchi: US$299, pantalla táctil de ~2 pulgadas, 5G propio (hasta 12 meses gratis con Verizon según reportes), asistente Muse con +10 M de usuarios; se compra pidiéndoselo a Muse en su app; solo EE. UU., tiendas de Meta desde el 3 dic.",
+  "categoria": "gadgets",
+  "palabras_clave": [
+   "Meta",
+   "Muse Charm",
+   "Muse",
+   "gadget",
+   "IA",
+   "Tamagotchi",
+   "Verizon",
+   "5G"
+  ],
+  "datos_curiosos": [
+   "Bandai lanzó el Tamagotchi en Japón en 1996; 'tamago' significa huevo en japonés",
+   "El Tamagotchi superó los 100 millones de unidades enviadas en agosto de 2025 (Japan Times)",
+   "En 1997 escuelas de EE. UU., China, Hong Kong y Tailandia lo prohibieron (The Strong Museum of Play)"
+  ],
+  "metricool_post_id": 450743969,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-03",
+  "tema": "Tesla y SpaceX negocian fusionarse todo en acciones (WSJ, FT, Bloomberg): valdrían ~US$3.5 billones (trillion), casi el triple del récord SpaceX+xAI (US$1.25 billones, feb. 2026); junta anual de Tesla el 3 dic.; accionistas de Tesla pedirían prima de al menos 20% (WSJ); acuerdo posible a fines de 2026 o inicios de 2027, nada firmado",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "Tesla",
+   "SpaceX",
+   "Elon Musk",
+   "fusión",
+   "récord",
+   "xAI",
+   "accionistas"
+  ],
+  "datos_curiosos": [
+   "6 feb. 2018: SpaceX lanzó el Tesla Roadster de Musk en el primer vuelo del Falcon Heavy con el maniquí Starman; Récord Guinness como primer auto de serie en el espacio; sigue orbitando el Sol",
+   "Falcon 1 falló 3 veces y llegó a órbita al 4.º intento (28 sept. 2008): primer cohete privado de combustible líquido en lograrlo"
+  ],
+  "metricool_post_id": 452296641,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-04",
+  "tema": "Binance notifica a hackers norcoreanos (TraderTraitor) una orden judicial de congelamiento de US$6,500 M (tribunal ADGM, Abu Dabi) mediante pagos mínimos de bitcoin con mensaje a 23,444 direcciones el 1 dic., en inglés, coreano y chino; robo de ~US$6,300 M del 29 oct.; ~US$2,850 M ya congelados; origen: oferta de trabajo falsa (Bloomberg)",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "binance",
+   "bitcoin",
+   "corea del norte",
+   "tradertraitor",
+   "orden judicial",
+   "blockchain",
+   "abu dabi",
+   "hackeo"
+  ],
+  "datos_curiosos": [
+   "El bloque génesis de bitcoin (3 ene. 2009) lleva escondido un titular de The Times",
+   "La unidad mínima de bitcoin, el satoshi, es 0.00000001 BTC",
+   "El récord anterior de robo cripto fue Bybit (feb. 2025, ~US$1,500 M, atribuido por el FBI a Corea del Norte); el de Binance es ~4 veces mayor"
+  ],
+  "metricool_post_id": 453873355,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-05",
+  "tema": "Alerta cuántica: NSA, CISA y la Casa Blanca (2 dic.) piden acelerar el paso al cifrado poscuántico tras hallazgos de empresas de IA que afectan a algunos sistemas de cifrado; bitcoin toca US$50,062 el 4 dic. (mínimo desde ago. 2024, ~60% bajo récord de US$126,200 de oct. 2025); CEO de Coinbase declara 'código rojo' pero sin amenaza inmediata",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "computacion cuantica",
+   "cifrado poscuantico",
+   "NSA",
+   "bitcoin",
+   "Coinbase",
+   "codigo rojo"
+  ],
+  "datos_curiosos": [
+   "Algoritmo de Shor (1994) puede romper cifrados de clave pública con un computador cuántico grande",
+   "IBM factorizó 15 = 3x5 en un computador cuántico en 2001 (Nature)",
+   "Chip Willow de Google (dic. 2024, 105 cúbits): menos de 5 min vs. 10 cuatrillones (10^25) de años en supercomputadora"
+  ],
+  "metricool_post_id": 455244991,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-06",
+  "tema": "Nvidia cae casi 8% el 4 dic. (Reuters: ~US$270,000 M en valor) tras reporte del WSJ de que los ingresos anualizados de OpenAI se estancaron en ~US$50,000 M, casi 20% bajo su meta del 4T; Nasdaq -2.3%, Oracle casi -10%; Nvidia retrasaría su 10-Q; ¿burbuja de la IA?",
+  "categoria": "empresas",
+  "palabras_clave": [
+   "Nvidia",
+   "OpenAI",
+   "bolsa",
+   "burbuja IA",
+   "Nasdaq",
+   "Oracle",
+   "Wall Street Journal"
+  ],
+  "datos_curiosos": [
+   "Nvidia perdió ~US$590,000 M en un día (27 ene. 2025, DeepSeek): récord en Wall Street",
+   "Burbuja punto com: Nasdaq de 5,048 a 1,139 puntos (mar. 2000-oct. 2002), más de 75%",
+   "ChatGPT llegó a 100 M de usuarios en 2 meses; TikTok 9 meses, Instagram 2.5 años"
+  ],
+  "metricool_post_id": 456238881,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-07",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 trucos de WhatsApp: #1 bloquear/esconder un chat (mantén presionado > tres puntos > Bloquear chat; carpeta Chats bloqueados con huella, cara o clave), #2 silenciar llamadas de desconocidos (Ajustes > Privacidad > Llamadas; no suenan pero quedan en la lista de llamadas), #3 formato de texto (*negrita*, _cursiva_, ~tachado~)",
+  "categoria": "apps",
+  "palabras_clave": [
+   "WhatsApp",
+   "bloqueo de chats",
+   "silenciar desconocidos",
+   "negrita",
+   "privacidad",
+   "estafas"
+  ],
+  "datos_curiosos": [
+   "Las llamadas silenciadas no suenan pero quedan registradas en la lista de llamadas (blog oficial de WhatsApp, 20 jun. 2023)",
+   "Los chats bloqueados pueden ocultarse tras un código secreto"
+  ],
+  "fuentes": [
+   "https://blog.whatsapp.com/new-privacy-features-silence-unknown-callers-and-privacy-checkup?lang=es",
+   "https://www.xataka.com/basics/como-bloquear-llamadas-numeros-desconocidos-whatsapp-android-como-ios",
+   "https://www.xataka.com/basics/como-poner-negritas-cursivas-tachado-y-monoespaciado-en-whatsapp",
+   "https://www.lanacion.com.ar/tecnologia/como-ocultar-un-chat-de-whatsapp-nid11042024/",
+   "https://www.elgrupoinformatico.com/trucos-whatsapp/bloqueo-chats-whatsapp-como-funciona-activar/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "pnx3OkxImhjJcOxPKVDV",
+  "metricool_post_id": 457478990,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-08",
+  "tipo": "educativo",
+  "formato_contenido": "mito_realidad",
+  "tema": "Mito o realidad: cargar el celular toda la noche daña la batería. Realidad: al 100% deja de cargar (Apple: es seguro dejarlo conectado de noche); carga optimizada iPhone espera en 80%, carga adaptable Pixel; el enemigo real es el calor (Apple: evitar cargar con más de 35 °C); no cargarlo bajo la almohada",
+  "categoria": "celulares / batería",
+  "palabras_clave": [
+   "batería",
+   "cargar de noche",
+   "carga optimizada",
+   "carga adaptable",
+   "calor",
+   "mito"
+  ],
+  "datos_curiosos": [
+   "Al llegar al 100% el celular deja de tomar energía",
+   "Apple: seguro dejar el iPhone conectado de noche",
+   "Carga optimizada retrasa la carga pasando el 80%",
+   "Apple recomienda no cargar con más de 35 °C"
+  ],
+  "fuentes": [
+   "https://support.apple.com/108055",
+   "https://support.apple.com/en-il/105105",
+   "https://www.androidauthority.com/leave-phone-plugged-overnight-703078/",
+   "https://www.tomsguide.com/phones/does-charging-overnight-damage-your-phone-battery"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "VaqYyHR0PO2n5bK4gNqF",
+  "metricool_post_id": 459085072,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-09",
+  "tipo": "educativo",
+  "formato_contenido": "historia",
+  "tema": "Historia en 60 segundos: el primer SMS de la historia. 3 dic. 1992, Inglaterra: el ingeniero Neil Papworth (22 años) envió 'Merry Christmas' desde una computadora a Richard Jarvis, director de Vodafone, en una fiesta de Navidad (Orbitel 901); no pudo responder por mensaje; Nokia lanzó en 1993 el primer celular que enviaba SMS; límite de 160 caracteres",
+  "categoria": "historia de la tecnología / celulares",
+  "palabras_clave": [
+   "SMS",
+   "primer mensaje de texto",
+   "Merry Christmas",
+   "Neil Papworth",
+   "Vodafone",
+   "Nokia",
+   "160 caracteres"
+  ],
+  "datos_curiosos": [
+   "El primer SMS decía 'Merry Christmas' (3 dic. 1992)",
+   "Se envió desde una computadora porque los celulares aún no podían enviar mensajes",
+   "Jarvis no pudo contestar por SMS",
+   "Nokia sacó en 1993 el primer celular que enviaba SMS",
+   "Límite de 160 caracteres"
+  ],
+  "fuentes": [
+   "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+   "https://www.smithsonianmag.com/innovation/text-messaging-took-over-way-we-talk-180985964/",
+   "https://engx.theiet.org/b/blogs/posts/how-a-christmas-greeting-changed-the-world",
+   "https://www.fox5ny.com/news/first-text-message-sent-34-years-ago-today-what-said",
+   "https://www.smithsonianmag.com/smart-news/the-first-text-message-sent-twenty-years-ago-was-merry-christmas-152311567/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "sJJdiPb8LcmK8P2q5orq",
+  "metricool_post_id": 460584945,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-10",
+  "tipo": "educativo",
+  "formato_contenido": "como_funciona",
+  "tema": "Cómo funciona el GPS: el celular no le envía nada al satélite, solo escucha; más de 30 satélites GPS a ~20,200 km de altura, cada uno da 2 vueltas a la Tierra al día; llevan relojes atómicos y transmiten su posición y la hora; el receptor calcula la distancia por el tiempo que tarda la señal y necesita 4 satélites o más; por la relatividad (Einstein) el tiempo pasa distinto allá arriba: sin corregir, ~10 km de error por día",
+  "categoria": "cómo funciona / celulares y navegación",
+  "palabras_clave": [
+   "GPS",
+   "satélites",
+   "relojes atómicos",
+   "trilateración",
+   "relatividad",
+   "Einstein",
+   "ubicación"
+  ],
+  "datos_curiosos": [
+   "El celular no transmite al satélite, solo recibe",
+   "Más de 30 satélites GPS a ~20,200 km",
+   "Cada satélite da 2 vueltas a la Tierra por día",
+   "Se necesitan al menos 4 satélites",
+   "Sin corregir la relatividad, ~10 km de error por día"
+  ],
+  "fuentes": [
+   "https://www.gps.gov/systems/gps/space",
+   "https://www.gps.gov/multimedia/poster/poster.txt",
+   "https://oceanservice.noaa.gov/facts/gps.html",
+   "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+   "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "0BaSUX5kBsNglwCJNnKl",
+  "metricool_post_id": 462153169,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-11",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 señales de que un mensaje es una estafa: #1 te mete prisa (cuenta bloqueada, movimiento sospechoso), #2 te manda un enlace a una página falsa igual a la de tu banco, #3 te pide tu clave, PIN o código de verificación (tu banco nunca lo pide por mensaje); qué hacer: no responder ni tocar nada, llamar al número detrás de la tarjeta o entrar por la app oficial",
+  "categoria": "seguridad digital",
+  "palabras_clave": [
+   "estafa",
+   "smishing",
+   "phishing",
+   "mensaje falso",
+   "banco",
+   "código de verificación",
+   "PIN",
+   "enlace"
+  ],
+  "datos_curiosos": [
+   "Las empresas legítimas no piden datos de tu cuenta por mensaje de texto (FTC)",
+   "Los bancos nunca piden PIN, contraseña o código de un solo uso por mensaje (ABA vía AARP)",
+   "Los mensajes que exigen respuesta inmediata buscan que actúes bajo presión (BBVA)"
+  ],
+  "fuentes": [
+   "https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages",
+   "https://www.bbva.com/es/innovacion/smishing-como-identificar-los-sms-falsos-y-evitar-las-estafas/",
+   "https://www.aarp.org/espanol/dinero/estafas-y-fraudes/info-2023/suplantacion-bancaria-por-mensaje-de-texto.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "m7K1y8u76ChPZI8viveu",
+  "metricool_post_id": 463694667,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "educativo",
+  "formato_contenido": "sabias_que",
+  "tema": "¿Sabías que el primer 'bug' fue un insecto de verdad? 9 sept. 1947, Harvard: ingenieros de la computadora Mark II encontraron una polilla atrapada en un relé (panel F, relé #70), la pegaron en la bitácora con la nota 'First actual case of bug being found'; la palabra bug ya existía (Edison, carta de 1878); Grace Hopper hizo famosa la historia; la bitácora con la polilla está en el Museo Nacional de Historia Estadounidense del Smithsonian; debug = depurar",
+  "categoria": "historia de la tecnología",
+  "palabras_clave": [
+   "bug",
+   "polilla",
+   "Harvard Mark II",
+   "Grace Hopper",
+   "Edison",
+   "debug",
+   "Smithsonian"
+  ],
+  "datos_curiosos": [
+   "9 sept. 1947",
+   "relé #70, panel F",
+   "'First actual case of bug being found'",
+   "Edison ya usaba 'bugs' en 1878"
+  ],
+  "fuentes": [
+   "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+   "https://www.computerhistory.org/tdih/September/9/",
+   "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+   "https://education.nationalgeographic.org/resource/worlds-first-computer-bug"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "INbA0d85kpnuWVdkEA3I",
+  "metricool_post_id": "465027745",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-13",
+  "tipo": "educativo",
+  "formato_contenido": "historia",
+  "tema": "Historia en 60 segundos: por qué se llama Bluetooth. En 1996 Intel, Ericsson y Nokia se reunieron para estandarizar una conexión inalámbrica de corto alcance; Jim Kardach (Intel) propuso 'Bluetooth' como nombre temporal por el rey danés Harald 'Bluetooth' Gormsson, que unió Dinamarca y Noruega (como la tecnología uniría PC y celulares); apodo por un diente muerto azul grisáceo (según la tradición); alternativas PAN (ya muy usado) y RadioWire (búsqueda de marca no terminada a tiempo); el logo une las runas Hagall (H) y Bjarkan (B), sus iniciales",
+  "categoria": "historia de la tecnología",
+  "palabras_clave": [
+   "bluetooth",
+   "harald bluetooth",
+   "vikingos",
+   "runas",
+   "jim kardach",
+   "intel",
+   "ericsson",
+   "nokia"
+  ],
+  "datos_curiosos": [
+   "Bluetooth iba a ser un nombre provisional",
+   "El logo son las runas H y B de Harald Bluetooth",
+   "Las alternativas eran PAN y RadioWire"
+  ],
+  "fuentes": [
+   "https://www.bluetooth.com/about-us/bluetooth-origin/",
+   "https://www.mentalfloss.com/technology/why-we-call-it-bluetooth",
+   "https://www.windowscentral.com/where-did-bluetooth-name-and-logo-come",
+   "https://www.snopes.com/bluetooth-etymology/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "icebBBvlYG6pBxeyKRlk",
+  "metricool_post_id": "466070399",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-13",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "mito_realidad",
+  "tema": "Mito o realidad: el modo incógnito te hace invisible. Mito: la ayuda de Chrome dice que no te hace invisible; al cerrarlo no guarda historial ni cookies/datos de sitios; las páginas que visitas (incluido Google), la escuela, el trabajo o el proveedor de internet pueden ver tu actividad; descargas y marcadores se quedan; en 2024 Google aceptó borrar miles de millones de registros para cerrar una demanda colectiva de 2020 por el modo incógnito",
+  "categoria": "privacidad y seguridad",
+  "palabras_clave": [
+   "modo incognito",
+   "chrome",
+   "privacidad",
+   "navegacion privada",
+   "google",
+   "cookies",
+   "historial"
+  ],
+  "datos_curiosos": [
+   "El modo incógnito no te hace invisible (según la ayuda oficial de Chrome)",
+   "Descargas y marcadores se quedan en tu equipo",
+   "En 2024 Google aceptó borrar miles de millones de registros por una demanda de 2020"
+  ],
+  "fuentes": [
+   "https://support.google.com/chrome/answer/95464",
+   "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881",
+   "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "wXxzrDJKIW6ygnMRB4dM",
+  "metricool_post_id": "466757799",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-14",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Caída global de Meta: Instagram, Facebook y WhatsApp (y Messenger, Muse, WhatsApp Business API) fallan desde ~12:08 a. m. RD del lunes 14 dic. (11:08 p. m. ET del domingo); más de 32,900 reportes de Instagram en EE. UU. en Downdetector (Reuters, 11:36 p. m. ET); también EE. UU., España, India, Argentina; Meta sin explicar la causa; servicios recuperándose de madrugada; consejos: no borrar la app, verificar si es caída general, usar llamadas o SMS",
+  "categoria": "caidas de servicios",
+  "palabras_clave": [
+   "Meta",
+   "WhatsApp",
+   "Instagram",
+   "Facebook",
+   "caída",
+   "Downdetector"
+  ],
+  "datos_curiosos": [
+   "+32,900 reportes de Instagram en EE. UU. (Downdetector)",
+   "empezó a las 12:08 a. m. hora RD",
+   "Meta no explicó la causa",
+   "negocios con WhatsApp Business afectados"
+  ],
+  "fuentes": [
+   "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+   "https://live.euronext.com/en/financial-news/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-users",
+   "https://thenextweb.com/news/meta-outage-down-worldwide",
+   "https://revistamercado.do/money-invest/se-cayo-instagram-whatsapp-facebook-hoy-14-diciembre-2026/",
+   "https://www.lanacion.com.ar/el-mundo/whatsapp-instagram-y-facebook-reportan-fallos-a-nivel-mundial-nid14122026/",
+   "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "zstJs8GbJWZUohkSDJQd",
+  "metricool_post_id": 467403278,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-14",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 atajos de teclado: #1 Ctrl+Shift+T reabre la pestaña cerrada en Chrome (Cmd+Shift+T en Mac), #2 Windows+V abre el historial del portapapeles (la primera vez hay que activarlo; guarda hasta 25 elementos; se borra al reiniciar salvo lo fijado), #3 Windows+Shift+S recorta cualquier parte de la pantalla y la copia al portapapeles (Recortes)",
+  "categoria": "productividad",
+  "palabras_clave": [
+   "atajos de teclado",
+   "windows",
+   "chrome",
+   "portapapeles",
+   "captura de pantalla",
+   "productividad"
+  ],
+  "datos_curiosos": [
+   "El historial del portapapeles de Windows guarda hasta 25 elementos y se borra al reiniciar, salvo los fijados",
+   "Windows+Shift+S copia el recorte al portapapeles y lo guarda en la carpeta Capturas de pantalla"
+  ],
+  "fuentes": [
+   "https://support.google.com/chrome/answer/157179",
+   "https://blog.google/products/chrome/restore-browser-tabs/",
+   "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+   "https://www.microsoft.com/en-us/windows/tips/clipboard-history/",
+   "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
+   "https://www.microsoft.com/en-us/windows/tips/snipping-tool"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "ResXdkCy3ODFjygvgN7p",
+  "metricool_post_id": "468484248",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-15",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Apple lanza iOS 27.3 (lunes 14 dic., gratis) y amplía Siri AI (en beta): acciones en lote con hasta 1,000 elementos (p. ej. mover correos de la escuela a la carpeta Familia), organizar fotos en álbumes, proponer nueva hora de reunión, buscar en páginas de Safari, datos de Salud; funciona en 10 idiomas incluido el español (4 nuevos: chino tradicional, noruego, turco, vietnamita); requiere dispositivo con Apple Intelligence; límites de uso diarios; no todo disponible en todos los países (no en iPhone en la UE)",
+  "categoria": "apple / ia",
+  "palabras_clave": [
+   "Apple",
+   "iOS 27.3",
+   "Siri AI",
+   "Apple Intelligence",
+   "iPhone",
+   "español"
+  ],
+  "datos_curiosos": [
+   "Hasta 1,000 elementos por orden",
+   "10 idiomas de Siri AI",
+   "Sigue en beta y con límites diarios"
+  ],
+  "fuentes": [
+   "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+   "https://www.business-standard.com/technology/tech-news/apple-s-siri-ai-can-now-cleanup-inbox-organise-photos-more-what-s-new-126121500635_1.html",
+   "https://www.theapplepost.com/2026/12/15/74891/apple-gives-siri-ai-a-major-upgrade-with-the-ability-to-handle-up-to-1000-items-at-once/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "otMOrc9IlDJnTgKPbKJP",
+  "metricool_post_id": "469180056",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-15",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "como_funciona",
+  "tema": "Cómo funciona pagar con el celular (NFC): celular y maquinita de cobro se comunican por ondas de radio (NFC) a unos 4 cm o menos; la tienda no recibe el número real de la tarjeta: el banco crea un número propio del dispositivo (Device Account Number en Apple Pay, número virtual/token en Google Wallet); cada compra lleva un código único que no sirve para otra; sin cara, huella o clave no se puede pagar y el celular se puede borrar a distancia",
+  "categoria": "pagos / seguridad",
+  "palabras_clave": [
+   "NFC",
+   "pagos sin contacto",
+   "Apple Pay",
+   "Google Wallet",
+   "token",
+   "seguridad"
+  ],
+  "datos_curiosos": [
+   "NFC funciona a unos 4 cm o menos",
+   "La tienda no ve el número real de tu tarjeta",
+   "Cada compra lleva un código de un solo uso"
+  ],
+  "fuentes": [
+   "https://support.apple.com/en-us/101554",
+   "https://blog.google/products/google-pay/device-tokens-google-wallet/",
+   "https://support.google.com/googlepay/answer/7643925?hl=en",
+   "https://stripe.com/en-se/resources/more/nfc-security-101-a-guide-for-businesses-using-contactless-payments",
+   "https://www.shopify.com/blog/near-field-communication"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "N5syPGgJi31qQvfibGnc",
+  "metricool_post_id": "470213544",
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-16",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Ola de hackeos con IA (Reuters, 14 dic.): NASA, Departamento de Energía, Oficina de Patentes y casi 80 agencias federales, estatales y locales de EE. UU. vulneradas por una falla de Microsoft IIS (parche del 8 dic.; explotada en menos de un día); en la NASA se llevaron credenciales y archivos de correo; SOCRadar: la IA hace a los atacantes hasta 100 veces más rápidos; autoría sin confirmar; consejo: actualizar celular y computadora y activar verificación en dos pasos",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "hackeo",
+   "IA",
+   "NASA",
+   "Microsoft IIS",
+   "Reuters",
+   "SOCRadar",
+   "actualizaciones",
+   "verificación en dos pasos"
+  ],
+  "datos_curiosos": [
+   "Los hackers se delataron al dejar sus datos expuestos en internet",
+   "Firmas de seguridad hablan de más de 300 posibles víctimas",
+   "Usaron un agente de IA que hacía casi una tarea por minuto (Infrawatch)"
+  ],
+  "fuentes": [
+   "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
+   "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
+   "https://www.latintimes.com/ai-hackers-exploit-microsoft-iis-flaw-government-agencies-602702",
+   "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+   "https://www.businesstoday.in/technology/news/story/ai-assisted-hackers-exploit-microsoft-iis-flaw-to-target-nasa-and-other-80-us-government-agencies-report-573309-2026-12-15"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "WxuZjiAJgqf5OypYwBUK",
+  "metricool_post_id": 470882465,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-16",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 trucos para buscar en Google: #1 comillas para la frase exacta (\"habichuelas con dulce\"), #2 signo menos pegado a la palabra para excluirla (jaguar velocidad -carro), #3 site: sin espacio para buscar dentro de una sola web (site:youtube.com gatos); bonus filetype:pdf para solo documentos PDF",
+  "categoria": "trucos / productividad",
+  "palabras_clave": [
+   "google",
+   "búsqueda",
+   "operadores",
+   "comillas",
+   "site:",
+   "filetype:pdf"
+  ],
+  "datos_curiosos": [
+   "Comillas = solo páginas con la frase exacta",
+   "El - va pegado a la palabra que quieres quitar",
+   "site: sin espacio después de los dos puntos",
+   "filetype:pdf trae solo PDF"
+  ],
+  "fuentes": [
+   "https://support.google.com/websearch/answer/2466433?hl=en",
+   "https://guides.lib.berkeley.edu/GoogleTips",
+   "https://www.pcworld.com/article/3207363/search-google-like-a-pro-with-these-simple-shortcuts.html",
+   "https://search.unm.edu/refine_search.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "IEIkfxo6clxg3FtKJIlJ",
+  "metricool_post_id": 471888113,
+  "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-17",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Cuatro estados de EE. UU. (Kentucky, New Hampshire, Nuevo México y Rhode Island; 2 fiscales republicanos y 2 demócratas) demandan el miércoles 16 dic. ante un tribunal federal en Rhode Island a 9 empresas de IA (OpenAI, Anthropic, Google, Meta, SpaceX; y las chinas DeepSeek, Alibaba, Moonshot AI y Z.ai); piden a un juez pausar el entrenamiento y lanzamiento de modelos nuevos de alto riesgo hasta que monitores independientes digan que son seguros; la llaman 'actividad ultrapeligrosa' y dicen que las empresas 'juegan a la ruleta rusa con la vida de cada residente'; por ahora nada cambia para los usuarios",
+  "categoria": "inteligencia artificial / leyes",
+  "palabras_clave": [
+   "demanda",
+   "IA",
+   "OpenAI",
+   "Google",
+   "Meta",
+   "Anthropic",
+   "SpaceX",
+   "DeepSeek",
+   "Rhode Island",
+   "Nuevo México",
+   "alto riesgo"
+  ],
+  "datos_curiosos": [
+   "4 estados vs. 9 empresas (5 de EE. UU. y 4 chinas)",
+   "Fiscales: 'juegan a la ruleta rusa con la vida de cada residente'",
+   "Lo llaman 'actividad ultrapeligrosa'"
+  ],
+  "fuentes": [
+   "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+   "https://www.koat.com/article/new-mexico-seeks-ai-safety-measures-before-release/74720618",
+   "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "0y0J6aSch5ZUevjnp4SV",
+  "metricool_post_id": "472561569",
+  "formato": "reel"
+ }
 ]
