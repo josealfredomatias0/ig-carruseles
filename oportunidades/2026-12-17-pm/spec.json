@@ -1,0 +1,68 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Quieres prepararte para conseguir empleo, sin gastar un peso?", "¿Quieres prepararte para conseguir empleo, sin gastar un peso?"]],
+   "elements": [
+    {"type": "text", "text": "Sin gastar un peso", "size": 80, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "big", "text": "CURSOS", "size": 200, "color": "a", "at": 1.0},
+    {"type": "big", "text": "GRATIS", "size": 200, "color": "d", "at": 1.6}
+   ]
+  },
+  {
+   "say": [["La Fundación Carlos Slim tiene la plataforma", "La Fundación Carlos Eslim tiene la plataforma,"],
+           ["Capacítate para el Empleo.", "Capacítate para el Empleo."]],
+   "elements": [
+    {"type": "text", "text": "Fundación Carlos Slim", "size": 86, "weight": "bold", "color": "a", "at": 0},
+    {"type": "text", "text": "tiene la plataforma", "size": 56, "color": "white", "at": 0.8},
+    {"type": "gap", "h": 20},
+    {"type": "text", "text": "Capacítate para", "size": 90, "weight": "bold", "color": "d", "at": "s1"},
+    {"type": "text", "text": "el Empleo", "size": 110, "weight": "bold", "color": "d", "at": "s1+0.5"}
+   ]
+  },
+  {
+   "say": [["Más de 400 cursos gratis, en línea,", "Más de cuatrocientos cursos gratis, en línea,"],
+           ["y al aprobarlos puedes imprimir tu certificado.", "y al aprobarlos, puedes imprimir tu certificado."]],
+   "elements": [
+    {"type": "text", "text": "Más de", "size": 70, "weight": "bold", "color": "white", "at": 0},
+    {"type": "big", "text": "400", "size": 240, "color": "yellow", "at": 0.5},
+    {"type": "text", "text": "cursos gratis en línea", "size": 66, "weight": "bold", "color": "d", "at": 1.2},
+    {"type": "gap", "h": 30},
+    {"type": "chips", "pieces": ["Aprueba", "Certificado"], "at": "s1"}
+   ]
+  },
+  {
+   "say": [["Para tomarlos solo necesitas:", "Para tomarlos, solo necesitas:"],
+           ["un celular o computadora, internet,", "un celular o computadora, internet,"],
+           ["y crear tu cuenta gratis. Muchos no piden estudios previos.", "y crear tu cuenta gratis. Muchos no piden estudios previos."]],
+   "elements": [
+    {"type": "text", "text": "Qué necesitas", "size": 80, "weight": "bold", "color": "yellow", "at": 0},
+    {"type": "gap", "h": 20},
+    {"type": "list", "items": ["Celular o computadora", "Internet", "Cuenta gratis", "Sin estudios previos*"], "size": 56, "step": 1.0, "at": "s1"},
+    {"type": "gap", "h": 10},
+    {"type": "text", "text": "*en la formación general", "size": 44, "weight": "med", "color": "grey", "at": "s2+1.0"}
+   ]
+  },
+  {
+   "say": [["Y la inscripción está abierta todo el año. Empieza cuando quieras.", "Y la inscripción está abierta todo el año. Empieza cuando quieras."]],
+   "elements": [
+    {"type": "text", "text": "Inscripción", "size": 76, "weight": "bold", "color": "white", "at": 0},
+    {"type": "big", "text": "ABIERTA", "size": 210, "color": "d", "at": 0.8},
+    {"type": "text", "text": "todo el año", "size": 76, "weight": "bold", "color": "yellow", "at": 1.6}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type": "text", "text": "Enlace oficial y detalles", "size": 76, "at": 0},
+    {"type": "text", "text": "en la descripción", "size": 96, "color": "a", "at": 0.5},
+    {"type": "gap", "h": 40},
+    {"type": "text", "text": "Compártelo y sigue la página", "size": 64, "color": "d", "at": "s1"},
+    {"type": "text", "text": "Oportunidades para Dominicanos", "size": 50, "weight": "med", "color": "grey", "at": "s1+1.0"}
+   ]
+  }
+ ]
+}
