@@ -1,0 +1,77 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Una maestría en Europa con beca y pago mensual?",
+            "¿Una maestría en Europa, con beca, y pago mensual?"]],
+   "elements": [
+    {"type":"text","text":"Maestría en Europa","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":230,"color":"d","at":1.0},
+    {"type":"text","text":"Erasmus Mundus","size":70,"weight":"bold","color":"white","at":1.8}
+   ]
+  },
+  {
+   "say": [["La Universidad de Bolonia abrió la maestría Erasmus Mundus GrEnFIn,",
+            "La Universidad de Bolonia, abrió la maestría Érasmus Múndus, Grenfin,"],
+           ["sobre mercados de energía y finanzas verdes.",
+            "sobre mercados de energía, y finanzas verdes."]],
+   "elements": [
+    {"type":"text","text":"Universidad de","size":60,"color":"white","at":0},
+    {"type":"text","text":"Bolonia","size":140,"weight":"bold","color":"a","at":0.3},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Maestría GrEnFIn","size":80,"weight":"bold","color":"yellow","at":1.8},
+    {"type":"text","text":"Energía y finanzas verdes","size":58,"weight":"med","color":"white","at":"s1"}
+   ]
+  },
+  {
+   "say": [["Hay hasta dieciocho becas completas, con mil cuatrocientos euros al mes,",
+            "Hay hasta dieciocho becas completas, con mil cuatrocientos euros al mes,"],
+           ["y semestres en universidades socias de Múnich o París.",
+            "y semestres en universidades socias, de Múnich, o París."]],
+   "elements": [
+    {"type":"big","text":"€1,400","size":200,"color":"d","at":1.6},
+    {"type":"text","text":"al mes","size":64,"weight":"bold","color":"white","at":2.2},
+    {"type":"text","text":"Hasta 18 becas completas","size":56,"weight":"med","color":"grey","at":0.4},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["Bolonia","Múnich","París"],"at":"s1"}
+   ]
+  },
+  {
+   "say": [["Necesitas una licenciatura en economía, ingeniería, matemáticas,",
+            "Necesitas una licenciatura en economía, ingeniería, matemáticas,"],
+           ["física, estadística o informática, e inglés nivel B2.",
+            "física, estadística, o informática, e inglés nivel be dos."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Licenciatura en economía o ingeniería","O matemáticas, física, estadística, informática","Inglés nivel B2","Base en matemáticas y estadística"],"size":48,"step":1.1,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Ojo: la solicitud cierra el siete de enero de 2027.",
+            "Ojo: la solicitud cierra el siete de enero, de dos mil veintisiete."],
+           ["Prepárate desde ya.",
+            "Prepárate desde ya."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"7 ENE","size":220,"color":"b","at":1.4},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.8}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.",
+            "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+            "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
