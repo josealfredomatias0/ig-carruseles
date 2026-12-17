@@ -1,0 +1,43 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Cinco dólares para ti, o para otro?", "¿Cinco dólares para ti, o para otro?"], ["Piénsalo rápido.", "Piénsalo rápido."]],
+   "elements": [
+    {"type":"big","text":"$5","size":260,"color":"yellow","shake":true,"at":0},
+    {"type":"text","text":"¿Para ti o para otro?","size":96,"color":"white","hl":["ti","otro"],"at":0},
+    {"type":"text","text":"Piénsalo rápido","size":64,"color":"b","at":"s1"}
+   ]},
+  {"say": [["Un estudio le dio a 46 personas cinco o veinte dólares.", "Un estudio le dio a cuarenta y seis personas, cinco o veinte dólares."]],
+   "elements": [
+    {"type":"icon","name":"magnifier","size":250,"color":"a","at":0},
+    {"type":"big","count_to":46,"suffix":" personas","size":170,"color":"a","at":"s0+0.9"},
+    {"type":"chips","pieces":["$5","$20"],"at":"s0+2.4"}
+   ]},
+  {"say": [["A la mitad: gástalo en ti.", "A la mitad: gástalo en ti."], ["A la otra mitad: en alguien más.", "A la otra mitad: en alguien más."], ["Esa noche, ¿quién era más feliz?", "Esa noche, ¿quién era más feliz?"]],
+   "elements": [
+    {"type":"text","text":"Mitad 1: en ti","size":92,"color":"a","at":"s0"},
+    {"type":"text","text":"Mitad 2: en otro","size":92,"color":"c","at":"s1"},
+    {"type":"icon","name":"question","size":290,"color":"yellow","at":"s2"}
+   ]},
+  {"say": [["Los que dieron.", "Los que dieron."], ["Y la cantidad, ni importó.", "Y la cantidad, ni importó."]],
+   "elements": [
+    {"type":"icon","name":"heart","size":260,"color":"b","at":0},
+    {"type":"big","text":"DAR","size":250,"color":"d","shake":true,"at":"s0"},
+    {"type":"text","text":"Cinco o veinte: daba igual","size":76,"color":"white","hl":["igual"],"at":"s1"}
+   ]},
+  {"say": [["Lo que das, también te llena a ti.", "Lo que das, también te llena a ti."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"yellow","at":0},
+    {"type":"text","text":"Lo que das","size":120,"color":"white","at":"s0"},
+    {"type":"text","text":"también te llena","size":110,"color":"d","hl":["llena"],"at":"s0+0.8"}
+   ]},
+  {"say": [["Esta Navidad, ¿a quién le vas a dar algo? Escribe su nombre.", "Esta Navidad, ¿a quién le vas a dar algo? Escribe su nombre."], ["Y tú: ¿para ti, o para otro?", "Y tú: ¿para ti, o para otro?"]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":260,"color":"c","at":0},
+    {"type":"text","text":"¿A quién le das algo?","size":96,"color":"white","hl":["quién"],"at":0.2},
+    {"type":"text","text":"Escribe su nombre","size":72,"color":"yellow","at":"s0+2"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
