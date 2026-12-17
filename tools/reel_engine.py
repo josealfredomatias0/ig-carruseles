@@ -293,6 +293,20 @@ def icon_img(name, sz, u, col):
         if o >= 1:
             g = 0.5 + 0.5 * math.sin(u * 3)
             d.ellipse(P(230, 230, 280, 280), fill=C("b", int(150 + 100 * g)))
+    elif name == "face":  # rostro simple al que se le proyecta una malla de puntos (reconocimiento facial)
+        d.ellipse(P(95, 45, 305, 355), fill=C("#1B1B28"), outline=C(col), width=int(9 * k))
+        sweep = 45 + 310 * ease(min(1, u / 1.6))
+        for yy in range(70, 345, 22):
+            for xx in range(110, 300, 22):
+                if ((xx - 200) / 100.0) ** 2 + ((yy - 200) / 150.0) ** 2 > 0.92 or yy > sweep: continue
+                tw = 0.6 + 0.4 * math.sin(u * 5 + xx * 0.1 + yy * 0.07)
+                d.ellipse(P(xx - 4, yy - 4, xx + 4, yy + 4), fill=C("#E0503A", int(220 * tw)))
+        for ex in (160, 240):
+            d.ellipse(P(ex - 16, 160, ex + 16, 184), fill=C("white"))
+        d.line(P(200, 195, 200, 238), fill=C("white"), width=int(8 * k))
+        d.arc(P(155, 250, 245, 300), 20, 160, fill=C("white"), width=int(9 * k))
+        if u < 1.8:
+            d.line(P(85, sweep, 315, sweep), fill=C("yellow", 230), width=int(6 * k))
     elif name == "eye":  # ojo que parpadea y mira: avistamientos, "alguien vio…", vigilancia
         cyc = u % 3.2; bl = 1 - (math.sin((cyc - 2.9) / 0.3 * math.pi) if 2.9 < cyc < 3.2 else 0)
         h_ = 95 * max(0.05, bl); look = 35 * math.sin(u * 1.3)
@@ -896,6 +910,8 @@ def s_draw(L, e, y, t, at, subs_start=0):
             v = ease((u - 0.2) / e.get("count_dur", 1.3)); nn = int(round(e.get("count_from", 0) + (e["count_to"] - e.get("count_from", 0)) * v))
             txt = e.get("prefix", "") + (f"{nn:,}" if e.get("sep") else str(nn)) + e.get("suffix", "")
         sc = 0.6 + 0.4 * back(u / 0.4); f = sfont("black", max(12, int(size * sc / 2) * 2)); tw = d.textlength(txt, font=f)
+        if tw > CW - 80:  # auto-ajuste: que el número nunca se salga de la tarjeta
+            f = sfont("black", max(12, int(f.size * (CW - 80) / tw / 2) * 2)); tw = d.textlength(txt, font=f)
         d.text((X0 + (CW - tw) / 2, Y + (size - f.size) * 0.5), txt, font=f, fill=scol(e.get("color", "orange")) + (255,)); Y += int(size * 1.05)
         fl = sfont("semi", 50); lw = d.textlength(e.get("label", ""), font=fl)
         d.text((X0 + (CW - lw) / 2, Y), e.get("label", ""), font=fl, fill=(70, 70, 78, int(255 * ease((u - 0.3) / 0.3)))); Y += 84

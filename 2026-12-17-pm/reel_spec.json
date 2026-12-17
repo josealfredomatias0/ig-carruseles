@@ -1,0 +1,338 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-17-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Cuando miras tu iPhone, te lanza más de treinta mil puntos invisibles a la cara.",
+    "Así funciona Face ID."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "Desbloqueando...",
+     "icon": "face",
+     "result": "Rostro reconocido",
+     "result_at": "s1+0.4",
+     "at": 0
+    },
+    {
+     "type": "badge",
+     "text": "¿Cómo funciona Face ID?",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "+30,000 puntos",
+      "Invisibles",
+      "Tu cara"
+     ],
+     "ats": [
+      2.2,
+      3.6,
+      "s1"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Primero, una luz infrarroja ilumina tu cara, por eso funciona hasta a oscuras.",
+    "Y un proyector le lanza los puntos."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Paso 1: iluminar",
+     "rows": [
+      {
+       "name": "Luz infrarroja",
+       "letter": "L",
+       "color": "a"
+      },
+      {
+       "name": "Funciona a oscuras",
+       "letter": "O",
+       "color": "b"
+      },
+      {
+       "name": "Proyector de puntos",
+       "letter": "P",
+       "color": "c"
+      }
+     ],
+     "step": 1.6,
+     "t0": 1.0,
+     "at": 0.1,
+     "min_h": 520
+    },
+    {
+     "type": "badge",
+     "text": "Paso 1: luz y puntos",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Infrarrojo",
+      "A oscuras",
+      "Proyector"
+     ],
+     "ats": [
+      1.2,
+      3.6,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Una cámara infrarroja los lee y arma un mapa de tu cara en tres dimensiones.",
+    "Por eso una foto no lo engaña."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Cámara infrarroja",
+     "lines": [
+      "# leyendo los puntos de tu cara",
+      "$ armando mapa en 3D...",
+      "$ comparando con tu cara guardada",
+      "✓ coincide: desbloqueado",
+      "# foto plana: sin profundidad = no"
+     ],
+     "cps": 26,
+     "at": 0.1,
+     "progress": "Mapa 3D"
+    },
+    {
+     "type": "badge",
+     "text": "Paso 2: mapa en 3D",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Cámara IR",
+      "Mapa 3D",
+      "Foto: no pasa"
+     ],
+     "ats": [
+      0.8,
+      3.2,
+      "s1+0.4"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Que un extraño lo abra con su cara? Menos de una en un millón.",
+    "Con la huella era una en cincuenta mil."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Que un extraño lo abra",
+     "text": "1 en 1,000,000",
+     "label": "con Face ID",
+     "at": 0.2,
+     "size": 200
+    },
+    {
+     "type": "window",
+     "title": "Comparación",
+     "items": [
+      "Face ID: 1 en 1,000,000",
+      "Huella: 1 en 50,000"
+     ],
+     "item_at": [
+      3.2,
+      "s1+0.6"
+     ],
+     "input": false,
+     "at": 0.4
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1 en 1 millón",
+      "Huella: 1 en 50 mil"
+     ],
+     "ats": [
+      3.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y tu cara nunca sale del iPhone: no se sube a iCloud ni se le manda a Apple."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Tu cara se queda aquí",
+     "name": "lock",
+     "caption": "Guardada solo en el iPhone",
+     "at": 0.1,
+     "size": 300
+    },
+    {
+     "type": "badge",
+     "text": "Privacidad",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "En el iPhone",
+      "No a iCloud",
+      "No a Apple"
+     ],
+     "ats": [
+      1.0,
+      2.6,
+      3.6
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ojo: con gemelos o niños menores de trece años es menos seguro.",
+    "Ahí mejor usa tu código."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Ajustes > Face ID y código",
+     "heading": "Cuándo usar código",
+     "items": [
+      "Tienes un gemelo",
+      "Hermano muy parecido",
+      "Niños menores de 13",
+      "Usa tu código"
+     ],
+     "item_at": [
+      1.0,
+      1.8,
+      2.8,
+      "s1+0.3"
+     ],
+     "input": false,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "OJO: gemelos y niños",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Gemelos",
+      "Menores de 13",
+      "Código"
+     ],
+     "ats": [
+      1.0,
+      2.8,
+      "s1+0.3"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú usas la cara o la huella?",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Cara o huella?",
+       "done": "Comentado",
+       "at": 0.8,
+       "delay": 0.9
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
