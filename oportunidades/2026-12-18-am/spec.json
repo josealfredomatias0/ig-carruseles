@@ -1,0 +1,274 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Estudiar una maestría en Oxford sin pagar la matrícula?",
+     "¿Estudiar una maestría en Óxford, sin pagar la matrícula?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Maestría en Oxford",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "BECA 100%",
+     "size": 165,
+     "color": "d",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "Abierta a dominicanos",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La Universidad de Oxford ofrece las becas Weidenfeld-Hoffmann,",
+     "La Universidad de Óxford, ofrece las becas Váidenfeld Jófman,"
+    ],
+    [
+     "y República Dominicana está en la lista de países elegibles.",
+     "y República Dominicana, está en la lista de países elegibles."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Universidad de",
+     "size": 60,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Oxford",
+     "size": 150,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Becas Weidenfeld-Hoffmann",
+     "size": 66,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "text": "RD es país elegible",
+     "size": 58,
+     "weight": "med",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Cubre el cien por ciento de la matrícula,",
+     "Cubre el cien por ciento de la matrícula,"
+    ],
+    [
+     "más una ayuda para gastos de vida, y un programa de liderazgo y mentoría.",
+     "más una ayuda para gastos de vida, y un programa de liderazgo, y mentoría."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "100%",
+     "size": 220,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "de la matrícula",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "+ gastos de vida",
+     "size": 64,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Liderazgo",
+      "Mentoría"
+     ],
+     "at": "s1+2.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para graduados y profesionales destacados,",
+     "Es para graduados, y profesionales destacados,"
+    ],
+    [
+     "que residan en un país elegible, y piensen volver a su país al terminar.",
+     "que residan en un país elegible, y piensen volver a su país al terminar."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Requisitos clave",
+     "size": 76,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Graduados o profesionales destacados",
+      "Residir en un país elegible, como RD",
+      "Aplicar a un curso de posgrado elegible",
+      "Regresar a tu país al terminar"
+     ],
+     "size": 48,
+     "step": 1.2,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La fecha límite depende del curso.",
+     "La fecha límite, depende del curso."
+    ],
+    [
+     "Muchos cierran en enero de 2027, como el MBA, el seis de enero.",
+     "Muchos cierran en enero de dos mil veintisiete, como el eme be a, el seis de enero."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite según el curso",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ENERO",
+     "size": 210,
+     "color": "b",
+     "at": 1.4
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 90,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "text": "MBA: 6 de enero",
+     "size": 56,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+2.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
