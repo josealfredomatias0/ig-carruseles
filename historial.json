@@ -1271,5 +1271,38 @@
   "elevenlabs_flow_id": "88Ejf4UNzFaDqW4OoVM2",
   "metricool_post_id": 473566390,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-18",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "Meta pone límites a adolescentes (13 a 17 años) en Instagram y Facebook en EE. UU. desde el miércoles 16 dic.: aviso de descanso cada 15 minutos de uso seguido y avisos a los 60 y 90 min; en febrero 2027 límite diario de 2 horas sumando ambas apps (solo un padre lo quita) y bloqueo de medianoche a 6 a. m. (mensajes directos sí funcionan); viene de un acuerdo legal con estados de EE. UU. de unos 18 mil millones de dólares (TechCrunch, TNW); por ahora solo en EE. UU.",
+  "categoria": "redes sociales",
+  "palabras_clave": [
+   "Meta",
+   "Instagram",
+   "Facebook",
+   "adolescentes",
+   "tiempo de pantalla",
+   "límite 2 horas",
+   "control parental"
+  ],
+  "datos_curiosos": [
+   "Aviso cada 15 minutos de uso seguido",
+   "Límite de 2 horas al día desde febrero 2027",
+   "Bloqueo de medianoche a 6 a. m.",
+   "Acuerdo de unos 18 mil millones de dólares"
+  ],
+  "fuentes": [
+   "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements",
+   "https://thenextweb.com/news/meta-teen-limits-scroll-breaks-settlement-rollout"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "7yUw4vDIzWzN8h2ITxlh",
+  "metricool_post_id": "474217744",
+  "formato": "reel"
  }
 ]
