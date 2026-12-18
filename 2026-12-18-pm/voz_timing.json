@@ -1,0 +1,584 @@
+[
+ {
+  "dur": 5.04,
+  "words": [
+   {
+    "text": "¿Cierras",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "todas",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "text": "tus",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "apps",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "para",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "ahorrar",
+    "start": 1.64,
+    "end": 1.92
+   },
+   {
+    "text": "batería?",
+    "start": 1.96,
+    "end": 2.72
+   },
+   {
+    "text": "Podrías",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "text": "estar",
+    "start": 3.48,
+    "end": 3.6
+   },
+   {
+    "text": "haciendo",
+    "start": 3.68,
+    "end": 4
+   },
+   {
+    "text": "lo",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "contrario.",
+    "start": 4.28,
+    "end": 5.04
+   }
+  ],
+  "generation_id": "uHdhtlN5D1JOCdk5KEif"
+ },
+ {
+  "dur": 6.16,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "mito:",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "cerrar",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "las",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "apps",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "de",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "atrás",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "text": "ahorra",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "batería.",
+    "start": 3.147,
+    "end": 4
+   },
+   {
+    "text": "Apple",
+    "start": 4.08,
+    "end": 4.4
+   },
+   {
+    "text": "dice",
+    "start": 4.56,
+    "end": 4.72
+   },
+   {
+    "text": "que",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "no",
+    "start": 5.04,
+    "end": 5.2
+   },
+   {
+    "text": "hace",
+    "start": 5.24,
+    "end": 5.44
+   },
+   {
+    "text": "falta.",
+    "start": 5.52,
+    "end": 6.16
+   }
+  ],
+  "generation_id": "T1hF8MJuePrRhkoF0R7H"
+ },
+ {
+  "dur": 5.68,
+  "words": [
+   {
+    "text": "Según",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "Apple,",
+    "start": 0.48,
+    "end": 1.12
+   },
+   {
+    "text": "las",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "text": "apps",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "text": "de",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "atrás",
+    "start": 1.92,
+    "end": 2.32
+   },
+   {
+    "text": "solo",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "gastan",
+    "start": 2.68,
+    "end": 3.04
+   },
+   {
+    "text": "cuando",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "están",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "text": "activas",
+    "start": 3.8,
+    "end": 4.24
+   },
+   {
+    "text": "o",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "haciendo",
+    "start": 4.48,
+    "end": 4.8
+   },
+   {
+    "text": "una",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "tarea.",
+    "start": 5.04,
+    "end": 5.68
+   }
+  ],
+  "generation_id": "bMKRtN5ZZQ96bYXuq8u9"
+ },
+ {
+  "dur": 7.76,
+  "words": [
+   {
+    "text": "La",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "realidad:",
+    "start": 0.28,
+    "end": 1.2
+   },
+   {
+    "text": "abrirla",
+    "start": 1.32,
+    "end": 1.68
+   },
+   {
+    "text": "desde",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "cero",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "text": "hace",
+    "start": 2.48,
+    "end": 2.72
+   },
+   {
+    "text": "trabajar",
+    "start": 2.76,
+    "end": 3.2
+   },
+   {
+    "text": "más",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "al",
+    "start": 3.64,
+    "end": 3.68
+   },
+   {
+    "text": "celular.",
+    "start": 3.76,
+    "end": 4.64
+   },
+   {
+    "text": "Y",
+    "start": 4.68,
+    "end": 4.72
+   },
+   {
+    "text": "el",
+    "start": 4.76,
+    "end": 4.8
+   },
+   {
+    "text": "sistema",
+    "start": 4.88,
+    "end": 5.28
+   },
+   {
+    "text": "las",
+    "start": 5.36,
+    "end": 5.44
+   },
+   {
+    "text": "cierra",
+    "start": 5.52,
+    "end": 5.92
+   },
+   {
+    "text": "solo",
+    "start": 6,
+    "end": 6.32
+   },
+   {
+    "text": "si",
+    "start": 6.4,
+    "end": 6.48
+   },
+   {
+    "text": "necesita",
+    "start": 6.533,
+    "end": 6.96
+   },
+   {
+    "text": "memoria.",
+    "start": 7.04,
+    "end": 7.76
+   }
+  ],
+  "generation_id": "eygP7QoiimnTB0UZ0HR2"
+ },
+ {
+  "dur": 7.04,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "dos",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "mil",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "dieciséis,",
+    "start": 0.56,
+    "end": 1.44
+   },
+   {
+    "text": "alguien",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "le",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "preguntó",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "eso",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "a",
+    "start": 2.76,
+    "end": 2.8
+   },
+   {
+    "text": "Apple",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "por",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "correo.",
+    "start": 3.44,
+    "end": 4.32
+   },
+   {
+    "text": "El",
+    "start": 4.36,
+    "end": 4.4
+   },
+   {
+    "text": "jefe",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "de",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "software",
+    "start": 5.12,
+    "end": 5.36
+   },
+   {
+    "text": "respondió:",
+    "start": 5.56,
+    "end": 6.4
+   },
+   {
+    "text": "no.",
+    "start": 6.56,
+    "end": 7.04
+   }
+  ],
+  "generation_id": "EbLKeaeds0Bcg1kNCKnE"
+ },
+ {
+  "dur": 6.32,
+  "words": [
+   {
+    "text": "Ciérrala",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "solo",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "si",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "se",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "congela.",
+    "start": 1.44,
+    "end": 2.32
+   },
+   {
+    "text": "Mejor",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "usa",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "modo",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "de",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "bajo",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "consumo,",
+    "start": 3.76,
+    "end": 4.56
+   },
+   {
+    "text": "menos",
+    "start": 4.64,
+    "end": 4.88
+   },
+   {
+    "text": "brillo",
+    "start": 4.96,
+    "end": 5.36
+   },
+   {
+    "text": "y",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "text": "Wi-Fi.",
+    "start": 5.6,
+    "end": 6.32
+   }
+  ],
+  "generation_id": "98hdE9dCPsfgluxekelQ"
+ },
+ {
+  "dur": 6.48,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "las",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "cerrabas?",
+    "start": 0.4,
+    "end": 1.08
+   },
+   {
+    "text": "Cuéntamelo.",
+    "start": 1.28,
+    "end": 2.04
+   },
+   {
+    "text": "Guárdalo",
+    "start": 2.24,
+    "end": 2.8
+   },
+   {
+    "text": "y",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "sígueme",
+    "start": 3.04,
+    "end": 3.52
+   },
+   {
+    "text": "para",
+    "start": 3.6,
+    "end": 3.76
+   },
+   {
+    "text": "aprender",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "algo",
+    "start": 4.32,
+    "end": 4.56
+   },
+   {
+    "text": "de",
+    "start": 4.64,
+    "end": 4.68
+   },
+   {
+    "text": "tecnología",
+    "start": 4.72,
+    "end": 5.44
+   },
+   {
+    "text": "cada",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "día.",
+    "start": 5.92,
+    "end": 6.48
+   }
+  ],
+  "generation_id": "NemsWpwPzPlN1ZDvRoyV"
+ }
+]

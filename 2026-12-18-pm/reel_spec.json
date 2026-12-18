@@ -1,0 +1,364 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-18-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "¿Cierras todas tus apps para ahorrar batería?",
+    "Podrías estar haciendo lo contrario."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Apps abiertas",
+     "items": [
+      "Chat: cerrar",
+      "Fotos: cerrar",
+      "Mapas: cerrar"
+     ],
+     "item_at": [
+      0.6,
+      1.3,
+      2.0
+     ],
+     "input": false,
+     "at": 0
+    },
+    {
+     "type": "stat",
+     "title": "Batería",
+     "count_from": 100,
+     "count_to": 15,
+     "suffix": "%",
+     "label": "y sigue bajando",
+     "at": 0.2,
+     "size": 200,
+     "text": "15%"
+    },
+    {
+     "type": "badge",
+     "text": "Mito o realidad: cerrar apps",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Batería",
+      "Apps",
+      "Mito"
+     ],
+     "ats": [
+      0.9,
+      2.2,
+      "s1+0.4"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "El mito: cerrar las apps de atrás ahorra batería.",
+    "Apple dice que no hace falta."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Lo que muchos creen",
+     "lines": [
+      "# creencia popular:",
+      "$ cerrar apps = más batería",
+      "# lo que dice la ayuda de Apple:",
+      "✓ cierra una app solo si no responde",
+      "✓ cerrarlas no mejora el rendimiento"
+     ],
+     "cps": 34,
+     "at": 0.3,
+     "progress": "Mito desmentido"
+    },
+    {
+     "type": "badge",
+     "text": "MITO",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ahorro",
+      "Falso"
+     ],
+     "ats": [
+      2.4,
+      "s1+1.6"
+     ],
+     "colors": [
+      "b",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Según Apple, las apps de atrás solo gastan cuando están activas o haciendo una tarea."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Apps en segundo plano",
+     "name": "moon",
+     "caption": "Casi siempre en pausa",
+     "at": 0.2,
+     "size": 250
+    },
+    {
+     "type": "window",
+     "title": "Solo gastan si...",
+     "items": [
+      "Están activas",
+      "Hacen una tarea"
+     ],
+     "item_at": [
+      1.4,
+      2.6
+     ],
+     "input": false,
+     "at": 1.2,
+     "min_h": 300
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "En pausa",
+      "Activa",
+      "Tarea"
+     ],
+     "ats": [
+      0.8,
+      2.6,
+      3.8
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "La realidad: abrirla desde cero hace trabajar más al celular.",
+    "Y el sistema las cierra solo si necesita memoria."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Abrir desde cero",
+     "lines": [
+      "$ abrir app...",
+      "# cargando todo otra vez",
+      "# retomarla de la memoria es más rápido",
+      "✓ el sistema libera memoria solo"
+     ],
+     "cps": 34,
+     "at": 0.3
+    },
+    {
+     "type": "badge",
+     "text": "REALIDAD",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Desde cero",
+      "Memoria",
+      "Automático"
+     ],
+     "ats": [
+      1.2,
+      "s1+0.5",
+      "s1+1.8"
+     ],
+     "colors": [
+      "c",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "En dos mil dieciséis, alguien le preguntó eso a Apple por correo.",
+    "El jefe de software respondió: no."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Correo a Apple",
+     "count_from": 2000,
+     "count_to": 2016,
+     "label": "La pregunta llega a Apple",
+     "at": 0.6,
+     "size": 220,
+     "text": "2016"
+    },
+    {
+     "type": "window",
+     "title": "Correo",
+     "heading": "Respuesta: No.",
+     "bubble": "¿Cerrar apps ahorra batería?",
+     "input": false,
+     "at": 2.2,
+     "min_h": 330
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "2016",
+      "Correo",
+      "Respuesta: no"
+     ],
+     "ats": [
+      1.2,
+      2.6,
+      "s1+1.2"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ciérrala solo si se congela.",
+    "Mejor usa modo de bajo consumo, menos brillo y Wi-Fi."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Esto sí ahorra batería",
+     "rows": [
+      {
+       "name": "Modo de bajo consumo",
+       "letter": "B",
+       "color": "a"
+      },
+      {
+       "name": "Brillo automático",
+       "letter": "A",
+       "color": "yellow"
+      },
+      {
+       "name": "Wi-Fi",
+       "letter": "W",
+       "color": "b"
+      }
+     ],
+     "step": 1.0,
+     "t0": 3.35,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "OJO: esto sí funciona",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "App congelada",
+      "Bajo consumo",
+      "Brillo",
+      "Wi-Fi"
+     ],
+     "ats": [
+      0.6,
+      "s1+0.9",
+      "s1+2.0",
+      "s1+2.8"
+     ],
+     "colors": [
+      "c",
+      "a",
+      "yellow",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú las cerrabas? Cuéntamelo.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Las cerrabas?",
+       "done": "Comentado",
+       "at": 1.2,
+       "delay": 1.0
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
