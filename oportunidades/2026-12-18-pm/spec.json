@@ -1,0 +1,262 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Estudias diseño o te graduaste hace poco? Esto es para ti.",
+     "¿Estudias diseño, o te graduaste hace poco? Esto es para ti."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Estudias diseño?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CONCURSO",
+     "size": 165,
+     "color": "a",
+     "at": 1.2
+    },
+    {
+     "type": "big",
+     "text": "GRATIS",
+     "size": 210,
+     "color": "d",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se abrió el iF Design Student Award 2027,",
+     "Se abrió el ai efe Disáin Estúdent Agüard, dos mil veintisiete,"
+    ],
+    [
+     "un concurso mundial de diseño para estudiantes.",
+     "un concurso mundial de diseño para estudiantes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "iF DESIGN",
+     "size": 120,
+     "weight": "bold",
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "STUDENT AWARD 2027",
+     "size": 78,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Concurso mundial de diseño",
+     "size": 60,
+     "weight": "med",
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "para estudiantes",
+     "size": 60,
+     "weight": "med",
+     "color": "yellow",
+     "at": "s1+0.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Participar no cuesta nada, y los ganadores se reparten",
+     "Participar no cuesta nada, y los ganadores se reparten"
+    ],
+    [
+     "50,000 euros en premios.",
+     "cincuenta mil euros en premios."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Inscripción GRATIS",
+     "size": 76,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Premios por",
+     "size": 66,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1-0.6"
+    },
+    {
+     "type": "big",
+     "text": "€50,000",
+     "size": 210,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "a repartir entre ganadores",
+     "size": 56,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pueden participar estudiantes universitarios o graduados de hace dos años o menos.",
+     "Pueden participar estudiantes universitarios, o graduados de hace dos años o menos."
+    ],
+    [
+     "Tu proyecto debe responder a un objetivo de desarrollo sostenible de la ONU.",
+     "Tu proyecto debe responder a un objetivo de desarrollo sostenible, de la o ene u."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién participa?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudiantes universitarios",
+      "Graduados (2 años o menos)",
+      "De cualquier país",
+      "Proyecto ligado a un ODS"
+     ],
+     "size": 54,
+     "step": 1.1,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ojo: la fecha límite es el 3 de febrero de 2027.",
+     "Ojo: la fecha límite es el tres de febrero, de dos mil veintisiete."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite",
+     "size": 80,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "3 FEB",
+     "size": 230,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 110,
+     "weight": "bold",
+     "color": "b",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
