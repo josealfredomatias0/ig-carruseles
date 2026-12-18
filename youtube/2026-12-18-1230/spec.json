@@ -1,0 +1,249 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Les mintieron a unos maestros.",
+     "Les mintieron a unos maestros."
+    ],
+    [
+     "Y los niños cambiaron.",
+     "Y los niños cambiaron."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "MENTIRA",
+     "size": 200,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "y los niños cambiaron",
+     "size": 84,
+     "color": "white",
+     "hl": [
+      "cambiaron"
+     ],
+     "at": 0
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Les dijeron: estos alumnos van a brillar este año.",
+     "Les dijeron: estos alumnos van a brillar este año."
+    ],
+    [
+     "Pero los habían escogido al azar…",
+     "Pero los habían escogido al azar."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 260,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "\"Estos van a brillar\"",
+     "size": 92,
+     "color": "white",
+     "hl": [
+      "brillar"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "AL AZAR",
+     "size": 210,
+     "color": "a",
+     "shake": true,
+     "at": "s1+0.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y al final del año, esos niños mejoraron más que los demás.",
+     "Y al final del año, esos niños mejoraron más que los demás."
+    ],
+    [
+     "Sobre todo los más pequeños.",
+     "Sobre todo, los más pequeños."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "mejoraron MÁS",
+     "size": 120,
+     "color": "d",
+     "hl": [
+      "más"
+     ],
+     "at": "s0+1.2"
+    },
+    {
+     "type": "text",
+     "text": "sobre todo los más pequeños",
+     "size": 64,
+     "color": "grey",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Por qué? Porque alguien creyó en ellos.",
+     "¿Por qué? Porque alguien creyó en ellos."
+    ],
+    [
+     "A veces basta con que una persona crea en ti.",
+     "A veces, basta con que una persona crea en ti."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CREYÓ",
+     "size": 220,
+     "color": "c",
+     "at": "s0+1.0"
+    },
+    {
+     "type": "text",
+     "text": "basta con UNA persona",
+     "size": 86,
+     "color": "white",
+     "hl": [
+      "una",
+      "persona"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Quién fue el primero que creyó en ti?",
+     "¿Quién fue el primero que creyó en ti?"
+    ],
+    [
+     "¿Tu abuela? ¿Una maestra del liceo? ¿El del play? Escríbelo abajo.",
+     "¿Tu abuela? ¿Una maestra del liceo? ¿El del play? Escríbelo abajo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién creyó en ti PRIMERO?",
+     "size": 100,
+     "color": "white",
+     "hl": [
+      "primero"
+     ],
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tu abuela",
+      "La maestra del liceo",
+      "El del play"
+     ],
+     "size": 70,
+     "step": 0.6,
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y si nadie creyó, empieza tú.",
+     "Y si nadie creyó, empieza tú."
+    ],
+    [
+     "Porque a veces, alguien solo necesita oír: tú vas a brillar.",
+     "Porque a veces, alguien solo necesita oír: tú vas a brillar."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 260,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "tú vas a",
+     "size": 90,
+     "color": "white",
+     "at": "s1+1.4"
+    },
+    {
+     "type": "big",
+     "text": "BRILLAR",
+     "size": 200,
+     "color": "yellow",
+     "shake": true,
+     "at": "s1+1.8"
+    }
+   ]
+  }
+ ]
+}
