@@ -1,0 +1,47 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Todo es difícil.", "Todo es difícil."], ["Tú solo escoges cuál.", "Tú solo escoges cuál."]],
+   "elements": [
+    {"type":"text","text":"Todo es","size":96,"color":"white","at":0},
+    {"type":"big","text":"DIFÍCIL","size":230,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"tú solo escoges cuál","size":84,"color":"white","hl":["escoges"],"at":"s1"}
+   ]},
+  {"say": [["Entrenar es difícil.", "Entrenar es difícil."], ["Estar enfermo, también.", "Estar enfermo, también."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"Entrenar","size":120,"color":"d","at":"s0"},
+    {"type":"big","text":"VS","size":190,"color":"yellow","at":"s1"},
+    {"type":"text","text":"Estar enfermo","size":120,"color":"b","at":"s1+0.3"}
+   ]},
+  {"say": [["Ahorrar es difícil.", "Ahorrar es difícil."], ["Estar pelao, también.", "Estar pelao, también."]],
+   "elements": [
+    {"type":"icon","name":"mountain","size":250,"color":"c","at":0},
+    {"type":"text","text":"Ahorrar","size":120,"color":"d","at":"s0"},
+    {"type":"big","text":"VS","size":190,"color":"c","at":"s1"},
+    {"type":"text","text":"Estar pelao","size":120,"color":"b","at":"s1+0.3"}
+   ]},
+  {"say": [["Estudiar es difícil.", "Estudiar es difícil."], ["Odiar tu trabajo toda la vida, también.", "Odiar tu trabajo toda la vida, también."], ["Y aquí viene lo bueno…", "Y aquí viene lo bueno."]],
+   "elements": [
+    {"type":"icon","name":"scroll","size":240,"color":"a","at":0},
+    {"type":"text","text":"Estudiar","size":120,"color":"d","at":"s0"},
+    {"type":"big","text":"VS","size":190,"color":"a","at":"s1"},
+    {"type":"text","text":"Odiar tu trabajo","size":110,"color":"b","at":"s1+0.3"}
+   ]},
+  {"say": [["El difícil de hoy, te paga mañana.", "El difícil de hoy, te paga mañana."], ["El fácil de hoy, te cobra mañana.", "El fácil de hoy, te cobra mañana."]],
+   "elements": [
+    {"type":"text","text":"el difícil de hoy","size":80,"color":"white","hl":["hoy"],"at":0.1},
+    {"type":"big","text":"TE PAGA","size":200,"color":"d","at":"s0+1.0"},
+    {"type":"text","text":"el fácil de hoy","size":80,"color":"white","hl":["hoy"],"at":"s1"},
+    {"type":"big","text":"TE COBRA","size":200,"color":"b","shake":true,"at":"s1+1.0"}
+   ]},
+  {"say": [["¿Cuál escoges: el difícil de hoy, o el de mañana?", "¿Cuál escoges? ¿El difícil de hoy, o el de mañana?"], ["Escribe: hoy, o mañana.", "Escribe: hoy, o mañana."], ["Y escoge bien. Porque…", "Y escoge bien. Porque…"]],
+   "elements": [
+    {"type":"icon","name":"hourglass","size":250,"color":"yellow","at":0},
+    {"type":"text","text":"¿Cuál escoges?","size":110,"color":"white","hl":["escoges"],"at":0.1},
+    {"type":"chips","pieces":["HOY","MAÑANA"],"size":96,"at":"s1"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":0.6}
+   ]}
+ ]
+}
