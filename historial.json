@@ -1374,5 +1374,40 @@
   "elevenlabs_flow_id": "yv3KYHqH4zfg5EfpIq6g",
   "metricool_post_id": "475697708",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-19",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "sabias_que",
+  "tema": "¿Sabías que el primer video de YouTube dura 19 segundos? 'Me at the zoo', subido el 23 abr. 2005 por el cofundador Jawed Karim (canal 'jawed') frente a los elefantes del zoológico de San Diego ('trompas muy, muy, muy largas'); los tres fundadores (Chad Hurley, Steve Chen, Jawed Karim) venían de PayPal; dominio registrado el 14 feb. 2005; Google compró YouTube en oct. 2006 por US$1,650 millones; el video sigue publicado con millones de vistas",
+  "categoria": "historia de internet",
+  "palabras_clave": [
+   "YouTube",
+   "primer video",
+   "Me at the zoo",
+   "Jawed Karim",
+   "Google",
+   "PayPal"
+  ],
+  "datos_curiosos": [
+   "19 segundos",
+   "23 abr. 2005",
+   "dominio el 14 feb. 2005 (San Valentín)",
+   "Google lo compró por US$1,650 M en oct. 2006"
+  ],
+  "fuentes": [
+   "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today",
+   "https://abc7.com/post/video-first-video-ever-uploaded-to-youtube-was-10-years-ago-today/677165/",
+   "https://www.fox9.com/news/1st-youtube-video-uploaded-19-years-ago",
+   "https://www.computerhistory.org/revolution/the-web/20/403/2356",
+   "https://www.poynter.org/reporting-editing/2014/today-in-media-history-google-buys-youtube-in-2006",
+   "https://en.wikipedia.org/wiki/Me_at_the_zoo"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "EUxEPCVEsbb5Myr8wru0",
+  "metricool_post_id": "476351055",
+  "formato": "reel"
  }
 ]
