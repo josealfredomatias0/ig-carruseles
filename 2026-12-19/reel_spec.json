@@ -1,0 +1,379 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-19/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "ChatGPT ya puede verte por la cámara y conversar contigo al mismo tiempo, en vivo."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "ChatGPT · Cámara",
+     "icon": "eye",
+     "result": "Te ve y te habla en vivo",
+     "result_at": 2.2,
+     "at": 0
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: CHATGPT TE VE",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Cámara",
+      "Pantalla",
+      "En vivo"
+     ],
+     "ats": [
+      1.0,
+      1.8,
+      3.4
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "OpenAI lo lanzó este dieciocho de diciembre con su nuevo modelo GPT Live uno punto dos.",
+    "Escucha, habla y ve a la vez, como una videollamada."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Lanzado el 18 dic.",
+     "text": "1.2",
+     "label": "GPT-Live-1.2 de OpenAI",
+     "size": 190,
+     "at": 0.2
+    },
+    {
+     "type": "toggles",
+     "title": "Al mismo tiempo",
+     "rows": [
+      {
+       "name": "Escucha",
+       "letter": "1",
+       "color": "a"
+      },
+      {
+       "name": "Habla",
+       "letter": "2",
+       "color": "b"
+      },
+      {
+       "name": "Ve",
+       "letter": "3",
+       "color": "c"
+      }
+     ],
+     "step": 0.7,
+     "t0": 0.3,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "OpenAI",
+      "18 de dic.",
+      "Videollamada"
+     ],
+     "ats": [
+      0.6,
+      1.8,
+      "s1+1.6"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Le enseñas la cámara o tu pantalla y te guía paso a paso.",
+    "Traduce un letrero, reconoce plantas o te corrige la postura en yoga."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "ChatGPT Voice",
+     "heading": "¿Para qué sirve?",
+     "items": [
+      "Te guía paso a paso",
+      "Traduce un letrero",
+      "Reconoce plantas",
+      "Corrige tu postura"
+     ],
+     "item_at": [
+      1.6,
+      "s1+0.4",
+      "s1+1.6",
+      "s1+2.8"
+     ],
+     "input": false,
+     "min_h": 640,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Para qué sirve?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Paso a paso",
+      "Traducir",
+      "Plantas",
+      "Yoga"
+     ],
+     "ats": [
+      1.6,
+      "s1+0.4",
+      "s1+1.6",
+      "s1+2.8"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y trae quince voces nuevas. Ya son cuarenta y una voces en once idiomas, incluido el español."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Voces de ChatGPT",
+     "count_from": 0,
+     "count_to": 41,
+     "label": "15 nuevas · 11 idiomas",
+     "bar": 100,
+     "bar_at": 1.5,
+     "size": 320,
+     "at": 0.2,
+     "text": "41"
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "15 nuevas",
+      "41 voces",
+      "Español"
+     ],
+     "ats": [
+      0.8,
+      2.2,
+      4.0
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Te toca? Por ahora el video es para Plus, Pro, Business y Enterprise, en iPhone y Android.",
+    "La versión gratis recibe una voz mejorada, pero sin video."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Video en vivo",
+     "rows": [
+      {
+       "name": "Plus y Pro",
+       "letter": "P",
+       "color": "a"
+      },
+      {
+       "name": "Business y Enterprise",
+       "letter": "E",
+       "color": "b"
+      },
+      {
+       "name": "iPhone y Android",
+       "letter": "M",
+       "color": "c"
+      }
+     ],
+     "step": 1.0,
+     "t0": 1.4,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "Versión gratis",
+     "name": "lock",
+     "caption": "Voz mejor, sin video",
+     "size": 170,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Te afecta?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "De pago",
+      "iPhone",
+      "Android",
+      "Gratis: no"
+     ],
+     "ats": [
+      1.4,
+      3.6,
+      4.2,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "c",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Para probarlo, abre el modo voz y toca el ícono de video.",
+    "Y ojo: OpenAI admite que puede equivocarse con letras pequeñas."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Cómo probarlo",
+     "heading": "Qué hacer",
+     "items": [
+      "#1 Abre ChatGPT",
+      "#2 Entra al modo voz",
+      "#3 Toca el ícono de video"
+     ],
+     "item_at": [
+      0.8,
+      1.8,
+      2.8
+     ],
+     "input": false,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "Ojo",
+     "name": "magnifier",
+     "caption": "Falla con letras pequeñas",
+     "size": 120,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Modo voz",
+      "Ícono de video",
+      "Ojo: se equivoca"
+     ],
+     "ats": [
+      1.8,
+      2.8,
+      "s1+0.4"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú le enseñarías tu casa a ChatGPT?",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Sí o no?",
+       "done": "Comentado",
+       "at": 0.8,
+       "delay": 0.9
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": 1.8,
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

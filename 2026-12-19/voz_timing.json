@@ -1,0 +1,787 @@
+[
+ {
+  "dur": 5.92,
+  "words": [
+   {
+    "text": "ChatGPT",
+    "start": 0,
+    "end": 0.8
+   },
+   {
+    "text": "ya",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "puede",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "verte",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "por",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "la",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "cámara",
+    "start": 2.08,
+    "end": 2.48
+   },
+   {
+    "text": "y",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "conversar",
+    "start": 2.72,
+    "end": 3.2
+   },
+   {
+    "text": "contigo",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "al",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "mismo",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "tiempo,",
+    "start": 4.32,
+    "end": 5.04
+   },
+   {
+    "text": "en",
+    "start": 5.12,
+    "end": 5.2
+   },
+   {
+    "text": "vivo.",
+    "start": 5.28,
+    "end": 5.92
+   }
+  ]
+ },
+ {
+  "dur": 10.4,
+  "words": [
+   {
+    "text": "OpenAI",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "lo",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "lanzó",
+    "start": 0.92,
+    "end": 1.2
+   },
+   {
+    "text": "este",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "text": "dieciocho",
+    "start": 1.52,
+    "end": 2.08
+   },
+   {
+    "text": "de",
+    "start": 2.16,
+    "end": 2.2
+   },
+   {
+    "text": "diciembre",
+    "start": 2.24,
+    "end": 2.8
+   },
+   {
+    "text": "con",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "su",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "nuevo",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "modelo",
+    "start": 3.6,
+    "end": 4
+   },
+   {
+    "text": "GPT",
+    "start": 4.16,
+    "end": 4.56
+   },
+   {
+    "text": "Live",
+    "start": 4.64,
+    "end": 4.96
+   },
+   {
+    "text": "uno",
+    "start": 5.12,
+    "end": 5.28
+   },
+   {
+    "text": "punto",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "text": "dos.",
+    "start": 5.76,
+    "end": 6.48
+   },
+   {
+    "text": "Escucha,",
+    "start": 6.56,
+    "end": 7.28
+   },
+   {
+    "text": "habla",
+    "start": 7.44,
+    "end": 7.76
+   },
+   {
+    "text": "y",
+    "start": 8,
+    "end": 8.08
+   },
+   {
+    "text": "ve",
+    "start": 8.16,
+    "end": 8.32
+   },
+   {
+    "text": "a",
+    "start": 8.36,
+    "end": 8.4
+   },
+   {
+    "text": "la",
+    "start": 8.44,
+    "end": 8.48
+   },
+   {
+    "text": "vez,",
+    "start": 8.56,
+    "end": 9.12
+   },
+   {
+    "text": "como",
+    "start": 9.2,
+    "end": 9.28
+   },
+   {
+    "text": "una",
+    "start": 9.36,
+    "end": 9.52
+   },
+   {
+    "text": "videollamada.",
+    "start": 9.6,
+    "end": 10.4
+   }
+  ]
+ },
+ {
+  "dur": 8.96,
+  "words": [
+   {
+    "text": "Le",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "enseñas",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "la",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "text": "cámara",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "o",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "tu",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "pantalla",
+    "start": 1.68,
+    "end": 2.24
+   },
+   {
+    "text": "y",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "te",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "guía",
+    "start": 2.64,
+    "end": 2.96
+   },
+   {
+    "text": "paso",
+    "start": 3,
+    "end": 3.28
+   },
+   {
+    "text": "a",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "paso.",
+    "start": 3.573,
+    "end": 4.08
+   },
+   {
+    "text": "Traduce",
+    "start": 4.32,
+    "end": 4.72
+   },
+   {
+    "text": "un",
+    "start": 4.76,
+    "end": 4.8
+   },
+   {
+    "text": "letrero,",
+    "start": 4.88,
+    "end": 5.6
+   },
+   {
+    "text": "reconoce",
+    "start": 5.68,
+    "end": 6.16
+   },
+   {
+    "text": "plantas",
+    "start": 6.36,
+    "end": 6.8
+   },
+   {
+    "text": "o",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "te",
+    "start": 7.12,
+    "end": 7.28
+   },
+   {
+    "text": "corrige",
+    "start": 7.36,
+    "end": 7.68
+   },
+   {
+    "text": "la",
+    "start": 7.72,
+    "end": 7.76
+   },
+   {
+    "text": "postura",
+    "start": 7.84,
+    "end": 8.16
+   },
+   {
+    "text": "en",
+    "start": 8.2,
+    "end": 8.24
+   },
+   {
+    "text": "yoga.",
+    "start": 8.32,
+    "end": 8.96
+   }
+  ]
+ },
+ {
+  "dur": 6.72,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "trae",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "quince",
+    "start": 0.56,
+    "end": 0.96
+   },
+   {
+    "text": "voces",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "nuevas.",
+    "start": 1.44,
+    "end": 2.32
+   },
+   {
+    "text": "Ya",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "son",
+    "start": 2.6,
+    "end": 2.72
+   },
+   {
+    "text": "cuarenta",
+    "start": 2.76,
+    "end": 3.2
+   },
+   {
+    "text": "y",
+    "start": 3.24,
+    "end": 3.28
+   },
+   {
+    "text": "una",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "voces",
+    "start": 3.52,
+    "end": 4
+   },
+   {
+    "text": "en",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "text": "once",
+    "start": 4.32,
+    "end": 4.56
+   },
+   {
+    "text": "idiomas,",
+    "start": 4.64,
+    "end": 5.36
+   },
+   {
+    "text": "incluido",
+    "start": 5.48,
+    "end": 5.84
+   },
+   {
+    "text": "el",
+    "start": 5.88,
+    "end": 5.92
+   },
+   {
+    "text": "español.",
+    "start": 6,
+    "end": 6.72
+   }
+  ]
+ },
+ {
+  "dur": 10.56,
+  "words": [
+   {
+    "text": "¿Te",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "toca?",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "Por",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "ahora",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "el",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "video",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "es",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "para",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "text": "Plus,",
+    "start": 2.48,
+    "end": 2.96
+   },
+   {
+    "text": "Pro,",
+    "start": 3.12,
+    "end": 3.52
+   },
+   {
+    "text": "Business",
+    "start": 3.76,
+    "end": 4.24
+   },
+   {
+    "text": "y",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "Enterprise,",
+    "start": 4.48,
+    "end": 5.28
+   },
+   {
+    "text": "en",
+    "start": 5.36,
+    "end": 5.44
+   },
+   {
+    "text": "iPhone",
+    "start": 5.52,
+    "end": 5.92
+   },
+   {
+    "text": "y",
+    "start": 6,
+    "end": 6.08
+   },
+   {
+    "text": "Android.",
+    "start": 6.16,
+    "end": 6.64
+   },
+   {
+    "text": "La",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "versión",
+    "start": 7.2,
+    "end": 7.44
+   },
+   {
+    "text": "gratis",
+    "start": 7.52,
+    "end": 7.92
+   },
+   {
+    "text": "recibe",
+    "start": 8,
+    "end": 8.32
+   },
+   {
+    "text": "una",
+    "start": 8.4,
+    "end": 8.48
+   },
+   {
+    "text": "voz",
+    "start": 8.56,
+    "end": 8.72
+   },
+   {
+    "text": "mejorada,",
+    "start": 8.8,
+    "end": 9.44
+   },
+   {
+    "text": "pero",
+    "start": 9.52,
+    "end": 9.68
+   },
+   {
+    "text": "sin",
+    "start": 9.76,
+    "end": 9.92
+   },
+   {
+    "text": "video.",
+    "start": 10.12,
+    "end": 10.56
+   }
+  ]
+ },
+ {
+  "dur": 8.64,
+  "words": [
+   {
+    "text": "Para",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "probarlo,",
+    "start": 0.32,
+    "end": 1.04
+   },
+   {
+    "text": "abre",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "el",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "modo",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "voz",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "text": "y",
+    "start": 2.28,
+    "end": 2.32
+   },
+   {
+    "text": "toca",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "el",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "ícono",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "de",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "video.",
+    "start": 3.28,
+    "end": 3.88
+   },
+   {
+    "text": "Y",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "ojo:",
+    "start": 4.24,
+    "end": 4.88
+   },
+   {
+    "text": "OpenAI",
+    "start": 4.96,
+    "end": 5.6
+   },
+   {
+    "text": "admite",
+    "start": 5.68,
+    "end": 6.16
+   },
+   {
+    "text": "que",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "puede",
+    "start": 6.44,
+    "end": 6.64
+   },
+   {
+    "text": "equivocarse",
+    "start": 6.72,
+    "end": 7.28
+   },
+   {
+    "text": "con",
+    "start": 7.36,
+    "end": 7.44
+   },
+   {
+    "text": "letras",
+    "start": 7.52,
+    "end": 7.76
+   },
+   {
+    "text": "pequeñas.",
+    "start": 7.84,
+    "end": 8.64
+   }
+  ]
+ },
+ {
+  "dur": 7.2,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "le",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "enseñarías",
+    "start": 0.36,
+    "end": 0.88
+   },
+   {
+    "text": "tu",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "casa",
+    "start": 1.173,
+    "end": 1.44
+   },
+   {
+    "text": "a",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "ChatGPT?",
+    "start": 1.76,
+    "end": 2.96
+   },
+   {
+    "text": "Sígueme",
+    "start": 3.04,
+    "end": 3.36
+   },
+   {
+    "text": "para",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "text": "enterarte",
+    "start": 3.72,
+    "end": 4.08
+   },
+   {
+    "text": "de",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "lo",
+    "start": 4.28,
+    "end": 4.32
+   },
+   {
+    "text": "más",
+    "start": 4.48,
+    "end": 4.64
+   },
+   {
+    "text": "importante",
+    "start": 4.72,
+    "end": 5.28
+   },
+   {
+    "text": "de",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "text": "tecnología",
+    "start": 5.44,
+    "end": 6.08
+   },
+   {
+    "text": "cada",
+    "start": 6.24,
+    "end": 6.48
+   },
+   {
+    "text": "mañana.",
+    "start": 6.56,
+    "end": 7.2
+   }
+  ]
+ }
+]
