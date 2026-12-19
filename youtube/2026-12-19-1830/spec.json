@@ -1,0 +1,235 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Te vas del país… o te quedas a hacerla aquí?",
+     "¿Te vas del país? ¿O te quedas a hacerla aquí?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "¿TE VAS?",
+     "size": 215,
+     "color": "yellow",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿o te quedas a hacerla aquí?",
+     "size": 84,
+     "color": "white",
+     "hl": [
+      "quedas"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El año pasado, los que se fueron mandaron casi doce mil millones de dólares a casa.",
+     "El año pasado, los que se fueron, mandaron casi doce mil millones de dólares a casa."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 250,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 11866,
+     "prefix": "US$",
+     "suffix": " M",
+     "size": 150,
+     "color": "a",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "en remesas a RD en 2025",
+     "size": 66,
+     "color": "white",
+     "hl": [
+      "remesas"
+     ],
+     "at": "s0+2.2"
+    },
+    {
+     "type": "text",
+     "text": "Fuente: Banco Central RD",
+     "size": 44,
+     "color": "grey",
+     "at": "s0+2.6"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pero irse duele. Dejas a tu mamá, tu gente, tu barrio.",
+     "Pero irse, duele. Dejas a tu mamá, a tu gente, a tu barrio."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "IRSE DUELE",
+     "size": 165,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tu mamá",
+      "Tu gente",
+      "Tu barrio"
+     ],
+     "size": 76,
+     "step": 0.45,
+     "at": "s0+1.3"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y quedarse también cuesta. Aquí hay que fajarse el doble.",
+     "Y quedarse, también cuesta. Aquí hay que fajarse el doble."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "size": 260,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Quedarse también cuesta",
+     "size": 96,
+     "color": "white",
+     "hl": [
+      "cuesta"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "FÁJATE",
+     "size": 200,
+     "color": "c",
+     "shake": true,
+     "at": "s0+2.0"
+    },
+    {
+     "type": "text",
+     "text": "hay que fajarse el doble",
+     "size": 72,
+     "color": "white",
+     "hl": [
+      "fajarse"
+     ],
+     "at": "s0+2.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Te vayas o te quedes, el lugar no te cambia. Lo que haces allí, sí.",
+     "Te vayas o te quedes, el lugar no te cambia. Lo que haces allí, sí."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "El lugar no te cambia",
+     "size": 96,
+     "color": "white",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "lo que HACES allí, sí",
+     "size": 100,
+     "color": "d",
+     "hl": [
+      "haces"
+     ],
+     "at": "s0+2.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dímelo en los comentarios: ¿te vas, o te quedas?",
+     "Dímelo en los comentarios. ¿Te vas? ¿O te quedas?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Comenta:",
+     "size": 80,
+     "color": "white",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "ME VOY",
+      "ME QUEDO"
+     ],
+     "size": 80,
+     "at": "s0+1.2"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
