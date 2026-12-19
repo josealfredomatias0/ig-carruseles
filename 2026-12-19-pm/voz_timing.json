@@ -1,0 +1,602 @@
+[
+ {
+  "dur": 6,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "primer",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "video",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "de",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "text": "YouTube",
+    "start": 0.96,
+    "end": 1.44
+   },
+   {
+    "text": "dura",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "diecinueve",
+    "start": 1.92,
+    "end": 2.56
+   },
+   {
+    "text": "segundos.",
+    "start": 2.64,
+    "end": 3.68
+   },
+   {
+    "text": "Y",
+    "start": 3.707,
+    "end": 3.733
+   },
+   {
+    "text": "es",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "un",
+    "start": 3.88,
+    "end": 3.92
+   },
+   {
+    "text": "muchacho",
+    "start": 4,
+    "end": 4.48
+   },
+   {
+    "text": "hablando",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "text": "de",
+    "start": 4.96,
+    "end": 5
+   },
+   {
+    "text": "elefantes.",
+    "start": 5.04,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "dur": 7.76,
+  "words": [
+   {
+    "text": "Se",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "llama",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "Me",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "at",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "the",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "zoo.",
+    "start": 1.44,
+    "end": 1.96
+   },
+   {
+    "text": "Lo",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "subió",
+    "start": 2.32,
+    "end": 2.64
+   },
+   {
+    "text": "Jawed",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "Karim,",
+    "start": 3.2,
+    "end": 3.84
+   },
+   {
+    "text": "uno",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "de",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "sus",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "fundadores,",
+    "start": 4.4,
+    "end": 5.28
+   },
+   {
+    "text": "el",
+    "start": 5.36,
+    "end": 5.44
+   },
+   {
+    "text": "veintitrés",
+    "start": 5.48,
+    "end": 6
+   },
+   {
+    "text": "de",
+    "start": 6.08,
+    "end": 6.12
+   },
+   {
+    "text": "abril",
+    "start": 6.16,
+    "end": 6.48
+   },
+   {
+    "text": "de",
+    "start": 6.56,
+    "end": 6.6
+   },
+   {
+    "text": "dos",
+    "start": 6.64,
+    "end": 6.8
+   },
+   {
+    "text": "mil",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "cinco.",
+    "start": 7.12,
+    "end": 7.76
+   }
+  ]
+ },
+ {
+  "dur": 7.36,
+  "words": [
+   {
+    "text": "Está",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "frente",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "text": "a",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "los",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "elefantes",
+    "start": 1,
+    "end": 1.52
+   },
+   {
+    "text": "del",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "zoológico",
+    "start": 1.76,
+    "end": 2.32
+   },
+   {
+    "text": "de",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "text": "San",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "Diego.",
+    "start": 2.72,
+    "end": 3.12
+   },
+   {
+    "text": "Y",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "dice",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "text": "que",
+    "start": 3.96,
+    "end": 4
+   },
+   {
+    "text": "tienen",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "trompas",
+    "start": 4.4,
+    "end": 4.88
+   },
+   {
+    "text": "muy,",
+    "start": 5.12,
+    "end": 5.68
+   },
+   {
+    "text": "muy,",
+    "start": 5.72,
+    "end": 6.16
+   },
+   {
+    "text": "muy",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "largas.",
+    "start": 6.56,
+    "end": 7.36
+   }
+  ]
+ },
+ {
+  "dur": 7.12,
+  "words": [
+   {
+    "text": "Sus",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "tres",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "fundadores",
+    "start": 0.56,
+    "end": 1.2
+   },
+   {
+    "text": "venían",
+    "start": 1.28,
+    "end": 1.6
+   },
+   {
+    "text": "de",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "PayPal.",
+    "start": 1.76,
+    "end": 2.44
+   },
+   {
+    "text": "Y",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "registraron",
+    "start": 2.92,
+    "end": 3.36
+   },
+   {
+    "text": "el",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "dominio",
+    "start": 3.56,
+    "end": 4.08
+   },
+   {
+    "text": "un",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "catorce",
+    "start": 4.32,
+    "end": 4.8
+   },
+   {
+    "text": "de",
+    "start": 4.84,
+    "end": 4.88
+   },
+   {
+    "text": "febrero,",
+    "start": 4.96,
+    "end": 5.76
+   },
+   {
+    "text": "Día",
+    "start": 5.84,
+    "end": 6
+   },
+   {
+    "text": "de",
+    "start": 6.08,
+    "end": 6.12
+   },
+   {
+    "text": "San",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "Valentín.",
+    "start": 6.4,
+    "end": 7.12
+   }
+  ]
+ },
+ {
+  "dur": 6.8,
+  "words": [
+   {
+    "text": "Menos",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "de",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "dos",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "text": "años",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "después,",
+    "start": 1.16,
+    "end": 1.92
+   },
+   {
+    "text": "Google",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "text": "compró",
+    "start": 2.52,
+    "end": 2.8
+   },
+   {
+    "text": "YouTube",
+    "start": 2.88,
+    "end": 3.36
+   },
+   {
+    "text": "por",
+    "start": 3.44,
+    "end": 3.52
+   },
+   {
+    "text": "mil",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "seiscientos",
+    "start": 4,
+    "end": 4.64
+   },
+   {
+    "text": "cincuenta",
+    "start": 4.68,
+    "end": 5.2
+   },
+   {
+    "text": "millones",
+    "start": 5.36,
+    "end": 5.84
+   },
+   {
+    "text": "de",
+    "start": 5.92,
+    "end": 6
+   },
+   {
+    "text": "dólares.",
+    "start": 6.04,
+    "end": 6.8
+   }
+  ]
+ },
+ {
+  "dur": 5.28,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "ese",
+    "start": 0.2,
+    "end": 0.32
+   },
+   {
+    "text": "video",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "de",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "diecinueve",
+    "start": 0.88,
+    "end": 1.36
+   },
+   {
+    "text": "segundos",
+    "start": 1.44,
+    "end": 2.08
+   },
+   {
+    "text": "sigue",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "text": "publicado,",
+    "start": 2.56,
+    "end": 3.52
+   },
+   {
+    "text": "con",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "millones",
+    "start": 3.76,
+    "end": 4.32
+   },
+   {
+    "text": "de",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "vistas.",
+    "start": 4.52,
+    "end": 5.28
+   }
+  ]
+ },
+ {
+  "dur": 5.28,
+  "words": [
+   {
+    "text": "¿Lo",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "sabías?",
+    "start": 0.2,
+    "end": 0.96
+   },
+   {
+    "text": "Guárdalo",
+    "start": 1.2,
+    "end": 1.76
+   },
+   {
+    "text": "y",
+    "start": 1.8,
+    "end": 1.84
+   },
+   {
+    "text": "sígueme",
+    "start": 1.92,
+    "end": 2.4
+   },
+   {
+    "text": "para",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "aprender",
+    "start": 2.64,
+    "end": 2.96
+   },
+   {
+    "text": "algo",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "de",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "tecnología",
+    "start": 3.52,
+    "end": 4.24
+   },
+   {
+    "text": "cada",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "día.",
+    "start": 4.72,
+    "end": 5.28
+   }
+  ]
+ }
+]

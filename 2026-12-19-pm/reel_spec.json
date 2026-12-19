@@ -1,0 +1,342 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-19-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "El primer video de YouTube dura diecinueve segundos.",
+    "Y es un muchacho hablando de elefantes."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Primer video subido",
+     "count_from": 0,
+     "count_to": 19,
+     "suffix": " s",
+     "label": "de duración, nada más",
+     "bar": 100,
+     "bar_at": 0.4,
+     "at": 0,
+     "size": 330,
+     "text": "19 s"
+    },
+    {
+     "type": "badge",
+     "text": "El primer video de YouTube",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "19 segundos",
+      "2005",
+      "Elefantes"
+     ],
+     "ats": [
+      0.9,
+      2.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Se llama Me at the zoo.",
+    "Lo subió Jawed Karim, uno de sus fundadores, el veintitrés de abril de dos mil cinco."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Video #1",
+     "url": "videos.ejemplo/primero",
+     "heading": "Me at the zoo",
+     "items": [
+      "Canal: jawed",
+      "Subido: 23 abr. 2005",
+      "Duración: 0:19"
+     ],
+     "item_at": [
+      "s1",
+      "s1+1.8",
+      "s1+3.2"
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 420
+    },
+    {
+     "type": "badge",
+     "text": "¿Cuál es?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Jawed Karim",
+      "Cofundador",
+      "23 abr. 2005"
+     ],
+     "ats": [
+      "s1+0.2",
+      "s1+1.4",
+      "s1+3.0"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Está frente a los elefantes del zoológico de San Diego.",
+    "Y dice que tienen trompas muy, muy, muy largas."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Dónde se grabó",
+     "name": "map",
+     "caption": "Zoológico de San Diego",
+     "at": 0.2,
+     "size": 190
+    },
+    {
+     "type": "window",
+     "title": "Lo que dice",
+     "bubble": "Tienen trompas muy, muy, muy largas",
+     "input": false,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "San Diego",
+      "California",
+      "Trompas"
+     ],
+     "ats": [
+      1.6,
+      2.4,
+      "s1+1.2"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Sus tres fundadores venían de PayPal.",
+    "Y registraron el dominio un catorce de febrero, Día de San Valentín."
+   ],
+   "elements": [
+    {
+     "type": "toggles",
+     "title": "Los fundadores",
+     "rows": [
+      {
+       "name": "Chad Hurley",
+       "letter": "C",
+       "color": "a"
+      },
+      {
+       "name": "Steve Chen",
+       "letter": "S",
+       "color": "b"
+      },
+      {
+       "name": "Jawed Karim",
+       "letter": "J",
+       "color": "yellow"
+      }
+     ],
+     "step": 0.6,
+     "t0": 0.6,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "Dominio registrado",
+     "name": "heart",
+     "caption": "14 feb. 2005",
+     "at": "s1",
+     "size": 200
+    },
+    {
+     "type": "badge",
+     "text": "¿Quién lo creó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ex-PayPal",
+      "14 feb. 2005",
+      "San Valentín"
+     ],
+     "ats": [
+      1.2,
+      "s1+1.0",
+      "s1+2.4"
+     ],
+     "colors": [
+      "b",
+      "yellow",
+      "c"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Menos de dos años después, Google compró YouTube por mil seiscientos cincuenta millones de dólares."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Compra de Google, oct. 2006",
+     "count_from": 0,
+     "count_to": 1650,
+     "prefix": "US$",
+     "suffix": " M",
+     "sep": true,
+     "label": "pagó Google por YouTube",
+     "at": 0.3,
+     "size": 270,
+     "text": "US$1,650 M"
+    },
+    {
+     "type": "badge",
+     "text": "Año 2006",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Octubre 2006",
+      "Google",
+      "US$1,650 M"
+     ],
+     "ats": [
+      0.6,
+      2.2,
+      3.4
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y ese video de diecinueve segundos sigue publicado,",
+    "con millones de vistas."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "Hoy",
+     "icon": "eye",
+     "result": "Sigue publicado",
+     "result_at": 1.4,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Y hoy?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "En línea",
+      "Millones de vistas"
+     ],
+     "ats": [
+      1.4,
+      "s1+0.3"
+     ],
+     "colors": [
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Lo sabías?",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 0.5,
+       "delay": 0.8
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.4",
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
