@@ -1,0 +1,54 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Te pagarían por trabajar seis meses en Corea del Sur?", "¿Te pagarían por trabajar seis meses, en Corea del Sur?"]],
+   "elements": [
+    {"type":"text","text":"Pasantía en Corea del Sur","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"PAGADA","size":220,"color":"d","at":1.0},
+    {"type":"text","text":"Abierta a dominicanos","size":64,"weight":"bold","color":"white","at":1.8}
+   ]},
+  {"say": [["El Fondo Verde para el Clima,", "El Fondo Verde para el Clima,"],
+           ["busca pasantes para su Unidad de Evaluación Independiente.", "busca pasantes para su Unidad de Evaluación Independiente."]],
+   "elements": [
+    {"type":"text","text":"Fondo Verde","size":130,"weight":"bold","color":"d","at":0},
+    {"type":"text","text":"para el Clima","size":90,"weight":"bold","color":"white","at":0.4},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Unidad de Evaluación Independiente","size":56,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"Pasantía 2027","size":58,"weight":"med","color":"a","at":"s1+1.2"}
+   ]},
+  {"say": [["Pagan 1,600 dólares al mes,", "Pagan mil seiscientos dólares al mes,"],
+           ["durante seis meses, desde junio de 2027, en Songdo, Corea del Sur.", "durante seis meses, desde junio de dos mil veintisiete, en Songdo, Corea del Sur."]],
+   "elements": [
+    {"type":"text","text":"Pago mensual","size":64,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"US$1,600","size":190,"color":"d","at":0.6},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["6 meses","Junio 2027","Corea"],"at":"s1"}
+   ]},
+  {"say": [["Es para estudiantes de maestría o doctorado, o graduados del último año,", "Es para estudiantes de maestría o doctorado, o graduados del último año,"],
+           ["en economía, desarrollo, medio ambiente o políticas públicas. Inglés fluido; el español suma.", "en economía, desarrollo, medio ambiente, o políticas públicas. Inglés fluido, y el español suma."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Maestría o doctorado en curso, o graduado hace 1 año o menos","Economía, desarrollo, medio ambiente o políticas públicas","Inglés fluido (español es una ventaja)","Cualquier nacionalidad"],"size":46,"step":1.4,"at":0.8}
+   ]},
+  {"say": [["La fecha límite es el 3 de enero de 2027.", "La fecha límite es el tres de enero, de dos mil veintisiete."],
+           ["Quedan pocos días, aplica ya.", "Quedan pocos días, aplica ya."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"3 ENE","size":220,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.4},
+    {"type":"text","text":"Quedan pocos días","size":60,"weight":"med","color":"b","at":"s1"}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
