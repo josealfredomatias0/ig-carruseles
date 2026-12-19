@@ -1341,5 +1341,38 @@
   "elevenlabs_flow_id": "3y99qe6ESLoZlCZQxrRO",
   "metricool_post_id": "475174554",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-19",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "OpenAI lanza GPT-Live-1.2 (18 dic.): ChatGPT Voice ve por la cámara y la pantalla compartida en vivo mientras escucha y habla (full-duplex); usos: guía paso a paso, traducir letreros, reconocer plantas, corregir postura de yoga; 15 voces nuevas, 41 en total en 11 idiomas (incluye español de España); video y compartir pantalla para Plus, Pro, Business y Enterprise en iOS y Android; Free y Go reciben GPT-Live-1.2 Quip sin video; OpenAI admite que puede fallar con texto pequeño",
+  "categoria": "inteligencia artificial / apps",
+  "palabras_clave": [
+   "ChatGPT",
+   "OpenAI",
+   "GPT-Live-1.2",
+   "video en vivo",
+   "modo voz",
+   "compartir pantalla"
+  ],
+  "datos_curiosos": [
+   "Escucha, habla y ve al mismo tiempo",
+   "15 voces nuevas, 41 en total, 11 idiomas",
+   "Solo planes de pago tienen video",
+   "Puede equivocarse con letras pequeñas"
+  ],
+  "fuentes": [
+   "https://openai.com/index/introducing-gpt-live-1-2/",
+   "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+   "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+   "https://sqmagazine.co.uk/openai-gpt-live-1-2-full-duplex-video/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "yv3KYHqH4zfg5EfpIq6g",
+  "metricool_post_id": "475697708",
+  "formato": "reel"
  }
 ]
