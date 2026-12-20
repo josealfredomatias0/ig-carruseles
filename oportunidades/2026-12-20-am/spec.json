@@ -1,0 +1,68 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Estudiar tu licenciatura en París con la matrícula pagada?", "¿Estudiar tu licenciatura en París, con la matrícula pagada?"]],
+   "elements": [
+    {"type":"text","text":"Licenciatura en París","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":220,"color":"d","at":1.0},
+    {"type":"text","text":"Abierta a dominicanos","size":64,"weight":"bold","color":"white","at":1.8}
+   ]
+  },
+  {
+   "say": [["Sciences Po, una de las universidades más prestigiosas de Francia,", "Siáns Pó, una de las universidades más prestigiosas de Francia,"],
+           ["ofrece la beca Émile Boutmy para su licenciatura de 2027.", "ofrece la beca Emil Butmí, para su licenciatura de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"Sciences Po","size":140,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"París, Francia","size":60,"weight":"med","color":"white","at":0.5},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Beca Émile Boutmy","size":76,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"Licenciatura 2027","size":58,"weight":"med","color":"d","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["Cubre el 100 por ciento de la matrícula,", "Cubre el cien por ciento de la matrícula,"],
+           ["o te rebaja 9,500 euros cada año.", "o te rebaja nueve mil quinientos euros, cada año."]],
+   "elements": [
+    {"type":"text","text":"Matrícula cubierta","size":64,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"100%","size":230,"color":"d","at":0.8},
+    {"type":"gap","h":20},
+    {"type":"text","text":"o €9,500 menos por año","size":72,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"chips","pieces":["Grado","Cada año","Matrícula"],"at":"s1+1.8"}
+   ]
+  },
+  {
+   "say": [["Es para estudiantes de fuera de la Unión Europea,", "Es para estudiantes de fuera de la Unión Europea,"],
+           ["que terminan el bachillerato fuera de Francia y aplican por primera vez.", "que terminan el bachillerato fuera de Francia, y aplican por primera vez."],
+           ["Se marca en la misma solicitud de admisión.", "Se marca en la misma solicitud de admisión."]],
+   "elements": [
+    {"type":"text","text":"Para quién es","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Estudiantes de fuera de la UE","Bachillerato fuera de Francia","Primera vez en Sciences Po","Se pide al aplicar a la licenciatura"],"size":50,"step":1.4,"at":0.8}
+   ]
+  },
+  {
+   "say": [["La fecha límite es el 13 de enero de 2027.", "La fecha límite, es el trece de enero de dos mil veintisiete."],
+           ["Quedan menos de cuatro semanas.", "Quedan menos de cuatro semanas."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"13 ENE","size":210,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.6},
+    {"type":"text","text":"¡Menos de 4 semanas!","size":60,"weight":"med","color":"b","at":"s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
