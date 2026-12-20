@@ -1,0 +1,54 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Te imaginas pasar tu verano en el CERN, en Suiza?", "¿Te imaginas pasar tu verano, en el sern, en Suiza?"]],
+   "elements": [
+    {"type":"text","text":"Verano 2027 en Suiza","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"PASANTÍA","size":180,"color":"d","at":1.0},
+    {"type":"text","text":"Abierta a dominicanos","size":64,"weight":"bold","color":"white","at":1.8}
+   ]},
+  {"say": [["El CERN, el mayor laboratorio de física del mundo,", "El sern, el mayor laboratorio de física del mundo,"],
+           ["abrió su Programa de Estudiantes de Verano 2027.", "abrió su Programa de Estudiantes de Verano, dos mil veintisiete."]],
+   "elements": [
+    {"type":"big","text":"CERN","size":220,"color":"a","at":0},
+    {"type":"text","text":"Ginebra, Suiza","size":64,"weight":"med","color":"white","at":0.5},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Summer Student","size":80,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"Programme 2027","size":64,"weight":"med","color":"white","at":"s1+0.6"}
+   ]},
+  {"say": [["Recibes 94 francos suizos por día para gastos,", "Recibes noventa y cuatro francos suizos por día, para gastos,"],
+           ["seguro médico, clases de física, y trabajas en un proyecto real.", "seguro médico, clases de física, y trabajas en un proyecto real."]],
+   "elements": [
+    {"type":"text","text":"Ayuda diaria","size":64,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"CHF 94","size":210,"color":"d","at":0.6},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["Seguro","Clases","Proyecto"],"at":"s1"}
+   ]},
+  {"say": [["Es para estudiantes de licenciatura o maestría,", "Es para estudiantes de licenciatura o maestría,"],
+           ["en física, ingeniería, informática o matemáticas, con al menos seis semestres cursados, y buen inglés.", "en física, ingeniería, informática, o matemáticas, con al menos seis semestres cursados, y buen inglés."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Estudiante de licenciatura o maestría","Física, ingeniería, informática o matemáticas","Mínimo 6 semestres cursados","Buen nivel de inglés"],"size":48,"step":1.4,"at":0.8}
+   ]},
+  {"say": [["La fecha límite es el 21 de enero de 2027.", "La fecha límite es el veintiuno de enero, de dos mil veintisiete."],
+           ["Prepara tus documentos desde ya.", "Prepara tus documentos desde ya."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"21 ENE","size":220,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.4},
+    {"type":"text","text":"Prepárate desde ya","size":60,"weight":"med","color":"b","at":"s1"}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
