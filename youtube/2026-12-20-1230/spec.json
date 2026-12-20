@@ -1,0 +1,252 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Tiró su novela a la basura.",
+     "Tiró su novela a la basura."
+    ],
+    [
+     "Y alguien la sacó.",
+     "Y alguien la sacó."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Tiró su novela a la",
+     "size": 84,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "BASURA",
+     "size": 230,
+     "color": "b",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "y alguien la sacó",
+     "size": 80,
+     "color": "d",
+     "hl": [
+      "sacó"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Era maestro de día y escribía en sus ratos libres.",
+     "Era maestro de día, y escribía en sus ratos libres."
+    ],
+    [
+     "Pensó que no servía… y la botó.",
+     "Pensó que no servía, y la botó."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "scroll",
+     "size": 260,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "maestro de día",
+     "size": 96,
+     "color": "a",
+     "at": "s0+0.3"
+    },
+    {
+     "type": "text",
+     "text": "«no sirve»",
+     "size": 110,
+     "color": "b",
+     "hl": [
+      "no",
+      "sirve"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Su esposa la sacó, la leyó y le dijo:",
+     "Pero su esposa la sacó, la leyó, y le dijo:"
+    ],
+    [
+     "«Esto es bueno. Sigue.»",
+     "Esto es bueno. Sigue."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "size": 270,
+     "color": "b",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "su esposa la sacó",
+     "size": 90,
+     "color": "white",
+     "at": "s0+0.3"
+    },
+    {
+     "type": "big",
+     "text": "«SIGUE»",
+     "size": 200,
+     "color": "yellow",
+     "shake": true,
+     "at": "s1+0.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Él siguió. Se la compraron por 2.500 dólares.",
+     "Él siguió. Se la compraron por dos mil quinientos dólares."
+    ],
+    [
+     "Y aquí viene lo bueno…",
+     "Y aquí viene lo bueno."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 250,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "count_to": 2500,
+     "prefix": "$",
+     "size": 220,
+     "color": "d",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "de adelanto, en 1974",
+     "size": 74,
+     "color": "white",
+     "at": "s0+2.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Esa novela era Carrie. El primer gran éxito de Stephen King.",
+     "Esa novela era Kéri. El primer gran éxito de Estíven King."
+    ],
+    [
+     "Lo que hoy botas, puede ser tu comienzo.",
+     "Lo que hoy botas, puede ser tu comienzo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 250,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "STEPHEN KING",
+     "size": 120,
+     "color": "c",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "Lo que hoy botas puede ser tu COMIENZO",
+     "size": 80,
+     "color": "d",
+     "hl": [
+      "comienzo"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "¿Qué casi botaste tú? Dímelo en una palabra.",
+     "¿Qué casi botaste tú? Dímelo en una palabra."
+    ],
+    [
+     "Porque él también lo tiró a la basura.",
+     "Porque él también, lo tiró a la basura."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Qué casi botaste tú?",
+     "size": 100,
+     "color": "white",
+     "hl": [
+      "tú"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Un sueño",
+      "Un negocio",
+      "Estudiar"
+     ],
+     "size": 56,
+     "at": "s0+1.0"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
