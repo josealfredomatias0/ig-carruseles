@@ -1,0 +1,264 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "motion": "alta",
+ "background": "energy",
+ "theme": {
+  "bg": "#0D0A1A",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF5E5B",
+  "c": "#B388FF",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tú cuentas tus metas… o las guardas?",
+     "¿Tú cuentas tus metas, o las guardas?"
+    ],
+    [
+     "Ojo con la respuesta.",
+     "Ojo con la respuesta."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Tú",
+     "size": 90,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "CUENTAS",
+     "size": 200,
+     "color": "yellow",
+     "shake": true,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "tus metas… o las guardas?",
+     "size": 80,
+     "color": "white",
+     "hl": [
+      "guardas"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Ojo con la respuesta",
+     "size": 64,
+     "color": "b",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Un psicólogo, Peter Gollwitzer, lo puso a prueba.",
+     "Un psicólogo, Píter Gólvitser, lo puso a prueba."
+    ],
+    [
+     "Estudiantes escribieron su meta y qué harían esa semana.",
+     "Unos estudiantes escribieron su meta, y qué harían esa semana."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "size": 260,
+     "color": "a",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Gollwitzer · 2009",
+     "size": 86,
+     "color": "a",
+     "at": "s0+0.6"
+    },
+    {
+     "type": "text",
+     "text": "meta + plan de la semana",
+     "size": 72,
+     "color": "white",
+     "hl": [
+      "meta"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "A la mitad, alguien les leyó la meta.",
+     "A la mitad, alguien les leyó la meta."
+    ],
+    [
+     "A la otra mitad, nadie. ¿Y adivina qué pasó?",
+     "A la otra mitad, nadie. ¿Y adivina qué pasó?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 240,
+     "color": "c",
+     "at": 0
+    },
+    {
+     "type": "list",
+     "items": [
+      "Mitad: alguien la leyó",
+      "Mitad: nadie la vio"
+     ],
+     "size": 72,
+     "step": 0.5,
+     "at": "s0+0.2"
+    },
+    {
+     "type": "text",
+     "text": "¿Adivinas?",
+     "size": 96,
+     "color": "c",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Los que contaron su meta… trabajaron menos en ella.",
+     "Los que contaron su meta, trabajaron menos en ella."
+    ],
+    [
+     "Contarlo ya se sentía como lograrlo.",
+     "Contarlo ya se sentía como lograrlo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Los que la contaron…",
+     "size": 76,
+     "color": "white",
+     "at": 0.1
+    },
+    {
+     "type": "big",
+     "text": "MENOS",
+     "size": 250,
+     "color": "b",
+     "shake": true,
+     "at": "s0+1.0"
+    },
+    {
+     "type": "text",
+     "text": "trabajaron en su meta",
+     "size": 80,
+     "color": "white",
+     "at": "s0+1.2"
+    },
+    {
+     "type": "text",
+     "text": "contarlo ya se sentía como lograrlo",
+     "size": 64,
+     "color": "b",
+     "hl": [
+      "lograrlo"
+     ],
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Calla el plan. Que hablen tus resultados.",
+     "Calla el plan. Que hablen tus resultados."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 280,
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Calla el plan",
+     "size": 110,
+     "color": "white",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Que hablen tus RESULTADOS",
+     "size": 92,
+     "color": "d",
+     "hl": [
+      "resultados"
+     ],
+     "at": "s0+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Y tú, ¿cuentas o guardas? Escríbelo abajo.",
+     "¿Y tú? ¿Cuentas, o guardas? Escríbelo abajo."
+    ],
+    [
+     "Pero antes, dime la verdad…",
+     "Pero antes, dime la verdad."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "icon",
+     "name": "flame",
+     "size": 260,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿CUENTAS o GUARDAS?",
+     "size": 100,
+     "color": "white",
+     "hl": [
+      "cuentas",
+      "guardas"
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Escríbelo abajo",
+     "size": 70,
+     "color": "yellow",
+     "at": "s0+1.6"
+    },
+    {
+     "type": "text",
+     "text": "Sigue para más",
+     "size": 48,
+     "color": "grey",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
