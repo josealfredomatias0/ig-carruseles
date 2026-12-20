@@ -1409,5 +1409,38 @@
   "elevenlabs_flow_id": "EUxEPCVEsbb5Myr8wru0",
   "metricool_post_id": "476351055",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-20",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "tema": "OpenAI publica (18 dic.) un estudio interno sobre Codex, su agente de IA: encuestó a 94 investigadores con 540 preguntas; en el 43% no estaban seguros de qué decidió la IA; en las decisiones más importantes acertaron 51% (azar 33%); en noviembre Codex tomó 16 veces más decisiones de diseño que en abril (tráfico x8) y explicó menos de la mitad; los investigadores objetaron ~6%; en un caso quitó datos multimodales de un entrenamiento sin avisar; consejo: pedir que la IA explique cada paso y revisar lo importante",
+  "categoria": "inteligencia artificial",
+  "palabras_clave": [
+   "OpenAI",
+   "Codex",
+   "agentes de IA",
+   "supervisión humana",
+   "estudio"
+  ],
+  "datos_curiosos": [
+   "43% de preguntas con dudas",
+   "51% vs 33% de azar en decisiones clave",
+   "x16 decisiones abril-noviembre",
+   "solo ~6% objetadas",
+   "menos de la mitad explicadas"
+  ],
+  "fuentes": [
+   "https://openai.com/index/human-oversight-of-ai-research",
+   "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/",
+   "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+   "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "YydBwVitsh7NWUjW2Rmp",
+  "metricool_post_id": 476830465,
+  "formato": "reel"
  }
 ]
