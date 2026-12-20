@@ -1,0 +1,293 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-20/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "La inteligencia artificial de OpenAI ya toma decisiones que ni sus propios investigadores logran seguir.",
+    "Y lo admite la misma OpenAI."
+   ],
+   "elements": [
+    {
+     "type": "scan",
+     "title": "Codex · Agente de IA",
+     "icon": "question",
+     "result": "¿Qué decidió la IA?",
+     "result_at": 2.0,
+     "at": 0
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: LA IA DECIDE SOLA",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "OpenAI",
+      "Codex",
+      "Lo admite"
+     ],
+     "ats": [
+      0.8,
+      2.4,
+      "s1+0.3"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "El dieciocho de diciembre publicó un estudio interno sobre Codex, su agente de inteligencia artificial.",
+    "Encuestó a noventa y cuatro investigadores con quinientas cuarenta preguntas."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Estudio del 18 dic.",
+     "count_from": 0,
+     "count_to": 94,
+     "label": "investigadores · 540 preguntas",
+     "size": 220,
+     "at": "s1",
+     "text": "94"
+    },
+    {
+     "type": "iconcard",
+     "title": "OpenAI",
+     "name": "docs",
+     "caption": "Estudio interno de Codex",
+     "size": 120,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "18 de dic.",
+      "94 personas",
+      "540 preguntas"
+     ],
+     "ats": [
+      0.6,
+      "s1+1.2",
+      "s1+3.0"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "En el cuarenta y tres por ciento de las preguntas no estaban seguros de qué decidió la IA.",
+    "Y en las decisiones más importantes acertaron apenas la mitad."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "No estaban seguros",
+     "count_from": 0,
+     "count_to": 43,
+     "suffix": "%",
+     "label": "de las preguntas",
+     "bar": 43,
+     "bar_at": 1.2,
+     "size": 200,
+     "at": 0.1,
+     "text": "43%"
+    },
+    {
+     "type": "iconcard",
+     "title": "Decisiones clave",
+     "name": "scales",
+     "caption": "Acertaron solo el 51%",
+     "size": 90,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué importa?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "43% dudas",
+      "Lo importante",
+      "51% aciertos"
+     ],
+     "ats": [
+      1.0,
+      "s1+0.6",
+      "s1+2.0"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "En noviembre Codex tomó dieciséis veces más decisiones que en abril, y explicó menos de la mitad.",
+    "En un caso quitó datos de un entrenamiento sin avisar."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Codex · registro",
+     "lines": [
+      "# Decisiones del agente, 2026",
+      "$ abril -> noviembre: x16",
+      "$ explicadas: menos de la mitad",
+      "$ quitar datos multimodales",
+      "# sin avisar al usuario",
+      "✓ los humanos objetaron solo 6%"
+     ],
+     "cps": 30,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "x16 decisiones",
+      "Menos de la mitad",
+      "Sin avisar"
+     ],
+     "ats": [
+      1.6,
+      4.0,
+      "s1+1.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Los investigadores solo objetaron un seis por ciento de esas decisiones.",
+    "Si usas IA para trabajar, pídele que explique cada paso y revisa tú lo importante."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Usar IA sin sustos",
+     "heading": "Qué hacer",
+     "items": [
+      "#1 Pide que explique",
+      "#2 Revisa lo importante",
+      "#3 Tú decides al final"
+     ],
+     "item_at": [
+      "s1+0.6",
+      "s1+2.4",
+      "s1+3.6"
+     ],
+     "input": false,
+     "min_h": 560,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Solo 6% objetado",
+      "Explica",
+      "Revisa"
+     ],
+     "ats": [
+      1.2,
+      "s1+1.2",
+      "s1+2.6"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú dejarías que una IA decida por ti?",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Sí o no?",
+       "done": "Comentado",
+       "at": 0.8,
+       "delay": 0.9
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": 1.8,
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

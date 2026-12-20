@@ -1,0 +1,762 @@
+[
+ {
+  "dur": 9.2,
+  "words": [
+   {
+    "text": "La",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "inteligencia",
+    "start": 0.16,
+    "end": 0.64
+   },
+   {
+    "text": "artificial",
+    "start": 0.72,
+    "end": 1.36
+   },
+   {
+    "text": "de",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "OpenAI",
+    "start": 1.6,
+    "end": 2.32
+   },
+   {
+    "text": "ya",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "toma",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "decisiones",
+    "start": 3.04,
+    "end": 3.6
+   },
+   {
+    "text": "que",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "ni",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "sus",
+    "start": 4.16,
+    "end": 4.32
+   },
+   {
+    "text": "propios",
+    "start": 4.44,
+    "end": 4.8
+   },
+   {
+    "text": "investigadores",
+    "start": 4.96,
+    "end": 5.6
+   },
+   {
+    "text": "logran",
+    "start": 5.68,
+    "end": 6
+   },
+   {
+    "text": "seguir.",
+    "start": 6.08,
+    "end": 6.88
+   },
+   {
+    "text": "Y",
+    "start": 6.92,
+    "end": 6.96
+   },
+   {
+    "text": "lo",
+    "start": 7.04,
+    "end": 7.08
+   },
+   {
+    "text": "admite",
+    "start": 7.12,
+    "end": 7.44
+   },
+   {
+    "text": "la",
+    "start": 7.52,
+    "end": 7.68
+   },
+   {
+    "text": "misma",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "OpenAI.",
+    "start": 8.16,
+    "end": 9.2
+   }
+  ]
+ },
+ {
+  "dur": 11.12,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "dieciocho",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "de",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "diciembre",
+    "start": 0.8,
+    "end": 1.36
+   },
+   {
+    "text": "publicó",
+    "start": 1.44,
+    "end": 1.84
+   },
+   {
+    "text": "un",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "estudio",
+    "start": 2,
+    "end": 2.32
+   },
+   {
+    "text": "interno",
+    "start": 2.4,
+    "end": 2.88
+   },
+   {
+    "text": "sobre",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "Codex,",
+    "start": 3.2,
+    "end": 3.92
+   },
+   {
+    "text": "su",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "text": "agente",
+    "start": 4.16,
+    "end": 4.48
+   },
+   {
+    "text": "de",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "inteligencia",
+    "start": 4.64,
+    "end": 5.12
+   },
+   {
+    "text": "artificial.",
+    "start": 5.2,
+    "end": 6.24
+   },
+   {
+    "text": "Encuestó",
+    "start": 6.36,
+    "end": 6.88
+   },
+   {
+    "text": "a",
+    "start": 6.92,
+    "end": 6.96
+   },
+   {
+    "text": "noventa",
+    "start": 7.04,
+    "end": 7.44
+   },
+   {
+    "text": "y",
+    "start": 7.52,
+    "end": 7.6
+   },
+   {
+    "text": "cuatro",
+    "start": 7.64,
+    "end": 7.84
+   },
+   {
+    "text": "investigadores",
+    "start": 7.92,
+    "end": 8.72
+   },
+   {
+    "text": "con",
+    "start": 8.8,
+    "end": 8.88
+   },
+   {
+    "text": "quinientas",
+    "start": 9.04,
+    "end": 9.6
+   },
+   {
+    "text": "cuarenta",
+    "start": 9.76,
+    "end": 10.16
+   },
+   {
+    "text": "preguntas.",
+    "start": 10.24,
+    "end": 11.12
+   }
+  ]
+ },
+ {
+  "dur": 9.6,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "el",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "cuarenta",
+    "start": 0.32,
+    "end": 0.6
+   },
+   {
+    "text": "y",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "tres",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "por",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "ciento",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "de",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "las",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "preguntas",
+    "start": 1.84,
+    "end": 2.48
+   },
+   {
+    "text": "no",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "estaban",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "seguros",
+    "start": 3.24,
+    "end": 3.6
+   },
+   {
+    "text": "de",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "qué",
+    "start": 3.92,
+    "end": 4.08
+   },
+   {
+    "text": "decidió",
+    "start": 4.16,
+    "end": 4.56
+   },
+   {
+    "text": "la",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "IA.",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "Y",
+    "start": 5.6,
+    "end": 5.64
+   },
+   {
+    "text": "en",
+    "start": 5.68,
+    "end": 5.72
+   },
+   {
+    "text": "las",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "decisiones",
+    "start": 6.08,
+    "end": 6.48
+   },
+   {
+    "text": "más",
+    "start": 6.52,
+    "end": 6.72
+   },
+   {
+    "text": "importantes",
+    "start": 7.04,
+    "end": 7.6
+   },
+   {
+    "text": "acertaron",
+    "start": 7.68,
+    "end": 8.16
+   },
+   {
+    "text": "apenas",
+    "start": 8.32,
+    "end": 8.72
+   },
+   {
+    "text": "la",
+    "start": 8.8,
+    "end": 8.84
+   },
+   {
+    "text": "mitad.",
+    "start": 8.88,
+    "end": 9.6
+   }
+  ]
+ },
+ {
+  "dur": 10.4,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "noviembre",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "Codex",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "tomó",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "dieciséis",
+    "start": 1.68,
+    "end": 2.32
+   },
+   {
+    "text": "veces",
+    "start": 2.48,
+    "end": 2.8
+   },
+   {
+    "text": "más",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "decisiones",
+    "start": 3.2,
+    "end": 3.76
+   },
+   {
+    "text": "que",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "en",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "text": "abril,",
+    "start": 4.16,
+    "end": 4.88
+   },
+   {
+    "text": "y",
+    "start": 4.92,
+    "end": 4.96
+   },
+   {
+    "text": "explicó",
+    "start": 5.08,
+    "end": 5.44
+   },
+   {
+    "text": "menos",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "de",
+    "start": 5.92,
+    "end": 5.96
+   },
+   {
+    "text": "la",
+    "start": 6,
+    "end": 6.04
+   },
+   {
+    "text": "mitad.",
+    "start": 6.08,
+    "end": 6.56
+   },
+   {
+    "text": "En",
+    "start": 7.04,
+    "end": 7.2
+   },
+   {
+    "text": "un",
+    "start": 7.28,
+    "end": 7.36
+   },
+   {
+    "text": "caso",
+    "start": 7.48,
+    "end": 7.68
+   },
+   {
+    "text": "quitó",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "datos",
+    "start": 8.24,
+    "end": 8.4
+   },
+   {
+    "text": "de",
+    "start": 8.48,
+    "end": 8.52
+   },
+   {
+    "text": "un",
+    "start": 8.56,
+    "end": 8.64
+   },
+   {
+    "text": "entrenamiento",
+    "start": 8.72,
+    "end": 9.36
+   },
+   {
+    "text": "sin",
+    "start": 9.44,
+    "end": 9.6
+   },
+   {
+    "text": "avisar.",
+    "start": 9.76,
+    "end": 10.4
+   }
+  ]
+ },
+ {
+  "dur": 10.96,
+  "words": [
+   {
+    "text": "Los",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "investigadores",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "solo",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "objetaron",
+    "start": 1.52,
+    "end": 1.92
+   },
+   {
+    "text": "un",
+    "start": 2,
+    "end": 2.16
+   },
+   {
+    "text": "seis",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "por",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "ciento",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "de",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "esas",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "decisiones.",
+    "start": 3.6,
+    "end": 4.32
+   },
+   {
+    "text": "Si",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "usas",
+    "start": 4.96,
+    "end": 5.28
+   },
+   {
+    "text": "IA",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "text": "para",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "text": "trabajar,",
+    "start": 6,
+    "end": 6.88
+   },
+   {
+    "text": "pídele",
+    "start": 6.92,
+    "end": 7.2
+   },
+   {
+    "text": "que",
+    "start": 7.28,
+    "end": 7.36
+   },
+   {
+    "text": "explique",
+    "start": 7.52,
+    "end": 7.92
+   },
+   {
+    "text": "cada",
+    "start": 8,
+    "end": 8.24
+   },
+   {
+    "text": "paso",
+    "start": 8.4,
+    "end": 8.8
+   },
+   {
+    "text": "y",
+    "start": 8.96,
+    "end": 9.04
+   },
+   {
+    "text": "revisa",
+    "start": 9.12,
+    "end": 9.52
+   },
+   {
+    "text": "tú",
+    "start": 9.68,
+    "end": 9.84
+   },
+   {
+    "text": "lo",
+    "start": 9.88,
+    "end": 9.92
+   },
+   {
+    "text": "importante.",
+    "start": 10,
+    "end": 10.96
+   }
+  ]
+ },
+ {
+  "dur": 7.68,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "dejarías",
+    "start": 0.16,
+    "end": 0.72
+   },
+   {
+    "text": "que",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "una",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "IA",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "decida",
+    "start": 2,
+    "end": 2.32
+   },
+   {
+    "text": "por",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "ti?",
+    "start": 2.56,
+    "end": 3.12
+   },
+   {
+    "text": "Sígueme",
+    "start": 3.44,
+    "end": 3.84
+   },
+   {
+    "text": "para",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "enterarte",
+    "start": 4.12,
+    "end": 4.48
+   },
+   {
+    "text": "de",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "lo",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "más",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "importante",
+    "start": 5.24,
+    "end": 5.68
+   },
+   {
+    "text": "de",
+    "start": 5.72,
+    "end": 5.76
+   },
+   {
+    "text": "tecnología",
+    "start": 5.84,
+    "end": 6.56
+   },
+   {
+    "text": "cada",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "mañana.",
+    "start": 7.04,
+    "end": 7.68
+   }
+  ]
+ }
+]
