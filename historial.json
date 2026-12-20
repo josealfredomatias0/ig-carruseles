@@ -1442,5 +1442,41 @@
   "elevenlabs_flow_id": "YydBwVitsh7NWUjW2Rmp",
   "metricool_post_id": 476830465,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-20",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "historia",
+  "tema": "Historia en 60 segundos: la @ del correo. En 1971 Ray Tomlinson (BBN, ARPANET) envió el primer correo entre computadoras en red; las dos máquinas estaban en la misma oficina (~3 m); el mensaje fue 'olvidable' y ni él lo recuerda; eligió la @ porque significa 'at' (usuario en tal computadora) y casi no se usaba; en español se llama arroba por una antigua medida de peso (11,502 kg según la RAE); en 2010 el MoMA de Nueva York la agregó a su colección de diseño",
+  "categoria": "historia de la tecnología",
+  "palabras_clave": [
+   "arroba",
+   "@",
+   "correo electrónico",
+   "Ray Tomlinson",
+   "ARPANET",
+   "MoMA"
+  ],
+  "datos_curiosos": [
+   "1971: primer correo en red",
+   "las dos computadoras en la misma oficina",
+   "el primer mensaje se olvidó",
+   "arroba = medida de peso de unos 11.5 kg",
+   "MoMA la agregó a su colección en 2010"
+  ],
+  "fuentes": [
+   "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email",
+   "https://www.smithsonianmag.com/arts-culture/the-accidental-history-of-the-symbol-18054936/",
+   "https://www.guinnessworldrecords.com/news/2015/8/60/1971-first-ever-email-392973",
+   "https://dle.rae.es/arroba",
+   "https://www.rae.es/dpd/arroba",
+   "https://www.moma.org/explore/inside_out/2010/03/22/at-moma/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "QzHMfLTgmHtRSvnavzHJ",
+  "metricool_post_id": 477548503,
+  "formato": "reel"
  }
 ]
