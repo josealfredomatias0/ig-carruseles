@@ -1,0 +1,307 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-20-pm/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Usas la arroba todos los días, pero ¿sabes quién la metió en tu correo?"
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Correo nuevo",
+     "url": "tu.nombre@correo.com",
+     "heading": "Correo nuevo",
+     "items": [
+      "¿Quién inventó la @?"
+     ],
+     "item_at": [
+      2.6
+     ],
+     "input": false,
+     "at": 0,
+     "min_h": 560,
+     "prefix": "Para: "
+    },
+    {
+     "type": "badge",
+     "text": "Historia de la @",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "1971",
+      "Primer correo",
+      "11.5 kg"
+     ],
+     "step": 0.4,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    "En mil novecientos setenta y uno, el ingeniero Ray Tomlinson envió el primer correo entre computadoras en red."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "BBN · Estados Unidos",
+     "text": "1971",
+     "count_to": 1971,
+     "count_from": 1940,
+     "label": "primer correo en red",
+     "at": 0.2,
+     "size": 280
+    },
+    {
+     "type": "badge",
+     "text": "Historia en 60 segundos",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Ray Tomlinson",
+      "ARPANET",
+      "Primer correo"
+     ],
+     "ats": [
+      2.4,
+      4.2,
+      5.4
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Lo curioso: las dos computadoras estaban en la misma oficina.",
+    "¿Y qué decía el mensaje? Ni él lo recuerda."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Oficina · 1971",
+     "lines": [
+      "# computadora A -> computadora B",
+      "$ enviar mensaje",
+      "✓ entregado en la misma oficina",
+      "# mensaje: ???"
+     ],
+     "cps": 30,
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Misma oficina",
+      "Mensaje olvidado"
+     ],
+     "colors": [
+      "a",
+      "yellow"
+     ],
+     "ats": [
+      2.0,
+      "s1+0.8"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Eligió la arroba porque en inglés se lee \"at\", o sea, \"en\": usuario en tal computadora."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Dirección",
+     "url": "usuario@computadora",
+     "heading": "Así se lee",
+     "items": [
+      "usuario",
+      "@ = at = en",
+      "computadora"
+     ],
+     "item_at": [
+      1.4,
+      2.8,
+      4.0
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 760,
+     "prefix": ""
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué la @?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Usuario",
+      "@ = en",
+      "Máquina"
+     ],
+     "colors": [
+      "a",
+      "yellow",
+      "c"
+     ],
+     "ats": [
+      1.4,
+      2.8,
+      4.0
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Y por qué en español se llama arroba?",
+    "Por una vieja medida de peso de unos once kilos y medio."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "1 arroba",
+     "text": "11.5 kg",
+     "label": "antigua medida de peso",
+     "bar": 46,
+     "bar_at": 1.2,
+     "at": 0.4,
+     "size": 240
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué arroba?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Medida antigua",
+      "Peso",
+      "11.5 kg"
+     ],
+     "colors": [
+      "c",
+      "a",
+      "yellow"
+     ],
+     "ats": [
+      2.6,
+      3.6,
+      "s1+0.6"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Y en dos mil diez, el Museo de Arte Moderno de Nueva York la agregó a su colección."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Museo · Nueva York",
+     "heading": "Colección de diseño",
+     "items": [
+      "Año: 2010",
+      "Nueva pieza: @",
+      "Museo de Arte Moderno"
+     ],
+     "item_at": [
+      0.7,
+      1.8,
+      2.8
+     ],
+     "input": false,
+     "at": 0.2,
+     "min_h": 700
+    },
+    {
+     "type": "badge",
+     "text": "DATO CURIOSO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "2010",
+      "MoMA",
+      "Nueva York"
+     ],
+     "ats": [
+      0.6,
+      2.4,
+      3.6
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Lo sabías? Te leo en los comentarios.",
+    "Guárdalo y sígueme para aprender algo de tecnología cada día."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Lo sabías?",
+       "done": "Comentado",
+       "at": 1.0,
+       "delay": 1.0
+      },
+      {
+       "label": "Guárdalo",
+       "btn": "Guardar",
+       "done": "Guardado",
+       "at": "s1",
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1+0.8",
+       "delay": 0.9
+      }
+     ],
+     "note": "Un dato de tecnología cada día",
+     "note_at": "s1+2.6",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Guárdalo y sígueme",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

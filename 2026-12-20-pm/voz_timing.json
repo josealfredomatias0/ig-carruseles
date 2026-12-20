@@ -1,0 +1,654 @@
+[
+ {
+  "generation_id": "L0OwGWVwjLE5CajxvC7o",
+  "dur": 4.96,
+  "words": [
+   {
+    "text": "Usas",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "la",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "arroba",
+    "start": 0.68,
+    "end": 0.88
+   },
+   {
+    "text": "todos",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "los",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "días,",
+    "start": 1.6,
+    "end": 2.24
+   },
+   {
+    "text": "pero",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "¿sabes",
+    "start": 2.88,
+    "end": 3.28
+   },
+   {
+    "text": "quién",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "la",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "metió",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "en",
+    "start": 4.04,
+    "end": 4.08
+   },
+   {
+    "text": "tu",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "correo?",
+    "start": 4.44,
+    "end": 4.96
+   }
+  ]
+ },
+ {
+  "generation_id": "9o8t4SPmtObUO4DN8VnY",
+  "dur": 6.88,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "mil",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "novecientos",
+    "start": 0.4,
+    "end": 0.92
+   },
+   {
+    "text": "setenta",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "y",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "uno,",
+    "start": 1.6,
+    "end": 2
+   },
+   {
+    "text": "el",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "ingeniero",
+    "start": 2.16,
+    "end": 2.64
+   },
+   {
+    "text": "Ray",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "Tomlinson",
+    "start": 3.04,
+    "end": 3.68
+   },
+   {
+    "text": "envió",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "el",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "primer",
+    "start": 4.52,
+    "end": 4.72
+   },
+   {
+    "text": "correo",
+    "start": 4.8,
+    "end": 5.2
+   },
+   {
+    "text": "entre",
+    "start": 5.32,
+    "end": 5.44
+   },
+   {
+    "text": "computadoras",
+    "start": 5.64,
+    "end": 6.16
+   },
+   {
+    "text": "en",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "text": "red.",
+    "start": 6.4,
+    "end": 6.88
+   }
+  ]
+ },
+ {
+  "generation_id": "Utb9QewxT9Wq9s7hCueF",
+  "dur": 7.6,
+  "words": [
+   {
+    "text": "Lo",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "curioso:",
+    "start": 0.24,
+    "end": 1.12
+   },
+   {
+    "text": "las",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "text": "dos",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "computadoras",
+    "start": 1.6,
+    "end": 2.32
+   },
+   {
+    "text": "estaban",
+    "start": 2.4,
+    "end": 2.8
+   },
+   {
+    "text": "en",
+    "start": 2.84,
+    "end": 2.88
+   },
+   {
+    "text": "la",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "misma",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "oficina.",
+    "start": 3.52,
+    "end": 4.24
+   },
+   {
+    "text": "¿Y",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "qué",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "decía",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "el",
+    "start": 5.08,
+    "end": 5.12
+   },
+   {
+    "text": "mensaje?",
+    "start": 5.2,
+    "end": 5.96
+   },
+   {
+    "text": "Ni",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "él",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "lo",
+    "start": 6.68,
+    "end": 6.72
+   },
+   {
+    "text": "recuerda.",
+    "start": 6.8,
+    "end": 7.6
+   }
+  ]
+ },
+ {
+  "generation_id": "ldsS7EyMHVu5IaLFk3dj",
+  "dur": 7.2,
+  "words": [
+   {
+    "text": "Eligió",
+    "start": 0,
+    "end": 0.36
+   },
+   {
+    "text": "la",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "arroba",
+    "start": 0.56,
+    "end": 0.96
+   },
+   {
+    "text": "porque",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "en",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "inglés",
+    "start": 1.52,
+    "end": 2
+   },
+   {
+    "text": "se",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "lee",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "text": "\"at\",",
+    "start": 2.72,
+    "end": 3.36
+   },
+   {
+    "text": "o",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "sea,",
+    "start": 3.52,
+    "end": 3.84
+   },
+   {
+    "text": "\"en\":",
+    "start": 4.08,
+    "end": 4.8
+   },
+   {
+    "text": "usuario",
+    "start": 5.12,
+    "end": 5.44
+   },
+   {
+    "text": "en",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "tal",
+    "start": 6,
+    "end": 6.16
+   },
+   {
+    "text": "computadora.",
+    "start": 6.24,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "generation_id": "m9XUn7IsRwWDkjdSSYUx",
+  "dur": 6.24,
+  "words": [
+   {
+    "text": "¿Y",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "por",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "qué",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "en",
+    "start": 0.52,
+    "end": 0.56
+   },
+   {
+    "text": "español",
+    "start": 0.64,
+    "end": 1.12
+   },
+   {
+    "text": "se",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "llama",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "text": "arroba?",
+    "start": 1.6,
+    "end": 2.48
+   },
+   {
+    "text": "Por",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "una",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "vieja",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "medida",
+    "start": 3.2,
+    "end": 3.52
+   },
+   {
+    "text": "de",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "peso",
+    "start": 3.76,
+    "end": 4.08
+   },
+   {
+    "text": "de",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "unos",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "once",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "kilos",
+    "start": 5.2,
+    "end": 5.44
+   },
+   {
+    "text": "y",
+    "start": 5.52,
+    "end": 5.56
+   },
+   {
+    "text": "medio.",
+    "start": 5.6,
+    "end": 6.24
+   }
+  ]
+ },
+ {
+  "generation_id": "o1PIuFlyE9osjkcEJUvM",
+  "dur": 5.2,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "en",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "dos",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "mil",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "diez,",
+    "start": 0.64,
+    "end": 1.2
+   },
+   {
+    "text": "el",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "Museo",
+    "start": 1.4,
+    "end": 1.72
+   },
+   {
+    "text": "de",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "Arte",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "Moderno",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "text": "de",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "Nueva",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "York",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "la",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "agregó",
+    "start": 3.76,
+    "end": 4.16
+   },
+   {
+    "text": "a",
+    "start": 4.2,
+    "end": 4.24
+   },
+   {
+    "text": "su",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "colección.",
+    "start": 4.48,
+    "end": 5.2
+   }
+  ]
+ },
+ {
+  "generation_id": "AWXIq8EzRlAesYWN0DTi",
+  "dur": 6.88,
+  "words": [
+   {
+    "text": "¿Lo",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "sabías?",
+    "start": 0.2,
+    "end": 0.96
+   },
+   {
+    "text": "Te",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "leo",
+    "start": 1.4,
+    "end": 1.52
+   },
+   {
+    "text": "en",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "los",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "comentarios.",
+    "start": 1.76,
+    "end": 2.6
+   },
+   {
+    "text": "Guárdalo",
+    "start": 2.8,
+    "end": 3.36
+   },
+   {
+    "text": "y",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "sígueme",
+    "start": 3.6,
+    "end": 4
+   },
+   {
+    "text": "para",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "aprender",
+    "start": 4.24,
+    "end": 4.56
+   },
+   {
+    "text": "algo",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "text": "de",
+    "start": 5,
+    "end": 5.04
+   },
+   {
+    "text": "tecnología",
+    "start": 5.12,
+    "end": 5.84
+   },
+   {
+    "text": "cada",
+    "start": 5.92,
+    "end": 6.24
+   },
+   {
+    "text": "día.",
+    "start": 6.32,
+    "end": 6.88
+   }
+  ]
+ }
+]
