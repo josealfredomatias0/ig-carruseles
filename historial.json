@@ -1515,5 +1515,39 @@
   "elevenlabs_flow_id": "3Qhy2KyC6c4Achus5n3K",
   "metricool_post_id": "478236717",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-21",
+  "turno": "pm",
+  "tipo": "educativo",
+  "formato_contenido": "top",
+  "tema": "TOP 3 para blindar tu WhatsApp: #1 verificación en dos pasos (Ajustes > Cuenta > Verificación en dos pasos > Activar; PIN de 6 cifras, correo opcional; aunque consigan el código SMS, sin el PIN no entran), #2 nunca compartir el código de 6 dígitos que llega por SMS (estafa 'te envié un código por error' desde la cuenta ya robada de un contacto), #3 Ajustes > Privacidad > Grupos > Mis contactos (los desconocidos no te meten en grupos, solo pueden invitarte)",
+  "categoria": "seguridad / WhatsApp",
+  "palabras_clave": [
+   "whatsapp",
+   "verificación en dos pasos",
+   "PIN",
+   "código SMS",
+   "robo de cuenta",
+   "grupos",
+   "privacidad"
+  ],
+  "datos_curiosos": [
+   "Con solo el código de 6 dígitos del SMS pueden quedarse con tu cuenta",
+   "El PIN de la verificación en dos pasos tiene 6 cifras",
+   "Si no te pueden agregar a un grupo, el admin solo puede invitarte por chat privado (la invitación vence en 3 días)"
+  ],
+  "fuentes": [
+   "https://blog.whatsapp.com/new-privacy-settings-for-groups?lang=es",
+   "https://www.xataka.com/basics/como-activar-verificacion-dos-pasos-whatsapp",
+   "https://www.consumerreports.org/es/tecnologia/como-utilizar-los-ajustes-de-privacidad-de-whatsapp",
+   "https://maldita.es/malditobulo/20231114/codigo-whatsapp-digitos-sms-robo-cuenta/",
+   "https://www.genbeta.com/seguridad/te-envie-codigo-6-digitos-error-como-protegerte-nueva-estafa-whatsapp-para-robarte-cuenta"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "split",
+  "elevenlabs_flow_id": "LxV6G7iXpQQTndqr8Gap",
+  "metricool_post_id": 479368559,
+  "formato": "reel"
  }
 ]
