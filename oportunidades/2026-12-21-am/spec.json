@@ -1,0 +1,65 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Una maestría en Europa con todo pagado y 1,400 euros al mes?", "¿Una maestría en Europa, con todo pagado, y mil cuatrocientos euros al mes?"]],
+   "elements": [
+    {"type":"text","text":"Maestría en Europa","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA 100%","size":165,"color":"d","at":1.2},
+    {"type":"text","text":"Abierta a dominicanos","size":64,"weight":"bold","color":"white","at":2.2}
+   ]
+  },
+  {
+   "say": [["La Unión Europea financia la maestría Erasmus Mundus Euroculture,", "La Unión Europea financia la maestría Érasmus Mundus, Eurocultura,"],
+           ["dos años en universidades de varios países europeos.", "dos años, en universidades de varios países europeos."]],
+   "elements": [
+    {"type":"text","text":"Erasmus Mundus","size":120,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"Euroculture 2027-2029","size":72,"weight":"bold","color":"yellow","at":0.8},
+    {"type":"gap","h":20},
+    {"type":"text","text":"2 años en universidades europeas","size":56,"weight":"med","color":"white","at":"s1"}
+   ]
+  },
+  {
+   "say": [["La beca cubre todos los costos de participación,", "La beca cubre todos los costos de participación,"],
+           ["y te da 1,400 euros al mes para vivir, durante 24 meses.", "y te da mil cuatrocientos euros al mes para vivir, durante veinticuatro meses."]],
+   "elements": [
+    {"type":"text","text":"Costos de participación cubiertos","size":58,"weight":"bold","color":"white","at":0},
+    {"type":"gap","h":20},
+    {"type":"big","text":"€1,400","size":220,"color":"d","at":"s1"},
+    {"type":"text","text":"al mes por 24 meses","size":72,"weight":"bold","color":"yellow","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["Necesitas una licenciatura en humanidades o ciencias sociales,", "Necesitas una licenciatura en humanidades, o ciencias sociales,"],
+           ["inglés avanzado, y un ensayo académico escrito por ti.", "inglés avanzado, y un ensayo académico escrito por ti."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Licenciatura en humanidades o ciencias sociales","Inglés avanzado (ej. IELTS 6.5)","Ensayo académico propio","Abierta a todo el mundo"],"size":48,"step":1.4,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Para optar por la beca, aplica antes del 15 de enero de 2027.", "Para optar por la beca, aplica antes del quince de enero de dos mil veintisiete."],
+           ["Quedan menos de cuatro semanas.", "Quedan menos de cuatro semanas."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ENE","size":210,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.6},
+    {"type":"text","text":"¡Menos de 4 semanas!","size":60,"weight":"med","color":"b","at":"s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
