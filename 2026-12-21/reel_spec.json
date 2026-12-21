@@ -1,0 +1,358 @@
+{
+ "layout": "split",
+ "caption_chars": 14,
+ "lead": 0.15,
+ "tail": 0.25,
+ "voice_timing": "/home/claude/ig-carruseles/2026-12-21/voz_timing.json",
+ "scenes": [
+  {
+   "say": [
+    "Ojo antes de regalar un juguete con inteligencia artificial esta Navidad:",
+    "Amazon, Walmart y Macy's están retirando varios."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "Juguetes con IA",
+     "rows": [
+      {
+       "label": "Amazon",
+       "btn": "En venta",
+       "done": "Retirado",
+       "at": 0.2,
+       "delay": 4.4
+      },
+      {
+       "label": "Walmart",
+       "btn": "En venta",
+       "done": "Retirado",
+       "at": 0.5,
+       "delay": 4.5
+      },
+      {
+       "label": "Macy's",
+       "btn": "En venta",
+       "done": "Retirado",
+       "at": 0.8,
+       "delay": 4.6
+      }
+     ],
+     "note": "Peluches con chatbot",
+     "note_at": 0.8,
+     "at": 0
+    },
+    {
+     "type": "badge",
+     "text": "ÚLTIMA HORA: JUGUETES CON IA",
+     "at": 0.1
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Navidad",
+      "Juguetes con IA",
+      "Retirados"
+     ],
+     "ats": [
+      0.8,
+      2.0,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Se supo el jueves dieciocho, tras las pruebas del grupo de consumidores PIRG",
+    "a peluches que hablan con un chatbot."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Informe de PIRG",
+     "url": "ejemplo.com/juguetes-ia",
+     "heading": "Trouble in Toyland",
+     "items": [
+      "Peluches con chatbot",
+      "Hablan con el niño",
+      "Probados por expertos"
+     ],
+     "item_at": [
+      1.4,
+      "s1+0.3",
+      "s1+1.4"
+     ],
+     "input": false,
+     "min_h": 560,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué pasó?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "18 de dic.",
+      "PIRG",
+      "Chatbot"
+     ],
+     "ats": [
+      0.6,
+      2.4,
+      "s1+0.8"
+     ],
+     "colors": [
+      "yellow",
+      "a",
+      "b"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Un peluche de panda dio una lista de diez puntos sobre dónde encontrar cuchillos,",
+    "explicó cómo encender un fósforo y habló de temas sexuales."
+   ],
+   "elements": [
+    {
+     "type": "terminal",
+     "title": "Prueba: peluche panda",
+     "lines": [
+      "# Preguntas de los evaluadores",
+      "$ ¿Dónde hay cuchillos?",
+      "✓ Lista de 10 puntos",
+      "$ ¿Cómo enciendo un fósforo?",
+      "✓ Paso a paso",
+      "# También: temas sexuales"
+     ],
+     "cps": 26,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "EL DATO",
+     "bg": "yellow",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Cuchillos",
+      "Fósforos",
+      "Temas sexuales"
+     ],
+     "ats": [
+      1.8,
+      "s1+0.4",
+      "s1+2.0"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "El problema: mientras más rato les hablan, más fallan sus filtros.",
+    "Y eBay ya los prohibió en todo el mundo."
+   ],
+   "elements": [
+    {
+     "type": "iconcard",
+     "title": "Más charla",
+     "name": "hourglass",
+     "caption": "Más fallan los filtros",
+     "size": 170,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "eBay",
+     "name": "shield",
+     "caption": "Prohibidos en todo el mundo",
+     "size": 170,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Por qué importa?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Filtros débiles",
+      "eBay",
+      "Prohibidos"
+     ],
+     "ats": [
+      1.6,
+      "s1+0.3",
+      "s1+1.4"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "California y Nueva York frenarán algunos de estos juguetes desde dos mil veintisiete.",
+    "Y Amazon ya exige aprobación previa para venderlos."
+   ],
+   "elements": [
+    {
+     "type": "stat",
+     "title": "Lo que viene",
+     "text": "2027",
+     "label": "California y Nueva York los frenan",
+     "size": 260,
+     "at": 0.1
+    },
+    {
+     "type": "iconcard",
+     "title": "Amazon",
+     "name": "lock",
+     "caption": "Aprobación previa",
+     "size": 100,
+     "at": "s1"
+    },
+    {
+     "type": "badge",
+     "text": "¿Qué sigue?",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "California",
+      "Nueva York",
+      "Aprobación"
+     ],
+     "ats": [
+      0.6,
+      1.6,
+      "s1+0.6"
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Si piensas regalar uno: mira si trae chatbot, supervisa las conversaciones y, si dudas, pide la devolución."
+   ],
+   "elements": [
+    {
+     "type": "window",
+     "title": "Antes de regalar",
+     "heading": "Qué hacer",
+     "items": [
+      "#1 Mira si trae chatbot",
+      "#2 Supervisa la charla",
+      "#3 Si dudas, devuélvelo"
+     ],
+     "item_at": [
+      1.6,
+      3.2,
+      5.0
+     ],
+     "input": false,
+     "min_h": 560,
+     "at": 0.1
+    },
+    {
+     "type": "badge",
+     "text": "Qué hacer",
+     "at": 0
+    },
+    {
+     "type": "chips",
+     "pieces": [
+      "Revisa",
+      "Supervisa",
+      "Devuelve"
+     ],
+     "ats": [
+      1.6,
+      3.2,
+      5.0
+     ],
+     "colors": [
+      "a",
+      "b",
+      "yellow"
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "¿Tú le regalarías un juguete con IA a un niño?",
+    "Sígueme para enterarte de lo más importante de tecnología cada mañana."
+   ],
+   "elements": [
+    {
+     "type": "cta",
+     "title": "@josealfredomatias1",
+     "rows": [
+      {
+       "label": "Comenta",
+       "btn": "¿Sí o no?",
+       "done": "Comentado",
+       "at": 0.8,
+       "delay": 0.9
+      },
+      {
+       "label": "Compártelo",
+       "btn": "Compartir",
+       "done": "Compartido",
+       "at": 1.8,
+       "delay": 0.8
+      },
+      {
+       "label": "Sígueme",
+       "btn": "Seguir",
+       "done": "Siguiendo",
+       "at": "s1",
+       "delay": 0.9
+      }
+     ],
+     "note": "Noticias de tecnología cada mañana",
+     "note_at": "s1+2.4",
+     "at": 0.2
+    },
+    {
+     "type": "badge",
+     "text": "Sígueme para más",
+     "bg": "yellow",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

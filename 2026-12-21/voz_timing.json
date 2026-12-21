@@ -1,0 +1,742 @@
+[
+ {
+  "dur": 7.491,
+  "words": [
+   {
+    "text": "Ojo",
+    "start": 0.0,
+    "end": 0.364
+   },
+   {
+    "text": "antes",
+    "start": 0.437,
+    "end": 0.728
+   },
+   {
+    "text": "de",
+    "start": 0.8,
+    "end": 0.837
+   },
+   {
+    "text": "regalar",
+    "start": 0.873,
+    "end": 1.236
+   },
+   {
+    "text": "un",
+    "start": 1.272,
+    "end": 1.309
+   },
+   {
+    "text": "juguete",
+    "start": 1.382,
+    "end": 1.673
+   },
+   {
+    "text": "con",
+    "start": 1.745,
+    "end": 1.818
+   },
+   {
+    "text": "inteligencia",
+    "start": 1.891,
+    "end": 2.473
+   },
+   {
+    "text": "artificial",
+    "start": 2.546,
+    "end": 3.054
+   },
+   {
+    "text": "esta",
+    "start": 3.163,
+    "end": 3.272
+   },
+   {
+    "text": "Navidad:",
+    "start": 3.345,
+    "end": 4.146
+   },
+   {
+    "text": "Amazon,",
+    "start": 4.218,
+    "end": 4.8
+   },
+   {
+    "text": "Walmart",
+    "start": 4.872,
+    "end": 5.309
+   },
+   {
+    "text": "y",
+    "start": 5.345,
+    "end": 5.382
+   },
+   {
+    "text": "Macy's",
+    "start": 5.454,
+    "end": 5.964
+   },
+   {
+    "text": "están",
+    "start": 6.037,
+    "end": 6.255
+   },
+   {
+    "text": "retirando",
+    "start": 6.328,
+    "end": 6.763
+   },
+   {
+    "text": "varios.",
+    "start": 6.836,
+    "end": 7.491
+   }
+  ]
+ },
+ {
+  "dur": 7.127,
+  "words": [
+   {
+    "text": "Se",
+    "start": 0.0,
+    "end": 0.146
+   },
+   {
+    "text": "supo",
+    "start": 0.218,
+    "end": 0.437
+   },
+   {
+    "text": "el",
+    "start": 0.473,
+    "end": 0.509
+   },
+   {
+    "text": "jueves",
+    "start": 0.582,
+    "end": 0.873
+   },
+   {
+    "text": "dieciocho,",
+    "start": 0.981,
+    "end": 1.673
+   },
+   {
+    "text": "tras",
+    "start": 1.782,
+    "end": 1.891
+   },
+   {
+    "text": "las",
+    "start": 1.964,
+    "end": 2.036
+   },
+   {
+    "text": "pruebas",
+    "start": 2.109,
+    "end": 2.4
+   },
+   {
+    "text": "del",
+    "start": 2.473,
+    "end": 2.546
+   },
+   {
+    "text": "grupo",
+    "start": 2.655,
+    "end": 2.764
+   },
+   {
+    "text": "de",
+    "start": 2.836,
+    "end": 2.872
+   },
+   {
+    "text": "consumidores",
+    "start": 2.909,
+    "end": 3.564
+   },
+   {
+    "text": "PIRG",
+    "start": 3.709,
+    "end": 4.654
+   },
+   {
+    "text": "a",
+    "start": 4.945,
+    "end": 5.018
+   },
+   {
+    "text": "peluches",
+    "start": 5.091,
+    "end": 5.6
+   },
+   {
+    "text": "que",
+    "start": 5.673,
+    "end": 5.746
+   },
+   {
+    "text": "hablan",
+    "start": 5.818,
+    "end": 6.037
+   },
+   {
+    "text": "con",
+    "start": 6.109,
+    "end": 6.182
+   },
+   {
+    "text": "un",
+    "start": 6.255,
+    "end": 6.328
+   },
+   {
+    "text": "chatbot.",
+    "start": 6.4,
+    "end": 7.127
+   }
+  ]
+ },
+ {
+  "dur": 8.364,
+  "words": [
+   {
+    "text": "Un",
+    "start": 0.0,
+    "end": 0.146
+   },
+   {
+    "text": "peluche",
+    "start": 0.218,
+    "end": 0.509
+   },
+   {
+    "text": "de",
+    "start": 0.582,
+    "end": 0.655
+   },
+   {
+    "text": "panda",
+    "start": 0.691,
+    "end": 1.018
+   },
+   {
+    "text": "dio",
+    "start": 1.09,
+    "end": 1.236
+   },
+   {
+    "text": "una",
+    "start": 1.309,
+    "end": 1.382
+   },
+   {
+    "text": "lista",
+    "start": 1.454,
+    "end": 1.673
+   },
+   {
+    "text": "de",
+    "start": 1.745,
+    "end": 1.891
+   },
+   {
+    "text": "diez",
+    "start": 2.0,
+    "end": 2.182
+   },
+   {
+    "text": "puntos",
+    "start": 2.255,
+    "end": 2.619
+   },
+   {
+    "text": "sobre",
+    "start": 2.691,
+    "end": 2.909
+   },
+   {
+    "text": "dónde",
+    "start": 2.981,
+    "end": 3.272
+   },
+   {
+    "text": "encontrar",
+    "start": 3.345,
+    "end": 3.636
+   },
+   {
+    "text": "cuchillos,",
+    "start": 3.709,
+    "end": 4.582
+   },
+   {
+    "text": "explicó",
+    "start": 4.654,
+    "end": 5.091
+   },
+   {
+    "text": "cómo",
+    "start": 5.236,
+    "end": 5.454
+   },
+   {
+    "text": "encender",
+    "start": 5.527,
+    "end": 5.818
+   },
+   {
+    "text": "un",
+    "start": 5.891,
+    "end": 5.964
+   },
+   {
+    "text": "fósforo",
+    "start": 6.0,
+    "end": 6.4
+   },
+   {
+    "text": "y",
+    "start": 6.618,
+    "end": 6.691
+   },
+   {
+    "text": "habló",
+    "start": 6.8,
+    "end": 6.982
+   },
+   {
+    "text": "de",
+    "start": 7.018,
+    "end": 7.054
+   },
+   {
+    "text": "temas",
+    "start": 7.2,
+    "end": 7.418
+   },
+   {
+    "text": "sexuales.",
+    "start": 7.491,
+    "end": 8.364
+   }
+  ]
+ },
+ {
+  "dur": 6.836,
+  "words": [
+   {
+    "text": "El",
+    "start": 0.0,
+    "end": 0.146
+   },
+   {
+    "text": "problema:",
+    "start": 0.218,
+    "end": 1.018
+   },
+   {
+    "text": "mientras",
+    "start": 1.139,
+    "end": 1.382
+   },
+   {
+    "text": "más",
+    "start": 1.454,
+    "end": 1.6
+   },
+   {
+    "text": "rato",
+    "start": 1.673,
+    "end": 1.891
+   },
+   {
+    "text": "les",
+    "start": 2.0,
+    "end": 2.109
+   },
+   {
+    "text": "hablan,",
+    "start": 2.182,
+    "end": 2.691
+   },
+   {
+    "text": "más",
+    "start": 2.728,
+    "end": 2.909
+   },
+   {
+    "text": "fallan",
+    "start": 2.981,
+    "end": 3.272
+   },
+   {
+    "text": "sus",
+    "start": 3.345,
+    "end": 3.491
+   },
+   {
+    "text": "filtros.",
+    "start": 3.564,
+    "end": 4.364
+   },
+   {
+    "text": "Y",
+    "start": 4.4,
+    "end": 4.437
+   },
+   {
+    "text": "eBay",
+    "start": 4.51,
+    "end": 4.945
+   },
+   {
+    "text": "ya",
+    "start": 5.018,
+    "end": 5.163
+   },
+   {
+    "text": "los",
+    "start": 5.236,
+    "end": 5.309
+   },
+   {
+    "text": "prohibió",
+    "start": 5.382,
+    "end": 5.746
+   },
+   {
+    "text": "en",
+    "start": 5.855,
+    "end": 5.964
+   },
+   {
+    "text": "todo",
+    "start": 6.073,
+    "end": 6.182
+   },
+   {
+    "text": "el",
+    "start": 6.219,
+    "end": 6.255
+   },
+   {
+    "text": "mundo.",
+    "start": 6.328,
+    "end": 6.836
+   }
+  ]
+ },
+ {
+  "dur": 8.146,
+  "words": [
+   {
+    "text": "California",
+    "start": 0.0,
+    "end": 0.582
+   },
+   {
+    "text": "y",
+    "start": 0.619,
+    "end": 0.655
+   },
+   {
+    "text": "Nueva",
+    "start": 0.691,
+    "end": 0.873
+   },
+   {
+    "text": "York",
+    "start": 0.945,
+    "end": 1.236
+   },
+   {
+    "text": "frenarán",
+    "start": 1.382,
+    "end": 1.745
+   },
+   {
+    "text": "algunos",
+    "start": 1.855,
+    "end": 2.255
+   },
+   {
+    "text": "de",
+    "start": 2.291,
+    "end": 2.328
+   },
+   {
+    "text": "estos",
+    "start": 2.4,
+    "end": 2.619
+   },
+   {
+    "text": "juguetes",
+    "start": 2.691,
+    "end": 3.127
+   },
+   {
+    "text": "desde",
+    "start": 3.236,
+    "end": 3.418
+   },
+   {
+    "text": "dos",
+    "start": 3.491,
+    "end": 3.564
+   },
+   {
+    "text": "mil",
+    "start": 3.709,
+    "end": 3.782
+   },
+   {
+    "text": "veintisiete.",
+    "start": 3.855,
+    "end": 4.945
+   },
+   {
+    "text": "Y",
+    "start": 4.981,
+    "end": 5.018
+   },
+   {
+    "text": "Amazon",
+    "start": 5.091,
+    "end": 5.527
+   },
+   {
+    "text": "ya",
+    "start": 5.673,
+    "end": 5.746
+   },
+   {
+    "text": "exige",
+    "start": 5.818,
+    "end": 6.182
+   },
+   {
+    "text": "aprobación",
+    "start": 6.255,
+    "end": 6.691
+   },
+   {
+    "text": "previa",
+    "start": 6.836,
+    "end": 7.127
+   },
+   {
+    "text": "para",
+    "start": 7.2,
+    "end": 7.273
+   },
+   {
+    "text": "venderlos.",
+    "start": 7.345,
+    "end": 8.146
+   }
+  ]
+ },
+ {
+  "dur": 6.836,
+  "words": [
+   {
+    "text": "Si",
+    "start": 0.0,
+    "end": 0.146
+   },
+   {
+    "text": "piensas",
+    "start": 0.218,
+    "end": 0.509
+   },
+   {
+    "text": "regalar",
+    "start": 0.582,
+    "end": 0.945
+   },
+   {
+    "text": "uno:",
+    "start": 1.018,
+    "end": 1.673
+   },
+   {
+    "text": "mira",
+    "start": 1.745,
+    "end": 1.891
+   },
+   {
+    "text": "si",
+    "start": 1.964,
+    "end": 2.036
+   },
+   {
+    "text": "trae",
+    "start": 2.109,
+    "end": 2.255
+   },
+   {
+    "text": "chatbot,",
+    "start": 2.328,
+    "end": 3.054
+   },
+   {
+    "text": "supervisa",
+    "start": 3.127,
+    "end": 3.491
+   },
+   {
+    "text": "las",
+    "start": 3.564,
+    "end": 3.636
+   },
+   {
+    "text": "conversaciones",
+    "start": 3.709,
+    "end": 4.437
+   },
+   {
+    "text": "y,",
+    "start": 4.582,
+    "end": 4.872
+   },
+   {
+    "text": "si",
+    "start": 4.945,
+    "end": 5.018
+   },
+   {
+    "text": "dudas,",
+    "start": 5.054,
+    "end": 5.673
+   },
+   {
+    "text": "pide",
+    "start": 5.709,
+    "end": 5.891
+   },
+   {
+    "text": "la",
+    "start": 5.927,
+    "end": 5.964
+   },
+   {
+    "text": "devolución.",
+    "start": 6.037,
+    "end": 6.836
+   }
+  ]
+ },
+ {
+  "dur": 7.345,
+  "words": [
+   {
+    "text": "¿Tú",
+    "start": 0.0,
+    "end": 0.109
+   },
+   {
+    "text": "le",
+    "start": 0.146,
+    "end": 0.218
+   },
+   {
+    "text": "regalarías",
+    "start": 0.291,
+    "end": 0.873
+   },
+   {
+    "text": "un",
+    "start": 0.909,
+    "end": 0.945
+   },
+   {
+    "text": "juguete",
+    "start": 1.018,
+    "end": 1.382
+   },
+   {
+    "text": "con",
+    "start": 1.454,
+    "end": 1.6
+   },
+   {
+    "text": "IA",
+    "start": 1.745,
+    "end": 2.109
+   },
+   {
+    "text": "a",
+    "start": 2.328,
+    "end": 2.4
+   },
+   {
+    "text": "un",
+    "start": 2.437,
+    "end": 2.473
+   },
+   {
+    "text": "niño?",
+    "start": 2.546,
+    "end": 3.127
+   },
+   {
+    "text": "Sígueme",
+    "start": 3.418,
+    "end": 3.782
+   },
+   {
+    "text": "para",
+    "start": 3.855,
+    "end": 3.927
+   },
+   {
+    "text": "enterarte",
+    "start": 4.037,
+    "end": 4.437
+   },
+   {
+    "text": "de",
+    "start": 4.473,
+    "end": 4.51
+   },
+   {
+    "text": "lo",
+    "start": 4.619,
+    "end": 4.727
+   },
+   {
+    "text": "más",
+    "start": 4.763,
+    "end": 4.945
+   },
+   {
+    "text": "importante",
+    "start": 5.127,
+    "end": 5.527
+   },
+   {
+    "text": "de",
+    "start": 5.564,
+    "end": 5.6
+   },
+   {
+    "text": "tecnología",
+    "start": 5.673,
+    "end": 6.328
+   },
+   {
+    "text": "cada",
+    "start": 6.473,
+    "end": 6.691
+   },
+   {
+    "text": "mañana.",
+    "start": 6.763,
+    "end": 7.345
+   }
+  ]
+ }
+]
