@@ -1,0 +1,54 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Te imaginas que te paguen por estudiar las estrellas en Alemania?", "¿Te imaginas, que te paguen por estudiar las estrellas, en Alemania?"]],
+   "elements": [
+    {"type":"text","text":"Estudia las estrellas","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"PASANTÍA","size":180,"color":"d","at":0.9},
+    {"type":"text","text":"Pagada, en Alemania","size":68,"weight":"bold","color":"white","at":1.7}
+   ]},
+  {"say": [["El Instituto Max Planck de Astronomía, en Heidelberg,", "El Instituto Max Plank de Astronomía, en Jáidelberg,"],
+           ["recibe estudiantes de todo el mundo en el verano de 2027.", "recibe estudiantes de todo el mundo, en el verano de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"Instituto Max Planck","size":84,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"de Astronomía (MPIA)","size":68,"weight":"med","color":"white","at":0.6},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Verano 2027","size":110,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"Abierta a todo el mundo","size":60,"weight":"med","color":"d","at":"s1+0.8"}
+   ]},
+  {"say": [["Ofrece cerca de mil euros netos al mes,", "Ofrece cerca de mil euros netos al mes,"],
+           ["apoyo para el viaje, y hasta tres meses de investigación.", "apoyo para el viaje, y hasta tres meses de investigación."]],
+   "elements": [
+    {"type":"text","text":"Pago mensual aproximado","size":60,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"€1,000","size":220,"color":"d","at":0.6},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["+ Viaje","Hasta 3 meses"],"at":"s1"}
+   ]},
+  {"say": [["Es para estudiantes de licenciatura o maestría.", "Es para estudiantes de licenciatura o maestría."],
+           ["En licenciatura, con cuatro semestres completados. Todo es en inglés, y piden carta de recomendación.", "En licenciatura, con cuatro semestres completados. Todo es en inglés, y piden carta de recomendación."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Estudiante de licenciatura o maestría","Licenciatura: 4 semestres completados","Todo el programa es en inglés","Carta de recomendación"],"size":48,"step":1.7,"at":0.8}
+   ]},
+  {"say": [["La fecha límite es el 14 de enero de 2027,", "La fecha límite es el catorce de enero, de dos mil veintisiete,"],
+           ["temprano en la mañana, hora dominicana.", "temprano en la mañana, hora dominicana."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"14 ENE","size":220,"color":"b","at":1.0},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.6},
+    {"type":"text","text":"6:59 a.m. hora RD","size":64,"weight":"bold","color":"b","at":"s1"}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
