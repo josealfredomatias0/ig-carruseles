@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex", "speed": 1.12, "motion": "alta", "background": "energy",
+ "theme": {"bg":"#0D0A1A","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF5E5B","c":"#B388FF","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Arrancas a mil…", "¿Arrancas a mil,"], ["y a las dos semanas lo dejas?", "y a las dos semanas, lo dejas?"]],
+   "elements": [
+    {"type":"text","text":"¿Arrancas","size":90,"color":"white","at":0},
+    {"type":"big","text":"A MIL","size":250,"color":"b","shake":true,"at":0},
+    {"type":"text","text":"y a las 2 semanas lo dejas?","size":76,"color":"white","hl":["dejas"],"at":0.2}
+   ]},
+  {"say": [["Gimnasio diario. Dieta perfecta. Cinco horas estudiando.", "Gimnasio diario. Dieta perfecta. Cinco horas estudiando."], ["Y de repente… nada.", "Y de repente, nada."]],
+   "elements": [
+    {"type":"icon","name":"bolt","size":240,"color":"yellow","at":0},
+    {"type":"list","items":["Gimnasio diario","Dieta perfecta","5 horas estudiando"],"size":72,"step":0.6,"at":0.2},
+    {"type":"big","text":"NADA","size":220,"color":"b","shake":true,"at":"s1+0.3"}
+   ]},
+  {"say": [["Pero nuestros viejos ya lo decían:", "Pero nuestros viejos ya lo decían."], ["más vale paso que dure que trote que canse.", "Más vale paso que dure, que trote que canse."]],
+   "elements": [
+    {"type":"text","text":"Como decían los viejos:","size":64,"color":"grey","at":0},
+    {"type":"big","text":"PASO","size":230,"color":"d","at":"s1"},
+    {"type":"text","text":"que dure","size":110,"color":"white","hl":["dure"],"at":"s1+0.4"},
+    {"type":"text","text":"que trote que canse","size":76,"color":"b","at":"s1+1.4"}
+   ]},
+  {"say": [["El trote se siente épico, pero te funde.", "El trote se siente épico, pero te funde."], ["El paso aburre… pero te sube la montaña.", "El paso aburre, pero te sube la montaña."]],
+   "elements": [
+    {"type":"text","text":"El trote te funde","size":80,"color":"b","hl":["funde"],"at":0.1},
+    {"type":"icon","name":"mountain","size":280,"color":"a","at":"s1"},
+    {"type":"text","text":"El paso te sube","size":90,"color":"d","hl":["sube"],"at":"s1+0.4"}
+   ]},
+  {"say": [["No tienes que ir rápido.", "No tienes que ir rápido."], ["Tienes que no parar.", "Tienes que no parar."]],
+   "elements": [
+    {"type":"icon","name":"flame","size":260,"color":"c","at":0},
+    {"type":"text","text":"No tienes que ir rápido","size":80,"color":"white","at":0.1},
+    {"type":"big","text":"NO PARES","size":200,"color":"yellow","shake":true,"at":"s1"}
+   ]},
+  {"say": [["¿Qué vas a hacer poquito, pero todos los días?", "¿Qué vas a hacer poquito, pero todos los días?"], ["Dímelo en una palabra.", "Dímelo en una palabra."], ["Y la próxima vez que arranques a mil… acuérdate.", "Y la próxima vez que arranques a mil, acuérdate."]],
+   "elements": [
+    {"type":"icon","name":"question","size":240,"color":"d","at":0},
+    {"type":"text","text":"¿Qué harás poquito, pero TODOS los días?","size":82,"color":"white","hl":["todos","dias"],"at":0.2},
+    {"type":"text","text":"En una palabra","size":70,"color":"yellow","at":"s1"},
+    {"type":"text","text":"Sigue para más","size":48,"color":"grey","at":"s1+0.4"}
+   ]}
+ ]
+}
