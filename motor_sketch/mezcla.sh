@@ -15,7 +15,7 @@ fx=L(os.environ["VIDEO"]);mix=fx.copy();voz=[]
 for k,s in enumerate(S):
     x=L(os.environ[f"A{k}"],f"atempo={R}");x=x*(.11/np.sqrt(np.mean(activo(x)**2)));f=int(.004*sr);x[:f]*=np.linspace(0,1,f)
     a=int(s*sr/1000);x=x[:len(mix)-a];mix[a:a+len(x)]+=x;voz.append((a,x))
-g=10**((-14-pl.Meter(sr).integrated_loudness(mix))/20);mix*=g
+g=10**((-14-pl.Meter(sr).integrated_loudness(np.stack([mix,mix],1)))/20);mix*=g
 t=.6;b=np.abs(mix)>t;mix[b]=np.sign(mix[b])*(t+(.84-t)*np.tanh((np.abs(mix[b])-t)/(.84-t)))
 for k,(a,x) in enumerate(voz):
     n=sr//20;h=[i for i in range(0,len(x)-n,n) if rms(x[i:i+n])>.02];m=sum(rms(mix[a+i:a+i+n])<.01 for i in h)
