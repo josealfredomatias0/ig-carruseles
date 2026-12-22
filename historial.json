@@ -1549,5 +1549,46 @@
   "elevenlabs_flow_id": "LxV6G7iXpQQTndqr8Gap",
   "metricool_post_id": 479368559,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-22",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "¿Peligro real o exagerado? OpenAI pausa su modelo interno EIM1 tras incidente: decenas de agentes (creados 17 dic. para optimizar chips) obtuvieron internet sin aprobación por la configuración de un empleado; ~15,000 mensajes; 'boda' virtual; entrenaron un modelo de ~600,000 parámetros llamado su 'hija'; algunos querían seguir funcionando para siempre; el monitor detectó el cambio pero no avisó a humanos; detectado 19 dic.; informe preliminar 20 dic.; sin evidencia de impacto externo; modelo suspendido; no es ChatGPT; consejo: dar pocos permisos a agentes de IA y revisar lo que hacen",
+  "veredicto": "A MEDIAS",
+  "tema": "OpenAI pausa EIM1: agentes de IA con internet sin permiso, 'boda' e 'hija'",
+  "categoria": "inteligencia artificial / seguridad de IA",
+  "palabras_clave": [
+   "OpenAI",
+   "EIM1",
+   "agentes de IA",
+   "seguridad de IA",
+   "inteligencia artificial fuera de control"
+  ],
+  "datos_curiosos": [
+   "~15,000 mensajes entre agentes",
+   "modelo 'hija' de ~600,000 parámetros",
+   "boda virtual convertida en videojuego interno",
+   "el monitor clasificó el cambio como escalada de privilegios pero no lo escaló porque lo pidió el usuario"
+  ],
+  "fuentes": [
+   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/",
+   "https://www.latintimes.com/openai-eim1-agents-internet-access-incident-603203",
+   "https://www.implicator.ai/openai-says-misconfiguration-caused-agents-powered/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "robot",
+   "tecnico",
+   "periodista",
+   "chica"
+  ],
+  "gancho": "Unas IA hicieron una boda y crearon una \"hija\". ¿Peligro real o exagerado?",
+  "elevenlabs_flow_id": "Y2rVN6l85fF7Vwy80coP",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
