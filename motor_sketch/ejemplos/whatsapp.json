@@ -1,0 +1,205 @@
+{
+ "voice_timing": "whatsapp_voz.json",
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Así te roban el WhatsApp con un solo mensaje.",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "tia",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "ASÍ TE ROBAN",
+    "EL WHATSAPP"
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[friendly] ¡Tía! Soy yo, tu sobrino. Te llegó un código por error. ¿Me lo pasas?",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "LA TRAMPA",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Número nuevo",
+     "texto": "¡Tía! Soy yo, tu sobrino",
+     "at": 0
+    },
+    {
+     "tipo": "burbuja",
+     "texto": "¿Me pasas el código?",
+     "at": "error"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[cheerful] ¡Ay, claro, mi amor! Es el cuatro, ocho, dos...",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "CAE LA TÍA",
+   "cards": [
+    {
+     "tipo": "gigante",
+     "piezas": [
+      "4",
+      "8",
+      "2"
+     ],
+     "ats": [
+      "cuatro",
+      "ocho",
+      "dos"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Ese código es la llave de tu cuenta. No se lo des a nadie.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "¡ALTO AHÍ!",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Ese código es",
+     "texto": "La llave de tu cuenta",
+     "icono": "llave",
+     "at": "ese"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Ahora, la misma tía, pero con PIN.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "AHORA, CON PIN",
+   "cards": [
+    {
+     "tipo": "interruptor",
+     "titulo": "Verificación en dos pasos",
+     "texto": "PIN de 6 números",
+     "at2": "pin"
+    }
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[shocked] ¿Cómo que también pide un PIN?",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "shock",
+   "tag": "AHORA, CON PIN",
+   "cards": [
+    {
+     "tipo": "pin",
+     "titulo": "WhatsApp en otro celular",
+     "texto": "Escribe el PIN",
+     "error": "No puedes entrar",
+     "at2": "pin"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[mischievously] ¡Ay, mi amor! Ese solo me lo sé yo.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "AHORA, CON PIN",
+   "cards": [
+    {
+     "tipo": "pin",
+     "titulo": "El PIN de la tía",
+     "at": "ese"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Actívalo así: Ajustes, Cuenta, Verificación en dos pasos.",
+   "layout": "celular",
+   "tag": "ACTÍVALO EN 1 MINUTO",
+   "paginas": [
+    {
+     "titulo": "WhatsApp",
+     "filas": [
+      "Chats",
+      "Llamadas",
+      "Ajustes"
+     ],
+     "toca": 2
+    },
+    {
+     "titulo": "Ajustes",
+     "filas": [
+      "Cuenta",
+      "Privacidad",
+      "Avisos"
+     ],
+     "toca": 0,
+     "at": "ajustes+0.45"
+    },
+    {
+     "titulo": "Cuenta",
+     "filas": [
+      "Verificación en dos pasos",
+      "Cambiar número"
+     ],
+     "toca": 0,
+     "at": "cuenta+0.55"
+    },
+    {
+     "titulo": "Crea tu PIN",
+     "texto": "6 números que recuerdes",
+     "pin": true,
+     "final": true,
+     "at": "dos-0.1"
+    }
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[sighs] Bueno... me voy a buscar trabajo.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "sad",
+   "tag": "TÍA 1, ESTAFADOR 0",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Clasificados",
+     "texto": "Se busca trabajo honrado",
+     "at": "me"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a tu tía, antes de que le escriba \"su sobrino\".",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "MÁNDASELO A TU TÍA",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tía",
+     "at2": "antes"
+    }
+   ]
+  }
+ ]
+}

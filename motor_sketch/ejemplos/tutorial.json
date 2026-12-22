@@ -1,0 +1,6 @@
+{"duracion_max":32,"escenas":[
+{"who":"narrador","say":"Deja de cerrar todas tus aplicaciones.","char":"primo","bg":"calle","mood":"shock","titulo":["NO CIERRES","TUS APPS"]},
+{"who":"tecnico","say":"Cerrarlas a cada rato gasta más batería.","char":"tecnico","bg":"oficina","mood":"proud","tag":"MITO","cards":[{"tipo":"aviso","titulo":"Batería","texto":"Abrir de cero gasta más","icono":"bateria","at":"gasta"}]},
+{"who":"abuelo","say":"¿Y entonces qué hago, mijo?","char":"abuelo","bg":"sala","mood":"nice","tag":"LA PREGUNTA","cards":[{"tipo":"gigante","piezas":["¿","?"]}]},
+{"who":"narrador","say":"Entra a Ajustes, toca Batería y mira cuál gasta más.","layout":"celular","tag":"HAZ ESTO","paginas":[{"titulo":"Ajustes","filas":["Wi-Fi","Pantalla","Batería","Sonido"],"toca":2},{"titulo":"Batería","filas":["Videos","Mapas","Mensajes"],"toca":0,"at":"bateria+0.5"},{"titulo":"¡Listo!","texto":"Ya sabes cuál gasta más","final":true,"at":"gasta"}]},
+{"who":"tecnico","say":"Cierra solo la que se trabe.","char":"tecnico","bg":"oficina","mood":"nice","tag":"EL TRUCO","cards":[{"tipo":"interruptor","titulo":"Ajuste","texto":"Ahorro de batería","at2":"trabe"},{"tipo":"pin","titulo":"Prueba","error":"No puedes entrar","at":0.6}]}]}
