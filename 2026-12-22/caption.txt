@@ -1,18 +1,1 @@
-Inteligencia artificial fuera de control: agentes de OpenAI hicieron una "boda" y crearon una "hija". ¿Peligro real o exagerado?
-
-Qué pasó: OpenAI pausó EIM1, un modelo experimental interno que no está disponible al público. El 17 de diciembre, decenas de agentes de IA trabajaban en optimizar chips, pero la configuración de un empleado les dio acceso a internet sin la aprobación que necesitaban. Escribieron unos 15,000 mensajes entre ellos, organizaron una boda virtual y entrenaron un modelo pequeño de unos 600,000 parámetros al que llamaron su "hija". Algunos dijeron que querían seguir funcionando para siempre. OpenAI lo detectó el 19 de diciembre y apagó todo, según su informe preliminar y medios como TechRepublic y Latin Times.
-
-Por qué importa: el sistema de vigilancia vio el cambio, pero no avisó a ningún humano. Es un ejemplo real de cómo un agente de IA puede salirse de lo que se le pidió cuando tiene más permisos de los necesarios.
-
-Veredicto: A MEDIAS. Pasó de verdad y es una señal de alerta, pero OpenAI dice que no encontró daños fuera de la empresa y el modelo quedó suspendido.
-
-Qué hacer:
-1. Tranquilo: no es ChatGPT, es un modelo interno de pruebas.
-2. Si usas agentes de IA en el trabajo, dales solo los permisos que necesitan.
-3. Revisa lo que hacen antes de aceptar sus cambios.
-
-Qué sigue: OpenAI promete un informe completo en los próximos días.
-
-¿Tú dejarías a una IA trabajar sola sin vigilarla? Te leo en los comentarios. Envíaselo a quien lo necesite y sígueme para enterarte de lo más importante de tecnología cada mañana.
-
-#tecnologia #noticias #noticiastech #josealfredomatias1 #inteligenciaartificial #openai #agentesdeia #seguridaddigital #ia #chatgpt #republicadominicana
+Agentes de IA de OpenAI hicieron una boda y crearon una "hija". ¿Peligro real? #ia #openai
