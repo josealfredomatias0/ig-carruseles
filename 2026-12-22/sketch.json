@@ -3,7 +3,7 @@
  "escenas": [
   {
    "who": "narrador",
-   "say": "Unas IA hicieron una boda y crearon una \"hija\". ¿Peligro real o exagerado?",
+   "say": "Agentes de inteligencia artificial hicieron una boda y crearon una \"hija\". ¿Peligro real o exagerado?",
    "layout": "duo",
    "char": "robot",
    "bg": "cuarto",
@@ -157,5 +157,5 @@
   }
  ],
  "voice_timing": "voz_timing.json",
- "velocidad": 1.19
+ "velocidad": 1.22
 }
