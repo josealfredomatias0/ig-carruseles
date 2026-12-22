@@ -30,7 +30,7 @@ def main():
     bruto = sum(w[-1][2] for w in crudo); gaps = sum(pausa(i) for i in range(len(E))) + .55
     objetivo, R = sp.get('duracion_max', 35), sp.get('velocidad')
     if not R: R = min(1.12, max(1.04, bruto / max(1, objetivo - gaps)))
-    t, L, ST = .05, [], []
+    t, L, ST = .2, [], []  # aire inicial: sin el, el telefono se come la primera palabra
     for i, w in enumerate(crudo): ST.append(t); L.append([[p, round(t + a / R, 3), round(t + b / R, 3)] for p, a, b in w]); t = L[-1][-1][2] + pausa(i)
     END = round(t + .5, 3); snd = []
     def cuando(i, v, d=0):

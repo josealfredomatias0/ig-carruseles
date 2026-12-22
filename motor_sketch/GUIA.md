@@ -46,18 +46,11 @@ Tiempos (`at`, `at2`, `ats`): segundos desde el inicio de la escena o una palabr
 
 ## Unir las voces en ElevenLabs (0 créditos)
 1. Sube `reel_mudo.mp4` a GitHub y usa creative_attach_reference_file (url fija de raw.githubusercontent.com con el SHA, flow_id) -> node_id del video.
-2. creative_add_flow_node: node_type "sandbox", model_id "eleven_sandbox", label "Unir video y voz", model_parameters = {"description": "Pone cada voz en su escena del sketch y exporta el video final.", "timeout_seconds": 60, "assets": {"video": {"kind": "video"}, "a0": {"kind": "audio"}, ... una por escena ..., "starts": {"kind": "text", "reference": {"inline_text": "<starts_ms separados por espacios>"}}}, "output": {"filename": "reel.mp4", "content_schema": {"type": "video"}}, "script": <script>}. En el script cambia solo R (la "velocidad" de reel_mudo_timing.json):
-
-```bash
-set -euo pipefail
-read -r -a S <<< "$(cat "$STARTS" 2>/dev/null || echo "$STARTS")"
-R=1.12; I=(-i "$VIDEO"); F=""; M=""
-for k in ${!S[@]}; do V="A$k"; I+=(-i "${!V}"); F="$F[$((k+1)):a]aresample=44100,loudnorm=I=-16:TP=-2,aresample=44100,atempo=$R,aformat=channel_layouts=mono,adelay=${S[$k]}[x$k];"; M="$M[x$k]"; done
-ffmpeg -y -loglevel error "${I[@]}" -filter_complex "$F[0:a]aformat=channel_layouts=mono[fx];$M[fx]amix=inputs=$((${#S[@]}+1)):normalize=0:duration=longest,apad,loudnorm=I=-14:TP=-1.5,aresample=44100,aformat=channel_layouts=stereo[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart "$OUT/reel.mp4"
-```
+2. creative_add_flow_node: node_type "sandbox", model_id "eleven_sandbox", label "Unir video y voz", model_parameters = {"description": "Pone cada voz en su escena del sketch y exporta el video final.", "timeout_seconds": 60, "assets": {"video": {"kind": "video"}, "a0": {"kind": "audio"}, ... una por escena ..., "starts": {"kind": "text", "reference": {"inline_text": "<starts_ms separados por espacios>"}}}, "output": {"filename": "reel.mp4", "content_schema": {"type": "video"}}, "script": <script>}. El <script> es el contenido COMPLETO de `motor_sketch/mezcla.sh`; cambia solo R por la "velocidad" de reel_mudo_timing.json. No uses el filtro loudnorm en cada voz: corta las frases cortas y deja silencios. mezcla.sh comprueba que ninguna voz salga cortada y falla si pasa; si falla, no publiques.
 3. creative_connect_flow_nodes: video -> puerto "video"; la voz de la escena k (desde 0) -> puerto "ak".
 4. creative_run_flow_nodes con ese nodo y sondea creative_get_flow_run_status hasta completed. Toma `master_url` (o `url`) del video: es el enlace para Metricool. Comprueba duration_secs contra la "duracion" del timing.
-No uses creative_execute_sandbox para esto: su resultado no da un enlace al MP4.
+5. Comprobacion obligatoria del audio: creative_execute_sandbox (inputs: la generation_id del reel final como r.mp4) con `ffmpeg -hide_banner -i in/r.mp4 -af silencedetect=noise=-40dB:d=0.6 -f null - 2>&1 | grep silence_`. Si hay un silencio de 0.6 s o mas donde deberia hablar alguien (comparalo con starts_ms), no publiques: corrige la mezcla.
+No uses creative_execute_sandbox para unir: su resultado no da un enlace al MP4.
 
 ## Personaje, fondo o ícono nuevo
 Si la historia lo necesita, añade una línea a `PERS` (usa `gente({...})`: piel, pelo, ropa, corte largo/corto/canas/gorra, traje camiseta/traje/chaleco, lentes, barba, aretes) o a `FONDO` en `personajes.js`, o a `ICON` en `motor.js`, y su nombre a la lista del principio de `sketch_engine.py`. Dibujos propios: nunca una persona real, un personaje conocido, un logo ni una marca. Revisa con --revisar antes de usarlo.
