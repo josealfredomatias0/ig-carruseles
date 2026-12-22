@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Estudiaste ciencias o ingeniería? Europa puede pagarte la maestría completa.", "¿Estudiaste ciencias, o ingeniería? Europa puede pagarte la maestría completa."]],
+   "elements": [
+    {"type":"text","text":"¿Ciencias o ingeniería?","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA 100%","size":165,"color":"d","at":0.5},
+    {"type":"text","text":"Maestría en Europa","size":72,"weight":"bold","color":"white","at":0.9}
+   ]
+  },
+  {
+   "say": [["Es la maestría Erasmus Mundus en Suelos y Cambio Global,", "Es la maestría Érasmus Mundus, en Suelos y Cambio Global,"],
+           ["dos años, con universidades de Bélgica, Austria, Alemania y Dinamarca.", "dos años, con universidades de Bélgica, Austria, Alemania, y Dinamarca."]],
+   "elements": [
+    {"type":"text","text":"Erasmus Mundus","size":112,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"Suelos y Cambio Global","size":72,"weight":"bold","color":"yellow","at":1.2},
+    {"type":"gap","h":20},
+    {"type":"chips","pieces":["Bélgica","Austria"],"size":56,"step":0.5,"at":"s1+1.4"},
+    {"type":"chips","pieces":["Alemania","Dinamarca"],"size":56,"step":0.6,"at":"s1+2.5"}
+   ]
+  },
+  {
+   "say": [["La beca te exime de la matrícula y el seguro,", "La beca te exime de la matrícula, y el seguro,"],
+           ["y te da 1,400 euros al mes, durante 24 meses.", "y te da mil cuatrocientos euros al mes, durante veinticuatro meses."]],
+   "elements": [
+    {"type":"text","text":"Matrícula y seguro cubiertos","size":62,"weight":"bold","color":"white","at":0},
+    {"type":"gap","h":20},
+    {"type":"big","text":"€1,400","size":220,"color":"d","at":"s1"},
+    {"type":"text","text":"al mes por 24 meses","size":72,"weight":"bold","color":"yellow","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["Necesitas una licenciatura o ingeniería ya terminada, muy buenas notas,", "Necesitas una licenciatura, o ingeniería, ya terminada, muy buenas notas,"],
+           ["base en ciencias naturales, y un examen de inglés.", "base en ciencias naturales, y un examen de inglés."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Grado en ciencias o ingeniería, terminado","Muy buenas notas","Base en ciencias naturales","Inglés: IELTS 6.5 o TOEFL iBT 90"],"size":48,"step":1.5,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Tienes hasta el 28 de febrero de 2027.", "Tienes hasta el veintiocho de febrero, de dos mil veintisiete."],
+           ["Prepara el examen de inglés desde ya.", "Prepara el examen de inglés desde ya."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"28 FEB","size":210,"color":"b","at":0.8},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.8},
+    {"type":"text","text":"Prepara tu examen de inglés","size":58,"weight":"med","color":"white","at":"s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
