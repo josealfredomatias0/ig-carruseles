@@ -1,0 +1,60 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Tu escuela hace algo innovador? Puede ganar hasta seis mil euros.", "¿Tu escuela hace algo innovador? Puede ganar, hasta seis mil euros."]],
+   "elements": [
+    {"type":"text","text":"¿Tu escuela innova?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"PREMIO","size":210,"color":"d","at":0.9},
+    {"type":"text","text":"Para centros educativos","size":66,"weight":"bold","color":"white","at":1.7}
+   ]},
+  {"say": [["Es el Premio Iberoamericano de Innovación Educativa,", "Es el Premio Iberoamericano de Innovación Educativa,"],
+           ["de la OEI, y República Dominicana puede participar.", "de la o e i, y República Dominicana puede participar."]],
+   "elements": [
+    {"type":"text","text":"V Premio Iberoamericano","size":76,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"de Innovación Educativa","size":70,"weight":"bold","color":"white","at":0.7},
+    {"type":"gap","h":30},
+    {"type":"text","text":"OEI","size":130,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"República Dominicana participa","size":56,"weight":"med","color":"d","at":"s1+1.0"}
+   ]},
+  {"say": [["El primer lugar recibe seis mil euros, y el segundo, dos mil,", "El primer lugar recibe seis mil euros, y el segundo, dos mil,"],
+           ["en cada una de sus tres categorías.", "en cada una de sus tres categorías."]],
+   "elements": [
+    {"type":"text","text":"Primer lugar","size":66,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"€6,000","size":220,"color":"d","at":0.7},
+    {"type":"text","text":"Segundo lugar: €2,000","size":66,"weight":"bold","color":"yellow","at":2.2},
+    {"type":"gap","h":20},
+    {"type":"text","text":"En cada una de 3 categorías","size":58,"weight":"med","color":"a","at":"s1"}
+   ]},
+  {"say": [["Compiten centros educativos, bibliotecas escolares públicas y centros técnico profesionales.", "Compiten centros educativos, bibliotecas escolares públicas, y centros técnico profesionales."]],
+   "elements": [
+    {"type":"text","text":"¿Quiénes compiten?","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Centros educativos públicos y privados","Bibliotecas escolares públicas","Centros técnico profesionales"],"size":50,"step":1.5,"at":0.6}
+   ]},
+  {"say": [["El proyecto debe tener al menos un curso escolar en marcha.", "El proyecto debe tener, al menos, un curso escolar en marcha."],
+           ["Aplica el representante legal, con una sola candidatura por centro.", "Aplica el representante legal, con una sola candidatura por centro."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Proyecto con 1 curso escolar o más","Aplica el representante legal","Una candidatura por centro","Cuenta bancaria a nombre del centro"],"size":50,"step":1.7,"at":0.6}
+   ]},
+  {"say": [["La fecha límite es el primero de marzo de 2027.", "La fecha límite es el primero de marzo, de dos mil veintisiete."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"1 MAR","size":220,"color":"b","at":0.9},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.6},
+    {"type":"text","text":"6:59 p.m. hora RD","size":64,"weight":"bold","color":"b","at":2.2}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
