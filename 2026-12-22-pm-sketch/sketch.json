@@ -1,0 +1,150 @@
+{
+ "duracion_max": 42,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Esta voz es mía, pero la está leyendo una inteligencia artificial. Y así te pueden estafar.",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "tia",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "TU VOZ",
+    "CLONADA"
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Con tres segundos de audio, una prueba de McAfee sacó una voz ochenta y cinco por ciento igual.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "CÓMO LO HACEN",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 85,
+     "sufijo": "%",
+     "nota": "igual con 3 segundos de audio",
+     "at": "ochenta"
+    }
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[panicked] ¡Tía, soy yo! Tuve un accidente. Necesito dinero ya.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Número nuevo",
+     "texto": "¡Tía, soy yo!",
+     "at": 0
+    },
+    {
+     "tipo": "burbuja",
+     "texto": "Necesito dinero ya",
+     "at": "necesito"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[worried] ¡Ay, Dios mío, mi amor! ¿Cuánto te mando?",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "¿Cuánto te mando?",
+     "lado": "der",
+     "at": "cuanto"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Según McAfee, una de cada cuatro personas vivió algo así o conoce a alguien.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "¡ALTO AHÍ!",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Encuesta McAfee",
+     "texto": "1 de 4 vivió o conoce uno",
+     "icono": "alerta",
+     "at": "una"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Crea con tu familia una palabra secreta. Si quien llama no la sabe, cuelga y llama tú al número guardado.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "PROTÉGETE",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Así te proteges",
+     "numerada": true,
+     "items": [
+      "Palabra secreta",
+      "No la sabe: cuelga",
+      "Llama al guardado"
+     ],
+     "ats": [
+      "palabra",
+      "cuelga",
+      "numero"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[curious] ¿Y tú ya tienes palabra secreta en tu familia?",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tú",
+     "texto": "¿Sí o no?",
+     "at": "familia"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a tu familia y sígueme para aprender tecnología cada día.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "ENVÍASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Mamá",
+     "at": 0.1,
+     "at2": "familia"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}
