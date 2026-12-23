@@ -1,0 +1,179 @@
+{
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Apple te pide actualizar tu iPhone ya. ¿Es para tanto?",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "chica",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "¿TU IPHONE",
+    "EN PELIGRO?"
+   ]
+  },
+  {
+   "who": "periodista",
+   "say": "Apple lanzó iOS veintisiete punto tres punto uno y corrige tres fallas.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 3,
+     "nota": "fallas corregidas en iOS 27.3.1",
+     "at": "tres+0.1"
+    }
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[mischievously] Con un archivo trampa, meto mi código en tu iPhone.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Hacker",
+     "texto": "Un archivo trampa...",
+     "at": "archivo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Alto! Según Apple, esa falla pudo usarse en ataques reales.",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡ALTO!",
+   "tag": "EL DATO",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Según Apple",
+     "texto": "Pudo usarse en ataques",
+     "icono": "alerta",
+     "at": "segun"
+    }
+   ]
+  },
+  {
+   "who": "chica",
+   "say": "[shocked] ¿Y me van a hackear a mí?",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "¿Y YO QUÉ?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tú",
+     "texto": "¿A mí?",
+     "lado": "der",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: a medias. Atacaron a personas elegidas, pero otra falla también te toca.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "A MEDIAS",
+     "at": "medias"
+    },
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Tranquilo",
+      "texto": "Ataque a personas elegidas"
+     },
+     "b": {
+      "titulo": "Pero",
+      "texto": "Otra falla deja espiar tu conexión"
+     },
+     "at": "atacaron"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Actualiza así: Ajustes, General, Actualización de software.",
+   "layout": "celular",
+   "tag": "ACTUALIZA EN 1 MINUTO",
+   "paginas": [
+    {
+     "titulo": "Ajustes",
+     "filas": [
+      "Wi-Fi",
+      "General",
+      "Batería"
+     ],
+     "toca": 1
+    },
+    {
+     "titulo": "General",
+     "filas": [
+      "Información",
+      "Actualización de software"
+     ],
+     "toca": 1,
+     "at": "general+0.45"
+    },
+    {
+     "titulo": "iOS 27.3.1",
+     "texto": "Descargar e instalar",
+     "pin": false,
+     "final": true,
+     "at": "software"
+    }
+   ]
+  },
+  {
+   "who": "chica",
+   "say": "[curious] ¿Tú ya actualizaste tu iPhone?",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tú",
+     "texto": "¿Ya actualizaste?",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a quien tenga iPhone y no ha actualizado.",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "MÁNDASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Quien tiene iPhone",
+     "at": 0.1,
+     "at2": "actualizado"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}
