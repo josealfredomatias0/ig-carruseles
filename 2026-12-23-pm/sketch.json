@@ -1,0 +1,177 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "¿Se te mojó el celular y lo metiste en arroz? Podrías estar dañándolo.",
+   "layout": "duo",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "char2": "tia",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "¿CELULAR",
+    "EN ARROZ?"
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[cheerful] ¡Tranquilo, mijo! Mételo en arroz toda la noche, que eso lo seca.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "¡Mételo en arroz!",
+     "lado": "der",
+     "at": "metelo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Mito. Apple dice que no lo hagas: pedacitos de arroz pueden dañar el teléfono.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "MITO O REALIDAD",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "at": "mito"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Lo dice Apple",
+     "texto": "Partículas de arroz pueden dañarlo",
+     "icono": "alerta",
+     "at": "pedacitos"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Empresas de reparación probaron que el arroz seca más lento que el aire libre.",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "DATO CURIOSO",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Pruebas",
+     "texto": "Seca más lento que el aire",
+     "icono": "reloj",
+     "at": "probaron"
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[curious] ¿Entonces qué hago si se me cae al agua?",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "¿Y AHORA?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Entonces qué hago?",
+     "at": "entonces"
+    }
+   ]
+  },
+  {
+   "who": "tecnico",
+   "say": "[cheerful] Dale golpecitos suaves con el puerto hacia abajo y déjalo en un lugar seco con aire.",
+   "char": "tecnico",
+   "bg": "oficina",
+   "mood": "nice",
+   "tag": "LO QUE SÍ FUNCIONA",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Así se seca",
+     "numerada": true,
+     "items": [
+      "Puerto hacia abajo",
+      "Lugar seco con aire"
+     ],
+     "ats": [
+      "golpecitos",
+      "lugar"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Espera al menos treinta minutos para cargarlo, y nada de secador ni hisopos.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "OJO",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 30,
+     "sufijo": " min",
+     "nota": "antes de cargarlo",
+     "at": "treinta"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Nunca uses",
+     "marca": "x",
+     "items": [
+      "Secador de pelo",
+      "Hisopos"
+     ],
+     "ats": [
+      "secador",
+      "hisopos"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[curious] ¿Y tú también lo metías en arroz?",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tú",
+     "texto": "¿Sí o no?",
+     "at": "arroz"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Guárdalo y sígueme para aprender tecnología cada día.",
+   "char": "tecnico",
+   "bg": "oficina",
+   "mood": "proud",
+   "tag": "GUÁRDALO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tu pana",
+     "at": 0.1,
+     "at2": "sigueme"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "dur": 4.64,
+  "words": [
+   {
+    "text": "¿Se",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "te",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "mojó",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "el",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "text": "celular",
+    "start": 0.72,
+    "end": 1.2
+   },
+   {
+    "text": "y",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "lo",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "metiste",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "en",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "arroz?",
+    "start": 2,
+    "end": 2.64
+   },
+   {
+    "text": "Podrías",
+    "start": 2.88,
+    "end": 3.36
+   },
+   {
+    "text": "estar",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "dañándolo.",
+    "start": 3.76,
+    "end": 4.64
+   }
+  ]
+ },
+ {
+  "dur": 4.88,
+  "words": [
+   {
+    "text": "[cheerful]",
+    "start": 0,
+    "end": 0.107
+   },
+   {
+    "text": "¡Tranquilo,",
+    "start": 0.124,
+    "end": 0.72
+   },
+   {
+    "text": "mijo!",
+    "start": 0.8,
+    "end": 1.36
+   },
+   {
+    "text": "Mételo",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "en",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "arroz",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "text": "toda",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "la",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "noche,",
+    "start": 3.12,
+    "end": 3.6
+   },
+   {
+    "text": "que",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "eso",
+    "start": 3.88,
+    "end": 4
+   },
+   {
+    "text": "lo",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "seca.",
+    "start": 4.24,
+    "end": 4.88
+   }
+  ]
+ },
+ {
+  "dur": 5.84,
+  "words": [
+   {
+    "text": "Mito.",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "Apple",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "dice",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "que",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "no",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "lo",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "hagas:",
+    "start": 2.16,
+    "end": 2.96
+   },
+   {
+    "text": "pedacitos",
+    "start": 3.04,
+    "end": 3.52
+   },
+   {
+    "text": "de",
+    "start": 3.56,
+    "end": 3.6
+   },
+   {
+    "text": "arroz",
+    "start": 3.68,
+    "end": 4
+   },
+   {
+    "text": "pueden",
+    "start": 4.16,
+    "end": 4.4
+   },
+   {
+    "text": "dañar",
+    "start": 4.48,
+    "end": 4.88
+   },
+   {
+    "text": "el",
+    "start": 4.92,
+    "end": 4.96
+   },
+   {
+    "text": "teléfono.",
+    "start": 5.04,
+    "end": 5.84
+   }
+  ]
+ },
+ {
+  "dur": 5.6,
+  "words": [
+   {
+    "text": "¡Para!",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "Empresas",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "de",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "reparación",
+    "start": 1.44,
+    "end": 2.08
+   },
+   {
+    "text": "probaron",
+    "start": 2.16,
+    "end": 2.56
+   },
+   {
+    "text": "que",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "el",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "arroz",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "seca",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "más",
+    "start": 3.76,
+    "end": 4
+   },
+   {
+    "text": "lento",
+    "start": 4.08,
+    "end": 4.4
+   },
+   {
+    "text": "que",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "el",
+    "start": 4.6,
+    "end": 4.64
+   },
+   {
+    "text": "aire",
+    "start": 4.72,
+    "end": 4.88
+   },
+   {
+    "text": "libre.",
+    "start": 4.96,
+    "end": 5.6
+   }
+  ]
+ },
+ {
+  "dur": 2.72,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.053
+   },
+   {
+    "text": "¿Entonces",
+    "start": 0.067,
+    "end": 0.72
+   },
+   {
+    "text": "qué",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "hago",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "si",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "se",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "me",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "cae",
+    "start": 1.88,
+    "end": 2
+   },
+   {
+    "text": "al",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "agua?",
+    "start": 2.32,
+    "end": 2.72
+   }
+  ]
+ },
+ {
+  "dur": 5.04,
+  "words": [
+   {
+    "text": "[cheerful]",
+    "start": 0,
+    "end": 0.217
+   },
+   {
+    "text": "Dale",
+    "start": 0.251,
+    "end": 0.32
+   },
+   {
+    "text": "golpecitos",
+    "start": 0.373,
+    "end": 0.88
+   },
+   {
+    "text": "suaves",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "con",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "el",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "puerto",
+    "start": 1.72,
+    "end": 1.92
+   },
+   {
+    "text": "hacia",
+    "start": 1.973,
+    "end": 2.08
+   },
+   {
+    "text": "abajo",
+    "start": 2.16,
+    "end": 2.64
+   },
+   {
+    "text": "y",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "déjalo",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "en",
+    "start": 3.24,
+    "end": 3.28
+   },
+   {
+    "text": "un",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "text": "lugar",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "text": "seco",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "con",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "aire.",
+    "start": 4.4,
+    "end": 5.04
+   }
+  ]
+ },
+ {
+  "dur": 5.2,
+  "words": [
+   {
+    "text": "Espera",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "al",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "menos",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "treinta",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "minutos",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "para",
+    "start": 1.84,
+    "end": 2
+   },
+   {
+    "text": "cargarlo,",
+    "start": 2.04,
+    "end": 2.88
+   },
+   {
+    "text": "y",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "nada",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "de",
+    "start": 3.48,
+    "end": 3.52
+   },
+   {
+    "text": "secador",
+    "start": 3.6,
+    "end": 4.08
+   },
+   {
+    "text": "ni",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "hisopos.",
+    "start": 4.32,
+    "end": 5.2
+   }
+  ]
+ },
+ {
+  "dur": 2.08,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.053
+   },
+   {
+    "text": "¿Y",
+    "start": 0.067,
+    "end": 0.16
+   },
+   {
+    "text": "tú",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "también",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "lo",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "text": "metías",
+    "start": 1,
+    "end": 1.28
+   },
+   {
+    "text": "en",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "arroz?",
+    "start": 1.52,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "dur": 3.84,
+  "words": [
+   {
+    "text": "Guárdalo",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "y",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "sígueme",
+    "start": 0.88,
+    "end": 1.36
+   },
+   {
+    "text": "para",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "aprender",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "tecnología",
+    "start": 2.16,
+    "end": 2.8
+   },
+   {
+    "text": "cada",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "día.",
+    "start": 3.28,
+    "end": 3.84
+   }
+  ]
+ }
+]
