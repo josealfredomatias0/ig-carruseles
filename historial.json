@@ -1627,5 +1627,45 @@
   "elevenlabs_flow_id": "Ku38qPGYr518rRhZzhcq",
   "metricool_post_id": "481288038",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-23",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "¿Hay que actualizar el iPhone ya? Apple corrige con iOS 27.3.1 una falla que pudo explotarse en ataques reales",
+  "veredicto": "A MEDIAS",
+  "tema": "Apple lanza iOS 27.3.1 y iPadOS 27.3.1 (21 dic. 2026) con 3 correcciones de seguridad: MobileBackup CVE-2026-145459 (base de datos SQLite maliciosa en copias de seguridad podía ejecutar código; Apple: 'may have been exploited in an extremely sophisticated attack against specific targeted individuals' en versiones anteriores a iOS 27.3; reportada por Citizen Lab y OpenAI), BoringSSL CVE-2026-114015 (interceptar tráfico desde posición privilegiada en la red) y WebKit CVE-2026-145443 (una web podía ver la IP con Private Relay activo); para iPhone 11 y posteriores; actualizar en Ajustes > General > Actualización de software",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "iPhone",
+   "iOS 27.3.1",
+   "Apple",
+   "actualización",
+   "falla de seguridad",
+   "hackeo"
+  ],
+  "datos_curiosos": [
+   "La falla de Private Relay ya se había corregido en iOS 26.6.1 y volvió a aparecer en iOS 27.3 (MacRumors, 9to5Mac)",
+   "El 22 dic. CERT-In de India emitió una alerta de severidad alta sobre fallas de Apple"
+  ],
+  "fuentes": [
+   "https://support.apple.com/en-ae/150281",
+   "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+   "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
+   "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+   "https://business-standard.com/technology/tech-news/apple-iphone-ios-27-3-1-update-security-flaw-targeted-attacks-126122300230_1.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "estafador (hacker)",
+   "chica",
+   "periodista"
+  ],
+  "gancho": "Apple te pide actualizar tu iPhone ya. ¿Es para tanto?",
+  "elevenlabs_flow_id": "1GcGGX1cdDrJEfXwxBk5",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
