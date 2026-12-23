@@ -1,0 +1,62 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Te imaginas una pasantía pagada en Suiza, en las Naciones Unidas?", "¿Te imaginas una pasantía pagada en Suiza, en las Naciones Unidas?"]],
+   "elements": [
+    {"type":"text","text":"Pagada y en Suiza","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"PASANTÍA","size":190,"color":"d","at":0.8},
+    {"type":"text","text":"en las Naciones Unidas","size":66,"weight":"bold","color":"white","at":1.8}
+   ]},
+  {"say": [["Es el programa de pasantías de la OMPI,", "Es el programa de pasantías de la ompi,"],
+           ["la Organización Mundial de la Propiedad Intelectual, en Ginebra.", "la Organización Mundial de la Propiedad Intelectual, en Ginebra."]],
+   "elements": [
+    {"type":"text","text":"Programa de pasantías","size":76,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"OMPI","size":220,"color":"a","at":0.9},
+    {"type":"text","text":"Organización Mundial de la Propiedad Intelectual","size":58,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"Ginebra, Suiza","size":60,"weight":"med","color":"d","at":"s1+2.2"}
+   ]},
+  {"say": [["Pagan desde 1,645 hasta 2,170 francos suizos al mes,", "Pagan desde mil seiscientos cuarenta y cinco, hasta dos mil ciento setenta francos suizos al mes,"],
+           ["según tu nivel de estudios.", "según tu nivel de estudios."]],
+   "elements": [
+    {"type":"text","text":"Estipendio mensual","size":66,"weight":"bold","color":"white","at":0},
+    {"type":"text","text":"CHF 1,645","size":130,"weight":"bold","color":"yellow","at":0.6},
+    {"type":"text","text":"hasta","size":56,"weight":"med","color":"grey","at":2.3},
+    {"type":"big","text":"2,170","size":230,"color":"d","at":2.6},
+    {"type":"text","text":"según tu nivel de estudios","size":58,"weight":"med","color":"a","at":"s1"}
+   ]},
+  {"say": [["Dura de dos a doce meses,", "Dura de dos a doce meses,"],
+           ["y puedes recibir hasta 1,500 francos para el pasaje.", "y puedes recibir hasta mil quinientos francos para el pasaje."]],
+   "elements": [
+    {"type":"text","text":"De 2 a 12 meses","size":100,"weight":"bold","color":"a","at":0},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Ayuda para el pasaje","size":66,"weight":"bold","color":"white","at":"s1"},
+    {"type":"text","text":"hasta CHF 1,500","size":110,"weight":"bold","color":"d","at":"s1+1.0"},
+    {"type":"text","text":"para nacionales de países en desarrollo que residen en su país","size":48,"weight":"med","color":"grey","at":"s1+1.8"}
+   ]},
+  {"say": [["Es para universitarios avanzados, estudiantes de maestría y graduados recientes,", "Es para universitarios avanzados, estudiantes de maestría, y graduados recientes,"],
+           ["con muy buen inglés o francés.", "con muy buen inglés, o francés."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Tercer o cuarto año de universidad","Estudiantes de maestría","Graduados hace 2 años o menos","Muy buen inglés o francés"],"size":52,"step":1.4,"at":0.5}
+   ]},
+  {"say": [["No hay fecha límite general, pero cada vacante puede tener la suya. Revísalas ya.", "No hay fecha límite general, pero cada vacante puede tener la suya. Revísalas ya."]],
+   "elements": [
+    {"type":"text","text":"CONVOCATORIA","size":110,"weight":"bold","color":"d","at":0},
+    {"type":"text","text":"ABIERTA","size":170,"weight":"bold","color":"d","at":0.4},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Cada vacante puede tener su propia fecha","size":62,"weight":"bold","color":"b","at":1.9}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
