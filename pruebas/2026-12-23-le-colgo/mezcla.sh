@@ -17,11 +17,11 @@ for c,a,b,s,t in S:
     f=int(.008*sr);x[:f]*=np.linspace(0,1,f);x[-3*f:]*=np.linspace(1,0,3*f)
     p=int(t*sr);x=x[:len(v)-p];v[p:p+len(x)]+=x;voz.append((p,x))
 e=(np.abs(v)>.01).astype(float);w=int(.18*sr);cs=np.cumsum(np.r_[np.zeros(w),e,np.zeros(w)]);e=np.clip((cs[2*w:]-cs[:-2*w])/w*2,0,1)[:len(v)]
-mix=v+bed*(1-.5*e)
+mix=v+bed*(1-.65*e)
 g=10**((-14-pl.Meter(sr).integrated_loudness(np.stack([mix,mix],1)))/20);mix*=g
 t=.6;b=np.abs(mix)>t;mix[b]=np.sign(mix[b])*(t+(.84-t)*np.tanh((np.abs(mix[b])-t)/(.84-t)))
 for k,(p,x) in enumerate(voz):
-    r=rms(activo(x))/rms((bed*(1-.5*e))[p:p+len(x)]);print(f"voz {k}: {20*np.log10(r):.1f} dB sobre el fondo",file=sys.stderr)
+    r=rms(activo(x))/rms((bed*(1-.65*e))[p:p+len(x)]);print(f"voz {k}: {20*np.log10(r):.1f} dB sobre el fondo",file=sys.stderr)
     if len(x)<sr*.5: sys.exit(f"ERROR: voz {k} cortada")
 sf.write(os.environ.get("TMPDIR","/tmp")+"/mix.wav",np.stack([mix,mix],1),sr)
 PY
