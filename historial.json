@@ -1700,12 +1700,16 @@
   "voz": "mi_voz_elevenlabs",
   "estilo": "sketch",
   "personajes": [
-   "primo",
    "tia",
+   "primo",
    "tecnico"
   ],
   "elevenlabs_flow_id": "kXSsBh8vzyXmbJut4axV",
-  "metricool_post_id": 483201806,
-  "formato": "reel"
+  "metricool_post_id": 483294781,
+  "formato": "reel",
+  "gancho": "Tu tía acaba de enterrar tu celular en arroz.",
+  "variante_gancho": "Este plato de arroz le acaba de costar un celular a alguien.",
+  "respuesta_pct": 70.4,
+  "guion": "guion-reel-viral: respuesta (MITO) al 70%, cronómetro LISTO; rehecho el 23 dic. a pedido del usuario"
  }
 ]
