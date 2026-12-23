@@ -1,0 +1,66 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {
+   "say": [["¿Estudiaste economía o ciencias políticas? Haz tu maestría en Europa, con beca.", "¿Estudiaste economía, o ciencias políticas? Haz tu maestría en Europa, con beca."]],
+   "elements": [
+    {"type":"text","text":"¿Economía o ciencias políticas?","size":80,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"BECA","size":240,"color":"d","at":0.5},
+    {"type":"text","text":"Maestría en Europa","size":72,"weight":"bold","color":"white","at":0.9}
+   ]
+  },
+  {
+   "say": [["Es la maestría Erasmus Mundus en Economía y Política Ambiental Europea.", "Es la maestría Érasmus Mundus, en Economía y Política Ambiental Europea."],
+           ["El primer año es en Copenhague y el segundo en otra universidad europea.", "El primer año es en Copenhague, y el segundo, en otra universidad europea."]],
+   "elements": [
+    {"type":"text","text":"Erasmus Mundus M3EP","size":88,"weight":"bold","color":"a","at":0},
+    {"type":"text","text":"Economía y Política Ambiental","size":68,"weight":"bold","color":"yellow","at":1.2},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Año 1: Copenhague","size":64,"weight":"bold","color":"white","at":"s1"},
+    {"type":"text","text":"Año 2: Heidelberg, Milán, Praga o Varsovia","size":56,"weight":"med","color":"white","at":"s1+1.9"}
+   ]
+  },
+  {
+   "say": [["La beca te exime de la matrícula,", "La beca te exime de la matrícula,"],
+           ["y te da 1,400 euros al mes, hasta por 24 meses.", "y te da mil cuatrocientos euros al mes, hasta por veinticuatro meses."]],
+   "elements": [
+    {"type":"text","text":"Matrícula cubierta","size":76,"weight":"bold","color":"white","at":0},
+    {"type":"gap","h":20},
+    {"type":"big","text":"€1,400","size":220,"color":"d","at":"s1"},
+    {"type":"text","text":"al mes, hasta 24 meses","size":72,"weight":"bold","color":"yellow","at":"s1+1.2"}
+   ]
+  },
+  {
+   "say": [["Necesitas una licenciatura afín, terminada o en el último semestre,", "Necesitas una licenciatura afín, terminada, o en el último semestre,"],
+           ["un examen de inglés y una carta de motivación.", "un examen de inglés, y una carta de motivación."]],
+   "elements": [
+    {"type":"text","text":"Requisitos clave","size":76,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Licenciatura afín, o último semestre","60 ECTS en economía o política","Inglés: IELTS 6.5 o equivalente","Carta de motivación en inglés"],"size":48,"step":1.5,"at":0.8}
+   ]
+  },
+  {
+   "say": [["Tienes hasta el 15 de enero de 2027.", "Tienes hasta el quince de enero, de dos mil veintisiete."],
+           ["Y aplicar no cuesta nada.", "Y aplicar, no cuesta nada."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ENE","size":210,"color":"b","at":0.8},
+    {"type":"text","text":"2027","size":90,"weight":"bold","color":"yellow","at":1.8},
+    {"type":"text","text":"Aplicar es gratis","size":66,"weight":"bold","color":"d","at":"s1"}
+   ]
+  },
+  {
+   "say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]
+  }
+ ]
+}
