@@ -3,22 +3,22 @@
  "escenas": [
   {
    "who": "narrador",
-   "say": "¿Se te mojó el celular y lo metiste en arroz? Podrías estar dañándolo.",
+   "say": "Tu tía acaba de enterrar tu celular en arroz.",
    "layout": "duo",
-   "char": "primo",
+   "char": "tia",
    "bg": "sala",
-   "mood": "shock",
-   "char2": "tia",
+   "mood": "proud",
+   "char2": "primo",
    "bg2": "sala",
-   "mood2": "nice",
+   "mood2": "shock",
    "titulo": [
-    "¿CELULAR",
-    "EN ARROZ?"
+    "¿LO SALVA",
+    "EL ARROZ?"
    ]
   },
   {
    "who": "tia",
-   "say": "[cheerful] ¡Tranquilo, mijo! Mételo en arroz toda la noche, que eso lo seca.",
+   "say": "[cheerful] ¡Toda la noche ahí, mijo! Así lo hacía tu abuelo.",
    "char": "tia",
    "bg": "sala",
    "mood": "proud",
@@ -27,70 +27,32 @@
     {
      "tipo": "burbuja",
      "nombre": "Tía",
-     "texto": "¡Mételo en arroz!",
+     "texto": "¡Toda la noche ahí!",
      "lado": "der",
-     "at": "metelo"
-    }
-   ]
-  },
-  {
-   "who": "narrador",
-   "say": "Mito. Apple dice que no lo hagas: pedacitos de arroz pueden dañar el teléfono.",
-   "layout": "limpio",
-   "bg": "rojo",
-   "tag": "MITO O REALIDAD",
-   "cards": [
-    {
-     "tipo": "sello",
-     "texto": "MITO",
-     "at": "mito"
-    },
-    {
-     "tipo": "aviso",
-     "titulo": "Lo dice Apple",
-     "texto": "Partículas de arroz pueden dañarlo",
-     "icono": "alerta",
-     "at": "pedacitos"
-    }
-   ]
-  },
-  {
-   "who": "narrador",
-   "say": "¡Para! Empresas de reparación probaron que el arroz seca más lento que el aire libre.",
-   "char": "primo",
-   "bg": "sala",
-   "mood": "shock",
-   "alto": "¡PARA!",
-   "tag": "DATO CURIOSO",
-   "cards": [
-    {
-     "tipo": "aviso",
-     "titulo": "Pruebas",
-     "texto": "Seca más lento que el aire",
-     "icono": "reloj",
-     "at": "probaron"
+     "at": "toda"
     }
    ]
   },
   {
    "who": "primo",
-   "say": "[curious] ¿Entonces qué hago si se me cae al agua?",
+   "say": "[worried] Pero ya pasó una hora y el celular sigue avisando que tiene líquido adentro.",
    "char": "primo",
    "bg": "sala",
-   "mood": "serio",
-   "tag": "¿Y AHORA?",
+   "mood": "sad",
+   "tag": "DRAMATIZACIÓN",
    "cards": [
     {
-     "tipo": "burbuja",
-     "nombre": "Primo",
-     "texto": "¿Entonces qué hago?",
-     "at": "entonces"
+     "tipo": "aviso",
+     "titulo": "Alerta",
+     "texto": "Líquido detectado en el puerto",
+     "icono": "alerta",
+     "at": "avisando"
     }
    ]
   },
   {
    "who": "tecnico",
-   "say": "[cheerful] Dale golpecitos suaves con el puerto hacia abajo y déjalo en un lugar seco con aire.",
+   "say": "[cheerful] Así que caíste. Primero, golpecitos suaves con el puerto hacia abajo.",
    "char": "tecnico",
    "bg": "oficina",
    "mood": "nice",
@@ -106,14 +68,14 @@
      ],
      "ats": [
       "golpecitos",
-      "lugar"
+      "suaves"
      ]
     }
    ]
   },
   {
    "who": "narrador",
-   "say": "Espera al menos treinta minutos para cargarlo, y nada de secador ni hisopos.",
+   "say": "Después, déjalo en un lugar seco con aire, sin secador, y espera treinta minutos para cargarlo.",
    "layout": "limpio",
    "bg": "azul",
    "tag": "OJO",
@@ -131,42 +93,59 @@
      "marca": "x",
      "items": [
       "Secador de pelo",
-      "Hisopos"
+      "Hisopos en el puerto"
      ],
      "ats": [
       "secador",
-      "hisopos"
+      "secador+0.5"
      ]
     }
    ]
   },
   {
    "who": "primo",
-   "say": "[curious] ¿Y tú también lo metías en arroz?",
+   "say": "[curious] ¿Y el arroz entonces? ¿Ayuda o no?",
    "char": "primo",
    "bg": "sala",
-   "mood": "nice",
-   "tag": "¿SÍ O NO?",
+   "mood": "serio",
+   "tag": "¿Y EL ARROZ?",
    "cards": [
     {
      "tipo": "burbuja",
-     "nombre": "Tú",
-     "texto": "¿Sí o no?",
-     "at": "arroz"
+     "nombre": "Primo",
+     "texto": "¿Ayuda o no?",
+     "at": "ayuda"
+    }
+   ],
+   "pausa": 0.8
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Es un mito. Apple dice que el arroz puede dañarlo, y en pruebas seca más lento que el aire.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "MITO O REALIDAD",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "at": "mito"
     }
    ]
   },
   {
    "who": "narrador",
    "say": "Guárdalo y sígueme para aprender tecnología cada día.",
-   "char": "tecnico",
-   "bg": "oficina",
-   "mood": "proud",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "nice",
    "tag": "GUÁRDALO",
    "cards": [
     {
      "tipo": "enviar",
-     "a": "Tu pana",
+     "a": "Tu tía",
      "at": 0.1,
      "at2": "sigueme"
     }

@@ -1,0 +1,61 @@
+{
+ "pregunta": "¿Meter el celular mojado en arroz lo salva?",
+ "respuesta": "Es un mito: el arroz puede dañarlo y seca más lento.",
+ "spoilers": [
+  "mito",
+  "dañ",
+  "lento",
+  "pedacito",
+  "partícula"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Tu tía acaba de enterrar tu celular en arroz.",
+   "pantalla": "Tía orgullosa con el celular; primo en shock. Título ¿LO SALVA EL ARROZ?",
+   "seg": 3.48
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¡Toda la noche ahí, mijo! Así lo hacía tu abuelo.",
+   "pantalla": "Tía orgullosa, burbuja ¡Toda la noche ahí!",
+   "seg": 3.59
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero ya pasó una hora y el celular sigue avisando que tiene líquido adentro.",
+   "pantalla": "Primo preocupado, aviso Líquido detectado",
+   "seg": 4.75
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que caíste. Primero, golpecitos suaves con el puerto hacia abajo.",
+   "pantalla": "Técnico explica, lista paso 1 Puerto hacia abajo",
+   "seg": 4.98
+  },
+  {
+   "rol": "giro",
+   "voz": "Después, déjalo en un lugar seco con aire, sin secador, y espera treinta minutos para cargarlo.",
+   "pantalla": "Tarjeta 30 min antes de cargarlo y lista Sin secador",
+   "seg": 6.51
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Y el arroz entonces? ¿Ayuda o no?",
+   "pantalla": "Primo pregunta, burbuja ¿Ayuda o no?",
+   "seg": 4.0
+  },
+  {
+   "rol": "respuesta",
+   "voz": "¡Para! Es un mito. Apple dice que el arroz puede dañarlo, y en pruebas seca más lento que el aire.",
+   "pantalla": "Señal ¡PARA!, sello MITO y aviso Lo dice Apple",
+   "seg": 7.13
+  },
+  {
+   "rol": "cierre",
+   "voz": "Guárdalo y sígueme para aprender tecnología cada día.",
+   "pantalla": "Tarjeta enviar a Tu tía",
+   "seg": 4.36
+  }
+ ]
+}
