@@ -1667,5 +1667,45 @@
   "elevenlabs_flow_id": "1GcGGX1cdDrJEfXwxBk5",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-23",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "curiosidades",
+  "formato_contenido": "mito_realidad",
+  "tema": "Mito o realidad: meter el celular mojado en arroz lo seca. Mito: Apple (artículo de soporte 'alerta de detección de líquido', 2024) dice que no se ponga el iPhone en una bolsa de arroz porque pequeñas partículas de arroz pueden dañarlo; pruebas de empresas de reparación (2014; TekDry) vieron que el arroz seca más lento que dejarlo al aire; lo que sí: golpecitos suaves contra la mano con el puerto hacia abajo, dejarlo en un lugar seco con algo de aire, esperar al menos 30 minutos antes de cargarlo (puede tardar hasta 24 horas); nada de secador/calor, aire comprimido ni hisopos o papel en el puerto",
+  "categoria": "trucos de celular / mitos",
+  "palabras_clave": [
+   "celular mojado",
+   "arroz",
+   "mito",
+   "Apple",
+   "secar el celular",
+   "puerto de carga"
+  ],
+  "datos_curiosos": [
+   "Apple: 'Don't put your iPhone in a bag of rice' (partículas de arroz pueden dañarlo)",
+   "El arroz seca más lento que el aire libre según pruebas de reparadores",
+   "Esperar al menos 30 minutos antes de cargar; hasta 24 horas para secarse del todo"
+  ],
+  "fuentes": [
+   "https://support.apple.com/en-us/102643",
+   "https://www.macrumors.com/how-to/do-not-put-wet-iphone-in-rice/",
+   "https://www.cbsnews.com/news/apple-iphone-rice",
+   "https://www.euronews.com/next/2024/02/21/heres-what-to-do-if-your-iphone-gets-wet-hint-dont-put-it-in-rice",
+   "https://www.popsci.com/technology/apple-iphone-rice-disproven/",
+   "https://www.androidauthority.com/wet-phone-rice-myth-3417030/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "primo",
+   "tia",
+   "tecnico"
+  ],
+  "elevenlabs_flow_id": "kXSsBh8vzyXmbJut4axV",
+  "metricool_post_id": 483201806,
+  "formato": "reel"
  }
 ]
