@@ -1,0 +1,61 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["Aprende a usar la inteligencia artificial gratis y en solo dos horas.", "Aprende a usar la inteligencia artificial, gratis, y en solo dos horas."]],
+   "elements": [
+    {"type":"text","text":"Inteligencia artificial","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"text","text":"CURSO","size":170,"weight":"bold","color":"white","at":0.7},
+    {"type":"big","text":"GRATIS","size":230,"color":"d","at":1.6},
+    {"type":"text","text":"en solo 2 horas","size":70,"weight":"bold","color":"a","at":2.8}
+   ]},
+  {"say": [["Se llama Domina la IA con Gemini.", "Se llama, Domina la i a con Yéminai."],
+           ["Lo ofrece Google en Santander Open Academy.", "Lo ofrece Gúgol, en Santander Open Academy."]],
+   "elements": [
+    {"type":"text","text":"Domina la IA","size":110,"weight":"bold","color":"white","at":0.4},
+    {"type":"text","text":"con Gemini","size":130,"weight":"bold","color":"a","at":1.2},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Ofrecido por Google","size":66,"weight":"bold","color":"yellow","at":"s1"},
+    {"type":"text","text":"en Santander Open Academy","size":58,"weight":"med","color":"grey","at":"s1+0.9"}
+   ]},
+  {"say": [["Aprenderás a escribir buenas instrucciones,", "Aprenderás a escribir buenas instrucciones,"],
+           ["crear imágenes y videos, e investigar con documentos.", "crear imágenes y videos, e investigar con documentos."]],
+   "elements": [
+    {"type":"text","text":"¿Qué aprendes?","size":88,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Escribir buenos prompts","Crear imágenes y videos","Investigar con documentos, videos y audio","Usar la IA en Google Workspace"],"size":54,"step":1.2,"at":0.7}
+   ]},
+  {"say": [["Es en línea, a tu ritmo, y en español.", "Es en línea, a tu ritmo, y en español."],
+           ["Al terminar recibes un certificado.", "Al terminar, recibes un certificado."]],
+   "elements": [
+    {"type":"big","text":"2 horas","size":210,"color":"yellow","at":0},
+    {"type":"text","text":"En línea y a tu ritmo","size":72,"weight":"bold","color":"white","at":0.7},
+    {"type":"text","text":"Disponible en español","size":60,"weight":"med","color":"a","at":1.6},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Con certificado","size":96,"weight":"bold","color":"d","at":"s1"}
+   ]},
+  {"say": [["Puedes entrar desde los 16 años, vivas en el país que vivas.", "Puedes entrar desde los dieciséis años, vivas en el país que vivas."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"big","text":"16+","size":240,"color":"a","at":0.8},
+    {"type":"text","text":"años de edad","size":66,"weight":"bold","color":"white","at":1.3},
+    {"type":"text","text":"Abierto a cualquier país de residencia","size":64,"weight":"bold","color":"d","at":2.1}
+   ]},
+  {"say": [["Tienes hasta el 31 de marzo de 2027 para inscribirte.", "Tienes hasta el treinta y uno de marzo, de dos mil veintisiete, para inscribirte."]],
+   "elements": [
+    {"type":"text","text":"Abierto hasta el","size":70,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"31","size":240,"color":"b","at":0.7},
+    {"type":"text","text":"de marzo de 2027","size":96,"weight":"bold","color":"b","at":1.5}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
