@@ -1754,5 +1754,46 @@
   "elevenlabs_flow_id": "yhwfEmHbSn0iSIJTua2k",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-24",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "protegete",
+  "formato_contenido": "como_funciona",
+  "tema": "El ladrón que vio tu código: te miran teclear el código del iPhone en un bar y luego roban el celular para quedarse con tu cuenta (reportado por el WSJ, 2023; MacRumors, CBS). Protección: Configuración > Face ID y código > Protección del dispositivo en caso de robo (iOS 17.3+); lejos de ubicaciones conocidas pide Face ID/Touch ID sin alternativa de código y una espera de seguridad de una hora para cambiar la contraseña de la cuenta de Apple, el código, etc.; opción 'Siempre' en Requerir espera de seguridad",
+  "categoria": "seguridad",
+  "palabras_clave": [
+   "robo de celular",
+   "código del iPhone",
+   "Protección del dispositivo en caso de robo",
+   "Face ID",
+   "espera de seguridad",
+   "cuenta de Apple"
+  ],
+  "datos_curiosos": [
+   "Con el código, un ladrón podía cambiar la contraseña de la cuenta de Apple aunque Face ID estuviera activado (WSJ vía MacRumors, 2023)",
+   "La espera de seguridad dura una hora (Apple)",
+   "Disponible desde iOS 17.3; Apple dice que podría venir activada por defecto"
+  ],
+  "fuentes": [
+   "https://support.apple.com/es-lamr/120340",
+   "https://support.apple.com/120340",
+   "https://www.macrumors.com/2023/02/24/iphone-stolen-passcodes-report/",
+   "https://www.cbsnews.com/news/how-to-prevent-iphone-hacks-apple-security",
+   "https://www.xatakamovil.com/tutoriales/algun-dia-te-roban-iphone-importante-tener-este-ajuste-activado-puede-impedir-que-vacien-tu-cuenta-bancaria"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "estafador (ladrón)",
+   "chica"
+  ],
+  "gancho": "Ese tipo acaba de ver tu código.",
+  "variante_gancho": "Te robaron el celular, pero lo que quería era tu cuenta.",
+  "respuesta_pct": 65,
+  "elevenlabs_flow_id": "XTQNLC0z1wHkkjBLCj4o",
+  "metricool_post_id": "484829609",
+  "formato": "reel"
  }
 ]
