@@ -1711,5 +1711,48 @@
   "variante_gancho": "Medio país ha metido un celular mojado en arroz. ¿Sirve?",
   "respuesta_pct": 70.4,
   "guion": "guion-reel-viral: respuesta (MITO) al 70%, cronómetro LISTO; rehecho el 23 dic. a pedido del usuario"
+ },
+ {
+  "fecha": "2026-12-24",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "¿Te pueden robar el WhatsApp sin pedirte ningún código? Peligro real o exagerado",
+  "veredicto": "A MEDIAS",
+  "tema": "Acronis TRU (Oleg Ishanov, 17 dic. 2026; difundido el 23 dic.) describe WA Extractor y WA Sync: una operación que roba cuentas de WhatsApp de negocios; llega por WhatsApp Web/Desktop un 'documento' (factura, estado de cuenta, contrato) que en realidad es un programa (.exe, ZIP con .vbs o imagen de disco); Windows pide permiso de administrador una y otra vez hasta que la víctima acepta; instala un agente ManageEngine apuntado a ~50 servidores de los atacantes; copia la sesión de WhatsApp Web, todas las cookies del navegador y las contraseñas guardadas; no hace falta contraseña, código ni QR; solo Windows; sobre todo pymes del sudeste de Asia; sin cifras de víctimas publicadas; consejo: borrar 'facturas' que sean programas, decir que no al permiso, Ajustes > Dispositivos vinculados, verificación en dos pasos",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "whatsapp",
+   "whatsapp web",
+   "wa sync",
+   "acronis",
+   "robo de cuentas",
+   "malware",
+   "factura falsa",
+   "dispositivos vinculados"
+  ],
+  "datos_curiosos": [
+   "No hace falta código ni QR: basta copiar la sesión",
+   "La ventana de permiso se repite hasta que la víctima acepta",
+   "Usa un programa legítimo de administración (ManageEngine) apuntado a ~50 servidores de los atacantes"
+  ],
+  "fuentes": [
+   "https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/",
+   "https://que.com/a-fake-invoice-on-whatsapp-is-stealing-whole-businesses-sessions-cookies-and-saved-passwords/",
+   "https://theparkernathan.substack.com/p/cybersecurity-news-december-23-2026"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "estafador",
+   "jefe",
+   "periodista"
+  ],
+  "gancho": "Están robando WhatsApp sin pedir ningún código.",
+  "variante_gancho": "Esta factura de WhatsApp se lleva hasta tus contraseñas.",
+  "respuesta_pct": 77,
+  "elevenlabs_flow_id": "yhwfEmHbSn0iSIJTua2k",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
