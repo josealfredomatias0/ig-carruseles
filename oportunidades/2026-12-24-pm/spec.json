@@ -1,0 +1,60 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Y si colaboras con las Naciones Unidas desde tu casa?", "¿Y si colaboras con las Naciones Unidas, desde tu casa?"]],
+   "elements": [
+    {"type":"text","text":"Desde tu casa","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"text","text":"VOLUNTARIADO","size":118,"weight":"bold","color":"d","at":0.7},
+    {"type":"text","text":"con las Naciones Unidas","size":66,"weight":"bold","color":"white","at":1.5}
+   ]},
+  {"say": [["Es el Voluntariado en Línea de la ONU.", "Es el Voluntariado en Línea de la o ene u."],
+           ["Ayudas a organizaciones de todo el mundo, por internet.", "Ayudas a organizaciones de todo el mundo, por internet."]],
+   "elements": [
+    {"type":"text","text":"Voluntariado en Línea","size":80,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"ONU","size":240,"color":"a","at":1.2},
+    {"type":"text","text":"100% por internet","size":70,"weight":"bold","color":"yellow","at":"s1"}
+   ]},
+  {"say": [["Cada tarea pide hasta 20 horas por semana,", "Cada tarea pide hasta veinte horas por semana,"],
+           ["y dura un máximo de 12 semanas.", "y dura un máximo de doce semanas."]],
+   "elements": [
+    {"type":"text","text":"Hasta","size":60,"weight":"med","color":"grey","at":0},
+    {"type":"big","text":"20 h","size":230,"color":"d","at":0.8},
+    {"type":"text","text":"por semana","size":70,"weight":"bold","color":"white","at":1.4},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Máximo 12 semanas","size":84,"weight":"bold","color":"a","at":"s1"}
+   ]},
+  {"say": [["Solo necesitas tener 18 años o más.", "Solo necesitas tener dieciocho años o más."],
+           ["No importa tu carrera ni dónde vivas. Cada tarea dice qué pide.", "No importa tu carrera, ni dónde vivas. Cada tarea dice qué pide."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["18 años o más","Cualquier formación","Desde cualquier lugar","Cada tarea tiene sus requisitos"],"size":54,"step":1.2,"at":0.6}
+   ]},
+  {"say": [["Ojo: es voluntario, no pagan.", "Ojo, es voluntario, no pagan."],
+           ["Pero ganas experiencia internacional para tu currículum.", "Pero ganas experiencia internacional para tu currículum."]],
+   "elements": [
+    {"type":"text","text":"No es un empleo","size":90,"weight":"bold","color":"b","at":0},
+    {"type":"text","text":"No incluye pago","size":66,"weight":"med","color":"white","at":0.9},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Experiencia internacional","size":84,"weight":"bold","color":"d","at":"s1"}
+   ]},
+  {"say": [["No hay fecha límite general. Cada tarea tiene su propio plazo.", "No hay fecha límite general. Cada tarea tiene su propio plazo."]],
+   "elements": [
+    {"type":"text","text":"CONVOCATORIA","size":110,"weight":"bold","color":"d","at":0},
+    {"type":"text","text":"ABIERTA","size":170,"weight":"bold","color":"d","at":0.4},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Cada tarea tiene su propio plazo","size":62,"weight":"bold","color":"b","at":1.7}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
