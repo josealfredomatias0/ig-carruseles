@@ -1,0 +1,173 @@
+{
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Están robando WhatsApp sin pedir ningún código.",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "jefe",
+   "bg2": "oficina",
+   "mood2": "nice",
+   "titulo": [
+    "¿SIN CÓDIGO",
+    "NI QR?"
+   ],
+   "pausa": -0.13
+  },
+  {
+   "who": "periodista",
+   "say": "Acronis descubrió una banda que roba WhatsApp Web sin códigos ni QR.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "texto": "0",
+     "nota": "códigos o QR necesarios",
+     "at": "sin"
+    }
+   ],
+   "pausa": -0.13
+  },
+  {
+   "who": "estafador",
+   "say": "[sly] Te mandé una factura por WhatsApp. ¡Ábrela, es urgente!",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Proveedor",
+     "texto": "Factura_diciembre",
+     "at": 0.2
+    },
+    {
+     "tipo": "burbuja",
+     "texto": "¡Ábrela, es urgente!",
+     "at": "abrela"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero no es factura: es un programa que copia tu sesión y contraseñas.",
+   "char": "jefe",
+   "bg": "oficina",
+   "mood": "shock",
+   "tag": "LA TRAMPA",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Se lleva",
+     "marca": "x",
+     "items": [
+      "Tu sesión de WhatsApp",
+      "Contraseñas guardadas"
+     ],
+     "ats": [
+      "sesion",
+      "contrasenas"
+     ],
+     "at": "programa"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero revisa ya: Ajustes, Dispositivos vinculados, y cierra lo que no reconozcas.",
+   "layout": "celular",
+   "tag": "REVÍSALO YA",
+   "paginas": [
+    {
+     "titulo": "WhatsApp",
+     "filas": [
+      "Chats",
+      "Novedades",
+      "Ajustes"
+     ],
+     "toca": 2
+    },
+    {
+     "titulo": "Ajustes",
+     "filas": [
+      "Cuenta",
+      "Dispositivos vinculados",
+      "Privacidad"
+     ],
+     "toca": 1,
+     "at": "ajustes+0.45"
+    },
+    {
+     "titulo": "Dispositivos vinculados",
+     "texto": "Cierra lo que no reconozcas",
+     "pin": false,
+     "final": true,
+     "at": "vinculados+0.3"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Alto! La trampa necesita algo que solo tú le puedes dar.",
+   "char": "jefe",
+   "bg": "oficina",
+   "mood": "serio",
+   "alto": "¡ALTO!",
+   "tag": "EL DETALLE",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "La trampa necesita",
+     "texto": "Algo que solo tú le das",
+     "icono": "candado",
+     "at": "trampa"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: a medias. Solo entra si le das sí al permiso.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "A MEDIAS",
+     "at": "medias"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Windows pide permiso",
+     "texto": "¿Archivo raro? Dile que NO",
+     "icono": "escudo",
+     "at": "solo"
+    }
+   ]
+  },
+  {
+   "who": "jefe",
+   "say": "[nervous] ¿Tú abres facturas que te llegan por WhatsApp?",
+   "char": "jefe",
+   "bg": "oficina",
+   "mood": "sad",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tu contador",
+     "at": 0.1,
+     "at2": "facturas"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

@@ -1,0 +1,16 @@
+Robo de WhatsApp sin código ni QR: una banda de hackers se está llevando cuentas enteras. ¿Peligro real o exagerado?
+
+Qué pasó: investigadores de la empresa de ciberseguridad Acronis publicaron el 17 de diciembre cómo funciona una operación que roba cuentas de WhatsApp de negocios, y el caso se dio a conocer esta semana en medios de seguridad. A la víctima le llega por WhatsApp Web o WhatsApp de escritorio algo que parece una factura, un estado de cuenta o un contrato. Pero no es un documento: es un programa. Si se instala, copia la sesión de WhatsApp Web, todas las cookies del navegador y las contraseñas guardadas. Según Acronis, no hace falta contraseña, código de un solo uso ni escanear un QR.
+
+Por qué importa: con tu sesión copiada pueden escribirles a tus clientes y proveedores como si fueras tú, y con las cookies también quedan expuestos tu correo, tu banco y tus cuentas en la nube.
+
+Veredicto: a medias. El robo es real, pero la trampa solo funciona en computadoras con Windows y necesita que tú aceptes la ventana que pide permiso para hacer cambios (Acronis dice que la ventana se repite hasta que la víctima le da que sí). Por ahora la campaña ataca sobre todo a pequeñas y medianas empresas del sudeste de Asia.
+
+Qué hacer:
+1. Si una "factura" llega como programa (.exe), ZIP o imagen de disco, bórrala. Y si Windows te pide permiso una y otra vez, dile que no.
+2. En WhatsApp entra a Ajustes, Dispositivos vinculados, y cierra cualquier sesión que no reconozcas.
+3. Activa la verificación en dos pasos y nunca cambies datos bancarios solo porque te lo pidieron por WhatsApp.
+
+¿Tú abres las facturas que te llegan por WhatsApp? Te leo en los comentarios. Envíaselo a quien lo necesite y sígueme para enterarte de lo más importante de tecnología cada mañana.
+
+#tecnologia #noticias #noticiastech #josealfredomatias1 #whatsapp #ciberseguridad #hackers #whatsappweb #estafas #emprendedores #republicadominicana

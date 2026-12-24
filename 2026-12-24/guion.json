@@ -1,0 +1,60 @@
+{
+ "pregunta": "¿Te pueden robar el WhatsApp sin pedirte ningún código?",
+ "spoilers": [
+  "permiso",
+  "windows",
+  "administrador",
+  "dile que no",
+  "a medias"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Están robando WhatsApp sin pedir ningún código.",
+   "pantalla": "Pantalla dividida: estafador en su cuarto / dueño de negocio tranquilo; título ¿SIN CÓDIGO NI QR?",
+   "seg": 3.295
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Acronis descubrió una banda que roba WhatsApp Web sin códigos ni QR.",
+   "pantalla": "Periodista; tarjeta cifra 0 códigos o QR necesarios",
+   "seg": 4.681
+  },
+  {
+   "rol": "giro",
+   "voz": "Te mandé una factura por WhatsApp. ¡Ábrela, es urgente!",
+   "pantalla": "Estafador escribe; burbujas Factura_diciembre y ¡Ábrela, es urgente!",
+   "seg": 3.829
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero no es factura: es un programa que copia tu sesión y contraseñas.",
+   "pantalla": "Dueño en shock; lista tachada: sesión de WhatsApp, contraseñas guardadas",
+   "seg": 4.735
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero revisa ya: Ajustes, Dispositivos vinculados, y cierra lo que no reconozcas.",
+   "pantalla": "Celular que se toca solo: Ajustes > Dispositivos vinculados",
+   "seg": 6.093
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Alto! La trampa necesita algo que solo tú le puedes dar.",
+   "pantalla": "Escena congelada en rojo; candado: algo que solo tú le das",
+   "seg": 4.282
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: a medias. Solo entra si le das sí al permiso.",
+   "pantalla": "Sello A MEDIAS; aviso Windows pide permiso: dile que NO",
+   "seg": 4.584
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Tú abres facturas que te llegan por WhatsApp?",
+   "pantalla": "Dueño pregunta; botón enviar a quien cobra por WhatsApp",
+   "seg": 3.601
+  }
+ ]
+}
