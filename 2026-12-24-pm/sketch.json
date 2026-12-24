@@ -1,0 +1,158 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Ese tipo acaba de ver tu código.",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "calle",
+   "mood": "evil",
+   "char2": "chica",
+   "bg2": "calle",
+   "mood2": "nice",
+   "titulo": [
+    "VIO TU",
+    "CÓDIGO"
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero no quiere tu celular. Quiere tu cuenta: te ve teclear en un bar, y luego te lo arrebata.",
+   "char": "estafador",
+   "bg": "calle",
+   "mood": "evil",
+   "tag": "CÓMO LO HACEN",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Así lo hacen",
+     "texto": "Miran tu código y luego roban el celular",
+     "nota": "Reportado por el WSJ, 2023",
+     "icono": "ojo",
+     "at": "teclear"
+    }
+   ]
+  },
+  {
+   "who": "estafador",
+   "say": "[cheerful] Con su código, su cuenta es mía.",
+   "char": "estafador",
+   "bg": "calle",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Ladrón",
+     "texto": "Su cuenta es mía",
+     "at": "cuenta"
+    }
+   ]
+  },
+  {
+   "who": "chica",
+   "say": "[panicked] ¡Mi celular! ¿Y mis fotos? ¿Y mi banco?",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Ella",
+     "texto": "¿Y mi banco?",
+     "lado": "der",
+     "at": "banco"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Si ella tiene activado un ajuste del iPhone, ese código ya no basta.",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "¡ALTO AHÍ!",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Un ajuste",
+     "texto": "El código solo ya no basta",
+     "icono": "candado",
+     "at": "ajuste"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "who": "estafador",
+   "say": "[angry] ¿Me pide su cara? ¿Y esperar una hora? ¡Ay, no!",
+   "char": "estafador",
+   "bg": "calle",
+   "mood": "angry",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Ladrón",
+     "texto": "¿Esperar una hora?",
+     "at": "esperar"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "who": "narrador",
+   "say": "Es Protección del dispositivo en caso de robo: Configuración, Face ID y código. Actívala y elige siempre.",
+   "layout": "celular",
+   "tag": "PROTÉGETE · iPHONE",
+   "paginas": [
+    {
+     "titulo": "Configuración",
+     "filas": [
+      "General",
+      "Face ID y código",
+      "Privacidad"
+     ],
+     "toca": 1,
+     "at": "configuracion"
+    },
+    {
+     "titulo": "Face ID y código",
+     "filas": [
+      "Usar Face ID",
+      "Cambiar código",
+      "Protección en caso de robo"
+     ],
+     "toca": 2,
+     "at": "codigo+0.2"
+    },
+    {
+     "titulo": "Protección activada",
+     "texto": "Espera de seguridad: Siempre",
+     "final": true,
+     "at": "siempre"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a tu familia y sígueme para aprender tecnología cada día.",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "proud",
+   "tag": "ENVÍASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Mamá",
+     "at": 0.1,
+     "at2": "familia"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

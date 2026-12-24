@@ -1,0 +1,59 @@
+{
+ "pregunta": "Si un ladrón vio tu código, ¿cómo evitas que se quede con tu cuenta?",
+ "respuesta": "Activa Protección del dispositivo en caso de robo y elige Siempre.",
+ "spoilers": [
+  "protección",
+  "configuración",
+  "face id y código"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Ese tipo acaba de ver tu código.",
+   "pantalla": "Ladrón mira a la chica teclear; título VIO TU CÓDIGO",
+   "seg": 2.79
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero no quiere tu celular. Quiere tu cuenta: te ve teclear en un bar, y luego te lo arrebata.",
+   "pantalla": "Ladrón con capucha; aviso: miran tu código y roban el celular",
+   "seg": 5.98
+  },
+  {
+   "rol": "giro",
+   "voz": "Con su código, su cuenta es mía.",
+   "pantalla": "Ladrón celebra: burbuja Su cuenta es mía",
+   "seg": 2.44
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¡Mi celular! ¿Y mis fotos? ¿Y mi banco?",
+   "pantalla": "Chica en shock: ¿Y mi banco?",
+   "seg": 3.43
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! Si ella tiene activado un ajuste del iPhone, ese código ya no basta.",
+   "pantalla": "¡PARA! Aviso: el código solo ya no basta",
+   "seg": 5.35
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Me pide su cara? ¿Y esperar una hora? ¡Ay, no!",
+   "pantalla": "Ladrón furioso: ¿Esperar una hora?",
+   "seg": 4.14
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Es Protección del dispositivo en caso de robo: Configuración, Face ID y código. Actívala y elige siempre.",
+   "pantalla": "Celular: Configuración > Face ID y código > Protección en caso de robo > Siempre",
+   "seg": 7.67
+  },
+  {
+   "rol": "cierre",
+   "voz": "Envíaselo a tu familia y sígueme para aprender tecnología cada día.",
+   "pantalla": "Botón enviar a Mamá",
+   "seg": 5.2
+  }
+ ]
+}

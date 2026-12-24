@@ -1,0 +1,522 @@
+[
+ {
+  "dur": 2.56,
+  "words": [
+   {
+    "text": "Ese",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "tipo",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "acaba",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "de",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "ver",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "tu",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "código.",
+    "start": 1.84,
+    "end": 2.56
+   }
+  ]
+ },
+ {
+  "dur": 6.08,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "no",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "quiere",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "tu",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "celular.",
+    "start": 0.88,
+    "end": 1.44
+   },
+   {
+    "text": "Quiere",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "tu",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "cuenta:",
+    "start": 2.24,
+    "end": 3.12
+   },
+   {
+    "text": "te",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "ve",
+    "start": 3.24,
+    "end": 3.28
+   },
+   {
+    "text": "teclear",
+    "start": 3.36,
+    "end": 3.76
+   },
+   {
+    "text": "en",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "un",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "bar,",
+    "start": 4.12,
+    "end": 4.48
+   },
+   {
+    "text": "y",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "luego",
+    "start": 4.64,
+    "end": 4.96
+   },
+   {
+    "text": "te",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "lo",
+    "start": 5.16,
+    "end": 5.2
+   },
+   {
+    "text": "arrebata.",
+    "start": 5.24,
+    "end": 6.08
+   }
+  ]
+ },
+ {
+  "dur": 2.4,
+  "words": [
+   {
+    "text": "[cheerful]",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "Con",
+    "start": 0.14,
+    "end": 0.16
+   },
+   {
+    "text": "su",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "código,",
+    "start": 0.4,
+    "end": 0.96
+   },
+   {
+    "text": "su",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "cuenta",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "es",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "mía.",
+    "start": 1.8,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "dur": 3.28,
+  "words": [
+   {
+    "text": "[panicked]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¡Mi",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "celular!",
+    "start": 0.36,
+    "end": 1
+   },
+   {
+    "text": "¿Y",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "mis",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "fotos?",
+    "start": 1.52,
+    "end": 2.08
+   },
+   {
+    "text": "¿Y",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "mi",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "banco?",
+    "start": 2.6,
+    "end": 3.28
+   }
+  ]
+ },
+ {
+  "dur": 5.12,
+  "words": [
+   {
+    "text": "¡Para!",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "Si",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "ella",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "tiene",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "activado",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "un",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "ajuste",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "del",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "iPhone,",
+    "start": 2.64,
+    "end": 3.28
+   },
+   {
+    "text": "ese",
+    "start": 3.4,
+    "end": 3.52
+   },
+   {
+    "text": "código",
+    "start": 3.6,
+    "end": 4
+   },
+   {
+    "text": "ya",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "text": "no",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "basta.",
+    "start": 4.44,
+    "end": 5.12
+   }
+  ]
+ },
+ {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "[angry]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¿Me",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "text": "pide",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "text": "su",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "cara?",
+    "start": 0.88,
+    "end": 1.36
+   },
+   {
+    "text": "¿Y",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "esperar",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "una",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "hora?",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "text": "¡Ay,",
+    "start": 2.8,
+    "end": 3.2
+   },
+   {
+    "text": "no!",
+    "start": 3.28,
+    "end": 3.76
+   }
+  ]
+ },
+ {
+  "dur": 7.84,
+  "words": [
+   {
+    "text": "Es",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "Protección",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "del",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "dispositivo",
+    "start": 0.96,
+    "end": 1.6
+   },
+   {
+    "text": "en",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "caso",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "text": "de",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "robo:",
+    "start": 2.24,
+    "end": 2.88
+   },
+   {
+    "text": "Configuración,",
+    "start": 3.04,
+    "end": 4
+   },
+   {
+    "text": "Face",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "ID",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "y",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "código.",
+    "start": 5.04,
+    "end": 5.84
+   },
+   {
+    "text": "Actívala",
+    "start": 5.96,
+    "end": 6.56
+   },
+   {
+    "text": "y",
+    "start": 6.6,
+    "end": 6.64
+   },
+   {
+    "text": "elige",
+    "start": 6.84,
+    "end": 7.04
+   },
+   {
+    "text": "siempre.",
+    "start": 7.2,
+    "end": 7.84
+   }
+  ]
+ },
+ {
+  "dur": 4.72,
+  "words": [
+   {
+    "text": "Envíaselo",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "a",
+    "start": 0.587,
+    "end": 0.613
+   },
+   {
+    "text": "tu",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "familia",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "y",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "sígueme",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "para",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "aprender",
+    "start": 2.48,
+    "end": 2.88
+   },
+   {
+    "text": "tecnología",
+    "start": 2.96,
+    "end": 3.68
+   },
+   {
+    "text": "cada",
+    "start": 3.76,
+    "end": 4.08
+   },
+   {
+    "text": "día.",
+    "start": 4.16,
+    "end": 4.72
+   }
+  ]
+ }
+]
