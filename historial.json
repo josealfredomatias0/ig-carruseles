@@ -1837,5 +1837,48 @@
   "elevenlabs_flow_id": "HgguU1lYcIlPqdGG5V3E",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-25",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "curiosidades",
+  "formato_contenido": "top",
+  "tema": "TOP 3 trucos del teclado del celular: #3 tocar dos veces el espacio pone punto y espacio (iPhone y Gboard); #2 mover el cursor con la barra espaciadora (iPhone: mantener presionada hasta que el teclado se pone gris; Android/Gboard: deslizar a izquierda o derecha); #1 reemplazo de texto: guardas tu correo con un atajo de pocas letras y al escribirlo aparece completo (iPhone: Configuración > General > Teclado > Reemplazo de texto; Gboard: engranaje > Diccionario > Diccionario personal > idioma > +)",
+  "categoria": "trucos de celular",
+  "palabras_clave": [
+   "teclado",
+   "reemplazo de texto",
+   "atajos",
+   "cursor",
+   "barra espaciadora",
+   "Gboard",
+   "iPhone",
+   "diccionario personal"
+  ],
+  "datos_curiosos": [
+   "El iPhone ya trae un atajo de ejemplo: 'omw' escribe 'On my way!'",
+   "Gboard pone punto con doble espacio por defecto",
+   "Mantener presionada una letra muestra tildes y variantes"
+  ],
+  "fuentes": [
+   "https://support.apple.com/en-al/guide/iphone/use-text-replacements-iph6d01d862/16.0/ios",
+   "https://support.apple.com/en-jo/guide/iphone/type-with-the-onscreen-keyboard-iph3c50f96e/16.0/ios",
+   "https://support.google.com/gboard/answer/2842292",
+   "https://www.computerworld.com/article/1663400/gboard-android-typing-shortcuts.html",
+   "https://www.tomsguide.com/phones/android-phones/this-hidden-android-feature-can-turbocharge-autocorrect-and-stop-all-your-ducking-mistakes"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "chica (prima)",
+   "primo"
+  ],
+  "gancho": "Ella escribió su correo entero tocando solo tres letras.",
+  "variante_gancho": "Él tarda un minuto por mensaje. Ella, tres segundos.",
+  "respuesta_pct": 73,
+  "elevenlabs_flow_id": "QXTEuMTGMRWFcKy86zhr",
+  "metricool_post_id": "486040177",
+  "formato": "reel"
  }
 ]
