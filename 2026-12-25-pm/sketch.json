@@ -1,0 +1,149 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Ella escribió su correo entero tocando solo tres letras.",
+   "layout": "duo",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "proud",
+   "char2": "primo",
+   "bg2": "sala",
+   "mood2": "shock",
+   "titulo": [
+    "¿CÓMO ESCRIBE",
+    "TAN RÁPIDO?"
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[curious] ¿Cómo? ¡Yo tardo un minuto en cada mensaje!",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Cómo? ¿Tres letras?",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que ella le enseñó tres trucos. El tres: toca dos veces el espacio y el punto sale solo.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "#3 Doble espacio",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Doble toque",
+     "texto": "Espacio + espacio = punto y espacio",
+     "icono": "reloj",
+     "nota": "iPhone y Gboard",
+     "at": "toca"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "El dos: en iPhone mantén presionado el espacio; en Android, deslízalo. Y mueves el cursor sin pelear con el dedo.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "#2 Mover el cursor",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Barra espaciadora",
+     "items": [
+      "iPhone: mantén pulsado",
+      "Android: desliza",
+      "El cursor te sigue"
+     ],
+     "ats": [
+      "iphone",
+      "android",
+      "cursor"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[panicked] ¡Ya, ya! Pero, ¿y lo del correo con tres letras?",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "angry",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Y lo del correo?",
+     "at": "correo"
+    }
+   ]
+  },
+  {
+   "who": "chica",
+   "say": "[cheerful] Ay, primo. Yo no escribo: yo invoco.",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Prima",
+     "texto": "Yo no escribo: yo invoco",
+     "lado": "der",
+     "at": "escribo"
+    }
+   ],
+   "alto": "¡ATENTO!"
+  },
+  {
+   "who": "narrador",
+   "say": "El uno: el reemplazo de texto. Guardas tu correo con un atajo y, al escribirlo, sale completo.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "#1 Reemplazo de texto",
+   "cards": [
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "iPhone",
+      "texto": "Configuración > General > Teclado > Reemplazo de texto"
+     },
+     "b": {
+      "titulo": "Android (Gboard)",
+      "texto": "Engranaje del teclado > Diccionario > Diccionario personal"
+     },
+     "at": "reemplazo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Guárdalo y sígueme para aprender tecnología cada día.",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "GUÁRDALO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Primo",
+     "at": 0.1,
+     "at2": "sigueme"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json",
+ "velocidad": 1.12
+}

@@ -1,0 +1,547 @@
+[
+ {
+  "dur": 4,
+  "words": [
+   {
+    "text": "Ella",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "escribió",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "su",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "correo",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "text": "entero",
+    "start": 1.48,
+    "end": 1.76
+   },
+   {
+    "text": "tocando",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "text": "solo",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "tres",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "letras.",
+    "start": 3.2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "dur": 3.04,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.053
+   },
+   {
+    "text": "¿Cómo?",
+    "start": 0.067,
+    "end": 0.68
+   },
+   {
+    "text": "¡Yo",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "tardo",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "un",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "minuto",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "en",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "cada",
+    "start": 2.053,
+    "end": 2.16
+   },
+   {
+    "text": "mensaje!",
+    "start": 2.24,
+    "end": 3.04
+   }
+  ]
+ },
+ {
+  "dur": 7.04,
+  "words": [
+   {
+    "text": "Así",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "que",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "ella",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "text": "le",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "text": "enseñó",
+    "start": 0.96,
+    "end": 1.44
+   },
+   {
+    "text": "tres",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "trucos.",
+    "start": 1.76,
+    "end": 2.44
+   },
+   {
+    "text": "El",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "tres:",
+    "start": 2.8,
+    "end": 3.6
+   },
+   {
+    "text": "toca",
+    "start": 3.64,
+    "end": 3.92
+   },
+   {
+    "text": "dos",
+    "start": 4,
+    "end": 4.24
+   },
+   {
+    "text": "veces",
+    "start": 4.32,
+    "end": 4.56
+   },
+   {
+    "text": "el",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "espacio",
+    "start": 4.84,
+    "end": 5.36
+   },
+   {
+    "text": "y",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "text": "el",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "text": "punto",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "sale",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "text": "solo.",
+    "start": 6.48,
+    "end": 7.04
+   }
+  ]
+ },
+ {
+  "dur": 8.24,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "dos:",
+    "start": 0.24,
+    "end": 0.96
+   },
+   {
+    "text": "en",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "iPhone",
+    "start": 1.2,
+    "end": 1.6
+   },
+   {
+    "text": "mantén",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "presionado",
+    "start": 2.16,
+    "end": 2.56
+   },
+   {
+    "text": "el",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "espacio;",
+    "start": 2.72,
+    "end": 3.6
+   },
+   {
+    "text": "en",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "Android,",
+    "start": 3.84,
+    "end": 4.4
+   },
+   {
+    "text": "deslízalo.",
+    "start": 4.48,
+    "end": 5.52
+   },
+   {
+    "text": "Y",
+    "start": 5.56,
+    "end": 5.6
+   },
+   {
+    "text": "mueves",
+    "start": 5.68,
+    "end": 6
+   },
+   {
+    "text": "el",
+    "start": 6.04,
+    "end": 6.08
+   },
+   {
+    "text": "cursor",
+    "start": 6.16,
+    "end": 6.64
+   },
+   {
+    "text": "sin",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "pelear",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "text": "con",
+    "start": 7.44,
+    "end": 7.52
+   },
+   {
+    "text": "el",
+    "start": 7.56,
+    "end": 7.6
+   },
+   {
+    "text": "dedo.",
+    "start": 7.68,
+    "end": 8.24
+   }
+  ]
+ },
+ {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "[panicked]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¡Ya,",
+    "start": 0.08,
+    "end": 0.48
+   },
+   {
+    "text": "ya!",
+    "start": 0.56,
+    "end": 1.12
+   },
+   {
+    "text": "Pero,",
+    "start": 1.36,
+    "end": 1.8
+   },
+   {
+    "text": "¿y",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "lo",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "del",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "correo",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "con",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "tres",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "letras?",
+    "start": 3.04,
+    "end": 3.76
+   }
+  ]
+ },
+ {
+  "dur": 4.32,
+  "words": [
+   {
+    "text": "[cheerful]",
+    "start": 0,
+    "end": 0.137
+   },
+   {
+    "text": "Ay,",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "primo.",
+    "start": 0.64,
+    "end": 1.44
+   },
+   {
+    "text": "Yo",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "no",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "escribo:",
+    "start": 1.84,
+    "end": 2.72
+   },
+   {
+    "text": "yo",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "invoco.",
+    "start": 3.28,
+    "end": 4.32
+   }
+  ]
+ },
+ {
+  "dur": 7.12,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "uno:",
+    "start": 0.24,
+    "end": 0.88
+   },
+   {
+    "text": "el",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "reemplazo",
+    "start": 1.04,
+    "end": 1.6
+   },
+   {
+    "text": "de",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "texto.",
+    "start": 1.84,
+    "end": 2.32
+   },
+   {
+    "text": "Guardas",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "tu",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "correo",
+    "start": 3.48,
+    "end": 3.68
+   },
+   {
+    "text": "con",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "un",
+    "start": 3.88,
+    "end": 3.92
+   },
+   {
+    "text": "atajo",
+    "start": 4,
+    "end": 4.48
+   },
+   {
+    "text": "y,",
+    "start": 4.64,
+    "end": 4.96
+   },
+   {
+    "text": "al",
+    "start": 5,
+    "end": 5.04
+   },
+   {
+    "text": "escribirlo,",
+    "start": 5.12,
+    "end": 6
+   },
+   {
+    "text": "sale",
+    "start": 6.12,
+    "end": 6.24
+   },
+   {
+    "text": "completo.",
+    "start": 6.32,
+    "end": 7.12
+   }
+  ]
+ },
+ {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "Guárdalo",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "y",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "sígueme",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "para",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "text": "aprender",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "tecnología",
+    "start": 2,
+    "end": 2.72
+   },
+   {
+    "text": "cada",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "día.",
+    "start": 3.2,
+    "end": 3.76
+   }
+  ]
+ }
+]

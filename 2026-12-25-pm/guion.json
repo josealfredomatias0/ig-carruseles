@@ -1,0 +1,59 @@
+{
+ "pregunta": "¿Cómo escribió su correo entero tocando solo tres letras?",
+ "respuesta": "Con el reemplazo de texto: un atajo que se convierte en tu correo.",
+ "spoilers": [
+  "reemplazo",
+  "atajo",
+  "diccionario"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Ella escribió su correo entero tocando solo tres letras.",
+   "pantalla": "Prima escribe 3 letras y sale su correo; primo boquiabierto",
+   "seg": 3.7
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¿Cómo? ¡Yo tardo un minuto en cada mensaje!",
+   "pantalla": "Primo sorprendido con su celular",
+   "seg": 2.84
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que ella le enseñó tres trucos. El tres: toca dos veces el espacio y el punto sale solo.",
+   "pantalla": "Tarjeta #3: doble toque en espacio = punto",
+   "seg": 6.42
+  },
+  {
+   "rol": "giro",
+   "voz": "El dos: en iPhone mantén presionado el espacio; en Android, deslízalo. Y mueves el cursor sin pelear con el dedo.",
+   "pantalla": "Tarjeta #2: mantener o deslizar el espacio mueve el cursor",
+   "seg": 7.49
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Ya, ya! Pero, ¿y lo del correo con tres letras?",
+   "pantalla": "Primo molesto insiste: ¿y lo del correo?",
+   "seg": 3.64
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Ay, primo. Yo no escribo: yo invoco.",
+   "pantalla": "Prima presumida; se congela: ¡ATENTO!",
+   "seg": 3.99
+  },
+  {
+   "rol": "respuesta",
+   "voz": "El uno: el reemplazo de texto. Guardas tu correo con un atajo y, al escribirlo, sale completo.",
+   "pantalla": "Tarjeta #1 con las rutas de iPhone y Android",
+   "seg": 6.49
+  },
+  {
+   "rol": "cierre",
+   "voz": "Guárdalo y sígueme para aprender tecnología cada día.",
+   "pantalla": "Prima sonríe; botón Enviar a Primo",
+   "seg": 3.99
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "escena": 0,
+  "node_id": "KgvhpXmkgV9MpOG730Bo",
+  "generation_id": "wn67bRGWrpXyQxCzeoNq",
+  "credits": 28.000000000000004,
+  "dur": 4
+ },
+ {
+  "escena": 1,
+  "node_id": "PlivABVF4ldtu9VDB0m4",
+  "generation_id": "m6wdHjLm81PoPIYRygp8",
+  "credits": 26.5,
+  "dur": 3.04
+ },
+ {
+  "escena": 2,
+  "node_id": "ATnXDx23O1ysPEpMEibE",
+  "generation_id": "4LtkFrOUoJNfl85iDMkl",
+  "credits": 46,
+  "dur": 7.04
+ },
+ {
+  "escena": 3,
+  "node_id": "58W9VGzZQM3gSO9DnReF",
+  "generation_id": "YB2rQcaWL1qToDvEdken",
+  "credits": 56.50000000000001,
+  "dur": 8.24
+ },
+ {
+  "escena": 4,
+  "node_id": "1QoDocjoKbe9CYGZNs90",
+  "generation_id": "ui3iAwICfAufvIgo0JbF",
+  "credits": 29.5,
+  "dur": 3.76
+ },
+ {
+  "escena": 5,
+  "node_id": "6gfaiwkSgff6LY7q1VDe",
+  "generation_id": "TmMVDYHBy2lcddIOUGny",
+  "credits": 23.5,
+  "dur": 4.32
+ },
+ {
+  "escena": 6,
+  "node_id": "fE9QLnK7ElyIvZWcQIEs",
+  "generation_id": "e9mTQeLENMCeN10ZCI7g",
+  "credits": 47,
+  "dur": 7.12
+ },
+ {
+  "escena": 7,
+  "node_id": "Jhlz6TaFd0dT1qZosTnU",
+  "generation_id": "AdLVM0O4d0Jrv6VPnOTw",
+  "credits": 26.5,
+  "dur": 3.76
+ }
+]
