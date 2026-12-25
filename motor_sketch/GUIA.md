@@ -23,7 +23,7 @@ Cada escena = una sola voz:
 - `alto`: "¡PARA!" congela la escena en rojo con señal de alto (máx. 9 letras, 1 tarjeta corta). Una vez por reel.
 - `cards`: tarjetas. En `solo` 1, o 2 burbujas; en `limpio` 1-3.
 
-Personajes: estafador (capucha), tia, primo, chica, tecnico (gorra), jefe (traje), periodista, abuelo, robot (la IA).
+Personajes: estafador (capucha), tia, primo, chica, tecnico (gorra), jefe (traje), periodista, abuelo, chico (lentes, camiseta morada), robot (la IA).
 Fondos: cuarto (monitores), sala, calle, oficina, noticias, verde, azul, rojo.
 Ánimos: evil, nice, shock, sad, proud, angry, serio.
 

@@ -1,0 +1,152 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Esos lentes normales podrían estar grabándote ahora mismo.",
+   "layout": "duo",
+   "char": "chico",
+   "bg": "calle",
+   "mood": "evil",
+   "char2": "chica",
+   "bg2": "calle",
+   "mood2": "nice",
+   "titulo": [
+    "¿TE GRABAN",
+    "SUS LENTES?"
+   ],
+   "pausa": -0.13
+  },
+  {
+   "who": "chico",
+   "say": "[whispers] Tranquila, nadie nota que estoy grabando.",
+   "char": "chico",
+   "bg": "calle",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "El de los lentes",
+     "texto": "Nadie lo nota...",
+     "at": "nadie"
+    }
+   ]
+  },
+  {
+   "who": "periodista",
+   "say": "Pero en Ámsterdam, un tribunal prohibió vender los lentes con cámara de Meta.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Países Bajos",
+     "texto": "Venta de los lentes de Meta: prohibida",
+     "icono": "balanza",
+     "at": "prohibio"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¿El motivo? Esa lucecita que avisa no es suficiente.",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "shock",
+   "tag": "LA LUCECITA",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "La luz de grabación",
+     "texto": "No basta para avisar a los demás",
+     "icono": "ojo",
+     "at": "lucecita"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Alto! Si Meta no cumple, pagará cien mil euros diarios.",
+   "char": "jefe",
+   "bg": "oficina",
+   "mood": "shock",
+   "alto": "¡ALTO!",
+   "tag": "LA MULTA",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Multa si no cumple",
+     "texto": "100,000 € al día",
+     "icono": "dinero",
+     "at": "cien"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Meta apelará. Así que si ves lentes así, pregunta si te graban.",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "serio",
+   "tag": "QUÉ HACER",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Qué hacer",
+     "numerada": true,
+     "items": [
+      "Pregunta si te graban",
+      "Pide que no lo hagan"
+     ],
+     "ats": [
+      "pregunta",
+      "graban"
+     ],
+     "at": "asi"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: el peligro es real, aunque solo los prohíben allá.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "REAL",
+     "at": "real"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Solo en Países Bajos",
+     "texto": "Meta apelará la decisión",
+     "icono": "mundo",
+     "at": "aunque"
+    }
+   ]
+  },
+  {
+   "who": "chica",
+   "say": "¿Tú dejarías que te graben sin saberlo?",
+   "char": "chica",
+   "bg": "calle",
+   "mood": "serio",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tu pana",
+     "at": 0.1,
+     "at2": "saberlo"
+    }
+   ]
+  }
+ ],
+ "velocidad": 1.12
+}

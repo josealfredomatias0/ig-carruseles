@@ -1,0 +1,58 @@
+{
+ "pregunta": "¿Te pueden grabar sin que lo sepas con unos lentes con cámara? ¿Peligro real o exagerado?",
+ "spoilers": [
+  "real",
+  "exagerado",
+  "el peligro es"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Esos lentes normales podrían estar grabándote ahora mismo.",
+   "pantalla": "Pantalla dividida: chico con lentes sonríe en la calle / chica tranquila; título ¿TE GRABAN SUS LENTES?",
+   "seg": 3.643
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Tranquila, nadie nota que estoy grabando.",
+   "pantalla": "DRAMATIZACIÓN: el chico de lentes susurra; burbuja 'Nadie lo nota...'",
+   "seg": 2.773
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero en Ámsterdam, un tribunal prohibió vender los lentes con cámara de Meta.",
+   "pantalla": "Periodista; tarjeta: Países Bajos, venta de los lentes de Meta prohibida",
+   "seg": 4.416
+  },
+  {
+   "rol": "giro",
+   "voz": "¿El motivo? Esa lucecita que avisa no es suficiente.",
+   "pantalla": "La chica se asusta; tarjeta con ojo: la luz de grabación no basta para avisar",
+   "seg": 3.851
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Alto! Si Meta no cumple, pagará cien mil euros diarios.",
+   "pantalla": "¡ALTO! en rojo; tarjeta: multa de 100,000 € al día",
+   "seg": 4.344
+  },
+  {
+   "rol": "giro",
+   "voz": "Meta apelará. Así que si ves lentes así, pregunta si te graban.",
+   "pantalla": "La chica seria; lista: 1 pregunta si te graban, 2 pide que no lo hagan",
+   "seg": 4.773
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: el peligro es real, aunque solo los prohíben allá.",
+   "pantalla": "Sello grande del veredicto; tarjeta: solo en Países Bajos, Meta apelará",
+   "seg": 4.558
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Tú dejarías que te graben sin saberlo?",
+   "pantalla": "La chica pregunta sí o no; botón Enviar a Tu pana",
+   "seg": 2.742
+  }
+ ]
+}

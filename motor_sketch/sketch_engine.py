@@ -6,7 +6,7 @@ Escribe SALIDA_timing.json con starts_ms, velocidad y duracion."""
 import sys, os, json, re, shutil, subprocess, unicodedata, wave, glob, html
 import numpy as np
 AQUI = os.path.dirname(os.path.abspath(__file__))
-PERS = 'estafador tia robot primo chica tecnico jefe periodista abuelo'.split()
+PERS = 'estafador tia robot primo chica tecnico jefe periodista abuelo chico'.split()
 FONDOS = 'cuarto sala calle oficina noticias verde azul rojo'.split()
 TIPOS = 'burbuja aviso cifra lista interruptor pin gigante sello lados enviar'.split()
 MOODS = 'evil nice shock sad proud angry serio'.split()

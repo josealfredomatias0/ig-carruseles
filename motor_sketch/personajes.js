@@ -63,6 +63,7 @@ chica:gente({piel:['#e0a97f','#bd7d52'],pelo:'#3a1d14',ropa:['#22b8a6','#0d6f68'
 tecnico:gente({piel:['#b97a4e','#8f5733'],pelo:'#1d1411',ropa:['#3d8bdb','#1c4f8c'],corte:'gorra',traje:'chaleco'}),
 jefe:gente({piel:['#efc4a0','#cf9a72'],pelo:'#8b8c96',ropa:['#3a4263','#1a1f36'],corte:'canas',traje:'traje',lentes:1,nariz:'#a86d49'}),
 periodista:gente({piel:['#a96a42','#7f4a2b'],pelo:'#17100e',ropa:['#e0475b','#8f1d33'],corte:'largo',traje:'traje',corbata:'#fff',aretes:1,labio:'#c0354e',nariz:'#5f351d'}),
+chico:gente({piel:['#8f5a36','#6c4225'],pelo:'#120c0a',ropa:['#7a5cff','#4a33b8'],corte:'corto',lentes:1,nariz:'#4f2c17'}),
 abuelo:gente({piel:['#d9a27c','#b0744c'],pelo:'#dcdce2',ropa:['#7a9a4a','#45602a'],corte:'canas',barba:1})};
 const EDIF=(c,y,l)=>Array.from({length:9},(_,k)=>{const h=200+((k*137+y)%300);return `<rect x="${k*128-20}" y="${y-h}" width="122" height="${h+400}" fill="${c}"/>`+Array.from({length:12},(_,j)=>((j*7+k*3)%5<3)?`<rect x="${k*128+(j%3)*34}" y="${y-h+30+(j/3|0)*56}" width="20" height="30" rx="4" fill="${l}"/>`:'').join('')}).join('');
 const svgbg=c=>`<div class="bg"><svg viewBox="0 0 1080 1920">${c}</svg></div>`,liso=(a,b)=>()=>`<div class="bg" style="background:radial-gradient(circle at 50% 40%,${a},${b})"></div>`;
