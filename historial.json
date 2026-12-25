@@ -1795,5 +1795,47 @@
   "elevenlabs_flow_id": "XTQNLC0z1wHkkjBLCj4o",
   "metricool_post_id": "484829609",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-25",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "¿Te pueden grabar sin que lo sepas con unos lentes con cámara? ¿Peligro real o exagerado? Un tribunal de Ámsterdam prohíbe vender los lentes de Meta en Países Bajos",
+  "veredicto": "REAL (el tribunal vio creíble que se usan para grabar a otros sin que lo noten y que la luz de grabación no basta), aunque la prohibición es solo en Países Bajos y Meta apelará",
+  "tema": "Tribunal de Ámsterdam (jueves 24 dic. 2026) ordena a Meta dejar de vender de inmediato sus lentes inteligentes con cámara en Países Bajos; demanda de Consumentenbond, Offlimits y The Firewall; multa de 100,000 euros al día desde el 18 de enero, máximo 10 millones; también le prohíbe procesar o usar grabaciones de residentes en Países Bajos para entrenar IA; motivos: diseño discreto, luz de grabación poco fiable, 'cualquier par de lentes normales podría ser de Meta'; Meta 'en desacuerdo de fondo' y apelará; consejo: preguntar si te graban, pedir que no, avisar si tú los usas",
+  "categoria": "privacidad",
+  "palabras_clave": [
+   "lentes inteligentes",
+   "Meta",
+   "grabar sin permiso",
+   "privacidad",
+   "Países Bajos",
+   "tribunal"
+  ],
+  "datos_curiosos": [
+   "La tienda Hans Anders ya había dejado de venderlos antes del fallo (AP)",
+   "El tribunal dijo que la gente ya no puede ser ella misma sin inhibición si cualquier par de lentes puede grabar"
+  ],
+  "fuentes": [
+   "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+   "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+   "https://www.consumentenbond.nl/nieuws/2026/consumentenbond-eist-dat-meta-camerabril-aanpast"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "chico (nuevo)",
+   "periodista",
+   "chica",
+   "jefe"
+  ],
+  "gancho": "Esos lentes normales podrían estar grabándote ahora mismo.",
+  "variante_gancho": "Ese chico no te está mirando: te está grabando.",
+  "respuesta_pct": 77,
+  "elevenlabs_flow_id": "HgguU1lYcIlPqdGG5V3E",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
