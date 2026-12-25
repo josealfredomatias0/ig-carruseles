@@ -1,0 +1,50 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Tienes un negocio y eres mujer? Hay 25,000 euros en juego.", "¿Tienes un negocio, y eres mujer? Hay veinticinco mil euros en juego."]],
+   "elements": [
+    {"type":"text","text":"Mujer emprendedora","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"text","text":"FONDOS","size":180,"weight":"bold","color":"d","at":0.6},
+    {"type":"text","text":"para tu negocio","size":72,"weight":"bold","color":"white","at":1.2}
+   ]},
+  {"say": [["Es el Premio Mujeres Emprendedoras 2027, de la Fundación Bayer.", "Es el Premio Mujeres Emprendedoras, dos mil veintisiete, de la Fundación Báyer."]],
+   "elements": [
+    {"type":"text","text":"Premio Mujeres Emprendedoras","size":92,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"2027","size":220,"color":"a","at":1.4},
+    {"type":"text","text":"Fundación Bayer","size":72,"weight":"bold","color":"yellow","at":2.6}
+   ]},
+  {"say": [["Son 25,000 euros para cada una de las 15 ganadoras,", "Son veinticinco mil euros para cada una de las quince ganadoras,"],
+           ["seis meses de aceleradora y un viaje cubierto a Berlín.", "seis meses de aceleradora, y un viaje cubierto a Berlín."]],
+   "elements": [
+    {"type":"big","text":"€25,000","size":210,"color":"d","at":0.2},
+    {"type":"text","text":"para cada una de las 15 ganadoras","size":62,"weight":"bold","color":"white","at":1.6},
+    {"type":"gap","h":30},
+    {"type":"text","text":"6 meses de aceleradora","size":70,"weight":"bold","color":"a","at":"s1"},
+    {"type":"text","text":"Viaje a Berlín cubierto","size":70,"weight":"bold","color":"yellow","at":"s1+1.5"}
+   ]},
+  {"say": [["Es para fundadoras o líderes de América Latina,", "Es para fundadoras o líderes, de América Latina,"],
+           ["con un negocio de salud o alimentación que ya esté operando.", "con un negocio de salud o alimentación, que ya esté operando."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Fundadora, cofundadora o líder","Salud o seguridad alimentaria","Negocio ya en marcha, no solo idea","Constituido hasta el 1 dic. 2025"],"size":54,"step":1.4,"at":0.6}
+   ]},
+  {"say": [["Tienes hasta el 25 de enero de 2027. No lo dejes para última hora.", "Tienes hasta el veinticinco de enero, de dos mil veintisiete. No lo dejes para última hora."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":80,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"25 ENE","size":230,"color":"b","at":0.6},
+    {"type":"text","text":"2027 · 6:59 p.m. hora RD","size":62,"weight":"bold","color":"yellow","at":1.8}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
