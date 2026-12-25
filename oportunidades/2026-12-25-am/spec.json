@@ -1,0 +1,62 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Quieres montar tu negocio? Aprende cómo, sin pagar un peso.", "¿Quieres montar tu negocio? Aprende cómo, sin pagar un peso."]],
+   "elements": [
+    {"type":"text","text":"¿Quieres montar tu negocio?","size":88,"weight":"bold","color":"yellow","at":0},
+    {"type":"text","text":"CURSOS","size":170,"weight":"bold","color":"white","at":1.2},
+    {"type":"big","text":"GRATIS","size":230,"color":"d","at":2.0}
+   ]},
+  {"say": [["La plataforma se llama HP LIFE.", "La plataforma se llama, hache pe laif."],
+           ["Es un programa de la Fundación HP, en línea.", "Es un programa de la Fundación hache pe, en línea."]],
+   "elements": [
+    {"type":"big","text":"HP LIFE","size":210,"color":"a","at":0.8},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Programa de la Fundación HP","size":66,"weight":"bold","color":"white","at":"s1"},
+    {"type":"text","text":"100% en línea","size":72,"weight":"bold","color":"yellow","at":"s1+1.6"}
+   ]},
+  {"say": [["Tiene más de 30 cursos,", "Tiene más de treinta cursos,"],
+           ["y cada uno lo haces a tu propio ritmo.", "y cada uno, lo haces a tu propio ritmo."],
+           ["Al completarlo, descargas tu certificado.", "Al completarlo, descargas tu certificado."]],
+   "elements": [
+    {"type":"big","text":"30+","size":240,"color":"yellow","at":0.6},
+    {"type":"text","text":"cursos","size":96,"weight":"bold","color":"white","at":1.1},
+    {"type":"text","text":"A tu propio ritmo","size":70,"weight":"bold","color":"a","at":"s1"},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Con certificado","size":96,"weight":"bold","color":"d","at":"s2"}
+   ]},
+  {"say": [["En español hay cursos para empezar un pequeño negocio, encontrar financiamiento,", "En español, hay cursos para empezar un pequeño negocio, encontrar financiamiento,"],
+           ["vender por redes sociales y presentar mejor tus ideas.", "vender por redes sociales, y presentar mejor tus ideas."]],
+   "elements": [
+    {"type":"text","text":"Cursos en español","size":88,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Empezar un pequeño negocio","Encontrar financiamiento","Marketing en redes sociales","Presentaciones efectivas"],"size":58,"step":1.6,"at":1.3}
+   ]},
+  {"say": [["Para entrar, solo creas tu cuenta y eliges un curso.", "Para entrar, solo creas tu cuenta, y eliges un curso."],
+           ["También hay una aplicación para estudiar sin conexión.", "También hay una aplicación, para estudiar sin conexión."]],
+   "elements": [
+    {"type":"text","text":"¿Cómo entrar?","size":92,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Crea tu cuenta gratis","Elige tu curso"],"size":66,"step":1.3,"at":0.8},
+    {"type":"gap","h":20},
+    {"type":"text","text":"App para estudiar sin conexión","size":62,"weight":"bold","color":"a","at":"s1"}
+   ]},
+  {"say": [["No tiene fecha límite publicada: puedes empezar hoy mismo.", "No tiene fecha límite publicada. Puedes empezar hoy mismo."]],
+   "elements": [
+    {"type":"text","text":"CONVOCATORIA","size":110,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"ABIERTA","size":210,"color":"d","at":0.6},
+    {"type":"text","text":"Empieza hoy mismo","size":72,"weight":"bold","color":"yellow","at":2.0}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
