@@ -1,0 +1,53 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Una pasantía en Japón con el pasaje pagado? Existe.", "¿Una pasantía en Japón, con el pasaje pagado? Existe."]],
+   "elements": [
+    {"type":"text","text":"PASANTÍA","size":150,"weight":"bold","color":"d","at":0},
+    {"type":"text","text":"en Japón","size":120,"weight":"bold","color":"white","at":0.7},
+    {"type":"text","text":"con el pasaje pagado","size":76,"weight":"bold","color":"yellow","at":1.5}
+   ]},
+  {"say": [["Es la pasantía de investigación del OIST, el instituto de ciencia y tecnología de Okinawa.", "Es la pasantía de investigación del óist, el instituto de ciencia y tecnología de Okinágua."]],
+   "elements": [
+    {"type":"big","text":"OIST","size":240,"color":"a","at":0.3},
+    {"type":"text","text":"Pasantía de investigación","size":74,"weight":"bold","color":"white","at":1.2},
+    {"type":"text","text":"Okinawa, Japón","size":70,"weight":"bold","color":"yellow","at":2.6}
+   ]},
+  {"say": [["Dura de cuatro a seis meses. Cubre pasaje de ida y vuelta, alojamiento amueblado", "Dura de cuatro a seis meses. Cubre pasaje de ida y vuelta, alojamiento amueblado,"],
+           ["y 2,400 yenes por cada día laborable.", "y dos mil cuatrocientos yenes por cada día laborable."]],
+   "elements": [
+    {"type":"text","text":"De 4 a 6 meses","size":88,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Pasaje de ida y vuelta","Alojamiento amueblado"],"size":62,"step":1.3,"at":1.9},
+    {"type":"gap","h":30},
+    {"type":"big","text":"¥2,400","size":220,"color":"d","at":"s1"},
+    {"type":"text","text":"por día laborable","size":64,"weight":"bold","color":"white","at":"s1+1.2"}
+   ]},
+  {"say": [["Es para estudiantes de los últimos dos años de licenciatura, de maestría o ya graduados.", "Es para estudiantes de los últimos dos años de licenciatura, de maestría, o ya graduados."],
+           ["Ojo: aplicar cuesta 5,000 yenes.", "Ojo: aplicar cuesta cinco mil yenes."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Últimos 2 años de licenciatura","Estudiantes de maestría","Graduados de grado o maestría"],"size":56,"step":1.4,"at":0.6},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Cuota para aplicar: ¥5,000","size":62,"weight":"bold","color":"b","at":"s1"}
+   ]},
+  {"say": [["Tienes hasta el 15 de abril de 2027. Ve preparando tu carta de recomendación.", "Tienes hasta el quince de abril, de dos mil veintisiete. Ve preparando tu carta de recomendación."]],
+   "elements": [
+    {"type":"text","text":"Fecha límite","size":80,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"15 ABR","size":230,"color":"b","at":0.6},
+    {"type":"text","text":"2027 · 10:59 a.m. hora RD","size":62,"weight":"bold","color":"yellow","at":1.8}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
