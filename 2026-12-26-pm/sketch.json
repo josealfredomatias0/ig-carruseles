@@ -1,0 +1,169 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Pagó el parqueo con un QR y le robaron.",
+   "layout": "duo",
+   "char": "tia",
+   "bg": "calle",
+   "mood": "shock",
+   "char2": "estafador",
+   "bg2": "cuarto",
+   "mood2": "evil",
+   "titulo": [
+    "PAGÓ CON QR",
+    "Y LE ROBARON"
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[panicked] ¡Pero si el código estaba en el parquímetro! ¡Era el oficial!",
+   "char": "tia",
+   "bg": "calle",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "¡Era el oficial!",
+     "at": "oficial"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que el técnico revisó la página. Se veía igualita a la del parqueo, con logo y todo.",
+   "layout": "celular",
+   "tag": "DRAMATIZACIÓN",
+   "paginas": [
+    {
+     "titulo": "Cámara",
+     "filas": [
+      "Código QR detectado",
+      "Abrir enlace",
+      "Cancelar"
+     ],
+     "toca": 1
+    },
+    {
+     "titulo": "Paga tu parqueo",
+     "filas": [
+      "Placa del carro",
+      "Tiempo: 2 horas",
+      "Pagar con tarjeta"
+     ],
+     "toca": 2,
+     "at": "igualita"
+    },
+    {
+     "titulo": "Pago aprobado",
+     "texto": "Tu tarjeta quedó guardada",
+     "pin": false,
+     "final": true,
+     "at": "logo"
+    }
+   ]
+  },
+  {
+   "who": "tecnico",
+   "say": "[curious] Mira la dirección: una letra cambiada. Paga siempre desde la app oficial.",
+   "char": "tecnico",
+   "bg": "calle",
+   "mood": "serio",
+   "tag": "PROTÉGETE",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Mira la dirección",
+     "texto": "parqueofacil.com ≠ parqeuofacil.com",
+     "nota": "Una letra cambiada",
+     "icono": "ojo",
+     "at": "direccion"
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[worried] ¿Y cómo hackearon un parquímetro de la ciudad?",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Hackearon el parquímetro?",
+     "at": "hackearon"
+    }
+   ]
+  },
+  {
+   "who": "tecnico",
+   "say": "[cheerful] Nadie hackeó nada. Tía, pásale el dedo al código.",
+   "char": "tecnico",
+   "bg": "calle",
+   "mood": "proud",
+   "tag": "DRAMATIZACIÓN",
+   "alto": "¡PARA!",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Técnico",
+     "texto": "Pásale el dedo al código",
+     "lado": "der",
+     "at": "dedo"
+    }
+   ],
+   "pausa": 0.8
+  },
+  {
+   "who": "narrador",
+   "say": "Era una pegatina falsa, pegada encima del QR verdadero. El FBI y la FTC lo advierten: tócalo antes de escanear.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "LA TRAMPA",
+   "cards": [
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Verdadero",
+      "texto": "Impreso en el parquímetro"
+     },
+     "b": {
+      "titulo": "Falso",
+      "texto": "Pegatina pegada encima"
+     },
+     "at": "pegatina"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Antes de escanear",
+     "texto": "Tócalo: ¿hay algo pegado encima?",
+     "icono": "alerta",
+     "nota": "Aviso del FBI y la FTC",
+     "at": "tocalo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a tu familia y sígueme para aprender tecnología cada día.",
+   "char": "tia",
+   "bg": "calle",
+   "mood": "proud",
+   "tag": "COMPÁRTELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tía",
+     "at": 0.1,
+     "at2": "sigueme"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

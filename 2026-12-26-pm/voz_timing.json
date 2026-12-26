@@ -1,0 +1,552 @@
+[
+ {
+  "dur": 2.96,
+  "words": [
+   {
+    "text": "Pagó",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "el",
+    "start": 0.32,
+    "end": 0.36
+   },
+   {
+    "text": "parqueo",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "con",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "un",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "QR",
+    "start": 1.2,
+    "end": 1.68
+   },
+   {
+    "text": "y",
+    "start": 1.92,
+    "end": 1.96
+   },
+   {
+    "text": "le",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "robaron.",
+    "start": 2.16,
+    "end": 2.96
+   }
+  ]
+ },
+ {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "[panicked]",
+    "start": 0,
+    "end": 0.057
+   },
+   {
+    "text": "¡Pero",
+    "start": 0.069,
+    "end": 0.24
+   },
+   {
+    "text": "si",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "el",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "código",
+    "start": 0.6,
+    "end": 0.88
+   },
+   {
+    "text": "estaba",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "en",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "el",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "parquímetro!",
+    "start": 1.52,
+    "end": 2.48
+   },
+   {
+    "text": "¡Era",
+    "start": 2.507,
+    "end": 2.64
+   },
+   {
+    "text": "el",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "oficial!",
+    "start": 2.8,
+    "end": 3.76
+   }
+  ]
+ },
+ {
+  "dur": 6.56,
+  "words": [
+   {
+    "text": "Así",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "que",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "el",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "técnico",
+    "start": 0.8,
+    "end": 1.2
+   },
+   {
+    "text": "revisó",
+    "start": 1.28,
+    "end": 1.64
+   },
+   {
+    "text": "la",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "página.",
+    "start": 1.84,
+    "end": 2.44
+   },
+   {
+    "text": "Se",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "veía",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "igualita",
+    "start": 3.28,
+    "end": 4
+   },
+   {
+    "text": "a",
+    "start": 4.04,
+    "end": 4.08
+   },
+   {
+    "text": "la",
+    "start": 4.12,
+    "end": 4.16
+   },
+   {
+    "text": "del",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "parqueo,",
+    "start": 4.4,
+    "end": 5.12
+   },
+   {
+    "text": "con",
+    "start": 5.24,
+    "end": 5.36
+   },
+   {
+    "text": "logo",
+    "start": 5.44,
+    "end": 5.76
+   },
+   {
+    "text": "y",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "todo.",
+    "start": 6.08,
+    "end": 6.56
+   }
+  ]
+ },
+ {
+  "dur": 5.2,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "Mira",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "la",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "dirección:",
+    "start": 0.52,
+    "end": 1.28
+   },
+   {
+    "text": "una",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "letra",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "cambiada.",
+    "start": 2,
+    "end": 2.84
+   },
+   {
+    "text": "Paga",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "siempre",
+    "start": 3.44,
+    "end": 3.84
+   },
+   {
+    "text": "desde",
+    "start": 3.92,
+    "end": 4.08
+   },
+   {
+    "text": "la",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "app",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "oficial.",
+    "start": 4.48,
+    "end": 5.2
+   }
+  ]
+ },
+ {
+  "dur": 2.96,
+  "words": [
+   {
+    "text": "[worried]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¿Y",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "text": "cómo",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "hackearon",
+    "start": 0.76,
+    "end": 1.2
+   },
+   {
+    "text": "un",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "parquímetro",
+    "start": 1.44,
+    "end": 1.92
+   },
+   {
+    "text": "de",
+    "start": 1.96,
+    "end": 2
+   },
+   {
+    "text": "la",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "ciudad?",
+    "start": 2.16,
+    "end": 2.96
+   }
+  ]
+ },
+ {
+  "dur": 3.6,
+  "words": [
+   {
+    "text": "[cheerful]",
+    "start": 0,
+    "end": 0.137
+   },
+   {
+    "text": "Nadie",
+    "start": 0.16,
+    "end": 0.48
+   },
+   {
+    "text": "hackeó",
+    "start": 0.56,
+    "end": 0.88
+   },
+   {
+    "text": "nada.",
+    "start": 0.96,
+    "end": 1.52
+   },
+   {
+    "text": "Tía,",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "pásale",
+    "start": 2.213,
+    "end": 2.48
+   },
+   {
+    "text": "el",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "dedo",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "al",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "código.",
+    "start": 2.92,
+    "end": 3.6
+   }
+  ]
+ },
+ {
+  "dur": 9.28,
+  "words": [
+   {
+    "text": "Era",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "una",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "pegatina",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "falsa,",
+    "start": 1.04,
+    "end": 1.84
+   },
+   {
+    "text": "pegada",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "encima",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "text": "del",
+    "start": 2.72,
+    "end": 2.8
+   },
+   {
+    "text": "QR",
+    "start": 2.88,
+    "end": 3.28
+   },
+   {
+    "text": "verdadero.",
+    "start": 3.36,
+    "end": 4.16
+   },
+   {
+    "text": "El",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "FBI",
+    "start": 4.64,
+    "end": 5.12
+   },
+   {
+    "text": "y",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "la",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "text": "FTC",
+    "start": 5.52,
+    "end": 6.08
+   },
+   {
+    "text": "lo",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "advierten:",
+    "start": 6.32,
+    "end": 7.28
+   },
+   {
+    "text": "tócalo",
+    "start": 7.4,
+    "end": 7.84
+   },
+   {
+    "text": "antes",
+    "start": 8,
+    "end": 8.32
+   },
+   {
+    "text": "de",
+    "start": 8.4,
+    "end": 8.453
+   },
+   {
+    "text": "escanear.",
+    "start": 8.507,
+    "end": 9.28
+   }
+  ]
+ },
+ {
+  "dur": 4.56,
+  "words": [
+   {
+    "text": "Envíaselo",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "a",
+    "start": 0.587,
+    "end": 0.613
+   },
+   {
+    "text": "tu",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "familia",
+    "start": 0.76,
+    "end": 1.28
+   },
+   {
+    "text": "y",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "sígueme",
+    "start": 1.6,
+    "end": 2.08
+   },
+   {
+    "text": "para",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "aprender",
+    "start": 2.4,
+    "end": 2.8
+   },
+   {
+    "text": "tecnología",
+    "start": 2.88,
+    "end": 3.52
+   },
+   {
+    "text": "cada",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "text": "día.",
+    "start": 4,
+    "end": 4.56
+   }
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "pregunta": "¿Cómo le robaron la tarjeta si escaneó el QR del parquímetro oficial?",
+ "respuesta": "El QR era una pegatina falsa pegada encima del verdadero.",
+ "spoilers": [
+  "pegatina",
+  "pegada",
+  "encima",
+  "calcomanía",
+  "sticker",
+  "tapado"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Pagó el parqueo con un QR y le robaron.",
+   "pantalla": "Tía en la calle asustada con su celular; arriba, estafador sonríe",
+   "seg": 3.17
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Pero si el código estaba en el parquímetro! ¡Era el oficial!",
+   "pantalla": "Tía indignada frente al parquímetro",
+   "seg": 3.75
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que el técnico revisó la página. Se veía igualita a la del parqueo, con logo y todo.",
+   "pantalla": "Celular: escanea, página de pago idéntica, pide la tarjeta",
+   "seg": 6.44
+  },
+  {
+   "rol": "giro",
+   "voz": "Mira la dirección: una letra cambiada. Paga siempre desde la app oficial.",
+   "pantalla": "Técnico señala la dirección con una letra cambiada",
+   "seg": 5.13
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Y cómo hackearon un parquímetro de la ciudad?",
+   "pantalla": "Primo asombrado: ¿hackearon el parquímetro?",
+   "seg": 3.13
+  },
+  {
+   "rol": "giro",
+   "voz": "Nadie hackeó nada. Tía, pásale el dedo al código.",
+   "pantalla": "Técnico sonríe; se congela: ¡PARA!",
+   "seg": 4.39
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Era una pegatina falsa, pegada encima del QR verdadero. El FBI y la FTC lo advierten: tócalo antes de escanear.",
+   "pantalla": "Tarjetas: QR verdadero impreso vs falso encima; aviso: tócalo antes de escanear",
+   "seg": 9.05
+  },
+  {
+   "rol": "cierre",
+   "voz": "Envíaselo a tu familia y sígueme para aprender tecnología cada día.",
+   "pantalla": "Tía orgullosa; botón Enviar a Tía",
+   "seg": 5.02
+  }
+ ]
+}
