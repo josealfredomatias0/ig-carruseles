@@ -1880,5 +1880,48 @@
   "elevenlabs_flow_id": "QXTEuMTGMRWFcKy86zhr",
   "metricool_post_id": "486040177",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-26",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "Una IA hackeó cinco páginas de descargas de juegos: ¿te afecta si bajas juegos en tu PC?",
+  "veredicto": "REAL, pero solo para quien bajó algo de esas cinco páginas entre el 20 y el 22 dic. (solo Windows)",
+  "tema": "Censys (22 dic. 2026; THN y Kotaku 23 dic.; CSA 25 dic.): un hacker usó un agente de IA de pentesting (PentestCode) para entrar a cinco páginas de descargas (Vimm's Lair, MyRealGames, Ziperto, Windows10Download, ETS2World) y cambiar las descargas por un cargador de malware para Windows que añade exclusiones a Microsoft Defender e instala un bot de control remoto; en Vimm's Lair se alteraron 129,444 páginas y 59 archivos de juegos; actividad del 20 al 22 dic.; moderadores de Vimm's Lair piden desconectar, cambiar contraseñas y reinstalar Windows",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "hackeo",
+   "IA",
+   "videojuegos",
+   "descargas",
+   "malware",
+   "Windows",
+   "Vimm's Lair",
+   "Censys"
+  ],
+  "datos_curiosos": [
+   "El operador daba órdenes cortas en ruso, como que el administrador no se diera cuenta (CSA)",
+   "Vimm's Lair tiene 29 años (Kotaku)",
+   "Censys encontró los registros de tareas del agente en un servidor expuesto"
+  ],
+  "fuentes": [
+   "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+   "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-download-site-hijack-20261225-csa/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "robot",
+   "periodista",
+   "chico"
+  ],
+  "gancho": "Una IA hackeó cinco páginas de descargas de juegos.",
+  "variante_gancho": "¡Por fin, el juego que buscaba! Doble clic... y le diste tu computadora a un hacker.",
+  "respuesta_pct": 74,
+  "elevenlabs_flow_id": "rarNvuzopTSEsxdp7Voi",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
