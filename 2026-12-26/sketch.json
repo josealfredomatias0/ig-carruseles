@@ -1,0 +1,154 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Una IA hackeó cinco páginas de descargas de juegos.",
+   "layout": "duo",
+   "char": "robot",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "chico",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "UNA IA HACKEÓ",
+    "5 PÁGINAS"
+   ],
+   "pausa": -0.38
+  },
+  {
+   "who": "periodista",
+   "say": "Pero no actuó sola: según Censys, un hacker le daba las órdenes.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 5,
+     "nota": "páginas de juegos y programas",
+     "at": "censys"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "robot",
+   "say": "[robotic] Orden recibida: cambiar las descargas por mi archivo.",
+   "char": "robot",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "La IA",
+     "texto": "Cambiando descargas...",
+     "at": "cambiar"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "chico",
+   "say": "[cheerful] ¡Por fin, el juego que buscaba! Doble clic.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Descarga",
+     "texto": "juego_clasico.zip",
+     "at": "juego"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Ese archivo engaña al antivirus y le da tu computadora al hacker.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "SOLO EN WINDOWS",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Ese archivo",
+     "texto": "Engaña al antivirus",
+     "icono": "alerta",
+     "at": "ese"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Pero si bajaste algo ahí esos días: cambia tus contraseñas y reinstala Windows.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "SI BAJASTE DEL 20 AL 22",
+   "cards": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Cambia contraseñas",
+      "Reinstala Windows"
+     ],
+     "numerada": true,
+     "ats": [
+      "cambia",
+      "reinstala"
+     ],
+     "at": "bajaste"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: real, pero solo si bajaste de esas cinco páginas.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "REAL",
+     "at": "real"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Solo si bajaste de",
+     "texto": "Esas 5 páginas, del 20 al 22 dic.",
+     "icono": "alerta",
+     "at": "solo"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo al amigo que baja juegos de cualquier lado.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "MÁNDASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Amigo gamer",
+     "at": 0.1,
+     "at2": "amigo"
+    }
+   ]
+  }
+ ]
+}

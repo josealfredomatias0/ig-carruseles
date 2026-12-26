@@ -1,0 +1,14 @@
+Hackeo con IA a páginas de juegos: ¿te debería preocupar si descargas juegos en tu PC?
+
+Qué pasó: según la empresa de seguridad Censys, un hacker usó un agente de IA para entrar a cinco páginas de descargas de juegos y programas, entre ellas Vimm's Lair, y cambiar los archivos por un virus para Windows. Fue entre el 20 y el 22 de diciembre.
+
+Veredicto: REAL, pero solo para quien bajó algo de esas cinco páginas esos días. El archivo engañaba al antivirus y dejaba la computadora en manos del atacante.
+
+Qué hacer:
+1. Si bajaste algo ahí esos días, desconecta la PC y cambia tus contraseñas desde otro equipo.
+2. Reinstala Windows, como piden los moderadores de Vimm's Lair.
+3. Baja juegos y programas solo de tiendas oficiales.
+
+¿Tú descargas juegos de páginas fuera de las tiendas oficiales? Te leo en los comentarios. Envíaselo a quien lo necesite y sígueme para enterarte de lo más importante de tecnología cada mañana.
+
+#tecnologia #noticias #noticiastech #josealfredomatias1 #ciberseguridad #inteligenciaartificial #hackeo #videojuegos #gamers #republicadominicana

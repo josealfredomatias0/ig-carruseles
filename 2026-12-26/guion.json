@@ -1,0 +1,57 @@
+{
+ "pregunta": "Una IA hackeó páginas de juegos: ¿peligro real o exagerado para ti?",
+ "spoilers": [
+  "real",
+  "veredicto"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Una IA hackeó cinco páginas de descargas de juegos.",
+   "pantalla": "Robot malvado arriba, chico gamer abajo; título UNA IA HACKEÓ 5 PÁGINAS",
+   "seg": 3.44
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero no actuó sola: según Censys, un hacker le daba las órdenes.",
+   "pantalla": "Periodista; cifra 5 páginas de juegos y programas",
+   "seg": 4.45
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Orden recibida: cambiar las descargas por mi archivo.",
+   "pantalla": "La IA en su cuarto de monitores: Cambiando descargas...",
+   "seg": 3.29
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Por fin, el juego que buscaba! Doble clic.",
+   "pantalla": "Chico feliz descarga juego_clasico.zip",
+   "seg": 3.37
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! Ese archivo engaña al antivirus y le da tu computadora al hacker.",
+   "pantalla": "¡PARA! en rojo; aviso: el archivo engaña al antivirus y da el control; solo en Windows",
+   "seg": 4.21
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero si bajaste algo ahí esos días: cambia tus contraseñas y reinstala Windows.",
+   "pantalla": "Lista: cambia contraseñas, reinstala Windows (si bajaste del 20 al 22)",
+   "seg": 4.91
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: real, pero solo si bajaste de esas cinco páginas.",
+   "pantalla": "Sello REAL; solo si bajaste de esas 5 páginas del 20 al 22 dic.",
+   "seg": 4.52
+  },
+  {
+   "rol": "cierre",
+   "voz": "Envíaselo al amigo que baja juegos de cualquier lado.",
+   "pantalla": "Tarjeta enviar a Amigo gamer",
+   "seg": 3.81
+  }
+ ]
+}

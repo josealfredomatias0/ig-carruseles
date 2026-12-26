@@ -1,0 +1,462 @@
+[
+  {
+    "dur": 3.76,
+    "words": [
+      {
+        "text": "Una",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "IA",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "hackeó",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "cinco",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "páginas",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "de",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "text": "descargas",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "de",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "text": "juegos.",
+        "start": 3.12,
+        "end": 3.84
+      }
+    ]
+  },
+  {
+    "dur": 4.72,
+    "words": [
+      {
+        "text": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "no",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "actuó",
+        "start": 0.52,
+        "end": 0.8
+      },
+      {
+        "text": "sola:",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "text": "según",
+        "start": 1.8,
+        "end": 2
+      },
+      {
+        "text": "Censys,",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "un",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "text": "hacker",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "le",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "text": "daba",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "las",
+        "start": 3.92,
+        "end": 4
+      },
+      {
+        "text": "órdenes.",
+        "start": 4.08,
+        "end": 4.8
+      }
+    ]
+  },
+  {
+    "dur": 3.52,
+    "words": [
+      {
+        "text": "[robotic]",
+        "start": 0,
+        "end": 0.067
+      },
+      {
+        "text": "Orden",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "recibida:",
+        "start": 0.4,
+        "end": 1.16
+      },
+      {
+        "text": "cambiar",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "las",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "descargas",
+        "start": 2.04,
+        "end": 2.48
+      },
+      {
+        "text": "por",
+        "start": 2.56,
+        "end": 2.64
+      },
+      {
+        "text": "mi",
+        "start": 2.72,
+        "end": 2.8
+      },
+      {
+        "text": "archivo.",
+        "start": 3.04,
+        "end": 3.6
+      }
+    ]
+  },
+  {
+    "dur": 3.44,
+    "words": [
+      {
+        "text": "[cheerful]",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "¡Por",
+        "start": 0.187,
+        "end": 0.24
+      },
+      {
+        "text": "fin,",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "el",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "juego",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "que",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "buscaba!",
+        "start": 1.72,
+        "end": 2.24
+      },
+      {
+        "text": "Doble",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "clic.",
+        "start": 2.96,
+        "end": 3.52
+      }
+    ]
+  },
+  {
+    "dur": 4.48,
+    "words": [
+      {
+        "text": "¡Para!",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "Ese",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "archivo",
+        "start": 1.16,
+        "end": 1.36
+      },
+      {
+        "text": "engaña",
+        "start": 1.48,
+        "end": 1.84
+      },
+      {
+        "text": "al",
+        "start": 1.88,
+        "end": 1.92
+      },
+      {
+        "text": "antivirus",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "y",
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "text": "le",
+        "start": 2.76,
+        "end": 2.8
+      },
+      {
+        "text": "da",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "text": "tu",
+        "start": 3.04,
+        "end": 3.12
+      },
+      {
+        "text": "computadora",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "al",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "hacker.",
+        "start": 3.88,
+        "end": 4.56
+      }
+    ]
+  },
+  {
+    "dur": 5.28,
+    "words": [
+      {
+        "text": "Pero",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "si",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "bajaste",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "text": "algo",
+        "start": 0.92,
+        "end": 1.04
+      },
+      {
+        "text": "ahí",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "esos",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "días:",
+        "start": 1.64,
+        "end": 2.4
+      },
+      {
+        "text": "cambia",
+        "start": 2.44,
+        "end": 2.72
+      },
+      {
+        "text": "tus",
+        "start": 2.76,
+        "end": 2.88
+      },
+      {
+        "text": "contraseñas",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "y",
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "text": "reinstala",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "Windows.",
+        "start": 4.64,
+        "end": 5.28
+      }
+    ]
+  },
+  {
+    "dur": 4.8,
+    "words": [
+      {
+        "text": "Veredicto:",
+        "start": 0,
+        "end": 1.12
+      },
+      {
+        "text": "real,",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "pero",
+        "start": 2,
+        "end": 2.2
+      },
+      {
+        "text": "solo",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "si",
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "text": "bajaste",
+        "start": 2.76,
+        "end": 3.28
+      },
+      {
+        "text": "de",
+        "start": 3.32,
+        "end": 3.36
+      },
+      {
+        "text": "esas",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "cinco",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "páginas.",
+        "start": 4.08,
+        "end": 4.88
+      }
+    ]
+  },
+  {
+    "dur": 3.28,
+    "words": [
+      {
+        "text": "Envíaselo",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "al",
+        "start": 0.68,
+        "end": 0.72
+      },
+      {
+        "text": "amigo",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "que",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "baja",
+        "start": 1.32,
+        "end": 1.6
+      },
+      {
+        "text": "juegos",
+        "start": 1.64,
+        "end": 2
+      },
+      {
+        "text": "de",
+        "start": 2.04,
+        "end": 2.08
+      },
+      {
+        "text": "cualquier",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "lado.",
+        "start": 2.8,
+        "end": 3.36
+      }
+    ]
+  }
+]
