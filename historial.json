@@ -1923,5 +1923,51 @@
   "elevenlabs_flow_id": "rarNvuzopTSEsxdp7Voi",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-26",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "protegete",
+  "formato_contenido": "como_funciona",
+  "tema": "QR falso en el parquímetro (quishing): pagó el parqueo escaneando el QR y le robaron la tarjeta; el QR era una pegatina falsa pegada encima del verdadero; la página falsa se ve igual (con logo) y a veces la dirección tiene una letra cambiada; protégete: tocar el código antes de escanear (¿hay algo pegado encima?), mirar la dirección antes de abrirla, pagar desde la app oficial o escribiendo tú la web (FBI IC3 ene. 2022, FTC sept. 2026)",
+  "categoria": "seguridad",
+  "palabras_clave": [
+   "código QR",
+   "quishing",
+   "parquímetro",
+   "pegatina",
+   "estafa",
+   "FBI",
+   "FTC"
+  ],
+  "datos_curiosos": [
+   "El FBI (IC3, 18 ene. 2022) pide comprobar que el QR no tenga una pegatina encima del original",
+   "La FTC (3 sept. 2026) avisa de estafadores que tapan los QR legítimos de parquímetros con los suyos",
+   "En Redondo Beach (California) la web falsa decía 'poybyphone' en vez de 'paybyphone': una sola letra (ABC7, ago. 2024)",
+   "Fort Lauderdale halló pegatinas QR falsas en 7 lugares y pide pagar solo en el parquímetro o la app oficial (CBS, nov. 2024)"
+  ],
+  "fuentes": [
+   "https://www.ic3.gov/PSA/2022/PSA220118",
+   "https://www.consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+   "https://www.wsmv.com/2026/09/08/look-twice-before-you-scan-scammers-are-replacing-qr-codes-parking-lots-feds-warn-heres-what-know/",
+   "https://cbsnews.com/miami/news/scam-alert-fort-lauderdale-warns-about-fake-qr-code-stickers-at-city-parking-garages",
+   "https://abc7.com/post/ladrones-utilizan-codigos-qr-falsos-en-parquimetros-para-estafar-conductores-aqui-como-protegerse/15237121/",
+   "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/suscripcion-premium-no-deseada-tras-escanear-el-qr-del-menu-de-un-restaurante"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "tia",
+   "estafador",
+   "tecnico",
+   "primo"
+  ],
+  "gancho": "Pagó el parqueo con un QR y le robaron.",
+  "variante_gancho": "Este código está en un parquímetro de verdad... y es una trampa.",
+  "respuesta_pct": 65,
+  "elevenlabs_flow_id": "W9OOeINcDbPgTcpto9zd",
+  "metricool_post_id": 487346384,
+  "formato": "reel"
  }
 ]
