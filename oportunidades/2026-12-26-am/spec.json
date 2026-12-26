@@ -1,0 +1,255 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Una maestría en Europa y que te paguen por estudiar?",
+     "¿Una maestría en Europa, y que te paguen por estudiar?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Maestría en Europa",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "BECA",
+     "size": 240,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "hasta €1,400 al mes",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es Europubhealth+, una maestría Erasmus Mundus en salud pública, de dos años.",
+     "Es Európub jelz plus, una maestría Erasmus Mundus en salud pública, de dos años."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Europubhealth+",
+     "size": 104,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Maestría en salud pública",
+     "size": 74,
+     "weight": "bold",
+     "color": "a",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "text": "Erasmus Mundus · 2027-2029",
+     "size": 60,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La beca cubre la matrícula y el seguro,",
+     "La beca cubre la matrícula, y el seguro,"
+    ],
+    [
+     "y da hasta 1,400 euros al mes.",
+     "y da hasta mil cuatrocientos euros al mes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Matrícula cubierta",
+     "size": 82,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Seguro incluido",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.4
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "big",
+     "text": "€1,400",
+     "size": 220,
+     "color": "yellow",
+     "at": "s1+0.3"
+    },
+    {
+     "type": "text",
+     "text": "al mes, como máximo",
+     "size": 62,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se puede aplicar desde cualquier país y con cualquier carrera.",
+     "Se puede aplicar desde cualquier país, y con cualquier carrera."
+    ],
+    [
+     "Puedes hacer el primer año en español, en Granada, pero necesitas certificar inglés.",
+     "Puedes hacer el primer año en español, en Granada, pero necesitas certificar inglés."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Requisitos clave",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Título universitario ya obtenido",
+      "De cualquier carrera",
+      "Prueba de inglés vigente",
+      "Primer año en español: Granada"
+     ],
+     "size": 54,
+     "step": 1.7,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Para la beca, tienes hasta el 8 de enero de 2027.",
+     "Para la beca, tienes hasta el ocho de enero, de dos mil veintisiete."
+    ],
+    [
+     "Quedan pocos días.",
+     "Quedan pocos días."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Fecha límite de la beca",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "8 ENE",
+     "size": 240,
+     "color": "b",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "2027 · 8:00 a.m. hora RD",
+     "size": 62,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
