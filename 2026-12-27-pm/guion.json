@@ -1,0 +1,70 @@
+{
+ "pregunta": "¿Para qué servía de verdad la segunda palabra torcida que te pedían escribir?",
+ "respuesta": "Estabas pasando a digital libros y periódicos viejos, gratis.",
+ "spoilers": [
+  "libro",
+  "periódico",
+  "periodico",
+  "digital",
+  "escane",
+  "new york",
+  "1851",
+  "archivo"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Cada vez que escribías esas letras raras, trabajabas gratis.",
+   "pantalla": "Chico sorprendido con el celular; abajo, un robot sonríe. Título: TRABAJASTE SIN SABERLO",
+   "seg": 3.901
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¿Trabajar? ¡Si eso es para demostrar que no soy un robot!",
+   "pantalla": "Primo indignado: ¡No soy un robot!",
+   "seg": 3.559
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero mira bien: eran dos palabras. La computadora solo conocía una.",
+   "pantalla": "Celular: prueba ¿Eres humano? con dos palabras; la segunda: ????",
+   "seg": 4.701
+  },
+  {
+   "rol": "giro",
+   "voz": "La otra yo no podía leerla. Estaba vieja y borrosa.",
+   "pantalla": "El robot (la compu) triste: Yo no podía leerla",
+   "seg": 4.487
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que te la pasaban a ti. Medio millón de horas humanas cada día.",
+   "pantalla": "Contador sube a 500,000 horas de trabajo humano al día",
+   "seg": 4.416
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero ojo: lo inventó un guatemalteco, Luis von Ahn, el de Duolingo.",
+   "pantalla": "Tarjeta: Luis von Ahn, guatemalteco, cofundador de Duolingo",
+   "seg": 4.994
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¿Y qué era la palabra que yo escribía?",
+   "pantalla": "Primo congelado en rojo: ¡PARA! ¿Qué era esa palabra?",
+   "seg": 2.873
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Estabas pasando a digital libros viejos y periódicos de hace siglo y medio. Y en dos mil nueve, Google lo compró.",
+   "pantalla": "Lista: libros viejos, periódicos desde 1851, Google lo compró en 2009",
+   "seg": 6.987
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Cuántas escribiste tú? Guárdalo y sígueme para aprender tecnología cada día.",
+   "pantalla": "Chico orgulloso; tarjeta Enviar a Tu pana",
+   "seg": 5.344
+  }
+ ]
+}

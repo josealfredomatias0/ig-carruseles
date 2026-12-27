@@ -1,0 +1,176 @@
+{
+ "duracion_max": 41,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Cada vez que escribías esas letras raras, trabajabas gratis.",
+   "layout": "duo",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "char2": "robot",
+   "bg2": "cuarto",
+   "mood2": "proud",
+   "titulo": [
+    "TRABAJASTE",
+    "SIN SABERLO"
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[curious] ¿Trabajar? ¡Si eso es para demostrar que no soy un robot!",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¡No soy un robot!",
+     "at": "robot"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero mira bien: eran dos palabras. La computadora solo conocía una.",
+   "layout": "celular",
+   "tag": "MIRA BIEN",
+   "paginas": [
+    {
+     "titulo": "¿Eres humano?",
+     "filas": [
+      "Palabra 1: casa",
+      "Palabra 2: ????",
+      "Verificar"
+     ],
+     "toca": 0
+    },
+    {
+     "titulo": "¿Eres humano?",
+     "filas": [
+      "Palabra 1: conocida",
+      "Palabra 2: ni idea",
+      "Verificar"
+     ],
+     "toca": 1,
+     "at": "computadora"
+    },
+    {
+     "titulo": "Solo sabe una",
+     "texto": "La otra la escribes tú",
+     "pin": false,
+     "final": true,
+     "at": "una"
+    }
+   ]
+  },
+  {
+   "who": "robot",
+   "say": "[sad] La otra yo no podía leerla. Estaba vieja y borrosa.",
+   "char": "robot",
+   "bg": "cuarto",
+   "mood": "sad",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "La compu",
+     "texto": "Yo no podía leerla",
+     "at": "leerla"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que te la pasaban a ti. Medio millón de horas humanas cada día.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "DATO CURIOSO",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 500000,
+     "nota": "horas de trabajo humano al día",
+     "at": "medio"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero ojo: lo inventó un guatemalteco, Luis von Ahn, el de Duolingo.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "HECHO EN LATINOAMÉRICA",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Luis von Ahn",
+     "texto": "Guatemalteco, creó este sistema",
+     "nota": "Cofundador de Duolingo",
+     "icono": "mundo",
+     "at": "guatemalteco"
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[shocked] ¿Y qué era la palabra que yo escribía?",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "alto": "¡PARA!",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Qué era esa palabra?",
+     "at": "palabra"
+    }
+   ],
+   "pausa": 0.6
+  },
+  {
+   "who": "narrador",
+   "say": "Estabas pasando a digital libros viejos y periódicos de hace siglo y medio. Y en dos mil nueve, Google lo compró.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "LA RESPUESTA",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Lo que escribías",
+     "items": [
+      "Libros viejos",
+      "Periódicos desde 1851",
+      "Google lo compró: 2009"
+     ],
+     "ats": [
+      "libros",
+      "periodicos",
+      "google"
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¿Cuántas escribiste tú? Guárdalo y sígueme para aprender tecnología cada día.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "GUÁRDALO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Tu pana",
+     "at": 0.1,
+     "at2": "sigueme"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

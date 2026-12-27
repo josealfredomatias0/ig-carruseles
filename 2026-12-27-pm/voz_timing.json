@@ -1,0 +1,597 @@
+[
+ {
+  "dur": 4,
+  "words": [
+   {
+    "text": "Cada",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "vez",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "que",
+    "start": 0.48,
+    "end": 0.52
+   },
+   {
+    "text": "escribías",
+    "start": 0.56,
+    "end": 1.12
+   },
+   {
+    "text": "esas",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "letras",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "raras,",
+    "start": 1.92,
+    "end": 2.56
+   },
+   {
+    "text": "trabajabas",
+    "start": 2.6,
+    "end": 3.12
+   },
+   {
+    "text": "gratis.",
+    "start": 3.2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "dur": 3.84,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "¿Trabajar?",
+    "start": 0.08,
+    "end": 0.96
+   },
+   {
+    "text": "¡Si",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "eso",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "es",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "para",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "demostrar",
+    "start": 1.92,
+    "end": 2.32
+   },
+   {
+    "text": "que",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "text": "no",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "soy",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "un",
+    "start": 3,
+    "end": 3.04
+   },
+   {
+    "text": "robot!",
+    "start": 3.12,
+    "end": 3.84
+   }
+  ]
+ },
+ {
+  "dur": 5.12,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "mira",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "bien:",
+    "start": 0.48,
+    "end": 1.12
+   },
+   {
+    "text": "eran",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "dos",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "palabras.",
+    "start": 1.84,
+    "end": 2.64
+   },
+   {
+    "text": "La",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "computadora",
+    "start": 2.96,
+    "end": 3.6
+   },
+   {
+    "text": "solo",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "text": "conocía",
+    "start": 4,
+    "end": 4.48
+   },
+   {
+    "text": "una.",
+    "start": 4.56,
+    "end": 5.12
+   }
+  ]
+ },
+ {
+  "dur": 4.88,
+  "words": [
+   {
+    "text": "[sad]",
+    "start": 0,
+    "end": 0.128
+   },
+   {
+    "text": "La",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "otra",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "yo",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "no",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "podía",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "leerla.",
+    "start": 1.84,
+    "end": 2.6
+   },
+   {
+    "text": "Estaba",
+    "start": 2.88,
+    "end": 3.28
+   },
+   {
+    "text": "vieja",
+    "start": 3.36,
+    "end": 3.84
+   },
+   {
+    "text": "y",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "borrosa.",
+    "start": 4.08,
+    "end": 4.88
+   }
+  ]
+ },
+ {
+  "dur": 4.8,
+  "words": [
+   {
+    "text": "Así",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "que",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "te",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "la",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "text": "pasaban",
+    "start": 0.72,
+    "end": 1.12
+   },
+   {
+    "text": "a",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "ti.",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "Medio",
+    "start": 2,
+    "end": 2.32
+   },
+   {
+    "text": "millón",
+    "start": 2.4,
+    "end": 2.8
+   },
+   {
+    "text": "de",
+    "start": 2.84,
+    "end": 2.88
+   },
+   {
+    "text": "horas",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "humanas",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "cada",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "día.",
+    "start": 4.24,
+    "end": 4.8
+   }
+  ]
+ },
+ {
+  "dur": 5.28,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "ojo:",
+    "start": 0.32,
+    "end": 1.04
+   },
+   {
+    "text": "lo",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "inventó",
+    "start": 1.2,
+    "end": 1.6
+   },
+   {
+    "text": "un",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "guatemalteco,",
+    "start": 1.8,
+    "end": 2.88
+   },
+   {
+    "text": "Luis",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "von",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "Ahn,",
+    "start": 3.6,
+    "end": 4.24
+   },
+   {
+    "text": "el",
+    "start": 4.28,
+    "end": 4.32
+   },
+   {
+    "text": "de",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "Duolingo.",
+    "start": 4.52,
+    "end": 5.28
+   }
+  ]
+ },
+ {
+  "dur": 2.4,
+  "words": [
+   {
+    "text": "[shocked]",
+    "start": 0,
+    "end": 0.057
+   },
+   {
+    "text": "¿Y",
+    "start": 0.069,
+    "end": 0.2
+   },
+   {
+    "text": "qué",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "era",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "text": "la",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "palabra",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "que",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "yo",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "escribía?",
+    "start": 1.6,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "dur": 7.68,
+  "words": [
+   {
+    "text": "Estabas",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "pasando",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "a",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "digital",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "text": "libros",
+    "start": 1.68,
+    "end": 2
+   },
+   {
+    "text": "viejos",
+    "start": 2.16,
+    "end": 2.64
+   },
+   {
+    "text": "y",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "periódicos",
+    "start": 2.8,
+    "end": 3.36
+   },
+   {
+    "text": "de",
+    "start": 3.44,
+    "end": 3.52
+   },
+   {
+    "text": "hace",
+    "start": 3.56,
+    "end": 3.76
+   },
+   {
+    "text": "siglo",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "y",
+    "start": 4.28,
+    "end": 4.32
+   },
+   {
+    "text": "medio.",
+    "start": 4.4,
+    "end": 5.2
+   },
+   {
+    "text": "Y",
+    "start": 5.24,
+    "end": 5.28
+   },
+   {
+    "text": "en",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "text": "dos",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "text": "mil",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "text": "nueve,",
+    "start": 5.76,
+    "end": 6.4
+   },
+   {
+    "text": "Google",
+    "start": 6.6,
+    "end": 6.8
+   },
+   {
+    "text": "lo",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "compró.",
+    "start": 7.04,
+    "end": 7.68
+   }
+  ]
+ },
+ {
+  "dur": 5.28,
+  "words": [
+   {
+    "text": "¿Cuántas",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "escribiste",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "text": "tú?",
+    "start": 0.96,
+    "end": 1.68
+   },
+   {
+    "text": "Guárdalo",
+    "start": 1.76,
+    "end": 2.32
+   },
+   {
+    "text": "y",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "text": "sígueme",
+    "start": 2.56,
+    "end": 2.96
+   },
+   {
+    "text": "para",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "text": "aprender",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "tecnología",
+    "start": 3.68,
+    "end": 4.32
+   },
+   {
+    "text": "cada",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "día.",
+    "start": 4.8,
+    "end": 5.28
+   }
+  ]
+ }
+]
