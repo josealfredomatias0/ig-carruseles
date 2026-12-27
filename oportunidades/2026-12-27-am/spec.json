@@ -1,0 +1,299 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "Aprende a crear agentes de inteligencia artificial, gratis, con Google.",
+     "Aprende a crear agentes de inteligencia artificial, gratis, con Gúgol."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Agentes de IA",
+     "size": 96,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "CURSOS",
+     "size": 160,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.7
+    },
+    {
+     "type": "big",
+     "text": "GRATIS",
+     "size": 230,
+     "color": "d",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "text": "con Google Cloud",
+     "size": 70,
+     "weight": "bold",
+     "color": "a",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El programa se llama GEAR, y es de Google Cloud.",
+     "El programa se llama, guíar, y es de Gúgol Claud."
+    ],
+    [
+     "Está abierto a todo el mundo.",
+     "Está abierto a todo el mundo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "GEAR",
+     "size": 240,
+     "color": "a",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Programa de Google Cloud",
+     "size": 66,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Abierto a todos",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Te dan 35 créditos de aprendizaje cada mes, sin costo,",
+     "Te dan treinta y cinco créditos de aprendizaje cada mes, sin costo,"
+    ],
+    [
+     "para usarlos en cursos y laboratorios prácticos.",
+     "para usarlos en cursos, y laboratorios prácticos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "35",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "créditos cada mes",
+     "size": 84,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "text": "sin costo",
+     "size": 80,
+     "weight": "bold",
+     "color": "d",
+     "at": 2.4
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Cursos y labs prácticos",
+     "size": 68,
+     "weight": "bold",
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Empiezas por lo básico: qué es un agente y cómo funciona.",
+     "Empiezas por lo básico: qué es un agente, y cómo funciona."
+    ],
+    [
+     "Y puedes ganar insignias para tu currículum o LinkedIn.",
+     "Y puedes ganar insignias, para tu currículum, o Línkedin."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué aprendes?",
+     "size": 88,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Qué es un agente de IA",
+      "Cómo crear tus propios agentes",
+      "Práctica en la nube de Google",
+      "Insignias para tu currículum"
+     ],
+     "size": 54,
+     "step": 1.5,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Para entrar, creas tu perfil de desarrollador en Google y reclamas la insignia GEAR.",
+     "Para entrar, creas tu perfil de desarrollador en Gúgol, y reclamas la insignia guíar."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Cómo entras?",
+     "size": 88,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Crea tu perfil en el Google Developer Program",
+      "Reclama la insignia GEAR",
+      "Usa tus créditos en Google Skills"
+     ],
+     "size": 54,
+     "step": 1.5,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No tiene fecha límite publicada: puedes empezar hoy.",
+     "No tiene fecha límite publicada, puedes empezar hoy."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CONVOCATORIA",
+     "size": 100,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ABIERTA",
+     "size": 200,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Sin fecha límite publicada",
+     "size": 64,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
