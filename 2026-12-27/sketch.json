@@ -1,0 +1,156 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Le robaron millones a Coinbase en plena Navidad.",
+   "layout": "duo",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "chico",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "ROBO EN",
+    "COINBASE"
+   ],
+   "pausa": -0.45
+  },
+  {
+   "who": "periodista",
+   "say": "Según analistas, unos ochenta millones, por un fallo en los depósitos.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 80,
+     "prefijo": "$",
+     "sufijo": " M",
+     "nota": "estimado por analistas",
+     "at": "ochenta"
+    }
+   ],
+   "pausa": -0.45
+  },
+  {
+   "who": "chico",
+   "say": "[panicked] ¡Mis ahorros en cripto! ¿Los saco todos ya?",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Yo",
+     "texto": "¿Saco todo ya?",
+     "at": "saco"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "estafador",
+   "say": "[friendly] Soporte de Coinbase: mueva su dinero a esta billetera segura.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Soporte falso",
+     "texto": "Mueva su dinero aquí",
+     "at": "mueva"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Así se aprovechan los estafadores de noticias como esta.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "OJO CON ESTO",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Ojo: es estafa",
+     "texto": "Si te piden mover tu dinero",
+     "icono": "alerta",
+     "at": "estafadores"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Pero protégete: ignora a quien te pida mover tu dinero y activa la verificación en dos pasos.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "PROTÉGETE",
+   "cards": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Ignora 'mueve tu dinero'",
+      "Activa los dos pasos"
+     ],
+     "numerada": true,
+     "ats": [
+      "ignora",
+      "activa"
+     ],
+     "at": "ignora"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: exagerado. Según Coinbase, era dinero de la empresa, no de clientes.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "EXAGERADO",
+     "at": "exagerado"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Según Coinbase",
+     "texto": "Fondos de clientes: sin impacto",
+     "icono": "escudo",
+     "at": "segun"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "chico",
+   "say": "[relieved] ¿Tú habrías sacado todo? Envíaselo a tu amigo cripto.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Amigo cripto",
+     "at": 0.1,
+     "at2": "enviaselo"
+    }
+   ]
+  }
+ ]
+}

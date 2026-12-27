@@ -1,0 +1,60 @@
+{
+ "pregunta": "Le robaron millones a Coinbase en Navidad: ¿tu dinero corre peligro?",
+ "spoilers": [
+  "exagerado",
+  "de la empresa",
+  "no de clientes",
+  "sin impacto",
+  "a salvo"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Le robaron millones a Coinbase en plena Navidad.",
+   "pantalla": "Hacker con capucha arriba, chico con su celular abajo; título ROBO EN COINBASE",
+   "seg": 3.34
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Según analistas, unos ochenta millones, por un fallo en los depósitos.",
+   "pantalla": "Periodista; cifra $80 M estimado por analistas",
+   "seg": 4.53
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Mis ahorros en cripto! ¿Los saco todos ya?",
+   "pantalla": "Chico asustado: ¿Saco todo ya?",
+   "seg": 2.75
+  },
+  {
+   "rol": "giro",
+   "voz": "Soporte de Coinbase: mueva su dinero a esta billetera segura.",
+   "pantalla": "El falso soporte: Mueva su dinero aquí",
+   "seg": 3.9
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! Así se aprovechan los estafadores de noticias como esta.",
+   "pantalla": "¡PARA! en rojo; aviso: es estafa si te piden mover tu dinero",
+   "seg": 3.75
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero protégete: ignora a quien te pida mover tu dinero y activa la verificación en dos pasos.",
+   "pantalla": "Lista: ignora el 'mueve tu dinero', activa los dos pasos",
+   "seg": 6.14
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: exagerado. Según Coinbase, era dinero de la empresa, no de clientes.",
+   "pantalla": "Sello EXAGERADO; según Coinbase, fondos de clientes sin impacto",
+   "seg": 6.06
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Tú habrías sacado todo? Envíaselo a tu amigo cripto.",
+   "pantalla": "Chico aliviado; tarjeta enviar a Amigo cripto",
+   "seg": 3.82
+  }
+ ]
+}
