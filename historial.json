@@ -1969,5 +1969,48 @@
   "elevenlabs_flow_id": "W9OOeINcDbPgTcpto9zd",
   "metricool_post_id": 487346384,
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-27",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "Le robaron millones a Coinbase en plena Navidad: ¿tu dinero en cripto corre peligro?",
+  "veredicto": "EXAGERADO para los clientes: según Coinbase se llevaron dinero de la empresa y los fondos de clientes no se vieron afectados; el peligro real son las estafas que aprovechan la noticia",
+  "tema": "Coinbase (25 dic. 2026): un atacante aprovechó un fallo en el procesamiento de depósitos y se llevó 'una pequeña cantidad' de dinero corporativo, según Coinbase; analistas on-chain (MLM) estiman unos 80 millones de dólares, sobre todo USDC y algo de cbBTC (Lookonchain ~85-86 M); Coinbase no confirma la cifra, dice que no hubo acceso a sus sistemas ni cuentas, que no afecta fondos de clientes y que ya corrigió el fallo y persigue a los responsables",
+  "categoria": "ciberseguridad",
+  "palabras_clave": [
+   "Coinbase",
+   "cripto",
+   "hackeo",
+   "robo",
+   "Navidad",
+   "estafas",
+   "verificación en dos pasos"
+  ],
+  "datos_curiosos": [
+   "El dinero se cambió por unos 38,000-42,000 ETH y 18.7 millones de DAI",
+   "Jeff Lunglhofer, jefe de seguridad: 'Important: there's no impact to customer funds'"
+  ],
+  "fuentes": [
+   "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+   "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+   "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
+   "https://cryptobriefing.com/coinbase-80m-withdrawal-zachxbt-hack/",
+   "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "estafador",
+   "chico",
+   "periodista"
+  ],
+  "gancho": "Le robaron millones a Coinbase en plena Navidad.",
+  "variante_gancho": "Mientras abrías regalos, sacaban ochenta millones de Coinbase.",
+  "respuesta_pct": 71,
+  "elevenlabs_flow_id": "LnePuP1DbyY8WoLOyYac",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
