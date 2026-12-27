@@ -1,0 +1,59 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Tienes una idea de app o software? Mira esto.", "¿Tienes una idea de ap, o de sófgüer? Mira esto."]],
+   "elements": [
+    {"type":"text","text":"STARTUPS","size":150,"weight":"bold","color":"d","at":0},
+    {"type":"text","text":"¿Tienes una idea de app o software?","size":84,"weight":"bold","color":"white","at":0.6}
+   ]},
+  {"say": [["Se llama Microsoft for Startups, y apoya a negocios tecnológicos desde la etapa de idea.", "Se llama Máicrosoft for Estártaps, y apoya a negocios tecnológicos desde la etapa de idea."]],
+   "elements": [
+    {"type":"text","text":"Microsoft","size":130,"weight":"bold","color":"a","at":0.3},
+    {"type":"text","text":"for Startups","size":110,"weight":"bold","color":"white","at":0.8},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Desde la etapa de idea","size":70,"weight":"bold","color":"yellow","at":2.8}
+   ]},
+  {"say": [["Puedes desbloquear hasta 5,000 dólares en créditos al verificar tu empresa,", "Puedes desbloquear hasta cinco mil dólares en créditos, al verificar tu empresa,"],
+           ["y hasta 150,000 con el tiempo, según crezcas.", "y hasta ciento cincuenta mil con el tiempo, según crezcas."]],
+   "elements": [
+    {"type":"big","text":"US$5,000","size":190,"color":"yellow","at":0.8},
+    {"type":"text","text":"al verificar tu empresa","size":64,"weight":"bold","color":"white","at":2.4},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Hasta US$150,000","size":104,"weight":"bold","color":"d","at":"s1"},
+    {"type":"text","text":"con el tiempo, según tu uso","size":62,"weight":"bold","color":"white","at":"s1+1.2"}
+   ]},
+  {"say": [["Ojo: no es dinero en efectivo. Son créditos para usar la nube y la inteligencia artificial de Azure.", "Ojo: no es dinero en efectivo. Son créditos, para usar la nube y la inteligencia artificial de Áshur."]],
+   "elements": [
+    {"type":"text","text":"No es efectivo","size":110,"weight":"bold","color":"b","at":0.3},
+    {"type":"gap","h":20},
+    {"type":"text","text":"Son créditos para:","size":70,"weight":"bold","color":"white","at":1.9},
+    {"type":"list","items":["Servidores y almacenamiento","Inteligencia artificial","Alojar tu aplicación"],"size":60,"step":0.9,"at":2.8}
+   ]},
+  {"say": [["Es para empresas privadas con fines de lucro, que creen su propio software.", "Es para empresas privadas con fines de lucro, que creen su propio sófgüer."],
+           ["No aplican agencias ni consultoras.", "No aplican agencias, ni consultoras."]],
+   "elements": [
+    {"type":"text","text":"¿Para quién es?","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Empresa privada","Con fines de lucro","Con software propio"],"size":64,"step":1.1,"at":0.5},
+    {"type":"gap","h":30},
+    {"type":"text","text":"No: agencias ni consultoras","size":62,"weight":"bold","color":"b","at":"s1"}
+   ]},
+  {"say": [["La convocatoria está abierta, y se aplica en línea.", "La convocatoria está abierta, y se aplica en línea."]],
+   "elements": [
+    {"type":"text","text":"CONVOCATORIA","size":112,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"ABIERTA","size":210,"color":"d","at":0.6},
+    {"type":"text","text":"Se aplica en línea","size":68,"weight":"bold","color":"yellow","at":1.6}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
