@@ -2012,5 +2012,52 @@
   "elevenlabs_flow_id": "LnePuP1DbyY8WoLOyYac",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-27",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "curiosidades",
+  "formato_contenido": "sabias_que",
+  "tema": "Las letras torcidas de reCAPTCHA: de las dos palabras, la computadora solo conocía una; la otra salía de libros viejos y periódicos que el OCR no podía leer, así que al escribirla ayudabas gratis a digitalizarlos (Internet Archive y periódicos de The New York Times desde 1851); unos 10 segundos por persona, ~500,000 horas humanas al día; lo creó el guatemalteco Luis von Ahn (Carnegie Mellon), cofundador de Duolingo; Google lo compró en 2009 para Google Books y Google News Archive",
+  "categoria": "historia de internet",
+  "palabras_clave": [
+   "recaptcha",
+   "captcha",
+   "letras torcidas",
+   "luis von ahn",
+   "guatemala",
+   "duolingo",
+   "google books",
+   "digitalizar libros"
+  ],
+  "datos_curiosos": [
+   "Una palabra era de control y la otra venía de textos viejos que el OCR no leía",
+   "Unas 500,000 horas humanas al día (10 s por persona)",
+   "Digitalizó periódicos de The New York Times desde 1851 y libros del Internet Archive",
+   "Creado por el guatemalteco Luis von Ahn, cofundador de Duolingo",
+   "Google lo compró en 2009 para Google Books y Google News Archive"
+  ],
+  "fuentes": [
+   "https://www.npr.org/2008/08/14/93605988/web-security-words-help-digitize-old-books",
+   "https://www.sciencedaily.com/releases/2008/08/080814154329.htm",
+   "https://lemelson.mit.edu/resources/luis-von-ahn",
+   "https://www.xataka.com/aplicaciones/duolingo-se-ha-colado-tu-movil-su-creador-ha-hecho-lista-millonarios",
+   "https://www.cmu.edu/homepage/computing/2009/summer/perfect-fit.shtml",
+   "https://www.eweek.com/security/google-buys-recaptcha-to-improve-security-and-book-scanning/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "chico",
+   "primo",
+   "robot"
+  ],
+  "gancho": "Cada vez que escribías esas letras raras, trabajabas gratis.",
+  "variante_gancho": "Esas letras torcidas escondían un libro de hace cien años.",
+  "respuesta_pct": 70,
+  "elevenlabs_flow_id": "J0OgSgGNqyQZWSgXah7q",
+  "metricool_post_id": "488856581",
+  "formato": "reel"
  }
 ]
