@@ -1,0 +1,156 @@
+{
+ "voice_timing": "voz_timing.json",
+ "velocidad": 1.12,
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Estados Unidos bombardeó Cuba. ¿El objetivo? Drones.",
+   "layout": "duo",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "char2": "chico",
+   "bg2": "sala",
+   "mood2": "shock",
+   "titulo": [
+    "EE. UU. ATACÓ",
+    "A CUBA"
+   ],
+   "pausa": -0.45
+  },
+  {
+   "who": "periodista",
+   "say": "Aviones F-35 atacaron un astillero naval en La Habana.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "texto": "F-35",
+     "nota": "atacaron un astillero en La Habana",
+     "at": "aviones"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "periodista",
+   "say": "Trump dice que ahí Cuba armaba drones capaces de amenazar a Estados Unidos.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "LO QUE DICE EE. UU.",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Según Trump",
+     "texto": "Ahí armaban drones de ataque",
+     "icono": "alerta",
+     "at": "trump"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Y avisa: si Cuba responde, el próximo ataque será más fuerte.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "LA AMENAZA",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Si Cuba responde",
+     "texto": "Un ataque más fuerte",
+     "icono": "alerta",
+     "at": "responde"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Pero sus críticos dicen: una guerra de agresión no es la solución.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "LOS CRÍTICOS",
+   "cards": [
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Gobierno de EE. UU.",
+      "texto": "Era una amenaza"
+     },
+     "b": {
+      "titulo": "Hakeem Jeffries",
+      "texto": "No es la solución"
+     },
+     "at": "criticos"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Antes de compartir videos del ataque, busca la fuente.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "ANTES DE COMPARTIR",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Videos del ataque",
+     "texto": "Busca la fuente",
+     "icono": "ojo",
+     "at": "videos"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: no confirmado. Según AP, no está claro que Cuba tenga ese programa.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "NO CONFIRMADO",
+     "at": "confirmado"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Según Associated Press",
+     "texto": "No está claro que exista",
+     "icono": "balanza",
+     "at": "segun"
+    }
+   ],
+   "pausa": -0.3
+  },
+  {
+   "who": "chico",
+   "say": "[serious] ¿Tú crees que era una amenaza real?",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "¿SÍ O NO?",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tú",
+     "texto": "¿Amenaza real?",
+     "at": "amenaza"
+    }
+   ]
+  }
+ ]
+}

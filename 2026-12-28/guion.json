@@ -1,0 +1,59 @@
+{
+ "pregunta": "EE. UU. bombardeó Cuba por unos drones: ¿de verdad existían?",
+ "spoilers": [
+  "no confirmado",
+  "no está claro",
+  "sin pruebas",
+  "nadie ha comprobado"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Estados Unidos bombardeó Cuba. ¿El objetivo? Drones.",
+   "pantalla": "Periodista arriba, chico asustado abajo; título EE. UU. ATACÓ A CUBA",
+   "seg": 3.74
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Aviones F-35 atacaron un astillero naval en La Habana.",
+   "pantalla": "Periodista; tarjeta F-35: atacaron un astillero en La Habana",
+   "seg": 3.9
+  },
+  {
+   "rol": "giro",
+   "voz": "Trump dice que ahí Cuba armaba drones capaces de amenazar a Estados Unidos.",
+   "pantalla": "Periodista; aviso: según Trump ahí armaban drones de ataque",
+   "seg": 4.47
+  },
+  {
+   "rol": "giro",
+   "voz": "Y avisa: si Cuba responde, el próximo ataque será más fuerte.",
+   "pantalla": "Chico asustado; aviso: si Cuba responde, un ataque más fuerte",
+   "seg": 4.4
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero sus críticos dicen: una guerra de agresión no es la solución.",
+   "pantalla": "Dos lados: Gobierno de EE. UU. (era una amenaza) frente a Hakeem Jeffries (no es la solución)",
+   "seg": 4.27
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! Antes de compartir videos del ataque, busca la fuente.",
+   "pantalla": "¡PARA! en rojo; aviso: videos del ataque, busca la fuente",
+   "seg": 3.83
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: no confirmado. Según AP, no está claro que Cuba tenga ese programa.",
+   "pantalla": "Sello NO CONFIRMADO; según Associated Press no está claro que exista",
+   "seg": 5.4
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Tú crees que era una amenaza real?",
+   "pantalla": "Chico serio pregunta: ¿amenaza real?",
+   "seg": 2.49
+  }
+ ]
+}
