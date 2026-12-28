@@ -1,0 +1,271 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Sabes programar? Google te puede pagar por hacerlo.",
+     "¿Sabes programar? Gúgol te puede pagar por hacerlo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "PROGRAMA PAGADO",
+     "size": 124,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "¿Sabes programar? Google te puede pagar",
+     "size": 80,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se llama Google Summer of Code 2027: programas en proyectos de código abierto, con un mentor, y en línea.",
+     "Se llama Gúgol Sámer of Cóud, dos mil veintisiete: programas en proyectos de código abierto, con un mentor, y en línea."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Google",
+     "size": 130,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Summer of Code 2027",
+     "size": 92,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.8
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Código abierto, con mentor y en línea",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Para quienes viven en República Dominicana, el pago va de 750",
+     "Para quienes viven en República Dominicana, el pago va de setecientos cincuenta,"
+    ],
+    [
+     "hasta 3,000 dólares, según el tamaño del proyecto.",
+     "hasta tres mil dólares, según el tamaño del proyecto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Pago para residentes en RD",
+     "size": 66,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Desde US$750",
+     "size": 100,
+     "weight": "bold",
+     "color": "d",
+     "at": 2.6
+    },
+    {
+     "type": "big",
+     "text": "US$3,000",
+     "size": 190,
+     "color": "yellow",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "proyecto grande (~350 horas)",
+     "size": 60,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Necesitas tener 18 años o más, y ser estudiante o principiante en código abierto.",
+     "Necesitas tener dieciocho años o más, y ser estudiante, o principiante en código abierto."
+    ],
+    [
+     "Se paga al completar las metas del proyecto.",
+     "Se paga al completar las metas del proyecto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Requisitos clave",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "18 años o más",
+      "Estudiante o principiante",
+      "Poder trabajar en tu país"
+     ],
+     "size": 64,
+     "step": 1.3,
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Se paga al completar metas",
+     "size": 62,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ojo: las aplicaciones abren el 15 de marzo",
+     "Ojo: las aplicaciones abren el quince de marzo,"
+    ],
+    [
+     "y cierran el 30 de marzo de 2027. Prepárate desde ya.",
+     "y cierran el treinta de marzo, de dos mil veintisiete. Prepárate desde ya."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Abre: 15 de marzo",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Cierra:",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "30 MAR",
+     "size": 220,
+     "color": "b",
+     "at": "s1+0.4"
+    },
+    {
+     "type": "text",
+     "text": "2027, 2:00 p. m. hora RD",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
