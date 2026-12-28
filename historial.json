@@ -2099,5 +2099,51 @@
   "elevenlabs_flow_id": "FlkjqPhxLnOllP5Eq1qR",
   "metricool_post_id": "manual",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-28",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "protegete",
+  "formato_contenido": "como_funciona",
+  "tema": "La estafa del 'vota por mí' en Instagram: un contacto (con la cuenta ya robada) te pide votar en un concurso; el enlace abre una página de votación falsa que pide entrar con Instagram (o Facebook); las credenciales van al estafador, que cambia la contraseña, te saca de la cuenta y manda el mismo mensaje a tus contactos. Protégete: nunca iniciar sesión desde un enlace recibido por mensaje, confirmar por otra vía y activar la autenticación en dos pasos (Contraseña y seguridad)",
+  "categoria": "seguridad",
+  "palabras_clave": [
+   "vota por mí",
+   "instagram",
+   "phishing",
+   "robo de cuenta",
+   "concurso falso",
+   "autenticación en dos pasos"
+  ],
+  "datos_curiosos": [
+   "El mensaje llega desde una cuenta que sigues, real o ya comprometida",
+   "Para 'votar' la página pide iniciar sesión con Instagram, Facebook o un correo de Microsoft",
+   "Con la cuenta robada mandan el mismo cebo a tus contactos",
+   "Existe una variante en WhatsApp ('empleado del año') que roba la cuenta con el código de verificación"
+  ],
+  "fuentes": [
+   "https://www.bitdefender.com/en-us/blog/hotforsecurity/vote-for-me-instagram-scam",
+   "https://www.bitdefender.com/es-es/blog/hotforsecurity/estafa-vota-por-mi-instagram",
+   "https://maldita.es/timo/20250416/concurso-whatsapp-voto-hackeo/",
+   "https://expansion.mx/tecnologia/2024/03/05/verificacion-dos-pasos-facebook-instagram-como-activar",
+   "https://about.fb.com/ltam/news/2026/04/cuenta-de-meta-la-forma-mas-sencilla-de-acceder-a-tus-apps-y-dispositivos/",
+   "https://www.malwarebytes.com/es/blog/how-to/2025/10/how-to-set-up-two-factor-authentication-2fa-on-your-instagram-account"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "primo",
+   "chica (la prima)",
+   "estafador",
+   "tecnico"
+  ],
+  "gancho": "Votó por su prima y perdió su Instagram.",
+  "variante_gancho": "Un solo voto le costó su cuenta de Instagram.",
+  "respuesta_pct": 70,
+  "elevenlabs_flow_id": "lWuzDG3uG7OHPRDFQctJ",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b32d4d50477b00ce6afa1be",
+  "formato": "reel"
  }
 ]
