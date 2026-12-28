@@ -1,0 +1,56 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {"bg":"#0A1A2F","yellow":"#FFD23F","a":"#4FC3F7","b":"#FF6B6B","c":"#B39DDB","d":"#5EE6A8"},
+ "scenes": [
+  {"say": [["¿Te interesa la salud? Estudia gratis, desde tu casa.", "¿Te interesa la salud? Estudia gratis, desde tu casa."]],
+   "elements": [
+    {"type":"text","text":"CURSOS","size":150,"weight":"bold","color":"white","at":0},
+    {"type":"text","text":"GRATIS","size":150,"weight":"bold","color":"d","at":0.3},
+    {"type":"text","text":"de salud, con certificado","size":76,"weight":"bold","color":"yellow","at":1.2}
+   ]},
+  {"say": [["Es el Campus Virtual de Salud Pública, de la Organización Panamericana de la Salud.", "Es el Campus Virtual de Salud Pública, de la Organización Panamericana de la Salud."]],
+   "elements": [
+    {"type":"text","text":"Campus Virtual de Salud Pública","size":100,"weight":"bold","color":"a","at":0.3},
+    {"type":"gap","h":30},
+    {"type":"text","text":"Organización Panamericana de la Salud (OPS)","size":64,"weight":"bold","color":"white","at":2.2}
+   ]},
+  {"say": [["Los cursos de autoaprendizaje cuestan cero pesos, y el certificado también es gratis.", "Los cursos de autoaprendizaje cuestan cero pesos, y el certificado también es gratis."],
+           ["Vas a tu propio ritmo, sin tutor.", "Vas a tu propio ritmo, sin tutor."]],
+   "elements": [
+    {"type":"big","text":"RD$0","size":230,"color":"d","at":1.6},
+    {"type":"text","text":"Curso y certificado","size":76,"weight":"bold","color":"white","at":2.9},
+    {"type":"gap","h":40},
+    {"type":"text","text":"A tu propio ritmo","size":84,"weight":"bold","color":"yellow","at":"s1"}
+   ]},
+  {"say": [["Hay temas como primera ayuda psicológica, manejo del dengue y promoción de la salud.", "Hay temas como primera ayuda psicológica, manejo del dengue, y promoción de la salud."]],
+   "elements": [
+    {"type":"text","text":"Algunos temas","size":84,"weight":"bold","color":"yellow","at":0},
+    {"type":"gap","h":20},
+    {"type":"list","items":["Primera ayuda psicológica","Manejo del dengue","Promoción de la salud"],"size":62,"step":1.4,"at":0.8}
+   ]},
+  {"say": [["Muchos están abiertos al público, y otros son para personal de salud.", "Muchos están abiertos al público, y otros son para personal de salud."],
+           ["Para certificarte, por lo general necesitas un 70 por ciento.", "Para certificarte, por lo general, necesitas un setenta por ciento."]],
+   "elements": [
+    {"type":"text","text":"Mira a quién va dirigido cada curso","size":74,"weight":"bold","color":"white","at":0.3},
+    {"type":"gap","h":40},
+    {"type":"big","text":"70%","size":230,"color":"a","at":"s1+1.6"},
+    {"type":"text","text":"nota mínima habitual","size":66,"weight":"bold","color":"white","at":"s1+2.0"}
+   ]},
+  {"say": [["No hay fecha límite: entras cuando quieras.", "No hay fecha límite: entras cuando quieras."]],
+   "elements": [
+    {"type":"text","text":"INSCRIPCIÓN","size":120,"weight":"bold","color":"white","at":0},
+    {"type":"big","text":"ABIERTA","size":210,"color":"d","at":0.5},
+    {"type":"text","text":"Todo el año, en línea","size":68,"weight":"bold","color":"yellow","at":1.4}
+   ]},
+  {"say": [["El enlace oficial y todos los detalles están en la descripción.", "El enlace oficial, y todos los detalles, están en la descripción."],
+           ["Compártelo con quien lo necesite y sigue la página para más oportunidades.", "Compártelo con quien lo necesite, y sigue la página para más oportunidades."]],
+   "elements": [
+    {"type":"text","text":"Enlace oficial y detalles","size":76,"at":0},
+    {"type":"text","text":"en la descripción","size":96,"color":"a","at":0.5},
+    {"type":"gap","h":40},
+    {"type":"text","text":"Compártelo y sigue la página","size":64,"color":"d","at":"s1"},
+    {"type":"text","text":"Oportunidades para Dominicanos","size":50,"weight":"med","color":"grey","at":"s1+1.0"}
+   ]}
+ ]
+}
