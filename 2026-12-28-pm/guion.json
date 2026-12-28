@@ -1,0 +1,62 @@
+{
+ "pregunta": "¿Cómo pierdes tu Instagram por votar por tu prima en un concurso?",
+ "respuesta": "Para votar te piden entrar con tu Instagram: página falsa.",
+ "spoilers": [
+  "contraseña",
+  "inicia sesión",
+  "iniciar sesión",
+  "entrar con",
+  "falsa",
+  "usuario"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Votó por su prima y perdió su Instagram.",
+   "pantalla": "Primo asustado en la sala; abajo, ladrón con capucha sonríe; título VOTÓ Y PERDIÓ SU INSTAGRAM",
+   "seg": 3.175
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Le escribió: vota por mí, es un concurso. Él tocó el enlace.",
+   "pantalla": "Celular: chat de la prima, página del concurso con botón VOTAR, ¡Gracias!",
+   "seg": 4.823
+  },
+  {
+   "rol": "giro",
+   "voz": "Al ratito, Instagram me sacó. ¡Y ya no puedo entrar!",
+   "pantalla": "Primo en shock, burbuja ¡Ya no puedo entrar!",
+   "seg": 4.529
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Primo, yo no te escribí nada! ¡A mí me robaron la cuenta ayer!",
+   "pantalla": "La prima, asustada: ¡Yo no te escribí nada!",
+   "seg": 4.784
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero ahí no acaba. Desde la cuenta de él, el ladrón le mandó el mismo mensaje a todos sus contactos.",
+   "pantalla": "Ladrón en su cuarto; aviso: mismo mensaje a todos tus contactos",
+   "seg": 7.419
+  },
+  {
+   "rol": "giro",
+   "voz": "Espérate, espérate. ¿Qué te pidió esa página para poder votar?",
+   "pantalla": "Técnico; todo se congela en rojo con ¡PARA!",
+   "seg": 5.268
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Entrar con su Instagram. La página era falsa: su contraseña fue directo al ladrón. Nunca inicies sesión desde un enlace.",
+   "pantalla": "Lo que vio vs. lo que pasó; aviso Nunca inicies sesión desde un enlace",
+   "seg": 8.361
+  },
+  {
+   "rol": "cierre",
+   "voz": "Activa la autenticación en dos pasos y envíaselo a tu familia.",
+   "pantalla": "Interruptor Autenticación en dos pasos se enciende; botón enviar a Familia",
+   "seg": 4.441
+  }
+ ]
+}

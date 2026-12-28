@@ -1,0 +1,178 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Votó por su prima y perdió su Instagram.",
+   "layout": "duo",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "char2": "estafador",
+   "bg2": "cuarto",
+   "mood2": "evil",
+   "titulo": [
+    "VOTÓ Y PERDIÓ",
+    "SU INSTAGRAM"
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Le escribió: vota por mí, es un concurso. Él tocó el enlace.",
+   "layout": "celular",
+   "tag": "DRAMATIZACIÓN",
+   "paginas": [
+    {
+     "titulo": "Mensajes",
+     "filas": [
+      "Prima: ¡Vota por mí!",
+      "Es un concurso, porfa",
+      "Abrir enlace"
+     ],
+     "toca": 2
+    },
+    {
+     "titulo": "Gran Concurso",
+     "filas": [
+      "Votos: 4,812",
+      "Participante: tu prima",
+      "VOTAR"
+     ],
+     "toca": 2,
+     "at": "concurso"
+    },
+    {
+     "titulo": "¡Gracias!",
+     "texto": "Tu voto fue registrado",
+     "final": true,
+     "at": "enlace"
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[worried] Al ratito, Instagram me sacó. ¡Y ya no puedo entrar!",
+   "char": "primo",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¡Ya no puedo entrar!",
+     "at": "entrar"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "who": "chica",
+   "say": "[panicked] ¡Primo, yo no te escribí nada! ¡A mí me robaron la cuenta ayer!",
+   "char": "chica",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Prima",
+     "texto": "¡Yo no te escribí nada!",
+     "lado": "der",
+     "at": "escribi"
+    }
+   ],
+   "pausa": 0.5
+  },
+  {
+   "who": "narrador",
+   "say": "Pero ahí no acaba. Desde la cuenta de él, el ladrón le mandó el mismo mensaje a todos sus contactos.",
+   "char": "estafador",
+   "bg": "cuarto",
+   "mood": "evil",
+   "tag": "CÓMO LO HACEN",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Mismo mensaje",
+     "texto": "Vota por mí, es un concurso",
+     "nota": "A todos tus contactos",
+     "icono": "mundo",
+     "at": "mensaje"
+    }
+   ],
+   "pausa": 0.6
+  },
+  {
+   "who": "tecnico",
+   "say": "[curious] Espérate, espérate. ¿Qué te pidió esa página para poder votar?",
+   "char": "tecnico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "DRAMATIZACIÓN",
+   "alto": "¡PARA!",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Técnico",
+     "texto": "¿Qué te pidió para votar?",
+     "lado": "der",
+     "at": "pidio"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "who": "narrador",
+   "say": "Entrar con su Instagram. La página era falsa: su contraseña fue directo al ladrón. Nunca inicies sesión desde un enlace.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "LA TRAMPA",
+   "cards": [
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Lo que vio",
+      "texto": "Inicia sesión para votar"
+     },
+     "b": {
+      "titulo": "Lo que pasó",
+      "texto": "Su contraseña, al ladrón"
+     },
+     "at": "falsa"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Protégete",
+     "texto": "Nunca inicies sesión desde un enlace",
+     "icono": "candado",
+     "nota": "Aunque venga de alguien que conoces",
+     "at": "nunca"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Activa la autenticación en dos pasos y envíaselo a tu familia.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "COMPÁRTELO",
+   "cards": [
+    {
+     "tipo": "interruptor",
+     "titulo": "Contraseña y seguridad",
+     "texto": "Autenticación en dos pasos",
+     "at": 0.1,
+     "at2": "pasos"
+    },
+    {
+     "tipo": "enviar",
+     "a": "Familia",
+     "at": "envia",
+     "at2": "familia"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}
