@@ -2059,5 +2059,45 @@
   "elevenlabs_flow_id": "J0OgSgGNqyQZWSgXah7q",
   "metricool_post_id": "488856581",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-28",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "EE. UU. bombardeó Cuba por unos drones: ¿de verdad existía esa amenaza? (pedido del usuario)",
+  "veredicto": "NO CONFIRMADO: solo lo afirma el gobierno de EE. UU.; según AP no está claro que Cuba tenga ese programa",
+  "tema": "Madrugada del lunes 28 dic. 2026: aviones F-35 de EE. UU. (SOUTHCOM) atacaron un astillero naval en el puerto de La Habana; Trump dice que ahí Cuba construía y probaba drones de ataque que podrían amenazar directamente a EE. UU. y advierte de un ataque mucho más fuerte si Cuba responde; funcionarios dicen a CBS que fue limitado y no hay más ataques planeados; sin víctimas reportadas en las primeras horas; Hakeem Jeffries: 'una guerra de agresión no es la solución'",
+  "categoria": "geopolitica_tecnologia",
+  "palabras_clave": [
+   "Cuba",
+   "Estados Unidos",
+   "drones",
+   "F-35",
+   "La Habana",
+   "ataque"
+  ],
+  "datos_curiosos": [
+   "En mayo Axios publicó que Cuba habría comprado 300 drones a Rusia e Irán; La Habana ni confirmó ni desmintió (Euronews)"
+  ],
+  "fuentes": [
+   "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "https://www.ksat.com/news/world/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+   "https://wsvn.com/news/us-world/trump-says-us-has-launched-strikes-on-cuba-in-a-major-escalation/",
+   "https://www.univision.com/noticias/america-latina/el-ejercito-de-eeuu-lanza-ataques-contra-cuba-tras-semanas-de-acciones-previstas",
+   "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "periodista",
+   "chico"
+  ],
+  "gancho": "Estados Unidos bombardeó Cuba. ¿El objetivo? Drones.",
+  "variante_gancho": "Bombardearon La Habana por unos drones que nadie ha visto.",
+  "respuesta_pct": 76,
+  "elevenlabs_flow_id": "FlkjqPhxLnOllP5Eq1qR",
+  "metricool_post_id": "manual",
+  "formato": "reel"
  }
 ]
