@@ -1,0 +1,567 @@
+[
+ {
+  "dur": 4.16,
+  "words": [
+   {
+    "text": "Alguien",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "leía",
+    "start": 0.48,
+    "end": 0.88
+   },
+   {
+    "text": "todos",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "sus",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "text": "chats.",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "Y",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "ella",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "sin",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "saberlo.",
+    "start": 3.36,
+    "end": 4.16
+   }
+  ]
+ },
+ {
+  "dur": 3.52,
+  "words": [
+   {
+    "text": "[worried]",
+    "start": 0,
+    "end": 0.057
+   },
+   {
+    "text": "¿Cómo",
+    "start": 0.069,
+    "end": 0.32
+   },
+   {
+    "text": "sabe",
+    "start": 0.48,
+    "end": 0.72
+   },
+   {
+    "text": "la",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "vecina",
+    "start": 0.88,
+    "end": 1.28
+   },
+   {
+    "text": "lo",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "que",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "yo",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "hablé",
+    "start": 1.84,
+    "end": 2
+   },
+   {
+    "text": "anoche",
+    "start": 2.12,
+    "end": 2.4
+   },
+   {
+    "text": "con",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "mi",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "hermana?",
+    "start": 2.76,
+    "end": 3.52
+   }
+  ]
+ },
+ {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.053
+   },
+   {
+    "text": "Tranquila,",
+    "start": 0.067,
+    "end": 0.6
+   },
+   {
+    "text": "tía.",
+    "start": 0.64,
+    "end": 1.24
+   },
+   {
+    "text": "Vamos",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "text": "a",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "ver",
+    "start": 1.8,
+    "end": 1.84
+   },
+   {
+    "text": "quién",
+    "start": 2,
+    "end": 2.24
+   },
+   {
+    "text": "más",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "está",
+    "start": 2.56,
+    "end": 2.747
+   },
+   {
+    "text": "en",
+    "start": 2.773,
+    "end": 2.8
+   },
+   {
+    "text": "tus",
+    "start": 2.84,
+    "end": 2.96
+   },
+   {
+    "text": "cuentas.",
+    "start": 3.04,
+    "end": 3.76
+   }
+  ]
+ },
+ {
+  "dur": 6.56,
+  "words": [
+   {
+    "text": "Primero,",
+    "start": 0,
+    "end": 0.72
+   },
+   {
+    "text": "Google:",
+    "start": 0.8,
+    "end": 1.6
+   },
+   {
+    "text": "Gestionar",
+    "start": 1.707,
+    "end": 2.08
+   },
+   {
+    "text": "tu",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "cuenta,",
+    "start": 2.32,
+    "end": 3.04
+   },
+   {
+    "text": "Seguridad,",
+    "start": 3.12,
+    "end": 4.08
+   },
+   {
+    "text": "Tus",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "text": "dispositivos.",
+    "start": 4.32,
+    "end": 5.6
+   },
+   {
+    "text": "Todo",
+    "start": 5.72,
+    "end": 5.84
+   },
+   {
+    "text": "suyo.",
+    "start": 5.92,
+    "end": 6.56
+   }
+  ]
+ },
+ {
+  "dur": 7.76,
+  "words": [
+   {
+    "text": "Después,",
+    "start": 0,
+    "end": 0.8
+   },
+   {
+    "text": "Instagram:",
+    "start": 0.88,
+    "end": 1.84
+   },
+   {
+    "text": "Centro",
+    "start": 1.96,
+    "end": 2.16
+   },
+   {
+    "text": "de",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "cuentas,",
+    "start": 2.4,
+    "end": 3.04
+   },
+   {
+    "text": "Contraseña",
+    "start": 3.12,
+    "end": 3.84
+   },
+   {
+    "text": "y",
+    "start": 3.867,
+    "end": 3.893
+   },
+   {
+    "text": "seguridad,",
+    "start": 3.92,
+    "end": 4.96
+   },
+   {
+    "text": "Dónde",
+    "start": 5.04,
+    "end": 5.36
+   },
+   {
+    "text": "iniciaste",
+    "start": 5.44,
+    "end": 5.92
+   },
+   {
+    "text": "sesión.",
+    "start": 6.04,
+    "end": 6.88
+   },
+   {
+    "text": "Tampoco.",
+    "start": 6.987,
+    "end": 7.76
+   }
+  ]
+ },
+ {
+  "dur": 4.72,
+  "words": [
+   {
+    "text": "[curious]",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "Ah,",
+    "start": 0.08,
+    "end": 0.44
+   },
+   {
+    "text": "pero",
+    "start": 0.56,
+    "end": 0.88
+   },
+   {
+    "text": "el",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "mes",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "pasado",
+    "start": 1.52,
+    "end": 1.92
+   },
+   {
+    "text": "un",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "muchacho",
+    "start": 2.2,
+    "end": 2.48
+   },
+   {
+    "text": "me",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "pidió",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "text": "el",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "celular",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "text": "un",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "minutito...",
+    "start": 3.92,
+    "end": 4.72
+   }
+  ]
+ },
+ {
+  "dur": 2.56,
+  "words": [
+   {
+    "text": "[panicked]",
+    "start": 0,
+    "end": 0.057
+   },
+   {
+    "text": "¿Un",
+    "start": 0.069,
+    "end": 0.16
+   },
+   {
+    "text": "minutito?",
+    "start": 0.24,
+    "end": 1
+   },
+   {
+    "text": "¡Eso",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "le",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "bastaba!",
+    "start": 1.76,
+    "end": 2.56
+   }
+  ]
+ },
+ {
+  "dur": 9.12,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "WhatsApp:",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "Ajustes,",
+    "start": 1.12,
+    "end": 1.92
+   },
+   {
+    "text": "Dispositivos",
+    "start": 2.08,
+    "end": 2.8
+   },
+   {
+    "text": "vinculados.",
+    "start": 2.92,
+    "end": 3.6
+   },
+   {
+    "text": "Ahí",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "estaba:",
+    "start": 4.16,
+    "end": 4.96
+   },
+   {
+    "text": "una",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "computadora",
+    "start": 5.2,
+    "end": 5.84
+   },
+   {
+    "text": "que",
+    "start": 5.92,
+    "end": 6
+   },
+   {
+    "text": "no",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "era",
+    "start": 6.44,
+    "end": 6.56
+   },
+   {
+    "text": "suya.",
+    "start": 6.6,
+    "end": 7.04
+   },
+   {
+    "text": "Tócala",
+    "start": 7.36,
+    "end": 7.84
+   },
+   {
+    "text": "y",
+    "start": 7.92,
+    "end": 8
+   },
+   {
+    "text": "cierra",
+    "start": 8.08,
+    "end": 8.4
+   },
+   {
+    "text": "sesión.",
+    "start": 8.52,
+    "end": 9.12
+   }
+  ]
+ },
+ {
+  "dur": 4.48,
+  "words": [
+   {
+    "text": "Puede",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "haber",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "hasta",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "cuatro.",
+    "start": 0.88,
+    "end": 1.36
+   },
+   {
+    "text": "Revísalo",
+    "start": 1.76,
+    "end": 2.24
+   },
+   {
+    "text": "hoy",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "y",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "envíaselo",
+    "start": 3,
+    "end": 3.52
+   },
+   {
+    "text": "a",
+    "start": 3.56,
+    "end": 3.6
+   },
+   {
+    "text": "tu",
+    "start": 3.64,
+    "end": 3.68
+   },
+   {
+    "text": "familia.",
+    "start": 3.76,
+    "end": 4.48
+   }
+  ]
+ }
+]

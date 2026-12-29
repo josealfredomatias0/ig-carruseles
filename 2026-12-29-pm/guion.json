@@ -1,0 +1,68 @@
+{
+ "pregunta": "¿Cómo puede alguien leer todos tus chats sin que te des cuenta?",
+ "respuesta": "WhatsApp, Dispositivos vinculados: una computadora ajena con tu sesión abierta.",
+ "spoilers": [
+  "vinculad",
+  "whatsapp web",
+  "computadora",
+  "windows",
+  "chrome",
+  "qr"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Alguien leía todos sus chats. Y ella sin saberlo.",
+   "pantalla": "Tía asustada en la sala; abajo, ladrón con capucha sonríe; título LEÍAN TODOS SUS CHATS",
+   "seg": 3.979
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Cómo sabe la vecina lo que yo hablé anoche con mi hermana?",
+   "pantalla": "Tía en shock, burbuja ¿Cómo lo sabe la vecina?",
+   "seg": 3.318
+  },
+  {
+   "rol": "giro",
+   "voz": "Tranquila, tía. Vamos a ver quién más está en tus cuentas.",
+   "pantalla": "Técnico serio: ¿Quién más está ahí?",
+   "seg": 3.428
+  },
+  {
+   "rol": "giro",
+   "voz": "Primero, Google: Gestionar tu cuenta, Seguridad, Tus dispositivos. Todo suyo.",
+   "pantalla": "Celular se toca solo: Google, Seguridad, Tus dispositivos, check",
+   "seg": 5.884
+  },
+  {
+   "rol": "giro",
+   "voz": "Después, Instagram: Centro de cuentas, Contraseña y seguridad, Dónde iniciaste sesión. Tampoco.",
+   "pantalla": "Celular: Centro de cuentas, Contraseña y seguridad, Nada raro",
+   "seg": 6.937
+  },
+  {
+   "rol": "giro",
+   "voz": "Ah, pero el mes pasado un muchacho me pidió el celular un minutito...",
+   "pantalla": "Tía recuerda: burbuja Solo fue un minutito",
+   "seg": 4.42
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Un minutito? ¡Eso le bastaba!",
+   "pantalla": "Técnico en shock; todo se congela en rojo con ¡PARA!",
+   "seg": 3.276
+  },
+  {
+   "rol": "respuesta",
+   "voz": "En WhatsApp: Ajustes, Dispositivos vinculados. Ahí estaba: una computadora que no era suya. Tócala y cierra sesión.",
+   "pantalla": "Celular: Ajustes, Dispositivos vinculados, Chrome (Windows) activo, Sesión cerrada",
+   "seg": 8.13
+  },
+  {
+   "rol": "cierre",
+   "voz": "Puede haber hasta cuatro. Revísalo hoy y envíaselo a tu familia.",
+   "pantalla": "Cifra 4 dispositivos a la vez; botón enviar a Tía",
+   "seg": 4.56
+  }
+ ]
+}

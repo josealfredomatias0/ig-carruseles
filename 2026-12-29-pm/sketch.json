@@ -1,0 +1,206 @@
+{
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Alguien leía todos sus chats. Y ella sin saberlo.",
+   "layout": "duo",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "char2": "estafador",
+   "bg2": "cuarto",
+   "mood2": "evil",
+   "titulo": [
+    "LEÍAN TODOS",
+    "SUS CHATS"
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[worried] ¿Cómo sabe la vecina lo que yo hablé anoche con mi hermana?",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "¿Cómo lo sabe la vecina?",
+     "at": "vecina"
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "who": "tecnico",
+   "say": "[curious] Tranquila, tía. Vamos a ver quién más está en tus cuentas.",
+   "char": "tecnico",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Técnico",
+     "texto": "¿Quién más está ahí?",
+     "lado": "der",
+     "at": "quien"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Primero, Google: Gestionar tu cuenta, Seguridad, Tus dispositivos. Todo suyo.",
+   "layout": "celular",
+   "tag": "#3 Google",
+   "paginas": [
+    {
+     "titulo": "Cuenta de Google",
+     "filas": [
+      "Gestionar tu cuenta",
+      "Ayuda"
+     ],
+     "toca": 0
+    },
+    {
+     "titulo": "Seguridad",
+     "filas": [
+      "Tus dispositivos",
+      "Contraseña"
+     ],
+     "toca": 0,
+     "at": "seguridad"
+    },
+    {
+     "titulo": "Tus dispositivos",
+     "texto": "Solo sus equipos",
+     "final": true,
+     "at": "todo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Después, Instagram: Centro de cuentas, Contraseña y seguridad, Dónde iniciaste sesión. Tampoco.",
+   "layout": "celular",
+   "tag": "#2 Instagram",
+   "paginas": [
+    {
+     "titulo": "Centro de cuentas",
+     "filas": [
+      "Contraseña y seguridad",
+      "Datos personales"
+     ],
+     "toca": 0
+    },
+    {
+     "titulo": "Contraseña y seguridad",
+     "filas": [
+      "Dónde iniciaste sesión",
+      "Autenticación en dos pasos"
+     ],
+     "toca": 0,
+     "at": "contrasena+0.6"
+    },
+    {
+     "titulo": "Dónde iniciaste sesión",
+     "texto": "Nada raro",
+     "final": true,
+     "at": "tampoco"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[curious] Ah, pero el mes pasado un muchacho me pidió el celular un minutito...",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "nice",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "Solo fue un minutito",
+     "at": "muchacho"
+    }
+   ]
+  },
+  {
+   "who": "tecnico",
+   "say": "[panicked] ¿Un minutito? ¡Eso le bastaba!",
+   "char": "tecnico",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "alto": "¡PARA!",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Técnico",
+     "texto": "¡Eso le bastaba!",
+     "lado": "der",
+     "at": "bastaba"
+    }
+   ],
+   "pausa": 0.9
+  },
+  {
+   "who": "narrador",
+   "say": "En WhatsApp: Ajustes, Dispositivos vinculados. Ahí estaba: una computadora que no era suya. Tócala y cierra sesión.",
+   "layout": "celular",
+   "tag": "#1 WhatsApp",
+   "paginas": [
+    {
+     "titulo": "Ajustes",
+     "filas": [
+      "Dispositivos vinculados",
+      "Privacidad",
+      "Cuenta"
+     ],
+     "toca": 0
+    },
+    {
+     "titulo": "Dispositivos vinculados",
+     "filas": [
+      "Chrome (Windows)",
+      "Activo ahora"
+     ],
+     "toca": 0,
+     "at": "estaba"
+    },
+    {
+     "titulo": "Chrome (Windows)",
+     "texto": "Sesión cerrada",
+     "final": true,
+     "at": "cierra"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Puede haber hasta cuatro. Revísalo hoy y envíaselo a tu familia.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "COMPÁRTELO",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 4,
+     "nota": "dispositivos vinculados a la vez",
+     "at": 0.1
+    },
+    {
+     "tipo": "enviar",
+     "a": "Tía",
+     "at": "revisalo",
+     "at2": "familia"
+    }
+   ]
+  }
+ ],
+ "voice_timing": "voz_timing.json",
+ "velocidad": 1.14
+}

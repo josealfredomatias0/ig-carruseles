@@ -1,0 +1,65 @@
+[
+ {
+  "node_id": "OrDhDqQLewcDN8I2z3EY",
+  "generation_id": "Xxsdz6BByrL1aOK2zpiZ",
+  "credits": 24.5,
+  "dur": 4.16,
+  "prompt": "Alguien leía todos sus chats. Y ella sin saberlo."
+ },
+ {
+  "node_id": "Nig0RXppk1uncc4zjd9A",
+  "generation_id": "pUo9YGW7SBp7sD0Pn0AS",
+  "credits": 34.5,
+  "dur": 3.52,
+  "prompt": "[worried] ¿Cómo sabe la vecina lo que yo hablé anoche con mi hermana?"
+ },
+ {
+  "node_id": "EUS2CYb8JaYtXXTQsf7r",
+  "generation_id": "4y2N9C8eK1bZGCwROhWV",
+  "credits": 34,
+  "dur": 3.76,
+  "prompt": "[curious] Tranquila, tía. Vamos a ver quién más está en tus cuentas."
+ },
+ {
+  "node_id": "yYKkjSInExe46t5VOgfl",
+  "generation_id": "G1PN1etpN22gjoaYkDkI",
+  "credits": 38.5,
+  "dur": 6.56,
+  "prompt": "Primero, Google: Gestionar tu cuenta, Seguridad, Tus dispositivos. Todo suyo."
+ },
+ {
+  "node_id": "cHGmbQRmm6e7diFuicyL",
+  "generation_id": "HPQ9R0f4RT1ew0FdytGy",
+  "credits": 47.5,
+  "dur": 7.76,
+  "prompt": "Después, Instagram: Centro de cuentas, Contraseña y seguridad, Dónde iniciaste sesión. Tampoco."
+ },
+ {
+  "node_id": "KjjgLO8tnk3JmMYZXlZY",
+  "generation_id": "yYAbjbjUNbJWSqOjq3kn",
+  "credits": 39.5,
+  "dur": 4.72,
+  "prompt": "[curious] Ah, pero el mes pasado un muchacho me pidió el celular un minutito..."
+ },
+ {
+  "node_id": "eEgB9p1AqVuFjX917pk3",
+  "generation_id": "Jj53l6fbi377tnrGB7iK",
+  "credits": 20.5,
+  "dur": 2.56,
+  "prompt": "[panicked] ¿Un minutito? ¡Eso le bastaba!"
+ },
+ {
+  "node_id": "RokFDvdLhfzTF0EnGVRw",
+  "generation_id": "0tCdipVmYcbqj84TaoZN",
+  "credits": 57.50000000000001,
+  "dur": 9.12,
+  "prompt": "En WhatsApp: Ajustes, Dispositivos vinculados. Ahí estaba: una computadora que no era suya. Tócala y cierra sesión."
+ },
+ {
+  "node_id": "yVodV8et07yEY4aW67Gy",
+  "generation_id": "bettlHld4rFKn47yWltc",
+  "credits": 32,
+  "dur": 4.48,
+  "prompt": "Puede haber hasta cuatro. Revísalo hoy y envíaselo a tu familia."
+ }
+]
