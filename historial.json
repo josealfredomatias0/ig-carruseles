@@ -2187,5 +2187,56 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b3384a1b86395e460a06cdd",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-29",
+  "turno": "pm",
+  "tipo": "educativo",
+  "linea": "protegete",
+  "formato_contenido": "top",
+  "tema": "TOP 3 lugares para ver si alguien más está dentro de tus cuentas (sesiones abiertas), contado con la tía cuya vecina sabía lo que hablaba: #3 Google (Gestionar tu cuenta > Seguridad > Tus dispositivos), #2 Instagram (Centro de cuentas > Contraseña y seguridad > Dónde iniciaste sesión), #1 WhatsApp (Ajustes / menú de tres puntos > Dispositivos vinculados: una computadora ajena con su sesión abierta tras prestar el celular 'un minutito'; tocarla y Cerrar sesión); hasta 4 dispositivos vinculados a la vez",
+  "categoria": "seguridad",
+  "palabras_clave": [
+   "dispositivos vinculados",
+   "whatsapp web",
+   "sesiones abiertas",
+   "espiar chats",
+   "instagram",
+   "google",
+   "cerrar sesión"
+  ],
+  "datos_curiosos": [
+   "WhatsApp permite hasta 4 dispositivos vinculados a la vez",
+   "Para vincular WhatsApp Web hace falta escanear un QR con el celular: basta tenerlo unos segundos",
+   "La lista muestra navegador y sistema, última conexión; se cierra tocando el dispositivo > Cerrar sesión",
+   "WhatsApp envía una alerta cuando se vincula un dispositivo nuevo",
+   "Google muestra los dispositivos con sesión en las últimas semanas (28 días)"
+  ],
+  "fuentes": [
+   "https://www.semana.com/tecnologia/articulo/asi-se-puede-saber-si-una-sesion-de-whatsapp-quedo-abierta-en-otros-dispositivos/202325/",
+   "https://www.xataka.com/basics/como-saber-estan-espiando-tu-whatsapp-mediante-whatsapp-web-1",
+   "https://www.xatakandroid.com/tutoriales/como-cerrar-todas-sesiones-abiertas-whatsapp-web",
+   "https://www.clarosports.com/actualidad/que-hacer-si-te-aparece-el-mensaje-no-puedes-tener-mas-de-4-dispositivos-vinculados-en-whatsapp/",
+   "https://www.elimparcial.com/tecnologia/2026/06/27/whatsapp-permite-detectar-si-alguien-entra-a-tu-cuenta-desde-otro-dispositivo-asi-puedes-revisar-los-accesos-y-cerrar-sesiones-sospechosas/",
+   "https://blog.whatsapp.com/one-whatsapp-account-now-across-multiple-phones?lang=es_LA",
+   "https://support.google.com/accounts/answer/3067630?hl=es-419",
+   "https://www.malavida.com/es/articulos/como-ver-que-dispositivos-estan-conectados-a-tu-cuenta-de-google",
+   "https://www.canal26.com/tecnologia/seguridad-en-instagram-paso-a-paso-para-reconocer-si-alguien-accedio-a-tu-cuenta--368375",
+   "https://www.elgrupoinformatico.com/tutoriales/como-saber-quien-entro-cuenta-instagram-t81131.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "tia",
+   "tecnico",
+   "estafador"
+  ],
+  "gancho": "Alguien leía todos sus chats. Y ella sin saberlo.",
+  "variante_gancho": "La vecina sabía todo lo que ella hablaba por WhatsApp.",
+  "respuesta_pct": 71,
+  "elevenlabs_flow_id": "kru4DcfOQna3i6JGJUam",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b34270793ccb3bdcadc67d4",
+  "formato": "reel"
  }
 ]
