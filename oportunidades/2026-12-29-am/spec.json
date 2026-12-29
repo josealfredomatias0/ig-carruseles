@@ -1,0 +1,292 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Quieres aprender a programar, pero no sabes por dónde empezar?",
+     "¿Quieres aprender a programar, pero no sabes por dónde empezar?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CURSO",
+     "size": 150,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "GRATIS",
+     "size": 150,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Aprende a programar desde cero",
+     "size": 76,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se llama Desarrollo Web para Principiantes, y lo creó un equipo de Microsoft.",
+     "Se llama Desarrollo Ueb para Principiantes, y lo creó un equipo de Máicrosoft."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Desarrollo Web para Principiantes",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Creado por Microsoft",
+     "size": 68,
+     "weight": "bold",
+     "color": "white",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son 24 lecciones, pensadas para 12 semanas.",
+     "Son veinticuatro lecciones, pensadas para doce semanas."
+    ],
+    [
+     "Vas a tu ritmo, y no pagas nada.",
+     "Vas a tu ritmo, y no pagas nada."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "24",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "lecciones en 12 semanas",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.4
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Costo: RD$0",
+     "size": 96,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aprendes HTML, CSS y JavaScript haciendo proyectos, como un juego espacial.",
+     "Aprendes hache te eme ele, ce ese ese, y Yavascrip, haciendo proyectos, como un juego espacial."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que aprendes",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "HTML: la estructura",
+      "CSS: el diseño",
+      "JavaScript: la lógica"
+     ],
+     "size": 62,
+     "step": 1.2,
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Con proyectos prácticos",
+     "size": 68,
+     "weight": "bold",
+     "color": "a",
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para principiantes. Solo necesitas computadora, internet, y una cuenta gratis para guardar tu trabajo.",
+     "Es para principiantes. Solo necesitas computadora, internet, y una cuenta gratis para guardar tu trabajo."
+    ],
+    [
+     "Está traducido al español.",
+     "Está traducido al español."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que necesitas",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0.2
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Computadora",
+      "Internet",
+      "Cuenta gratis de GitHub"
+     ],
+     "size": 62,
+     "step": 0.9,
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Disponible en español",
+     "size": 72,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No hay fecha límite: empiezas hoy mismo.",
+     "No hay fecha límite: empiezas hoy mismo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "SIN FECHA LÍMITE",
+     "size": 100,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ABIERTO",
+     "size": 210,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Empieza cuando quieras",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
