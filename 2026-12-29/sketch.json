@@ -1,0 +1,163 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 35,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "Tus mensajes de PlayStation podrían entrenar una inteligencia artificial.",
+   "layout": "duo",
+   "char": "robot",
+   "bg": "cuarto",
+   "mood": "evil",
+   "char2": "chico",
+   "bg2": "sala",
+   "mood2": "nice",
+   "titulo": [
+    "¿LA IA LEE",
+    "TU CHAT?"
+   ]
+  },
+  {
+   "who": "periodista",
+   "say": "Sony cambió su privacidad: puede entrenar inteligencia artificial con tus datos.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "QUÉ PASÓ",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 10,
+     "prefijo": "Versión ",
+     "nota": "vigente desde el 29 de sept.",
+     "at": "sony"
+    }
+   ]
+  },
+  {
+   "who": "chico",
+   "say": "[shocked] ¿Y lo que le escribo a mi pana en el chat?",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Yo",
+     "texto": "¿Y lo que escribo en el chat?",
+     "at": "escribo"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero entre esos datos están tus mensajes y las grabaciones de tus partidas.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "sad",
+   "tag": "LO QUE INCLUYE",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Entre tus datos",
+     "items": [
+      "Mensajes de voz y texto",
+      "Partidas grabadas"
+     ],
+     "ats": [
+      "mensajes",
+      "grabaciones"
+     ],
+     "at": "mensajes"
+    }
+   ]
+  },
+  {
+   "who": "robot",
+   "say": "[cheerful] Y no hay botón para decir que no.",
+   "char": "robot",
+   "bg": "cuarto",
+   "mood": "evil",
+   "alto": "¡PARA!",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Botón para la IA",
+     "texto": "No existe",
+     "icono": "alerta",
+     "at": "boton"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que protégete: nada privado por ese chat y comparte solo datos limitados.",
+   "layout": "limpio",
+   "bg": "verde",
+   "tag": "QUÉ HACER",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Protégete",
+     "numerada": true,
+     "items": [
+      "Nada privado en el chat",
+      "Datos: limitados",
+      "Revisa la de tu hijo"
+     ],
+     "ats": [
+      "nada",
+      "comparte",
+      "limitados+0.4"
+     ],
+     "at": "nada"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¿Veredicto? A medias: Sony puede, pero no dice qué datos ni si ya empezó.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "A MEDIAS",
+     "at": "medias"
+    },
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Sí puede",
+      "texto": "Usar tus datos para IA"
+     },
+     "b": {
+      "titulo": "No aclara",
+      "texto": "Qué datos ni desde cuándo"
+     },
+     "at": "pero"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Envíaselo a tu pana que juega PlayStation.",
+   "char": "chico",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "PÁSASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Mi pana gamer",
+     "at": 0.1,
+     "at2": "pana"
+    }
+   ]
+  }
+ ],
+ "velocidad": 1.12
+}

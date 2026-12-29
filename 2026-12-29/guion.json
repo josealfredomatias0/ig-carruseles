@@ -1,0 +1,60 @@
+{
+ "pregunta": "Sony cambió la privacidad de PlayStation: ¿tus mensajes van a entrenar su IA? ¿Peligro real o exagerado?",
+ "spoilers": [
+  "a medias",
+  "no dice qué",
+  "no dice cuáles",
+  "no aclara",
+  "si ya empezó"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Tus mensajes de PlayStation podrían entrenar una inteligencia artificial.",
+   "pantalla": "Duo: robot (la IA) arriba en el cuarto de monitores, chico gamer abajo en la sala; título ¿LA IA LEE TU CHAT?",
+   "seg": 4.4
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Sony cambió su privacidad: puede entrenar inteligencia artificial con tus datos.",
+   "pantalla": "Periodista en noticias; tarjeta cifra Versión 10, vigente desde el 29 de sept.",
+   "seg": 4.84
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Y lo que le escribo a mi pana en el chat?",
+   "pantalla": "Chico asustado en la sala (dramatización); burbuja ¿Y mi chat?",
+   "seg": 1.99
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero entre esos datos están tus mensajes y las grabaciones de tus partidas.",
+   "pantalla": "Chico en shock; lista: mensajes de voz y texto, partidas grabadas",
+   "seg": 4.57
+  },
+  {
+   "rol": "giro",
+   "voz": "Y no hay botón para decir que no.",
+   "pantalla": "¡PARA! en rojo; robot sonriendo; interruptor 'No usar para IA' que no existe",
+   "seg": 2.2
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que protégete: nada privado por ese chat y comparte solo datos limitados.",
+   "pantalla": "Tarjeta lista Qué hacer: nada privado en el chat, datos limitados, revisa la cuenta de tu hijo",
+   "seg": 5.42
+  },
+  {
+   "rol": "respuesta",
+   "voz": "¿Veredicto? A medias: Sony puede, pero no dice qué datos ni si ya empezó.",
+   "pantalla": "Limpio: sello A MEDIAS; lados Sí puede / No aclara",
+   "seg": 5.34
+  },
+  {
+   "rol": "cierre",
+   "voz": "Envíaselo a tu pana que juega PlayStation.",
+   "pantalla": "Chico con tarjeta enviar a 'Mi pana gamer'",
+   "seg": 2.92
+  }
+ ]
+}
