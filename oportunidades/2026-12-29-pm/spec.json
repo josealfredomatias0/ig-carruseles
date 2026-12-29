@@ -1,0 +1,282 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "2,400 dólares por aprender al lado de expertos en software.",
+     "Dos mil cuatrocientos dólares, por aprender al lado de expertos en sóftuer."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "MENTORÍA PAGADA",
+     "size": 124,
+     "weight": "bold",
+     "color": "d",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "US$2,400",
+     "size": 190,
+     "color": "yellow",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es LFX Mentorship, de la Fundación Linux: trabajas en proyectos reales de código abierto con un mentor.",
+     "Es ele efe equis Méntorship, de la Fundación Línux: trabajas en proyectos reales de código abierto, con un mentor."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "LFX Mentorship",
+     "size": 112,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Fundación Linux · CNCF",
+     "size": 70,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Proyectos reales de código abierto, con un mentor",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Dura tres meses, a tiempo completo.",
+     "Dura tres meses, a tiempo completo."
+    ],
+    [
+     "Si vives en República Dominicana, el pago total es de 2,400 dólares, en dos partes.",
+     "Si vives en República Dominicana, el pago total es de dos mil cuatrocientos dólares, en dos partes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "3 meses",
+     "size": 120,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "a tiempo completo",
+     "size": 68,
+     "weight": "bold",
+     "color": "white",
+     "at": 0.9
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Pago total si vives en RD",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+0.3"
+    },
+    {
+     "type": "big",
+     "text": "US$2,400",
+     "size": 190,
+     "color": "yellow",
+     "at": "s1+2.4"
+    },
+    {
+     "type": "text",
+     "text": "en 2 partes, tras cada evaluación",
+     "size": 58,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1+4.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pueden aplicar estudiantes y profesionales, desde los 18 años.",
+     "Pueden aplicar estudiantes y profesionales, desde los dieciocho años."
+    ],
+    [
+     "Solo puedes tener hasta tres solicitudes abiertas.",
+     "Solo puedes tener hasta tres solicitudes abiertas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién puede aplicar?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "18 años o más",
+      "Estudiantes y profesionales",
+      "Poder trabajar en tu país"
+     ],
+     "size": 62,
+     "step": 1.2,
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Máximo 3 solicitudes abiertas",
+     "size": 60,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Ojo: las solicitudes abren el 3 de febrero",
+     "Ojo: las solicitudes abren el tres de febrero,"
+    ],
+    [
+     "y cierran el 16 de febrero de 2027. Ve preparándote.",
+     "y cierran el dieciséis de febrero, de dos mil veintisiete. Ve preparándote."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Abre: 3 de febrero",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Cierra:",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "16 FEB",
+     "size": 220,
+     "color": "b",
+     "at": "s1+0.4"
+    },
+    {
+     "type": "text",
+     "text": "2027, 7:59 p. m. hora RD",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
