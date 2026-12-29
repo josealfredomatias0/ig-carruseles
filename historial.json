@@ -2145,5 +2145,47 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b32d4d50477b00ce6afa1be",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-29",
+  "turno": "am",
+  "tipo": "noticia",
+  "formato_contenido": "noticia",
+  "angulo": "¿Peligro real o exagerado? La nueva política de privacidad de PlayStation permite a Sony entrenar IA con datos de los jugadores, sin opción para decir que no",
+  "veredicto": "A MEDIAS: la política lo permite y no hay opción para salirse de la IA, pero Sony no dice qué datos usa ni si ya empezó",
+  "tema": "Sony PlayStation, política de privacidad versión 10 (vigente desde el 29 sept. 2026; el aviso llegó a los jugadores a finales de diciembre): puede usar datos personales para desarrollar y entrenar modelos de IA y aprendizaje automático; los datos que recoge incluyen mensajes de voz y texto (con su contenido) y grabaciones de partidas; no hay ajuste para excluirse del entrenamiento de IA (solo anuncios personalizados, marketing, datos del dispositivo limitados/completos, transcripción de chat); Sony no dice qué datos usa ni si ya empezó; cuentas de niños sin excepción; en Reino Unido hay derecho de oposición en algunos casos",
+  "categoria": "privacidad / IA / videojuegos",
+  "palabras_clave": [
+   "PlayStation",
+   "Sony",
+   "inteligencia artificial",
+   "privacidad",
+   "chat",
+   "datos personales",
+   "gamers"
+  ],
+  "datos_curiosos": [
+   "El aviso llegó casi tres meses después de que la política entrara en vigor (Notebookcheck)"
+  ],
+  "fuentes": [
+   "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+   "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
+   "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "https://www.escapistmagazine.com/playstations-version-10-privacy-policy-lets-sony-train-ai-on-player-data-with-no-opt-out/"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "robot",
+   "chico",
+   "periodista"
+  ],
+  "gancho": "Tus mensajes de PlayStation podrían entrenar una inteligencia artificial.",
+  "variante_gancho": "Lo que le escribes a tu pana jugando... ¿lo lee una IA?",
+  "respuesta_pct": 74,
+  "elevenlabs_flow_id": "PAbhz4rFan5IACugqbEu",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b3384a1b86395e460a06cdd",
+  "formato": "reel"
  }
 ]
