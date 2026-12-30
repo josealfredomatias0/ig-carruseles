@@ -1,0 +1,286 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Sabrías reconocer una amenaza digital antes de que sea tarde?",
+     "¿Sabrías reconocer una amenaza digital antes de que sea tarde?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CURSO",
+     "size": 150,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "GRATIS",
+     "size": 150,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Ciberseguridad desde cero",
+     "size": 72,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se llama Ciberseguridad para Principiantes, y lo publica Microsoft.",
+     "Se llama Ciberseguridad para Principiantes, y lo publica Máicrosoft."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Ciberseguridad para Principiantes",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Publicado por Microsoft",
+     "size": 68,
+     "weight": "bold",
+     "color": "white",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son 27 lecciones, de 30 a 60 minutos cada una.",
+     "Son veintisiete lecciones, de treinta a sesenta minutos cada una."
+    ],
+    [
+     "Vas a tu ritmo, y no pagas nada.",
+     "Vas a tu ritmo, y no pagas nada."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "27",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "lecciones de 30 a 60 min",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.4
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Costo: RD$0",
+     "size": 96,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1+0.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aprendes sobre amenazas comunes, control de accesos, redes, protección de datos y seguridad en inteligencia artificial.",
+     "Aprendes sobre amenazas comunes, control de accesos, redes, protección de datos y seguridad en inteligencia artificial."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que aprendes",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Amenazas comunes",
+      "Control de accesos",
+      "Seguridad de redes",
+      "Protección de datos",
+      "Seguridad en IA"
+     ],
+     "size": 62,
+     "step": 1.1,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No necesitas saber programar, ni crear una cuenta.",
+     "No necesitas saber programar, ni crear una cuenta."
+    ],
+    [
+     "Casi todo está traducido al español.",
+     "Casi todo está traducido al español."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Para principiantes",
+     "size": 88,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0.1
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sin saber programar",
+      "Sin crear cuenta",
+      "Sin programas pagados"
+     ],
+     "size": 62,
+     "step": 0.9,
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "8 de 9 módulos en español",
+     "size": 68,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No hay fecha límite: puedes empezar hoy mismo.",
+     "No hay fecha límite: puedes empezar hoy mismo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "SIN FECHA LÍMITE",
+     "size": 100,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ABIERTO",
+     "size": 210,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Empieza cuando quieras",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
