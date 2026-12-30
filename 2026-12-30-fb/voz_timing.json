@@ -1,0 +1,607 @@
+[
+ {
+  "dur": 2.64,
+  "words": [
+   {
+    "text": "¿La",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "bala",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "que",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "tiras",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "al",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "aire",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "se",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "pierde",
+    "start": 1.76,
+    "end": 2.08
+   },
+   {
+    "text": "arriba?",
+    "start": 2.12,
+    "end": 2.72
+   }
+  ]
+ },
+ {
+  "dur": 4.56,
+  "words": [
+   {
+    "text": "[laughing]",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "Tranquila,",
+    "start": 0.8,
+    "end": 1.4
+   },
+   {
+    "text": "tía.",
+    "start": 1.44,
+    "end": 1.96
+   },
+   {
+    "text": "En",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "Año",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "Nuevo",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "todos",
+    "start": 2.96,
+    "end": 3.28
+   },
+   {
+    "text": "tiran",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "tiros",
+    "start": 3.64,
+    "end": 3.92
+   },
+   {
+    "text": "al",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "text": "aire.",
+    "start": 4.24,
+    "end": 4.64
+   }
+  ]
+ },
+ {
+  "dur": 2.4,
+  "words": [
+   {
+    "text": "[worried]",
+    "start": 0,
+    "end": 0.057
+   },
+   {
+    "text": "¿Y",
+    "start": 0.069,
+    "end": 0.16
+   },
+   {
+    "text": "dónde",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "cae",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "esa",
+    "start": 1.08,
+    "end": 1.2
+   },
+   {
+    "text": "bala,",
+    "start": 1.24,
+    "end": 1.6
+   },
+   {
+    "text": "mi",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "hijo?",
+    "start": 1.84,
+    "end": 2.48
+   }
+  ]
+ },
+ {
+  "dur": 6.08,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "en",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "Puerto",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "text": "Rico,",
+    "start": 0.64,
+    "end": 1.28
+   },
+   {
+    "text": "en",
+    "start": 1.4,
+    "end": 1.52
+   },
+   {
+    "text": "una",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "sola",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "Nochevieja,",
+    "start": 2.16,
+    "end": 3.04
+   },
+   {
+    "text": "hubo",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "diecinueve",
+    "start": 3.44,
+    "end": 4.16
+   },
+   {
+    "text": "heridos",
+    "start": 4.32,
+    "end": 4.8
+   },
+   {
+    "text": "por",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "tiros",
+    "start": 5.12,
+    "end": 5.36
+   },
+   {
+    "text": "al",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "text": "aire.",
+    "start": 5.6,
+    "end": 6.16
+   }
+  ]
+ },
+ {
+  "dur": 4.48,
+  "words": [
+   {
+    "text": "Así",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "que",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "el",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "CDC",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "lo",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "estudió.",
+    "start": 1.44,
+    "end": 2.12
+   },
+   {
+    "text": "¿Lo",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "más",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "golpeado?",
+    "start": 2.72,
+    "end": 3.28
+   },
+   {
+    "text": "La",
+    "start": 3.6,
+    "end": 3.76
+   },
+   {
+    "text": "cabeza.",
+    "start": 3.84,
+    "end": 4.56
+   }
+  ]
+ },
+ {
+  "dur": 4.64,
+  "words": [
+   {
+    "text": "En",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "Santiago,",
+    "start": 0.2,
+    "end": 0.96
+   },
+   {
+    "text": "la",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "Defensa",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "Civil",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "pidió",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "no",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "disparar",
+    "start": 2.64,
+    "end": 3.12
+   },
+   {
+    "text": "al",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "aire",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "en",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "Año",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "Nuevo.",
+    "start": 4.08,
+    "end": 4.72
+   }
+  ]
+ },
+ {
+  "dur": 7.44,
+  "words": [
+   {
+    "text": "¡Para!",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "Este",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "treinta",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "y",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "uno,",
+    "start": 1.52,
+    "end": 2.08
+   },
+   {
+    "text": "celebra",
+    "start": 2.16,
+    "end": 2.72
+   },
+   {
+    "text": "sin",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "disparos.",
+    "start": 3.12,
+    "end": 3.96
+   },
+   {
+    "text": "Si",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "ves",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "a",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "alguien",
+    "start": 4.64,
+    "end": 4.84
+   },
+   {
+    "text": "disparar,",
+    "start": 4.88,
+    "end": 5.68
+   },
+   {
+    "text": "llama",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "al",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "nueve",
+    "start": 6.32,
+    "end": 6.56
+   },
+   {
+    "text": "uno",
+    "start": 6.72,
+    "end": 6.8
+   },
+   {
+    "text": "uno.",
+    "start": 6.96,
+    "end": 7.52
+   }
+  ]
+ },
+ {
+  "dur": 6.56,
+  "words": [
+   {
+    "text": "Veredicto:",
+    "start": 0,
+    "end": 0.72
+   },
+   {
+    "text": "falso.",
+    "start": 1.12,
+    "end": 1.8
+   },
+   {
+    "text": "Lo",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "que",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "sube,",
+    "start": 2.32,
+    "end": 2.88
+   },
+   {
+    "text": "baja.",
+    "start": 2.92,
+    "end": 3.36
+   },
+   {
+    "text": "Y",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "cae",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "a",
+    "start": 4.2,
+    "end": 4.24
+   },
+   {
+    "text": "más",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "de",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "text": "sesenta",
+    "start": 4.72,
+    "end": 5.2
+   },
+   {
+    "text": "metros",
+    "start": 5.36,
+    "end": 5.6
+   },
+   {
+    "text": "por",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "text": "segundo.",
+    "start": 5.92,
+    "end": 6.64
+   }
+  ]
+ },
+ {
+  "dur": 3.2,
+  "words": [
+   {
+    "text": "[firm]",
+    "start": 0,
+    "end": 0.213
+   },
+   {
+    "text": "Compártelo",
+    "start": 0.267,
+    "end": 0.72
+   },
+   {
+    "text": "con",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "quien",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "te",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "dijo",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "text": "que",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "se",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "pierde",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "en",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "el",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "cielo.",
+    "start": 2.64,
+    "end": 3.28
+   }
+  ]
+ }
+]

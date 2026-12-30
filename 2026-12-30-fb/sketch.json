@@ -1,0 +1,161 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "¿La bala que tiras al aire se pierde arriba?",
+   "layout": "duo",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "proud",
+   "char2": "tia",
+   "bg2": "sala",
+   "mood2": "shock",
+   "titulo": [
+    "¿LA BALA SE",
+    "PIERDE ARRIBA?"
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[laughing] Tranquila, tía. En Año Nuevo todos tiran tiros al aire.",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "proud",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "Eso se pierde arriba",
+     "lado": "izq",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[worried] ¿Y dónde cae esa bala, mi hijo?",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "¿Y dónde cae, mi hijo?",
+     "lado": "der",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Pero en Puerto Rico, en una sola Nochevieja, hubo diecinueve heridos por tiros al aire.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "sad",
+   "tag": "PUERTO RICO, 2003",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 19,
+     "nota": "heridos en una Nochevieja",
+     "at": "diecinueve"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que el CDC lo estudió. ¿Lo más golpeado? La cabeza.",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "shock",
+   "tag": "SEGÚN EL CDC",
+   "cards": [
+    {
+     "tipo": "cifra",
+     "hasta": 36,
+     "sufijo": "%",
+     "nota": "de las heridas, en la cabeza",
+     "at": "cabeza"
+    }
+   ]
+  },
+  {
+   "who": "periodista",
+   "say": "En Santiago, la Defensa Civil pidió no disparar al aire en Año Nuevo.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "SANTIAGO, 26 DIC.",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Defensa Civil",
+     "texto": "No disparen al aire",
+     "nota": "Podrían ir a la justicia",
+     "icono": "alerta",
+     "at": "defensa"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! Este treinta y uno, celebra sin disparos. Si ves a alguien disparar, llama al nueve uno uno.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "serio",
+   "alto": "¡PARA!",
+   "tag": "QUÉ HACER",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "Este 31",
+     "texto": "Celebra sin disparos",
+     "nota": "Si ves disparos: 9-1-1",
+     "icono": "alerta",
+     "at": "celebra"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: falso. Lo que sube, baja. Y cae a más de sesenta metros por segundo.",
+   "layout": "limpio",
+   "bg": "rojo",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "FALSO",
+     "at": "falso"
+    },
+    {
+     "tipo": "cifra",
+     "texto": "+60 m/s",
+     "nota": "al caer, según el CDC",
+     "at": "sesenta"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[firm] Compártelo con quien te dijo que se pierde en el cielo.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "MÁNDASELO AL PRIMO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Primo",
+     "at": 0.1,
+     "at2": "dijo"
+    }
+   ]
+  }
+ ]
+}

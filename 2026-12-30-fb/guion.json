@@ -1,0 +1,68 @@
+{
+ "pregunta": "¿Una bala disparada al aire se pierde en el cielo?",
+ "respuesta": "Falso: lo que sube, baja, a más de 60 m/s.",
+ "spoilers": [
+  "falso",
+  "baja",
+  "vuelve a caer",
+  "sesenta",
+  "60",
+  "m/s"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿La bala que tiras al aire se pierde arriba?",
+   "pantalla": "Primo sonriente arriba, tía asustada abajo; título ¿LA BALA SE PIERDE ARRIBA?",
+   "seg": 2.94
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Tranquila, tía. En Año Nuevo todos tiran tiros al aire.",
+   "pantalla": "Primo: 'Eso se pierde arriba' (dramatización)",
+   "seg": 4.59
+  },
+  {
+   "rol": "giro",
+   "voz": "¿Y dónde cae esa bala, mi hijo?",
+   "pantalla": "Tía preocupada: '¿Y dónde cae, mi hijo?'",
+   "seg": 2.52
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero en Puerto Rico, en una sola Nochevieja, hubo diecinueve heridos por tiros al aire.",
+   "pantalla": "Contador 19 heridos, Puerto Rico 2003",
+   "seg": 6.05
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que el CDC lo estudió. ¿Lo más golpeado? La cabeza.",
+   "pantalla": "Primo asustado; contador 36% en la cabeza, según el CDC",
+   "seg": 4.51
+  },
+  {
+   "rol": "giro",
+   "voz": "En Santiago, la Defensa Civil pidió no disparar al aire en Año Nuevo.",
+   "pantalla": "Periodista: aviso Defensa Civil Santiago, 26 dic.",
+   "seg": 4.82
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! Este treinta y uno, celebra sin disparos. Si ves a alguien disparar, llama al nueve uno uno.",
+   "pantalla": "Escena congelada en rojo, ¡PARA!; aviso: celebra sin disparos, 9-1-1",
+   "seg": 7.36
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: falso. Lo que sube, baja. Y cae a más de sesenta metros por segundo.",
+   "pantalla": "Sello FALSO y tarjeta +60 m/s al caer (CDC)",
+   "seg": 6.51
+  },
+  {
+   "rol": "cierre",
+   "voz": "Compártelo con quien te dijo que se pierde en el cielo.",
+   "pantalla": "Tía envía el video al primo",
+   "seg": 3.79
+  }
+ ]
+}
