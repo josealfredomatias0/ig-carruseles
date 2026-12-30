@@ -225,24 +225,59 @@ def trim(a, thr=0.01):
 def main(src, outdir, rev):
     data = json.loads(pathlib.Path(src).read_text())
     out = pathlib.Path(outdir); out.mkdir(parents=True, exist_ok=True)
-    tts = ensure_tts()
+    vt = None
+    if data.get("voice_timing"):
+        vt = json.loads((pathlib.Path(src).parent / data["voice_timing"]).read_text())
+        if len(vt) != len(data["scenes"]): sys.exit(f"voice_timing tiene {len(vt)} escenas y el spec {len(data['scenes'])}")
+    externa = vt is not None or data.get("voz") == "elevenlabs"
+    tts = None if externa else ensure_tts()
     voice, speed = data.get("voice", "em_alex"), data.get("speed", 1.1)
+    R = data.get("velocidad", 1.0)  # solo voz externa: el audio se acelera con atempo=R al mezclar
     GAP, PRE, POST = 0.06, 0.12, 0.22
-    plan, track, t_abs, voz = [], [], 0.0, []
+    plan, track, t_abs, voz, vstarts = [], [], 0.0, [], []
     for si, s in enumerate(data["scenes"]):
         lines = [l if isinstance(l, dict) else {"say": l} for l in s["say"]]
-        t = (0.08 if si == 0 else PRE); starts, ends, caps = [], [], []
-        for ln in lines:
-            txt = ln["say"].replace("*", "")
-            a, sr = tts.create(txt, voice=voice, speed=ln.get("speed", speed), lang="es")
-            a = trim(np.asarray(a, dtype=np.float32)); d = len(a) / sr
-            starts.append(t); ends.append(t + d); track.append((t_abs + t, a)); voz.append(txt)
-            parts = chunks(ln.get("cap", ln["say"]))
-            wts = [len(p.replace("*", "")) + 3 for p in parts]; tot = sum(wts); c0 = t
-            for p, wt in zip(parts, wts):
-                c1 = c0 + d * wt / tot; caps.append([int(c0 * 1000), int(c1 * 1000) + 30, hl(p)]); c0 = c1
-            t += d + GAP + ln.get("pausa", 0)
-        dur = round(t - GAP + POST + s.get("pausa", 0), 3)
+        t0 = (0.08 if si == 0 else PRE); starts, ends, caps = [], [], []
+        if externa:
+            # Una toma de voz por escena: say de la escena = frases unidas con espacio (texto IDÉNTICO al prompt).
+            full = " ".join(l["say"].replace("*", "") for l in lines); voz.append(full)
+            if vt:
+                WD = [w for w in vt[si]["words"] if w.get("type", "word") == "word" and w["text"].strip() and not re.match(r"^\[.*\]$", w["text"].strip())]
+            else:  # estimado para revisar el diseño sin gastar créditos
+                WD, tt = [], 0.0
+                for w in full.split(): d = .1 + .055 * len(w); WD.append({"text": w, "start": tt, "end": tt + d}); tt += d + .06
+            k = 0
+            for ln in lines:
+                toks = ln["say"].split(); n = len(toks)
+                ws = WD[min(k, len(WD) - 1): min(k + n, len(WD))] or WD[-1:]
+                k += n
+                st, en = t0 + ws[0]["start"] / R, t0 + ws[-1]["end"] / R
+                starts.append(st); ends.append(en)
+                if "cap" in ln:
+                    parts = chunks(ln["cap"]); wts = [len(p.replace("*", "")) + 3 for p in parts]; tot = sum(wts); c0 = st
+                    for p, wt in zip(parts, wts):
+                        c1 = c0 + (en - st) * wt / tot; caps.append([int(c0 * 1000), int(c1 * 1000) + 30, hl(p)]); c0 = c1
+                else:
+                    parts = chunks(ln["say"]); j = 0
+                    for p in parts:
+                        m = len(p.split()); a_ = ws[min(j, len(ws) - 1)]["start"]; b_ = ws[min(j + m, len(ws)) - 1]["end"]; j += m
+                        caps.append([int((t0 + a_ / R) * 1000), int((t0 + b_ / R) * 1000) + 120, hl(p)])
+            for c, c2 in zip(caps, caps[1:]): c[1] = max(c[1], c2[0])  # sin huecos entre trozos
+            vstarts.append(int((t_abs + t0) * 1000))
+            dur = round(ends[-1] + POST + s.get("pausa", 0), 3)
+        else:
+            t = t0
+            for ln in lines:
+                txt = ln["say"].replace("*", "")
+                a, sr = tts.create(txt, voice=voice, speed=ln.get("speed", speed), lang="es")
+                a = trim(np.asarray(a, dtype=np.float32)); d = len(a) / sr
+                starts.append(t); ends.append(t + d); track.append((t_abs + t, a)); voz.append(txt)
+                parts = chunks(ln.get("cap", ln["say"]))
+                wts = [len(p.replace("*", "")) + 3 for p in parts]; tot = sum(wts); c0 = t
+                for p, wt in zip(parts, wts):
+                    c1 = c0 + d * wt / tot; caps.append([int(c0 * 1000), int(c1 * 1000) + 30, hl(p)]); c0 = c1
+                t += d + GAP + ln.get("pausa", 0)
+            dur = round(t - GAP + POST + s.get("pausa", 0), 3)
         html = s["html"]
         for i, (st, en) in enumerate(zip(starts, ends)):
             html = html.replace("{t%d}" % i, f"{st:.2f}s").replace("{n%d}" % i, f"{st:.2f}").replace("{e%d}" % i, f"{en:.2f}s")
@@ -250,9 +285,10 @@ def main(src, outdir, rev):
         t_abs += dur
     total = t_abs
     timing = {"duracion": round(total, 2), "escenas": [{"ini": round(p["start"], 2), "dur": p["dur"]} for p in plan]}
+    if externa: timing.update({"starts_ms": vstarts, "velocidad": R})
     (out / (data.get("out", "reel_ui") + "_timing.json")).write_text(json.dumps(timing, ensure_ascii=False))
     (out / (data.get("out", "reel_ui") + "_voz.txt")).write_text("\n".join(voz))
-    print(f"duracion {total:.1f}s | escenas", " ".join(f"{p['start']:.1f}" for p in plan))
+    print(f"duracion {total:.1f}s | escenas", " ".join(f"{p['start']:.1f}" for p in plan) + (f" | starts_ms {' '.join(map(str, vstarts))} | velocidad {R}" if externa else ""))
 
     def doc(sc, outd, cover=False):
         step = f"<div class='step'>{sc['step']}</div>" if sc["step"] else ""
@@ -300,7 +336,7 @@ def main(src, outdir, rev):
     v = np.zeros(n, dtype=np.float32)
     for t0, a in track:
         i = int(t0 * SR); v[i:i + len(a)] += a[: n - i]
-    v = v / max(1e-6, np.abs(v).max()) * 0.9
+    if not externa: v = v / max(1e-6, np.abs(v).max()) * 0.9
     vw = out / ("_voz_" + NM + ".wav")
     with wave.open(str(vw), "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((v * 32767).astype("<i2").tobytes())
@@ -309,8 +345,8 @@ def main(src, outdir, rev):
     mp4 = out / (data.get("out", "reel_ui") + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%05d.jpg"),
                     "-i", str(vw), "-i", str(mw), "-filter_complex",
-                    "[1:a]aresample=44100[v];[2:a]volume=0.10[m];[v][m]amix=inputs=2:duration=first:normalize=0,"
-                    "acompressor=threshold=0.3:ratio=3,loudnorm=I=-14:TP=-1.5[a]",
+                    "[1:a]aresample=44100[v];[2:a]volume=" + ("0.10" if not externa else "0.06") + "[m];[v][m]amix=inputs=2:duration=first:normalize=0,"
+                    + ("acompressor=threshold=0.3:ratio=3,loudnorm=I=-14:TP=-1.5[a]" if not externa else "anull[a]"),
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
                     "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)], check=True)
