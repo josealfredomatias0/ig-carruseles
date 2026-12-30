@@ -1,0 +1,106 @@
+{
+"voice": "em_alex",
+"speed": 1.15,
+"chip": "IA PARA TU NEGOCIO",
+"cover_scene": 0,
+"cover_ms": 300,
+"scenes": [
+{
+"say": [
+{
+"say": "Vendió *cien empanadas* hoy.",
+"cap": "Vendió *100 empanadas* hoy."
+},
+"Y casi no ganó *nada*."
+],
+"flash": false,
+"html": "<div class='title'>100 EMPANADAS<br><span class='o'>¿Y EL DINERO?</span></div><div class='white row' style='margin-top:20px'><svg width='150' height='110' viewBox='0 0 150 110'><path d='M10 95 A65 65 0 0 1 140 95 Z' fill='#E9A64A'/><path d='M10 95 A65 65 0 0 1 140 95' fill='none' stroke='#B86E1F' stroke-width='10' stroke-dasharray='10 9'/><path d='M40 70 Q75 50 110 70' fill='none' stroke='#C98432' stroke-width='5'/></svg><div style='flex:1'><div class='lab' style='color:#7a6a5e'>Vendidas hoy</div><div class='mid' style='color:#1a0f09'><span class='count' data-to='100' data-d='0.4' data-dur='1.6'>0</span></div></div><div class='pill' style='background:#e8f8ee;color:#1d8a4f;border-color:#3DDC84'>AGOTADO</div></div><div class='row' style='justify-content:center'><div class='pill shake' style='--d:{t1};background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;font-size:40px'>Ganancia real: ¿?</div></div><div class='sub fade' style='--d:0.2s'>EJEMPLO</div>"
+},
+{
+"say": [
+{
+"say": "Entraron *cinco mil* pesos.",
+"cap": "Entraron *RD$5,000*.",
+"speed": 1.22
+},
+{
+"say": "Los ingredientes costaron *dos mil ochocientos*.",
+"cap": "Ingredientes: *RD$2,800*.",
+"speed": 1.22
+}
+],
+"html": "<div class='panel in' style='--d:0s'><div class='ph'><span class='dot'></span>Caja de hoy<span class='r'>Doña Carmen</span></div><div class='led left' style='--d:{t0}'><span class='k'><b>+</b>Ventas</span><span class='v grn'>+RD$5,000</span></div><div class='led left' style='--d:{t1}'><span class='k'><b>−</b>Ingredientes</span><span class='v'>-RD$2,800</span></div></div><div class='lab fade' style='text-align:center;--d:{t0}'>Te queda</div><div class='big' style='font-size:150px'><span data-seq='0:0,5000:{n0},2200:{n1}' data-pre='RD$'>RD$0</span></div>"
+},
+{
+"say": [
+"Doña Carmen sonríe:",
+{
+"say": "«¡Me quedaron *dos mil doscientos*!»",
+"cap": "«¡Me quedaron *RD$2,200*!»"
+},
+"*Pero no.*"
+],
+"html": "<div class='row in' style='--d:0s'><div class='avatar'>C</div><div><div style='font:800 46px Inter'>Doña Carmen</div><div class='lab'>Vende empanadas · EJEMPLO</div></div></div><div class='chat'><div class='msg me pop' style='--d:{t1};font-size:56px;max-width:100%'>¡Me quedaron RD$2,200!</div></div><div class='stamp shake' style='--d:{t2}'>PERO NO</div>"
+},
+{
+"say": [
+"Así que la IA *no calculó*:",
+"empezó a *preguntar*."
+],
+"step": "EL TRUCO",
+"html": "<div class='panel in' style='--d:0s'><div class='ph'><span class='dot'></span>Chat con la IA<span class='r'>Gemini · ChatGPT · Claude</span></div><div class='chat'><div class='who r'>Tú</div><div class='msg me'><span class='type' data-d='0.15' data-cps='34'>Pregúntame mis gastos uno por uno. No calcules todavía.</span></div><div class='dots fade' style='--d:{t1}'><i></i><i></i><i></i></div></div></div><div class='panel pop' style='--d:{e1};padding:28px 36px'><div class='chat'><div class='who'>IA</div><div class='msg ia' style='max-width:100%'>¿Cuánto gastas en gas?</div></div></div>"
+},
+{
+"say": [
+{
+"say": "¿El gas? *Trescientos.*",
+"cap": "¿El gas? *RD$300.*"
+},
+{
+"say": "¿Los empaques? *Cuatrocientos.*",
+"cap": "¿Empaques? *RD$400.*"
+},
+{
+"say": "¿La app de entregas? *Mil doscientos cincuenta.*",
+"cap": "¿La app de entregas? *RD$1,250.*"
+}
+],
+"step": "LO QUE OLVIDÓ",
+"html": "<div class='panel in' style='--d:0s'><div class='ph'><span class='dot'></span>Gastos que nadie cuenta</div><div class='led left' style='--d:{t0}'><span class='k'><b>1</b>Gas</span><span class='v'>-RD$300</span></div><div class='led left' style='--d:{t1}'><span class='k'><b>2</b>Empaques</span><span class='v'>-RD$400</span></div><div class='led left' style='--d:{t2}'><span class='k'><b>3</b>App de entregas</span><span class='v'>-RD$1,250</span></div></div><div class='lab' style='text-align:center'>Te queda</div><div class='big' style='font-size:150px'><span data-seq='2200:0,1900:{n0},1500:{n1},250:{n2}' data-pre='RD$'>RD$2,200</span></div>"
+},
+{
+"say": [
+{
+"say": "Le quedaron *doscientos cincuenta*.",
+"cap": "Le quedaron *RD$250*."
+},
+"Y faltaba una pregunta:",
+"¿cuántas *horas* trabajaste?"
+],
+"html": "<div class='big slam' style='--d:{t0}'>RD$250</div><div class='sub fade' style='--d:{t0}'>de los RD$5,000 que entraron</div><div class='pop' style='--d:{t2}'><div class='panel glowp' style='padding:28px 36px'><div class='row'><svg width='120' height='120' viewBox='0 0 120 120'><circle cx='60' cy='60' r='50' fill='none' stroke='#FF7A1A' stroke-width='10'/><path d='M60 30 V60 L80 74' fill='none' stroke='#fff' stroke-width='10' stroke-linecap='round'/></svg><div class='msg ia' style='font-size:50px;max-width:100%'>¿Cuántas horas trabajaste?</div></div></div></div>"
+},
+{
+"say": [
+{
+"say": "*Seis.*",
+"cap": "*6 horas.*"
+},
+{
+"say": "Ganó *cuarenta y dos pesos* por hora.",
+"cap": "Ganó *RD$42* por hora."
+},
+"Menos que *una empanada*."
+],
+"step": "LA RESPUESTA",
+"html": "<div class='row' style='justify-content:center'><div class='pill pop' style='--d:{t0};font-size:44px'>6 horas de trabajo</div></div><div class='big pop' style='--d:{t1}'><span class='count' data-to='42' data-d='{n1}' data-dur='0.9' data-pre='RD$'>RD$0</span><small>/hora</small></div><div class='panel in bars' style='--d:{t2}'><div class='bar'><div class='lab'><span>Su hora de trabajo</span><span class='o'>RD$42</span></div><div class='track'><span class='grow' style='--d:{t2};width:84%;background:#FF7A1A'></span></div></div><div class='bar'><div class='lab'><span>Una empanada</span><span>RD$50</span></div><div class='track'><span class='grow' style='--d:{t2};width:100%;background:#F3E9DF'></span></div></div></div>"
+},
+{
+"say": [
+"Comenta *GUÍA*, sígueme",
+"y te paso las *preguntas exactas*."
+],
+"step": "GRATIS",
+"html": "<div class='white in' style='--d:0s'><div class='row'><div class='avatar' style='background:#ddd;width:80px;height:80px;font-size:34px;color:#888'>T</div><div style='flex:1'><div style='font:600 28px Inter;color:#8a7a6e'>tu_usuario · ahora</div><div style='display:inline-block;margin-top:8px;background:#FF7A1A;color:#1a0f09;font:900 64px Inter Display;padding:4px 20px;border-radius:14px'>GUÍA</div></div><div style='width:70px;height:70px;border-radius:18px;background:#FF7A1A;display:grid;place-items:center;font:900 40px Inter;color:#1a0f09'>↑</div></div></div><div class='fade' style='--d:0.9s;font:700 34px Inter;color:#F3E9DF'><span class='o'>●</span> Comentario enviado</div><div class='white pop' style='--d:{t1}'><div style='font:800 36px Inter'>Mensaje privado</div><div class='lab' style='color:#8a7a6e;margin-bottom:20px'>Activo ahora</div><div style='background:#15100c;border-radius:26px;padding:28px 30px;color:#fff'><div style='font:800 44px Inter Display'>Tu guía gratis</div><div style='font:600 32px Inter;color:#CDBFB2;margin-top:6px'>Las preguntas exactas para saber cuánto ganas</div><div style='margin-top:20px;display:inline-block;background:#FF7A1A;color:#1a0f09;font:800 32px Inter;padding:12px 26px;border-radius:16px'>Ver la guía</div></div></div>"
+}
+]
+}
