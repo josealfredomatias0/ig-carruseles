@@ -73,7 +73,7 @@
 "y tu *precio mínimo* para no perder."
 ],
 "step": "PASO 4",
-"html": "<div class='tile solo c4 pop' style='--d:0s'>4</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Tu tabla</div><div class='led left' style='--d:{t1}'><span class='k'><b>+</b>Lo que entra</span><span class='v grn'>✓</span></div><div class='led left' style='--d:calc({t1} + .5s)'><span class='k'><b>−</b>Cada gasto</span><span class='v'>✓</span></div><div class='led left' style='--d:calc({t1} + 1s)'><span class='k'><b>⏱</b>Ganas por hora</span><span class='v'>✓</span></div><div class='led pop glowp' style='--d:{t2};border-radius:20px;padding:22px 18px'><span class='k o'><b>$</b>Precio mínimo</span><span class='v o'>✓</span></div></div>"
+"html": "<div class='tile solo c4 pop' style='--d:0s'>4</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Tu tabla</div><div class='led left' style='--d:{t1}'><span class='k'><b>+</b>Lo que entra</span><span class='v grn'>✓</span></div><div class='led left' style='--d:calc({t1} + .5s)'><span class='k'><b>−</b>Cada gasto</span><span class='v'>✓</span></div><div class='led left' style='--d:calc({t1} + 1s)'><span class='k'><b>⏱</b>Ganas por hora</span><span class='v'>✓</span></div><div class='pop' style='--d:{t2}'><div class='led glowp' style='border-radius:20px;padding:22px 18px'><span class='k o'><b>$</b>Precio mínimo</span><span class='v o'>✓</span></div></div></div>"
 },
 {
 "say": [
