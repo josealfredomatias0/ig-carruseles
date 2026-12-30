@@ -52,6 +52,30 @@ En el ejemplo, para ganar RD$150 por hora durante 6 horas:
 
 (3,500 + 900) ÷ (100 × 0.75) = **RD$58.67, o sea RD$59 por empanada**
 
+## Paso a paso desde el celular
+
+1. Abre la app de Gemini o de ChatGPT (o entra desde el navegador). Las dos funcionan en República Dominicana y en español.
+2. Copia el mensaje de arriba, cambia lo que está entre [corchetes] y envíalo.
+3. Responde cada pregunta con tus números de un día normal. Si no sabes uno, dilo y la IA te ayuda a estimarlo.
+4. Cuando te dé la tabla, revisa cada cuenta con la calculadora.
+5. Guarda la conversación y repítela cada mes, o cuando suban los ingredientes.
+
+## Precio y límites de la IA (revisado el 30 dic. 2026)
+
+- **Gemini (Google):** gratis con "límites estándar" que se recargan cada 5 horas, hasta un límite semanal. Los planes de pago (Google AI Plus, Pro, Ultra) dan más uso, pero para esto no hacen falta. Disponible en República Dominicana y en español.
+- **ChatGPT (OpenAI):** el plan gratis permite mensajes de texto normales sin un número fijo, con protecciones contra abuso. Puede mostrar anuncios en algunos países.
+- **Claude (Anthropic):** también tiene plan gratis, con un límite de uso que se reinicia cada pocas horas.
+- Los límites cambian con el tiempo. Si te sale un aviso de límite, espera unas horas o sigue en otra de las tres.
+
+Fuentes: [límites de Gemini](https://support.google.com/gemini/answer/16275805?hl=es), [países de Gemini](https://support.google.com/gemini/answer/13575153), [ChatGPT gratis](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), [Claude gratis](https://support.claude.com/en/articles/8602283-about-free-claude-usage).
+
+## Errores comunes
+
+- Pedirle a la IA que calcule de una vez: te da números inventados. Deja que te pregunte.
+- Contar solo los ingredientes y olvidar gas, empaques y la comisión de la app.
+- No contar tus horas de compra, preparación, entrega y limpieza.
+- Subir el precio sin recordar que la app también cobra su porcentaje sobre el precio nuevo.
+
 ## Antes de confiar en el resultado
 
 - La IA puede equivocarse en las cuentas. Repásalas con la calculadora del celular.
