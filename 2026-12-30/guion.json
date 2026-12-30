@@ -1,0 +1,58 @@
+{
+ "pregunta": "¿Por qué casi no ganó nada si vendió cien empanadas?",
+ "spoilers": [
+  "por hora",
+  "cuarenta y dos",
+  "42"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Vendió cien empanadas hoy. Y casi no ganó nada.",
+   "pantalla": "Doña Carmen entre bandejas vacías mira su caja. Tag: EJEMPLO",
+   "seg": 3.9
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Entraron cinco mil pesos. Los ingredientes costaron dos mil ochocientos.",
+   "pantalla": "Billetes entran y salen",
+   "seg": 4.7
+  },
+  {
+   "rol": "giro",
+   "voz": "Doña Carmen sonríe: «¡Me quedaron dos mil doscientos!» Pero no.",
+   "pantalla": "Celebra y se congela (la frase entre comillas la dice Carmen)",
+   "seg": 3.17
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Así que la IA no calculó: empezó a preguntar.",
+   "pantalla": "El celular abre un ojo curioso",
+   "seg": 3.8
+  },
+  {
+   "rol": "giro",
+   "voz": "¿El gas? Trescientos. ¿Los empaques? Cuatrocientos. ¿La app de entregas? Mil doscientos cincuenta.",
+   "pantalla": "Cada gasto le quita billetes",
+   "seg": 6.56
+  },
+  {
+   "rol": "giro",
+   "voz": "Le quedaron doscientos cincuenta. Y faltaba una pregunta: ¿cuántas horas trabajaste?",
+   "pantalla": "Silencio; reloj detrás",
+   "seg": 5.84
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Seis. Ganó cuarenta y dos pesos por hora. Menos que una empanada.",
+   "pantalla": "RD$42 frente a una empanada de RD$50",
+   "seg": 4.56
+  },
+  {
+   "rol": "cierre",
+   "voz": "Comenta GUÍA, sígueme y te paso las preguntas exactas.",
+   "pantalla": "Carmen sube el precio en su cartel; palabra GUÍA grande",
+   "seg": 4.17
+  }
+ ]
+}
