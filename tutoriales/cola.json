@@ -12,7 +12,7 @@
   {
    "id": "cien-empanadas",
    "linea": "trabajo_dinero",
-   "estado": "aprobado",
+   "estado": "usado",
    "fecha": "2026-12-30",
    "guia": "guias/cuanto-gana-tu-negocio.md",
    "guia_lista": true,
@@ -68,7 +68,9 @@
     }
    ],
    "titulo_portada": "CIEN EMPANADAS / ¿Y EL DINERO?",
-   "caption": "Comenta GUÍA 👇 y te envío gratis las preguntas exactas para saber si tu negocio gana dinero o solo te mantiene ocupado.\n\nLas copias en Gemini, ChatGPT o Claude, y la IA te ayuda a encontrar:\n\n🔎 Los gastos que casi todos olvidan\n💸 Cuánto te queda de verdad en cada venta\n⏱️ Cuánto ganas por tu tiempo\n🏷️ El precio mínimo para no perder\n\nSirve si vendes comida, ropa, uñas, postres o cualquier servicio. No necesitas saber de contabilidad.\n\n💬 Comenta GUÍA y sígueme para que te llegue el mensaje listo para copiar y pegar.\n\n¿Qué vendes tú? 👀\n\n#Emprendedores #NegociosPequeños #InteligenciaArtificial #RepublicaDominicana #VenderMas"
+   "caption": "Comenta GUÍA 👇 y te envío gratis las preguntas exactas para saber si tu negocio gana dinero o solo te mantiene ocupado.\n\nLas copias en Gemini, ChatGPT o Claude, y la IA te ayuda a encontrar:\n\n🔎 Los gastos que casi todos olvidan\n💸 Cuánto te queda de verdad en cada venta\n⏱️ Cuánto ganas por tu tiempo\n🏷️ El precio mínimo para no perder\n\nSirve si vendes comida, ropa, uñas, postres o cualquier servicio. No necesitas saber de contabilidad.\n\n💬 Comenta GUÍA y sígueme para que te llegue el mensaje listo para copiar y pegar.\n\n¿Qué vendes tú? 👀\n\n#Emprendedores #NegociosPequeños #InteligenciaArtificial #RepublicaDominicana #VenderMas",
+   "zernio_post_id": "6b34d5d6f881e3d81f38704c",
+   "automation_id": "6b34d5e697f1270e03685ae9"
   },
   {
    "id": "pagina-negocio",

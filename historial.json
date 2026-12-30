@@ -2238,5 +2238,44 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b34270793ccb3bdcadc67d4",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-30",
+  "turno": "am",
+  "tipo": "tutorial",
+  "linea": "trabajo_dinero",
+  "formato_contenido": "tutorial",
+  "tema": "Cien empanadas: cuánto gana de verdad tu negocio por hora",
+  "categoria": "negocios",
+  "palabras_clave": [
+   "ganancia",
+   "precio mínimo",
+   "emprendedores",
+   "gastos olvidados",
+   "IA"
+  ],
+  "ia_usada": "Gemini, ChatGPT o Claude (planes gratis)",
+  "fuentes": [
+   "https://support.google.com/gemini/answer/16275805?hl=es",
+   "https://support.google.com/gemini/answer/13575153",
+   "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+   "https://support.claude.com/en/articles/8602283-about-free-claude-usage"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "tia (Doña Carmen)",
+   "robot (la IA)"
+  ],
+  "gancho": "Vendió cien empanadas hoy. Y casi no ganó nada.",
+  "variante_gancho": "Doña Carmen trabajó seis horas por doscientos cincuenta pesos.",
+  "respuesta_pct": 76,
+  "palabra_clave": "GUÍA",
+  "guia": "guias/cuanto-gana-tu-negocio.md",
+  "automation_id": "6b34d5e697f1270e03685ae9",
+  "elevenlabs_flow_id": "ewN8DWx3cN1hX17Fw35s",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b34d5d6f881e3d81f38704c",
+  "formato": "reel"
  }
 ]
