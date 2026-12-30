@@ -1,0 +1,293 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Y si haces tu pasantía en la OEA sin salir de tu casa?",
+     "¿Y si haces tu pasantía en la o é a, sin salir de tu casa?"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "PASANTÍA",
+     "size": 150,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "OEA",
+     "size": 240,
+     "color": "a",
+     "at": 0.7
+    },
+    {
+     "type": "text",
+     "text": "con modalidad virtual",
+     "size": 76,
+     "weight": "bold",
+     "color": "d",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es el Programa de Pasantías de la Organización de los Estados Americanos.",
+     "Es el Programa de Pasantías, de la Organización de los Estados Americanos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Programa de Pasantías",
+     "size": 92,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Organización de los Estados Americanos",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Sesión de verano 2027",
+     "size": 68,
+     "weight": "bold",
+     "color": "a",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Va del 3 de junio al 13 de agosto, presencial o virtual desde tu país.",
+     "Va del tres de junio al trece de agosto, presencial, o virtual desde tu país."
+    ],
+    [
+     "Ojo: no es pagada. Ganas experiencia internacional.",
+     "Ojo: no es pagada. Ganas experiencia internacional."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "3 junio – 13 agosto",
+     "size": 92,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Presencial o virtual",
+     "size": 76,
+     "weight": "bold",
+     "color": "d",
+     "at": 2.6
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "NO ES PAGADA",
+     "size": 104,
+     "weight": "bold",
+     "color": "b",
+     "at": "s1+0.4"
+    },
+    {
+     "type": "text",
+     "text": "40 horas por semana",
+     "size": 64,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Pueden aplicar universitarios con el segundo año completado, y jóvenes profesionales.",
+     "Pueden aplicar universitarios con el segundo año completado, y jóvenes profesionales."
+    ],
+    [
+     "Necesitas promedio de 75% y dos idiomas oficiales.",
+     "Necesitas promedio de setenta y cinco por ciento, y dos idiomas oficiales."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Quién puede aplicar?",
+     "size": 80,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "2.º año de universidad completado",
+      "Posgrado y jóvenes profesionales"
+     ],
+     "size": 58,
+     "step": 2.0,
+     "at": 0.8
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "big",
+     "text": "75%",
+     "size": 200,
+     "color": "a",
+     "at": "s1+0.6"
+    },
+    {
+     "type": "text",
+     "text": "de promedio + 2 idiomas: español, inglés, francés o portugués",
+     "size": 56,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+2.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Las solicitudes abren el 25 de enero",
+     "Las solicitudes abren el veinticinco de enero,"
+    ],
+    [
+     "y cierran el 12 de febrero de 2027. Prepara tus papeles.",
+     "y cierran el doce de febrero, de dos mil veintisiete. Prepara tus papeles."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Abre: 25 de enero",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "text",
+     "text": "Cierra:",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1"
+    },
+    {
+     "type": "big",
+     "text": "12 FEB",
+     "size": 220,
+     "color": "b",
+     "at": "s1+0.4"
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 72,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+1.4"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
