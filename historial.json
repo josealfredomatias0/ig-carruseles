@@ -2277,5 +2277,44 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b34d5d6f881e3d81f38704c",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-30",
+  "turno": "fb",
+  "tipo": "noticia_facebook",
+  "destino": "facebook_perfil",
+  "formato_contenido": "rumor",
+  "veredicto": "FALSO",
+  "tema": "¿La bala que se dispara al aire en Año Nuevo se pierde en el cielo? Falso: según el CDC (MMWR 2004) puede volver a caer a más de 200 pies/s (~60 m/s), con fuerza para atravesar el cráneo; Nochevieja 2003 en Puerto Rico: 19 heridos por disparos celebratorios, la cabeza fue la parte más golpeada (36%), 1 muerto; la Defensa Civil de Santiago (Francisco Arias, 26 dic. 2026) pidió no disparar al aire ni usar pirotecnia ilegal y advirtió que podrían ser sometidos a la justicia; consejo: celebrar sin disparos, llamar al 9-1-1",
+  "categoria": "seguridad",
+  "palabras_clave": [
+   "disparos al aire",
+   "balas perdidas",
+   "año nuevo",
+   "defensa civil",
+   "pirotecnia",
+   "cdc"
+  ],
+  "fuentes": [
+   "https://www.cdc.gov/Mmwr/preview/mmwrhtml/mm5350a2.htm",
+   "https://www.diariolibre.com/actualidad/ciudad/2026/12/26/defensa-civil-advierte-sobre-fuegos-artificiales-y-disparos-al-aire/3758951",
+   "https://www.elcaribe.com.do/actualidad/defensa-civil-llama-a-evitar-la-pirotecnia-ilegal-y-los-disparos-al-aire-en-ano-nuevo/",
+   "https://cdn.com.do/nacionales/regionales/defensa-civil-alerta-por-pirotecnia-y-disparos-en-ano-nuevo/",
+   "https://en.wikipedia.org/wiki/Celebratory_gunfire"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "narrador",
+   "primo",
+   "tia",
+   "periodista"
+  ],
+  "gancho": "¿La bala que tiras al aire se pierde arriba?",
+  "variante_gancho": "pregunta directa con título ¿LA BALA SE PIERDE ARRIBA?",
+  "respuesta_pct": 76,
+  "elevenlabs_flow_id": "RWh3JNU0E6IR5aY0a8Fe",
+  "publicado_con": "manual_facebook",
+  "formato": "reel"
  }
 ]
