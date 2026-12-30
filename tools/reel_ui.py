@@ -32,6 +32,7 @@ MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model
 ORA = "#FF7A1A"
 
 CSS = """
+:root{--acc:#FF7A1A}
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;font-family:'Inter Display','Inter',sans-serif;
  background:#0B0908}
@@ -124,6 +125,42 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;fon
 @keyframes shake{0%,100%{transform:rotate(-7deg)}25%{transform:translateX(-14px) rotate(-9deg)}75%{transform:translateX(14px) rotate(-5deg)}}
 """
 
+CSS += """
+.tiles{display:grid;grid-template-columns:repeat(2,220px);gap:26px;justify-content:center}
+.tile{width:220px;height:220px;border-radius:40px;display:grid;place-items:center;font:900 140px 'Inter Display';
+ box-shadow:inset 0 -14px 0 rgba(0,0,0,.18),inset 0 8px 0 rgba(255,255,255,.35),0 24px 50px rgba(0,0,0,.45)}
+.tile.solo{width:170px;height:170px;font-size:110px;border-radius:32px;margin:0 auto}
+.c1{background:#FF7A1A;color:#1a0f09}.c2{background:#FBF7F2;color:#1a0f09}.c3{background:#3a2a20;color:#FF7A1A}.c4{background:#FFC46B;color:#1a0f09}
+.sheet{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sheet i{height:46px;border-radius:6px;background:rgba(255,255,255,.08)}
+"""
+
+THEMES = {"azul": """
+:root{--acc:#FFD23F}
+body{background:#060914}
+.bg{background:radial-gradient(70% 45% at 20% 15%,#1b3a8f 0%,#0c1638 45%,#060914 85%)}
+.glow{background:#2f6bff;opacity:.22;left:-120px;top:120px}
+.grain{background:radial-gradient(60% 40% at 85% 80%,rgba(30,200,140,.22),transparent 70%);opacity:1}
+.prog span{background:linear-gradient(90deg,#3b82f6,#FFD23F,#3DDC84)}
+.chip i{background:#38d6ff;box-shadow:0 0 14px #38d6ff}
+.step{background:#3b82f6;color:#fff}
+.o{color:#FFD23F}
+.cap b{color:#FFD23F}
+.cap span{background:rgba(5,9,25,.72);padding:10px 26px;border-radius:22px;-webkit-box-decoration-break:clone}
+.panel{background:linear-gradient(180deg,#14204a,#0c1433);border-color:rgba(120,160,255,.18)}
+.ph .dot{background:#38d6ff}
+.pill{background:rgba(255,210,63,.14);color:#FFE27A;border-color:rgba(255,210,63,.55)}
+.big{color:#FFD23F}
+.msg.me{background:#3b6cf6;color:#fff}
+.msg.ia{background:#1c2a5c;border-color:rgba(120,160,255,.2)}
+.avatar{background:linear-gradient(135deg,#7aa8ff,#3b6cf6);color:#fff}
+.dots{background:#1c2a5c}
+.flash{background:#3b82f6}
+.c1{background:#2f6bff;color:#fff}.c2{background:#FFD23F;color:#1a1a1a}.c3{background:#F5F7FF;color:#1a1a1a}.c4{background:#22c55e;color:#fff}
+.glowp{animation-name:gpb}
+@keyframes gpb{50%{box-shadow:0 0 0 14px rgba(255,210,63,.25),0 30px 80px rgba(0,0,0,.5)}}
+"""}
+
 JS = """
 window.__tick=(ms,gms,tot)=>{
  document.body.style.setProperty('--p',(100*gms/tot).toFixed(2)+'%');
@@ -213,14 +250,14 @@ def main(src, outdir, rev):
         t_abs += dur
     total = t_abs
     timing = {"duracion": round(total, 2), "escenas": [{"ini": round(p["start"], 2), "dur": p["dur"]} for p in plan]}
-    (out / "reel_ui_timing.json").write_text(json.dumps(timing, ensure_ascii=False))
-    (out / "voz_ui.txt").write_text("\n".join(voz))
+    (out / (data.get("out", "reel_ui") + "_timing.json")).write_text(json.dumps(timing, ensure_ascii=False))
+    (out / (data.get("out", "reel_ui") + "_voz.txt")).write_text("\n".join(voz))
     print(f"duracion {total:.1f}s | escenas", " ".join(f"{p['start']:.1f}" for p in plan))
 
     def doc(sc, outd, cover=False):
         step = f"<div class='step'>{sc['step']}</div>" if sc["step"] else ""
         fd = "0s" if sc["flash"] and not cover else "99s"
-        return (f"<html><head><meta charset='utf-8'><style>{CSS}</style></head>"
+        return (f"<html><head><meta charset='utf-8'><style>{CSS}{THEMES.get(data.get('theme'), '')}</style></head>"
                 f"<body style='--start:-{sc['start']:.2f}s;--outd:{outd};--fd:{fd}'>"
                 f"<div class='bg'></div><div class='glow'></div><div class='grain'></div>"
                 f"<div class='prog'><span></span></div><div class='chip'><i></i>{data.get('chip', 'IA QUE SÍ SE USA')}</div>{step}"
@@ -228,8 +265,8 @@ def main(src, outdir, rev):
                 + ("<div class='flash'></div>" if fd == "0s" else "") +
                 f"<script>window.__caps={json.dumps(sc['caps'] if not cover else [])};{JS}</script></body></html>")
 
-    tmp = out / "_frames"; shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir()
-    chk = out / "ui_check"; shutil.rmtree(chk, ignore_errors=True); chk.mkdir()
+    NM = data.get("out", "reel_ui"); tmp = out / ("_frames_" + NM); shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir()
+    chk = out / ("_check_" + NM); shutil.rmtree(chk, ignore_errors=True); chk.mkdir()
     idx = 0
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={"width": W, "height": H})
@@ -251,25 +288,25 @@ def main(src, outdir, rev):
         cs = data.get("cover_scene", 0); sc = plan[cs]
         pg.set_content(doc(sc, "999s", cover=True)); pg.wait_for_timeout(200)
         pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={data.get('cover_ms', 60000)}}});window.__tick({data.get('cover_ms', 60000)},0,{total * 1000})")
-        pg.screenshot(path=str(out / "cover_ui.jpg"), type="jpeg", quality=92)
+        pg.screenshot(path=str(out / (data.get("out", "reel_ui") + "_cover.jpg")), type="jpeg", quality=92)
         b.close()
     if rev:
         ims = sorted(chk.glob("escena*_*.jpg"), key=lambda p: (int(re.search(r"escena(\d+)", p.name)[1]), p.name))
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-pattern_type", "glob", "-i", str(chk / "escena*_*.jpg"), "-vf",
-                        "scale=270:-1,tile=8x3", "-frames:v", "1", str(out / "ui_revision.jpg")], check=False)
-        print("REVISION", out / "ui_revision.jpg"); shutil.rmtree(tmp); return
+                        "scale=270:-1,tile=8x3", "-frames:v", "1", str(out / (NM + "_revision.jpg"))], check=False)
+        print("REVISION", out / (NM + "_revision.jpg")); shutil.rmtree(tmp); return
 
     n = int(total * SR) + SR
     v = np.zeros(n, dtype=np.float32)
     for t0, a in track:
         i = int(t0 * SR); v[i:i + len(a)] += a[: n - i]
     v = v / max(1e-6, np.abs(v).max()) * 0.9
-    vw = out / "_voz.wav"
+    vw = out / ("_voz_" + NM + ".wav")
     with wave.open(str(vw), "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((v * 32767).astype("<i2").tobytes())
     sys.path.insert(0, str(pathlib.Path(__file__).parent)); from reel import music
-    mw = out / "_music.wav"; music(mw, total)
-    mp4 = out / "reel_ui.mp4"
+    mw = out / ("_music_" + NM + ".wav"); music(mw, total)
+    mp4 = out / (data.get("out", "reel_ui") + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%05d.jpg"),
                     "-i", str(vw), "-i", str(mw), "-filter_complex",
                     "[1:a]aresample=44100[v];[2:a]volume=0.10[m];[v][m]amix=inputs=2:duration=first:normalize=0,"

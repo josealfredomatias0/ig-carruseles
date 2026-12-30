@@ -11,57 +11,68 @@
   {
    "rol": "gancho",
    "voz": "Vendiste cien empanadas y quizás perdiste dinero.",
-   "pantalla": "Bandeja vacía con 100 vendidas ✓ y debajo 'Ganancia real: ¿?' en rojo que tiembla. Título: 100 EMPANADAS / ¿Y EL DINERO?"
+   "pantalla": "Bandeja vacía con 100 vendidas ✓ y debajo 'Ganancia real: ¿?' en rojo que tiembla. Título: 100 EMPANADAS / ¿Y EL DINERO?",
+   "seg": 3.3
   },
   {
    "rol": "giro",
    "voz": "Y lo mejor: Gemini o ChatGPT te sacan la cuenta gratis, como un contador de bolsillo.",
-   "pantalla": "Tarjetas de Gemini y ChatGPT (solo nombres en texto) entran; etiqueta verde RD$0"
+   "pantalla": "Tarjetas de Gemini y ChatGPT (solo nombres en texto) entran; etiqueta verde RD$0",
+   "seg": 5.5
   },
   {
    "rol": "desarrollo",
    "voz": "Sin pagar nada y sin saber de contabilidad.",
-   "pantalla": "SIN PAGAR · SIN CONTABILIDAD; una hoja de Excel complicada se tacha en rojo"
+   "pantalla": "SIN PAGAR · SIN CONTABILIDAD; una hoja de Excel complicada se tacha en rojo",
+   "seg": 3.0
   },
   {
    "rol": "giro",
    "voz": "Solo cuatro pasos, y al final te digo cuánto ganaba de verdad Doña Carmen.",
-   "pantalla": "Cuatro fichas 1 2 3 4 caen en cuadrícula; avatar de Doña Carmen con signo de pregunta"
+   "pantalla": "Cuatro fichas 1 2 3 4 caen en cuadrícula; avatar de Doña Carmen con signo de pregunta",
+   "seg": 4.7
   },
   {
    "rol": "giro",
    "voz": "Paso uno: abre Gemini o ChatGPT en tu celular y pega el mensaje de la guía.",
-   "pantalla": "Insignia PASO 1; celular con el chat; el mensaje se pega solo"
+   "pantalla": "Insignia PASO 1; celular con el chat; el mensaje se pega solo",
+   "seg": 4.8
   },
   {
    "rol": "giro",
    "voz": "Paso dos, el truco: pídele que no calcule todavía. Que te haga una pregunta a la vez.",
-   "pantalla": "PASO 2 · EL TRUCO; burbuja 'No calcules todavía'; la IA responde '¿Cuánto gastas en gas?'"
+   "pantalla": "PASO 2 · EL TRUCO; burbuja 'No calcules todavía'; la IA responde '¿Cuánto gastas en gas?'",
+   "seg": 5.3
   },
   {
    "rol": "giro",
    "voz": "Paso tres: contesta lo que casi todos olvidan. El gas, los empaques, la app de entregas y tus horas.",
-   "pantalla": "PASO 3; lista que se llena con marca roja: Gas, Empaques, App de entregas, Tus horas"
+   "pantalla": "PASO 3; lista que se llena con marca roja: Gas, Empaques, App de entregas, Tus horas",
+   "seg": 6.6
   },
   {
    "rol": "giro",
    "voz": "Paso cuatro: pídele la tabla. Cuánto entra, cuánto se va y tu precio mínimo para no perder.",
-   "pantalla": "PASO 4; tabla tipo app que se arma fila por fila; la fila del precio mínimo brilla"
+   "pantalla": "PASO 4; tabla tipo app que se arma fila por fila; la fila del precio mínimo brilla",
+   "seg": 5.6
   },
   {
    "rol": "giro",
    "voz": "Tip extra: revisa las cuentas con la calculadora. La IA también se equivoca.",
-   "pantalla": "TIP EXTRA; calculadora del celular con un visto bueno verde"
+   "pantalla": "TIP EXTRA; calculadora del celular con un visto bueno verde",
+   "seg": 4.7
   },
   {
    "rol": "respuesta",
    "voz": "¿Y Doña Carmen? Le quedaron doscientos cincuenta pesos en seis horas. Cuarenta y dos por hora: menos que una empanada.",
-   "pantalla": "Contador de RD$5,000 baja a RD$250; luego RD$42/hora; barra 'Su hora' más corta que 'Una empanada RD$50'. Tag EJEMPLO"
+   "pantalla": "Contador de RD$5,000 baja a RD$250; luego RD$42/hora; barra 'Su hora' más corta que 'Una empanada RD$50'. Tag EJEMPLO",
+   "seg": 7.0
   },
   {
    "rol": "cierre",
    "voz": "¿Quieres el mensaje exacto? Comenta GUÍA y sígueme para recibirlo gratis.",
-   "pantalla": "Comentario GUÍA → 'Comentario enviado' → DM con 'Ver la guía'"
+   "pantalla": "Comentario GUÍA → 'Comentario enviado' → DM con 'Ver la guía'",
+   "seg": 4.8
   }
  ]
 }
