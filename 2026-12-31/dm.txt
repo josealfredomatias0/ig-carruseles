@@ -1,0 +1,11 @@
+¡Aquí tienes tu guía! 📩 Con ella vas a saber por qué tus clientes de WhatsApp no te compran y tendrás respuestas listas para cada duda.
+
+Cómo usarla:
+1. Exporta 5 chats de clientes que no compraron (Exportar chat > Sin archivos).
+2. Súbelos a Gemini con el botón + y pega el mensaje de la guía.
+3. Pídele las dudas que más se repiten y una respuesta corta para cada una.
+4. Guárdalas como respuestas rápidas en WhatsApp Business.
+
+Guía completa: https://github.com/josealfredomatias0/ig-carruseles/blob/main/guias/por-que-no-te-compran.md
+
+¿Qué vendes tú?
