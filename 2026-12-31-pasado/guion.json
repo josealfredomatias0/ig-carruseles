@@ -1,0 +1,51 @@
+{
+ "pregunta": "¿Se puede viajar al pasado hoy, ahora que en algunos países ya es 2027?",
+ "respuesta": "No: solo cambias el calendario; tu reloj y tu cuerpo siguen avanzando.",
+ "spoilers": [
+  "solo cambias",
+  "siguen avanzando",
+  "tu cuerpo"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "En esta isla ya es dos mil veintisiete.",
+   "pantalla": "Isla tropical de noche con fuegos artificiales; cifra 2027"
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Es Kiribati. Allí el Año Nuevo llega antes que en ningún otro lugar.",
+   "pantalla": "Globo terráqueo, punto dorado en el Pacífico"
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero si esa noche vuelas al este y cruzas la línea de cambio de fecha, aterrizas en dos mil veintiséis.",
+   "pantalla": "Avión cruza una línea de luz en el cielo; cifra -1 DÍA y 2026"
+  },
+  {
+   "rol": "giro",
+   "voz": "Samoa hizo lo contrario: en dos mil once se saltó el treinta de diciembre. Ese día nunca existió allí.",
+   "pantalla": "Hoja de calendario que se deshace en la playa; 30 DIC. 2011 tachado"
+  },
+  {
+   "rol": "giro",
+   "voz": "Stephen Hawking hizo una fiesta para viajeros del tiempo, mandó las invitaciones después… y no llegó nadie.",
+   "pantalla": "Salón de fiesta vacío con globos y copas; cifra 0 invitados"
+  },
+  {
+   "rol": "giro",
+   "voz": "Entonces, ¿se puede volver al pasado o no?",
+   "pantalla": "Reloj de bolsillo gigante flotando en un remolino"
+  },
+  {
+   "rol": "respuesta",
+   "voz": "No. Solo cambias el calendario: tu reloj y tu cuerpo siguen avanzando.",
+   "pantalla": "Persona de espaldas mira su reloj que sigue avanzando; NO grande"
+  },
+  {
+   "rol": "cierre",
+   "voz": "Eso sí: puedes celebrar el Año Nuevo dos veces.",
+   "pantalla": "Fuegos artificiales a los dos lados de la línea de cambio de fecha"
+  }
+ ]
+}

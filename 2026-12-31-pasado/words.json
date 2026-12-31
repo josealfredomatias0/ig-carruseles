@@ -1,0 +1,638 @@
+[
+  {
+    "text": "En",
+    "type": "word",
+    "start": 0,
+    "end": 0.12
+  },
+  {
+    "text": "esta",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.37
+  },
+  {
+    "text": "isla",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.72
+  },
+  {
+    "text": "ya",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "text": "es",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.24
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.467
+  },
+  {
+    "text": "mil",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.787
+  },
+  {
+    "text": "veintisiete.",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.56
+  },
+  {
+    "text": "Es",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+  },
+  {
+    "text": "Kiribati.",
+    "type": "word",
+    "start": 3.2,
+    "end": 4.32
+  },
+  {
+    "text": "Allí",
+    "type": "word",
+    "start": 4.44,
+    "end": 4.64
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.96
+  },
+  {
+    "text": "Año",
+    "type": "word",
+    "start": 5,
+    "end": 5.12
+  },
+  {
+    "text": "Nuevo",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.44
+  },
+  {
+    "text": "llega",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.84
+  },
+  {
+    "text": "antes",
+    "type": "word",
+    "start": 5.92,
+    "end": 6.32
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.48
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 6.52,
+    "end": 6.56
+  },
+  {
+    "text": "ningún",
+    "type": "word",
+    "start": 6.64,
+    "end": 7.12
+  },
+  {
+    "text": "otro",
+    "type": "word",
+    "start": 7.2,
+    "end": 7.36
+  },
+  {
+    "text": "lugar.",
+    "type": "word",
+    "start": 7.4,
+    "end": 8
+  },
+  {
+    "text": "Pero",
+    "type": "word",
+    "start": 8.053,
+    "end": 8.16
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.32
+  },
+  {
+    "text": "esa",
+    "type": "word",
+    "start": 8.4,
+    "end": 8.48
+  },
+  {
+    "text": "noche",
+    "type": "word",
+    "start": 8.56,
+    "end": 8.88
+  },
+  {
+    "text": "vuelas",
+    "type": "word",
+    "start": 8.92,
+    "end": 9.28
+  },
+  {
+    "text": "al",
+    "type": "word",
+    "start": 9.36,
+    "end": 9.44
+  },
+  {
+    "text": "este",
+    "type": "word",
+    "start": 9.64,
+    "end": 9.84
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 10,
+    "end": 10.08
+  },
+  {
+    "text": "cruzas",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.48
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 10.56,
+    "end": 10.64
+  },
+  {
+    "text": "línea",
+    "type": "word",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 11,
+    "end": 11.04
+  },
+  {
+    "text": "cambio",
+    "type": "word",
+    "start": 11.12,
+    "end": 11.36
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 11.44,
+    "end": 11.52
+  },
+  {
+    "text": "fecha,",
+    "type": "word",
+    "start": 11.6,
+    "end": 12.16
+  },
+  {
+    "text": "aterrizas",
+    "type": "word",
+    "start": 12.24,
+    "end": 12.88
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 13,
+    "end": 13.12
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 13.2,
+    "end": 13.28
+  },
+  {
+    "text": "mil",
+    "type": "word",
+    "start": 13.44,
+    "end": 13.6
+  },
+  {
+    "text": "veintiséis.",
+    "type": "word",
+    "start": 13.68,
+    "end": 14.8
+  },
+  {
+    "text": "Samoa",
+    "type": "word",
+    "start": 14.92,
+    "end": 15.28
+  },
+  {
+    "text": "hizo",
+    "type": "word",
+    "start": 15.44,
+    "end": 15.68
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 15.72,
+    "end": 15.76
+  },
+  {
+    "text": "contrario:",
+    "type": "word",
+    "start": 15.84,
+    "end": 16.64
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 16.68,
+    "end": 16.72
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 16.8,
+    "end": 16.88
+  },
+  {
+    "text": "mil",
+    "type": "word",
+    "start": 16.96,
+    "end": 17.04
+  },
+  {
+    "text": "once",
+    "type": "word",
+    "start": 17.2,
+    "end": 17.36
+  },
+  {
+    "text": "se",
+    "type": "word",
+    "start": 17.52,
+    "end": 17.68
+  },
+  {
+    "text": "saltó",
+    "type": "word",
+    "start": 17.84,
+    "end": 18.08
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 18.16,
+    "end": 18.24
+  },
+  {
+    "text": "treinta",
+    "type": "word",
+    "start": 18.4,
+    "end": 18.72
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 18.8,
+    "end": 18.88
+  },
+  {
+    "text": "diciembre.",
+    "type": "word",
+    "start": 18.96,
+    "end": 19.76
+  },
+  {
+    "text": "Ese",
+    "type": "word",
+    "start": 19.8,
+    "end": 20
+  },
+  {
+    "text": "día",
+    "type": "word",
+    "start": 20.16,
+    "end": 20.32
+  },
+  {
+    "text": "nunca",
+    "type": "word",
+    "start": 20.48,
+    "end": 20.8
+  },
+  {
+    "text": "existió",
+    "type": "word",
+    "start": 21,
+    "end": 21.28
+  },
+  {
+    "text": "allí.",
+    "type": "word",
+    "start": 21.36,
+    "end": 21.76
+  },
+  {
+    "text": "Stephen",
+    "type": "word",
+    "start": 21.92,
+    "end": 22.24
+  },
+  {
+    "text": "Hawking",
+    "type": "word",
+    "start": 22.32,
+    "end": 22.72
+  },
+  {
+    "text": "hizo",
+    "type": "word",
+    "start": 22.8,
+    "end": 22.96
+  },
+  {
+    "text": "una",
+    "type": "word",
+    "start": 23.04,
+    "end": 23.2
+  },
+  {
+    "text": "fiesta",
+    "type": "word",
+    "start": 23.28,
+    "end": 23.6
+  },
+  {
+    "text": "para",
+    "type": "word",
+    "start": 23.68,
+    "end": 23.84
+  },
+  {
+    "text": "viajeros",
+    "type": "word",
+    "start": 23.92,
+    "end": 24.32
+  },
+  {
+    "text": "del",
+    "type": "word",
+    "start": 24.36,
+    "end": 24.4
+  },
+  {
+    "text": "tiempo,",
+    "type": "word",
+    "start": 24.56,
+    "end": 25.12
+  },
+  {
+    "text": "mandó",
+    "type": "word",
+    "start": 25.24,
+    "end": 25.4
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 25.44,
+    "end": 25.52
+  },
+  {
+    "text": "invitaciones",
+    "type": "word",
+    "start": 25.6,
+    "end": 26.16
+  },
+  {
+    "text": "después…",
+    "type": "word",
+    "start": 26.28,
+    "end": 27.12
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 27.2,
+    "end": 27.28
+  },
+  {
+    "text": "no",
+    "type": "word",
+    "start": 27.36,
+    "end": 27.44
+  },
+  {
+    "text": "llegó",
+    "type": "word",
+    "start": 27.52,
+    "end": 27.76
+  },
+  {
+    "text": "nadie.",
+    "type": "word",
+    "start": 27.84,
+    "end": 28.56
+  },
+  {
+    "text": "Entonces,",
+    "type": "word",
+    "start": 28.68,
+    "end": 29.32
+  },
+  {
+    "text": "¿se",
+    "type": "word",
+    "start": 29.44,
+    "end": 29.68
+  },
+  {
+    "text": "puede",
+    "type": "word",
+    "start": 29.76,
+    "end": 30
+  },
+  {
+    "text": "volver",
+    "type": "word",
+    "start": 30.04,
+    "end": 30.32
+  },
+  {
+    "text": "al",
+    "type": "word",
+    "start": 30.4,
+    "end": 30.48
+  },
+  {
+    "text": "pasado",
+    "type": "word",
+    "start": 30.6,
+    "end": 31.04
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 31.2,
+    "end": 31.28
+  },
+  {
+    "text": "no?",
+    "type": "word",
+    "start": 31.36,
+    "end": 31.92
+  },
+  {
+    "text": "No.",
+    "type": "word",
+    "start": 32,
+    "end": 32.24
+  },
+  {
+    "text": "Solo",
+    "type": "word",
+    "start": 32.56,
+    "end": 32.8
+  },
+  {
+    "text": "cambias",
+    "type": "word",
+    "start": 32.88,
+    "end": 33.28
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 33.36,
+    "end": 33.44
+  },
+  {
+    "text": "calendario:",
+    "type": "word",
+    "start": 33.52,
+    "end": 34.32
+  },
+  {
+    "text": "tu",
+    "type": "word",
+    "start": 34.36,
+    "end": 34.4
+  },
+  {
+    "text": "reloj",
+    "type": "word",
+    "start": 34.48,
+    "end": 34.8
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 34.88,
+    "end": 34.92
+  },
+  {
+    "text": "tu",
+    "type": "word",
+    "start": 34.96,
+    "end": 35.04
+  },
+  {
+    "text": "cuerpo",
+    "type": "word",
+    "start": 35.12,
+    "end": 35.52
+  },
+  {
+    "text": "siguen",
+    "type": "word",
+    "start": 35.6,
+    "end": 35.92
+  },
+  {
+    "text": "avanzando.",
+    "type": "word",
+    "start": 36,
+    "end": 36.88
+  },
+  {
+    "text": "Eso",
+    "type": "word",
+    "start": 36.92,
+    "end": 37.12
+  },
+  {
+    "text": "sí:",
+    "type": "word",
+    "start": 37.16,
+    "end": 37.6
+  },
+  {
+    "text": "puedes",
+    "type": "word",
+    "start": 37.64,
+    "end": 37.92
+  },
+  {
+    "text": "celebrar",
+    "type": "word",
+    "start": 38.04,
+    "end": 38.32
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 38.4,
+    "end": 38.48
+  },
+  {
+    "text": "Año",
+    "type": "word",
+    "start": 38.52,
+    "end": 38.64
+  },
+  {
+    "text": "Nuevo",
+    "type": "word",
+    "start": 38.72,
+    "end": 39.04
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 39.28,
+    "end": 39.44
+  },
+  {
+    "text": "veces.",
+    "type": "word",
+    "start": 39.52,
+    "end": 40.32
+  }
+]
