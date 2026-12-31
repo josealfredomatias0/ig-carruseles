@@ -83,10 +83,14 @@
   {
    "id": "chats-clientes",
    "linea": "crear_whatsapp",
-   "estado": "pendiente",
+   "estado": "en_curso",
    "gancho_base": "Tus clientes te dicen por qué no compran. Está en tus chats.",
    "que_ensena": "Exportar un chat, borrar datos personales y sacar dudas y respuestas",
-   "ia_sugerida": "asistente de IA que acepte archivos .txt gratis"
+   "ia_sugerida": "asistente de IA que acepte archivos .txt gratis",
+   "fecha": "2026-12-31",
+   "guia": "guias/por-que-no-te-compran.md",
+   "ia_usada": "Gemini (gratis)",
+   "respuesta": "Tres de cinco se fueron porque nadie les dijo el envío."
   },
   {
    "id": "largo-a-cortos",
@@ -184,6 +188,30 @@
    "gancho_base": "Dile tus colores una vez y no los repitas más.",
    "que_ensena": "Guardar tu marca para que todo salga igual (repite FÁBRICA)",
    "ia_sugerida": "la mejor verificada"
+  },
+  {
+   "id": "catalogo-whatsapp-ia",
+   "linea": "crear_whatsapp",
+   "estado": "pendiente",
+   "gancho_base": "Tus clientes no leen tus fotos. Leen tu catálogo.",
+   "que_ensena": "Escribir con IA nombre, precio y descripción corta de cada producto y subirlos al Catálogo de WhatsApp Business",
+   "ia_sugerida": "Gemini o ChatGPT gratis + Catálogo de WhatsApp Business (verificar pasos oficiales)"
+  },
+  {
+   "id": "audio-a-texto-pedidos",
+   "linea": "crear_whatsapp",
+   "estado": "pendiente",
+   "gancho_base": "Te mandan audios de 3 minutos para pedir una cosa.",
+   "que_ensena": "Usar la transcripción de audios de WhatsApp y pedirle a la IA la lista de pedidos del día",
+   "ia_sugerida": "Transcripción de mensajes de voz de WhatsApp (verificar idioma español) + Gemini"
+  },
+  {
+   "id": "mensaje-bienvenida-ausencia",
+   "linea": "crear_whatsapp",
+   "estado": "pendiente",
+   "gancho_base": "Te escriben a las 11 de la noche y pierdes la venta.",
+   "que_ensena": "Crear con IA el mensaje de bienvenida y el de ausencia de WhatsApp Business que ya responde precio, horario y pago",
+   "ia_sugerida": "cualquier asistente gratis + WhatsApp Business"
   }
  ]
 }

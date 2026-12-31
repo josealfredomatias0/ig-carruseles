@@ -1,0 +1,107 @@
+{
+ "theme": "azul",
+ "voz": "elevenlabs",
+ "velocidad": 1.1,
+ "chip": "IA PARA TU NEGOCIO",
+ "out": "reel_mudo",
+ "cover_scene": 0,
+ "cover_ms": 300,
+ "scenes": [
+  {
+   "say": [
+    "Tus clientes te dicen *por qué no compran*."
+   ],
+   "flash": false,
+   "html": "<div class='title'>NO TE COMPRAN<br><span class='o'>¿POR QUÉ?</span></div><div class='panel in' style='--d:0s'><div class='ph'><span class='dot'></span>Cliente<span class='r'>WhatsApp</span></div><div class='chat'><div class='msg me' style='max-width:80%'>¿Precio de la blusa?</div><div class='msg me pop' style='--d:.5s;max-width:80%'>¿La tienes en M?</div><div class='msg me pop' style='--d:{t0};max-width:80%'>Ok, lo pienso</div></div></div><div class='row' style='justify-content:center'><div class='pill shake' style='--d:calc({t0} + .8s);background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;font-size:42px'>Visto · sin compra</div></div>"
+  },
+  {
+   "say": [
+    "Y lo mejor: *Gemini* lo encuentra",
+    "en tus chats de *WhatsApp*.",
+    "*Gratis*."
+   ],
+   "html": "<div class='row' style='justify-content:center;gap:30px'><div class='white left' style='--d:{t0};font:800 54px Inter Display;padding:40px 44px'>Gemini</div><div class='white right' style='--d:{t1};font:800 54px Inter Display;padding:40px 44px'>WhatsApp</div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:{t2};font-size:56px;background:rgba(61,220,132,.15);color:#3DDC84;border-color:#3DDC84'>GRATIS · RD$0</div></div><div class='sub fade' style='--d:{t1}'>Lee tus chats y te dice qué pasó</div>"
+  },
+  {
+   "say": [
+    "Sin pagar un *consultor*",
+    "y sin leer *chat por chat*."
+   ],
+   "html": "<div class='title' style='font-size:92px'>SIN <span class='o'>CONSULTOR</span><br>NI <span class='o'>LEER CHATS</span></div><div class='panel in strike' style='--d:{t0};--s:{t1}'><div class='chat'><div class='msg me'>¿Cuánto cuesta?</div><div class='msg ia'>RD$900</div><div class='msg me'>Ah ok</div><div class='msg me'>¿Y a Santiago?</div><div class='msg ia'>Te aviso</div></div></div>"
+  },
+  {
+   "say": [
+    "Solo *cuatro pasos*,",
+    "y al final te digo por qué *Rosa* perdía clientes."
+   ],
+   "html": "<div class='title' style='font-size:96px'>SOLO <span class='o'>4 PASOS</span></div><div class='tiles'><div class='tile c1 pop' style='--d:calc({t0} + 0.00s)'>1</div><div class='tile c2 pop' style='--d:calc({t0} + 0.12s)'>2</div><div class='tile c3 pop' style='--d:calc({t0} + 0.24s)'>3</div><div class='tile c4 pop' style='--d:calc({t0} + 0.36s)'>4</div></div><div class='row in' style='--d:{t1};justify-content:center'><div class='avatar'>R</div><div style='font:800 46px Inter'>Rosa: ¿por qué no le compran?</div></div>"
+  },
+  {
+   "say": [
+    "Paso uno: abre el chat de *un cliente que no compró*.",
+    "Toca *Exportar chat*",
+    "y elige *sin archivos*."
+   ],
+   "step": "PASO 1",
+   "html": "<div class='tile solo c1 pop' style='--d:0s'>1</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Chat del cliente<span class='r'>Menú</span></div><div class='led left' style='--d:{t0}'><span class='k'>Buscar</span><span class='v'></span></div><div class='led left' style='--d:calc({t0} + .3s)'><span class='k'>Silenciar</span><span class='v'></span></div><div class='pop' style='--d:{t1}'><div class='led glowp' style='border-radius:20px;padding:22px 18px'><span class='k o'>Exportar chat</span><span class='v o'>›</span></div></div></div><div class='row' style='justify-content:center;gap:24px'><div class='pill pop' style='--d:{t2};font-size:44px;background:var(--acc);color:#1a0f09;border-color:var(--acc)'>Sin archivos</div><div class='pill fade' style='--d:{t2};font-size:36px;opacity:.6'>Incluir archivos</div></div>"
+  },
+  {
+   "say": [
+    "Paso dos, *el truco*:",
+    "junta *cinco chats*",
+    "de los que te dejaron *en visto*."
+   ],
+   "step": "PASO 2",
+   "html": "<div class='tile solo c2 pop' style='--d:0s'>2</div><div class='panel in' style='--d:0.1s'><div class='ph'><span class='dot'></span>EL TRUCO<span class='r'></span></div><div class='big' style='font-size:150px'><span class='count' data-to='5' data-d='{n1}' data-dur='1'>0</span><small> chats</small></div><div class='led left' style='--d:calc({t1} + 0.0s)'><span class='k'><b>1</b>Chat cliente 1.txt</span><span class='v'>visto</span></div><div class='led left' style='--d:calc({t1} + 0.2s)'><span class='k'><b>2</b>Chat cliente 2.txt</span><span class='v'>visto</span></div><div class='led left' style='--d:calc({t1} + 0.4s)'><span class='k'><b>3</b>Chat cliente 3.txt</span><span class='v'>visto</span></div><div class='led left' style='--d:calc({t1} + 0.6s)'><span class='k'><b>4</b>Chat cliente 4.txt</span><span class='v'>visto</span></div><div class='led left' style='--d:calc({t1} + 0.8s)'><span class='k'><b>5</b>Chat cliente 5.txt</span><span class='v'>visto</span></div></div>"
+  },
+  {
+   "say": [
+    "Paso tres: en *Gemini* toca el *más*,",
+    "sube los *cinco archivos*",
+    "y pega *el mensaje* de la guía."
+   ],
+   "step": "PASO 3",
+   "html": "<div class='tile solo c3 pop' style='--d:0s'>3</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Gemini<span class='r'>Chat</span></div><div class='row'><div class='avatar pop' style='--d:{t0};background:var(--acc);color:#1a0f09'>+</div><div class='pill pop' style='--d:{t1};font-size:36px'>5 archivos adjuntos</div></div><div class='chat'><div class='msg me fade' style='--d:{t2};max-width:100%'><span class='type' data-d='{n2}' data-cps='40'>Eres un experto en ventas. Lee estos chats de clientes que no compraron y dime qué dudas se repiten...</span></div></div></div>"
+  },
+  {
+   "say": [
+    "Paso cuatro: pídele *las dudas que más se repiten*",
+    "y una *respuesta corta* para cada una.",
+    "Guárdalas como *respuestas rápidas*."
+   ],
+   "step": "PASO 4",
+   "html": "<div class='tile solo c4 pop' style='--d:0s'>4</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Dudas que se repiten<span class='r'></span></div><div class='led left' style='--d:{n0}'><span class='k'><b>1</b>¿Tienes otra talla?</span><span class='v grn'>✓</span></div><div class='led left' style='--d:calc({n0} + .6s)'><span class='k'><b>2</b>¿Aceptas transferencia?</span><span class='v grn'>✓</span></div><div class='led left' style='--d:{t1}'><span class='k'><b>3</b>¿Haces descuento?</span><span class='v grn'>✓</span></div></div><div class='white pop' style='--d:{t2}'><div class='lab' style='color:#8a7a6e'>Respuestas rápidas · WhatsApp Business</div><div style='font:800 46px Inter;color:#1a0f09'><span style='background:var(--acc);color:#1a0f09;padding:2px 12px;border-radius:10px'>/tallas</span> Tengo S, M y L…</div></div>"
+  },
+  {
+   "say": [
+    "Tip extra: en el chat escribe una *barra*,",
+    "y te salen *todas tus respuestas*."
+   ],
+   "step": "TIP EXTRA",
+   "html": "<div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Chat con cliente<span class='r'>WhatsApp Business</span></div><div class='chat'><div class='msg me pop' style='--d:{n0};font-size:64px'>/</div></div><div class='led left' style='--d:{t1}'><span class='k'><b>/</b>tallas</span><span class='v'>Tengo S, M y L…</span></div><div class='led left' style='--d:calc({t1} + .3s)'><span class='k'><b>/</b>pago</span><span class='v'>Transferencia…</span></div><div class='led left' style='--d:calc({t1} + .6s)'><span class='k'><b>/</b>descuento</span><span class='v'>Por 3 piezas…</span></div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:calc({t1} + 1s);font-size:40px'>Respondes en un toque</div></div>"
+  },
+  {
+   "say": [
+    "¿Y Rosa?",
+    {
+     "say": "*Tres de cinco* se fueron por lo mismo:",
+     "cap": "*3 de 5* se fueron por lo mismo:"
+    },
+    "nadie les dijo cuánto costaba *el envío*.",
+    "Ahora lo pone en su *primer mensaje*."
+   ],
+   "step": "LA RESPUESTA",
+   "html": "<div class='row in' style='--d:0s;justify-content:center'><div class='avatar'>R</div><div><div style='font:800 46px Inter'>Rosa, ropa por WhatsApp</div><div class='lab'>EJEMPLO · 5 chats revisados</div></div></div><div class='row' style='justify-content:center;gap:22px'><div class='pop' style='--d:calc({t1} + 0.00s);width:70px;height:70px;border-radius:50%;background:#FF4D4D'></div><div class='pop' style='--d:calc({t1} + 0.15s);width:70px;height:70px;border-radius:50%;background:#FF4D4D'></div><div class='pop' style='--d:calc({t1} + 0.30s);width:70px;height:70px;border-radius:50%;background:#FF4D4D'></div><div class='pop' style='--d:calc({t1} + 0.45s);width:70px;height:70px;border-radius:50%;background:#3a4a80'></div><div class='pop' style='--d:calc({t1} + 0.60s);width:70px;height:70px;border-radius:50%;background:#3a4a80'></div></div><div class='big pop' style='--d:{t1};font-size:170px'>3 <small>de 5</small></div><div class='pill shake' style='--d:{t2};font-size:46px;background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;align-self:center'>¿Y cuánto es el envío?</div><div class='panel in' style='--d:{t3}'><div class='chat'><div class='msg ia'>Blusa RD$900 · envío a todo el país RD$250</div></div></div>"
+  },
+  {
+   "say": [
+    "¿Quieres *el mensaje exacto*?",
+    "Comenta *GUÍA* y sígueme",
+    "para recibirlo *gratis*."
+   ],
+   "step": "GRATIS",
+   "html": "<div class='white in' style='--d:{t0}'><div class='row'><div class='avatar' style='background:#ddd;width:80px;height:80px;font-size:34px;color:#888'>T</div><div style='flex:1'><div style='font:600 28px Inter;color:#8a7a6e'>tu_usuario · ahora</div><div style='display:inline-block;margin-top:8px;background:var(--acc);color:#1a0f09;font:900 64px Inter Display;padding:4px 20px;border-radius:14px'>GUÍA</div></div><div style='width:70px;height:70px;border-radius:18px;background:var(--acc);display:grid;place-items:center;font:900 40px Inter;color:#1a0f09'>↑</div></div></div><div class='fade' style='--d:calc({t1} + .5s);font:700 34px Inter;color:#F3E9DF'><span class='o'>●</span> Comentario enviado</div><div class='white pop' style='--d:{t2}'><div style='font:800 36px Inter'>Mensaje privado</div><div class='lab' style='color:#8a7a6e;margin-bottom:20px'>Activo ahora</div><div style='background:#15100c;border-radius:26px;padding:28px 30px;color:#fff'><div style='font:800 44px Inter Display'>Tu guía gratis</div><div style='font:600 32px Inter;color:#CDBFB2;margin-top:6px'>El mensaje exacto para leer tus chats</div><div style='margin-top:20px;display:inline-block;background:var(--acc);color:#1a0f09;font:800 32px Inter;padding:12px 26px;border-radius:16px'>Ver la guía</div></div></div>"
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

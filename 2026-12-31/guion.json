@@ -1,0 +1,86 @@
+{
+ "pregunta": "¿Por qué los clientes de Rosa preguntaban y no compraban?",
+ "respuesta": "Tres de cinco se fueron porque nadie les dijo el envío.",
+ "spoilers": [
+  "envío",
+  "envio",
+  "tres de cinco",
+  "3 de 5"
+ ],
+ "ganchos": [
+  "Tus clientes te dicen por qué no compran.",
+  "Ese «lo pienso» tiene una razón.",
+  "Te dejaron en visto por algo.",
+  "Tus chats esconden por qué no vendes.",
+  "Cada «ok, lo pienso» es una venta perdida."
+ ],
+ "momento_repetible": "Tus clientes ya te dijeron por qué no compran: está en tus chats.",
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Tus clientes te dicen por qué no compran.",
+   "pantalla": "Chat: '¿Precio?' '¿Lo tienes en M?' 'Ok, lo pienso'. Visto. Título: NO TE COMPRAN / ¿POR QUÉ?",
+   "seg": 3.0
+  },
+  {
+   "rol": "giro",
+   "voz": "Y lo mejor: Gemini lo encuentra en tus chats de WhatsApp. Gratis.",
+   "pantalla": "Tarjeta Gemini + tarjeta WhatsApp; pastilla verde GRATIS",
+   "seg": 4.4
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Sin pagar un consultor y sin leer chat por chat.",
+   "pantalla": "SIN CONSULTOR NI LEER CHATS; pila de chats tachada",
+   "seg": 3.5
+  },
+  {
+   "rol": "giro",
+   "voz": "Solo cuatro pasos, y al final te digo por qué Rosa perdía clientes.",
+   "pantalla": "Fichas 1-4; avatar de Rosa con signo de pregunta",
+   "seg": 4.9
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso uno: abre el chat de un cliente que no compró. Toca Exportar chat y elige sin archivos.",
+   "pantalla": "PASO 1; menú del chat con Exportar chat; botón Sin archivos se ilumina",
+   "seg": 7.0
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso dos, el truco: junta cinco chats de los que te dejaron en visto.",
+   "pantalla": "PASO 2 · EL TRUCO; cinco archivos de chat se apilan; contador 5",
+   "seg": 4.8
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso tres: en Gemini toca el más, sube los cinco archivos y pega el mensaje de la guía.",
+   "pantalla": "PASO 3; chat de Gemini con botón +, 5 archivos adjuntos y el mensaje que se escribe solo",
+   "seg": 6.1
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso cuatro: pídele las dudas que más se repiten y una respuesta corta para cada una. Guárdalas como respuestas rápidas.",
+   "pantalla": "PASO 4; lista de dudas con respuesta; atajo /precio en WhatsApp Business",
+   "seg": 7.8
+  },
+  {
+   "rol": "giro",
+   "voz": "Tip extra: en el chat escribe una barra, y te salen todas tus respuestas.",
+   "pantalla": "TIP EXTRA; se escribe / y aparecen /tallas, /pago, /descuento",
+   "seg": 5.6
+  },
+  {
+   "rol": "respuesta",
+   "voz": "¿Y Rosa? Tres de cinco se fueron por lo mismo: nadie les dijo cuánto costaba el envío. Ahora lo pone en su primer mensaje.",
+   "pantalla": "EJEMPLO; 5 chats, 3 se marcan en rojo; cifra 3 de 5; burbuja nueva con el costo de envío",
+   "seg": 7.9
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Quieres el mensaje exacto? Comenta GUÍA y sígueme para recibirlo gratis.",
+   "pantalla": "Comentario GUÍA → Comentario enviado → DM con Ver la guía",
+   "seg": 4.9
+  }
+ ]
+}
