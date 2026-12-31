@@ -1,0 +1,286 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Ya usas la inteligencia artificial? Ahora aprende a crear con ella.",
+     "¿Ya usas la inteligencia artificial? Ahora, aprende a crear con ella."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CURSO",
+     "size": 150,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "GRATIS",
+     "size": 150,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Crea apps con IA",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se llama IA Generativa para Principiantes, y lo publica Microsoft.",
+     "Se llama Inteligencia Artificial Generativa para Principiantes, y lo publica Máicrosoft."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "IA Generativa para Principiantes",
+     "size": 100,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Publicado por Microsoft",
+     "size": 68,
+     "weight": "bold",
+     "color": "white",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son 21 lecciones en español, y empiezas por donde quieras.",
+     "Son veintiuna lecciones en español, y empiezas por donde quieras."
+    ],
+    [
+     "El curso es abierto: no pagas inscripción.",
+     "El curso es abierto: no pagas inscripción."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "21",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "lecciones en español",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Inscripción: RD$0",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1+1.0"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aprendes a escribir mejores instrucciones, y a crear chats, buscadores, imágenes y agentes de IA.",
+     "Aprendes a escribir mejores instrucciones, y a crear chats, buscadores, imágenes, y agentes de inteligencia artificial."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que aprendes",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Instrucciones (prompts)",
+      "Apps de chat",
+      "Buscadores",
+      "Generar imágenes",
+      "Agentes de IA"
+     ],
+     "size": 62,
+     "step": 1.1,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Te ayuda saber un poco de Python o TypeScript.",
+     "Te ayuda saber un poco de Páiton, o Taipscript."
+    ],
+    [
+     "Si empiezas de cero, el curso te enlaza clases básicas.",
+     "Si empiezas de cero, el curso te enlaza clases básicas."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué necesitas?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Python o TypeScript básico",
+      "Una computadora",
+      "Cuenta de GitHub"
+     ],
+     "size": 62,
+     "step": 0.9,
+     "at": 0.6
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "¿De cero? Te enlaza clases básicas",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No hay fecha límite: puedes empezar hoy mismo.",
+     "No hay fecha límite: puedes empezar hoy mismo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "SIN FECHA LÍMITE",
+     "size": 100,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ABIERTO",
+     "size": 210,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Empieza cuando quieras",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
