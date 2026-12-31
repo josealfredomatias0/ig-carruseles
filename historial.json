@@ -2358,5 +2358,45 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b3627d5d0a6431e1e1bdbd0",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-31",
+  "turno": "fb",
+  "tipo": "noticia_facebook",
+  "destino": "facebook_perfil",
+  "formato_contenido": "rumor",
+  "veredicto": "A MEDIAS",
+  "tema": "¿WhatsApp se apaga el 1 de enero? Cadenas y listas de celulares que 'se quedan sin WhatsApp en enero de 2027'. A medias: no hay corte anunciado para el 1 de enero (Revista Mercado); según el Centro de Ayuda de WhatsApp (citado por 9to5Mac, Notebookcheck, El Observador) pide Android 6.0+ desde el 8 sept. 2026 e iOS 15.5+ desde el 30 nov. 2026; solo afecta a celulares viejos o sin actualizar (iPhone 6, Galaxy S3...); consejo: mirar la versión, actualizar, hacer copia de seguridad",
+  "categoria": "tecnologia_rumor",
+  "palabras_clave": [
+   "WhatsApp",
+   "1 de enero",
+   "celulares viejos",
+   "Android 6",
+   "iOS 15.5",
+   "cadena"
+  ],
+  "fuentes": [
+   "https://revistamercado.do/technology/whatsapp-2027-celulares-compatibles-y-los-que-quedaron-fuera/",
+   "https://9to5mac.com/2026/06/10/whatsapp-to-drop-support-for-these-older-ios-and-ipados-versions-later-this-year/",
+   "https://notebookcheck.net/WhatsApp-ends-Android-5-support-Monday-iPhones-follow-in-November.1390519.0.html",
+   "https://www.thestar.com.my/tech/tech-news/2026/04/28/whatsapp-to-stop-supporting-older-phones-running-android-5-from-september-2026",
+   "https://www.elobservador.com.uy/ciencia-y-tecnologia/todos-los-celulares-que-dejaran-tener-whatsapp-enero-2027-n6067959",
+   "https://lanacion.com.ar/tecnologia/whatsapp-la-lista-de-celulares-que-se-quedan-sin-la-app-en-enero-2027-nid28122026",
+   "https://www.telemetro.com/actualidad/whatsapp-dejara-funcionar-algunos-iphone-enero-2027-n6102470/amp"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "sketch",
+  "personajes": [
+   "tia",
+   "primo",
+   "periodista"
+  ],
+  "gancho": "¿Tu WhatsApp se apaga el uno de enero?",
+  "variante_gancho": "Tu tía ya reenvió la lista de celulares que pierden WhatsApp.",
+  "respuesta_pct": 72,
+  "elevenlabs_flow_id": "mn5QndPfnhLxsvB0TGUe",
+  "publicado_con": "manual_facebook",
+  "formato": "reel"
  }
 ]
