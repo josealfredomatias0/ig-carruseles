@@ -83,14 +83,16 @@
   {
    "id": "chats-clientes",
    "linea": "crear_whatsapp",
-   "estado": "en_curso",
+   "estado": "usado",
    "gancho_base": "Tus clientes te dicen por qué no compran. Está en tus chats.",
    "que_ensena": "Exportar un chat, borrar datos personales y sacar dudas y respuestas",
    "ia_sugerida": "asistente de IA que acepte archivos .txt gratis",
    "fecha": "2026-12-31",
    "guia": "guias/por-que-no-te-compran.md",
    "ia_usada": "Gemini (gratis)",
-   "respuesta": "Tres de cinco se fueron porque nadie les dijo el envío."
+   "respuesta": "Tres de cinco se fueron porque nadie les dijo el envío.",
+   "zernio_post_id": "6b3627d5d0a6431e1e1bdbd0",
+   "automation_id": "6b3627e0691f0e4ea4ab08c7"
   },
   {
    "id": "largo-a-cortos",

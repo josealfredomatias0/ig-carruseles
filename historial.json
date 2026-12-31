@@ -2316,5 +2316,47 @@
   "elevenlabs_flow_id": "RWh3JNU0E6IR5aY0a8Fe",
   "publicado_con": "manual_facebook",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-31",
+  "turno": "am",
+  "tipo": "tutorial",
+  "linea": "crear_whatsapp",
+  "formato_contenido": "tutorial_4_pasos",
+  "tema": "Por qué no te compran: exportar 5 chats de WhatsApp de clientes que no compraron, subirlos a Gemini (gratis) con un mensaje que encuentra las dudas que se repiten y escribe respuestas cortas, y guardarlas como respuestas rápidas de WhatsApp Business (atajo con /). Ejemplo inventado: Rosa, 3 de 5 se fueron porque nadie les dijo el costo del envío.",
+  "categoria": "ventas_whatsapp",
+  "palabras_clave": [
+   "WhatsApp Business",
+   "exportar chat",
+   "Gemini",
+   "respuestas rápidas",
+   "ventas"
+  ],
+  "ia_usada": "Gemini (plan gratis)",
+  "fuentes": [
+   "https://whatsapp.com/faq/en/android/23756533",
+   "https://faq.whatsapp.com/1791149784551042/?cms_platform=android",
+   "https://support.google.com/gemini/answer/14903178",
+   "https://support.google.com/gemini/answer/13575153",
+   "https://support.google.com/gemini/answer/14579026",
+   "https://blog.google/products/gemini/temporary-chats-privacy-controls/",
+   "https://flaviocopes.com/apps/tutorials/whatsapp-export-attach-media-or-without/",
+   "https://whatstk.readthedocs.io/en/latest/source/getting_started/export_chat.html"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "app_azul",
+  "personajes": [
+   "Rosa (inventada, ejemplo)"
+  ],
+  "gancho": "Tus clientes te dicen por qué no compran.",
+  "variante_gancho": "Te dejaron en visto por algo.",
+  "respuesta_pct": 79,
+  "palabra_clave": "GUÍA",
+  "guia": "guias/por-que-no-te-compran.md",
+  "automation_id": "6b3627e0691f0e4ea4ab08c7",
+  "elevenlabs_flow_id": "0yZl6p8SEvkgWmX74gPg",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b3627d5d0a6431e1e1bdbd0",
+  "formato": "reel"
  }
 ]
