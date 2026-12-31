@@ -10,42 +10,50 @@
   {
    "rol": "gancho",
    "voz": "En esta isla ya es dos mil veintisiete.",
-   "pantalla": "Isla tropical de noche con fuegos artificiales; cifra 2027"
+   "pantalla": "Isla tropical de noche con fuegos artificiales; cifra 2027",
+   "seg": 2.96
   },
   {
    "rol": "desarrollo",
    "voz": "Es Kiribati. Allí el Año Nuevo llega antes que en ningún otro lugar.",
-   "pantalla": "Globo terráqueo, punto dorado en el Pacífico"
+   "pantalla": "Globo terráqueo, punto dorado en el Pacífico",
+   "seg": 5.09
   },
   {
    "rol": "giro",
    "voz": "Pero si esa noche vuelas al este y cruzas la línea de cambio de fecha, aterrizas en dos mil veintiséis.",
-   "pantalla": "Avión cruza una línea de luz en el cielo; cifra -1 DÍA y 2026"
+   "pantalla": "Avión cruza una línea de luz en el cielo; cifra -1 DÍA y 2026",
+   "seg": 6.87
   },
   {
    "rol": "giro",
    "voz": "Samoa hizo lo contrario: en dos mil once se saltó el treinta de diciembre. Ese día nunca existió allí.",
-   "pantalla": "Hoja de calendario que se deshace en la playa; 30 DIC. 2011 tachado"
+   "pantalla": "Hoja de calendario que se deshace en la playa; 30 DIC. 2011 tachado",
+   "seg": 7.0
   },
   {
    "rol": "giro",
    "voz": "Stephen Hawking hizo una fiesta para viajeros del tiempo, mandó las invitaciones después… y no llegó nadie.",
-   "pantalla": "Salón de fiesta vacío con globos y copas; cifra 0 invitados"
+   "pantalla": "Salón de fiesta vacío con globos y copas; cifra 0 invitados",
+   "seg": 6.76
   },
   {
    "rol": "giro",
    "voz": "Entonces, ¿se puede volver al pasado o no?",
-   "pantalla": "Reloj de bolsillo gigante flotando en un remolino"
+   "pantalla": "Reloj de bolsillo gigante flotando en un remolino",
+   "seg": 3.32
   },
   {
    "rol": "respuesta",
    "voz": "No. Solo cambias el calendario: tu reloj y tu cuerpo siguen avanzando.",
-   "pantalla": "Persona de espaldas mira su reloj que sigue avanzando; NO grande"
+   "pantalla": "Persona de espaldas mira su reloj que sigue avanzando; NO grande",
+   "seg": 4.92
   },
   {
    "rol": "cierre",
    "voz": "Eso sí: puedes celebrar el Año Nuevo dos veces.",
-   "pantalla": "Fuegos artificiales a los dos lados de la línea de cambio de fecha"
+   "pantalla": "Fuegos artificiales a los dos lados de la línea de cambio de fecha",
+   "seg": 3.75
   }
  ]
 }
