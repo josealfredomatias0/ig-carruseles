@@ -57,7 +57,6 @@ def pop(t, t0, d=0.22):
 
 def frame(t):
     f = bg(t).convert("RGBA")
-    # pequeño temblor en el NO
     f = Image.alpha_composite(f, grad)
     for c in plan["caps"]:
         if c["t0"] <= t < c["t1"]:
@@ -91,7 +90,7 @@ if frames_only:
     G.save(out); frame(frames_only[0]).save(out.replace(".jpg", "_0.jpg")); sys.exit()
 
 N = int(math.ceil(DUR * FPS))
-vid = out + ".video.mp4"
+vid = os.path.join(os.environ.get("TMPDIR", "/tmp"), "video_tmp.mp4")
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
 for n in range(N):

@@ -72,8 +72,8 @@ def render_chunk(c, bright):
             tw = F.getlength(t); key = t in c["keys"]
             if key and c["st"] == "r" and bright:
                 d.rounded_rectangle([x - 12, y + 6, x + tw + 12, y + LH - 2], 14, fill=RED)
-            col = (YEL if key and c["st"] == "y" else WHITE) if bright else ((255, 210, 63, 150) if key else DIM)
-            d.text((x, y), t, font=F, fill=col, stroke_width=STROKE if (bright and not (key and c["st"] == "r")) else (STROKE if not bright else 0), stroke_fill=(10, 10, 20, 255 if bright else 150))
+            col = (YEL if key and c["st"] == "y" else WHITE) if bright else ((176, 150, 80) if key else (150, 154, 168))
+            d.text((x, y), t, font=F, fill=col, stroke_width=0 if (bright and key and c["st"] == "r") else STROKE, stroke_fill=(10, 10, 20))
             boxes.append([int(x - 16), 0, int(x + tw + 16), H]); k += 1
             x += tw + SP
     # caja vertical por linea
