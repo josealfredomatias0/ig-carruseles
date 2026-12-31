@@ -2398,5 +2398,40 @@
   "elevenlabs_flow_id": "mn5QndPfnhLxsvB0TGUe",
   "publicado_con": "manual_facebook",
   "formato": "reel"
+ },
+ {
+  "fecha": "2026-12-31",
+  "turno": "fb-extra",
+  "tipo": "noticia_facebook",
+  "destino": "facebook_perfil",
+  "formato_contenido": "curiosidad",
+  "veredicto": "NO (al pasado)",
+  "tema": "¿Viajar al pasado es posible? En Kiribati (UTC+14) ya es 2027; cruzando la línea de cambio de fecha hacia el este el calendario retrocede un día; Samoa se saltó el 30 dic. 2011; fiesta de Hawking para viajeros del tiempo (28 jun. 2009, invitaciones después, no llegó nadie); veredicto: solo cambia el calendario, tu reloj y tu cuerpo siguen avanzando; puedes celebrar el Año Nuevo dos veces",
+  "categoria": "ciencia_curiosidad",
+  "palabras_clave": [
+   "viaje en el tiempo",
+   "Kiribati",
+   "2027",
+   "línea de cambio de fecha",
+   "Samoa",
+   "Hawking"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/International_Date_Line",
+   "https://en.wikipedia.org/wiki/UTC%2B14:00",
+   "https://www.timeanddate.com/time/dateline.html",
+   "https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party",
+   "https://www.euronews.com/2023/06/28/culture-re-view-the-day-stephen-hawking-threw-a-time-traveller-party"
+  ],
+  "voz": "David C - Viral Storytelling (ElevenLabs qRUgOhnxGASxirG4fKjv)",
+  "estilo": "3d_imagenes_ia_karaoke",
+  "personajes": [],
+  "gancho": "En esta isla ya es dos mil veintisiete.",
+  "variante_gancho": "Esta isla ya vive en 2027... y tú todavía no.",
+  "respuesta_pct": 79,
+  "elevenlabs_flow_id": "BEblTZqHEcbNC1D3RB2Z",
+  "publicado_con": "manual_facebook",
+  "formato": "reel",
+  "pedido": "usuario, formato del video de referencia (3D)"
  }
 ]
