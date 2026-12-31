@@ -9,7 +9,7 @@ voz = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] != "-" else None
 mus = sys.argv[6] if len(sys.argv) > 6 and sys.argv[6] != "-" else None
 frames_only = None
 if "--frames" in sys.argv: frames_only = [float(x) for x in sys.argv[sys.argv.index("--frames") + 1].split(",")]
-W, H = 1080, 1920; FPS = plan["fps"]; DUR = plan["dur"]
+W, H = 1080, 1920; FPS = 24; DUR = plan["dur"]
 tiles = [sheet.crop((x, y, x + w, y + h)) for x, y, w, h in plan["rects"]]
 
 def load(name):
@@ -69,9 +69,8 @@ def frame(t):
             if s < 0.999:
                 layer = layer.resize((int(layer.width * s), int(layer.height * s)), Image.BILINEAR)
             x = (W - layer.width) // 2; y = plan["cap_y"] + (dim.height - layer.height) // 2
-            tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); tmp.paste(layer, (x, y), layer)
-            if k < 1: tmp.putalpha(tmp.split()[3].point(lambda a, k=k: int(a * min(1, k * 1.6))))
-            f = Image.alpha_composite(f, tmp)
+            if k < 1: layer.putalpha(layer.split()[3].point(lambda a, k=k: int(a * min(1, k * 1.6))))
+            f.alpha_composite(layer, (x, y))
     for b in plan["badges"]:
         if b["t0"] <= t < b["t1"]:
             im = tiles[b["tile"]]; k = pop(t, b["t0"], 0.28)
@@ -79,8 +78,7 @@ def frame(t):
             fade = min(1, (b["t1"] - t) / 0.15)
             im2 = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.BILINEAR)
             if fade < 1: im2.putalpha(im2.split()[3].point(lambda a, fd=fade: int(a * fd)))
-            tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); tmp.paste(im2, ((W - im2.width) // 2, b["y"] - im2.height // 2), im2)
-            f = Image.alpha_composite(f, tmp)
+            f.alpha_composite(im2, ((W - im2.width) // 2, max(0, b["y"] - im2.height // 2)))
     return f.convert("RGB")
 
 if frames_only:
@@ -92,10 +90,13 @@ if frames_only:
 N = int(math.ceil(DUR * FPS))
 vid = os.path.join(os.environ.get("TMPDIR", "/tmp"), "video_tmp.mp4")
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
-for n in range(N):
-    p.stdin.write(frame(n / FPS).tobytes())
-    if n % 150 == 0: print("frame", n, "/", N, flush=True)
+                      "-c:v", "libx264", "-preset", "ultrafast", "-crf", "17", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
+def _fr(n): return frame(n / FPS).tobytes()
+import multiprocessing as mp
+with mp.get_context("fork").Pool(max(1, (os.cpu_count() or 2))) as pool:
+    for n, buf in enumerate(pool.imap(_fr, range(N), chunksize=8)):
+        p.stdin.write(buf)
+        if n % 150 == 0: print("frame", n, "/", N, flush=True)
 p.stdin.close(); p.wait()
 if voz:
     ins = ["-i", vid, "-i", voz]; fl = "[1:a]aresample=44100,apad=pad_dur=1[v]"
