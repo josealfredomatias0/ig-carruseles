@@ -1,0 +1,287 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Publicaste tu primer libro? Puede valer 10 mil dólares.",
+     "¿Publicaste tu primer libro? Puede valer diez mil dólares."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "PREMIO",
+     "size": 150,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "LITERARIO",
+     "size": 150,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Para tu primer libro",
+     "size": 84,
+     "color": "a",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es el Premio Iberoamericano Antonio Skármeta, de la Universidad de Chile.",
+     "Es el Premio Iberoamericano Antonio Escármeta, de la Universidad de Chile."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Premio Iberoamericano",
+     "size": 76,
+     "color": "white",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "Antonio Skármeta",
+     "size": 108,
+     "color": "a",
+     "at": 1.4
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Universidad de Chile",
+     "size": 68,
+     "color": "yellow",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La obra ganadora recibe 10 mil dólares y un diploma.",
+     "La obra ganadora recibe diez mil dólares, y un diploma."
+    ],
+    [
+     "Se postula en línea, sin enviar libros físicos.",
+     "Se postula en línea, sin enviar libros físicos."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "La obra ganadora recibe",
+     "size": 72,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "US$10,000",
+     "size": 190,
+     "color": "d",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "text": "+ diploma",
+     "size": 72,
+     "color": "white",
+     "at": 2.4
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Postulación en línea",
+     "size": 76,
+     "color": "a",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para autores de países iberoamericanos, con menos de 40 años, vivan donde vivan.",
+     "Es para autores de países iberoamericanos, con menos de cuarenta años, vivan donde vivan."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Para quién?",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Autores de Iberoamérica",
+     "size": 76,
+     "color": "white",
+     "at": 0.7
+    },
+    {
+     "type": "big",
+     "text": "-40 años",
+     "size": 200,
+     "color": "a",
+     "at": 2.3
+    },
+    {
+     "type": "text",
+     "text": "Sin importar dónde vivas",
+     "size": 64,
+     "color": "d",
+     "at": 3.9
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Tiene que ser tu primer libro impreso, de cuentos o novela,",
+     "Tiene que ser tu primer libro impreso, de cuentos o novela,"
+    ],
+    [
+     "publicado por una editorial en los dos años previos, con al menos 300 ejemplares.",
+     "publicado por una editorial en los dos años previos, con al menos trescientos ejemplares."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "El libro debe ser",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tu primer libro impreso",
+      "Cuentos o novela",
+      "De una editorial agremiada",
+      "De los 2 años previos",
+      "Mínimo 300 ejemplares"
+     ],
+     "size": 62,
+     "step": 1.5,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Fecha límite: 15 de enero de 2027. ¡Quedan dos semanas!",
+     "Fecha límite: quince de enero, del dos mil veintisiete. ¡Quedan dos semanas!"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "FECHA LÍMITE",
+     "size": 100,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "15 ENE",
+     "size": 240,
+     "color": "b",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 130,
+     "color": "b",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "text": "Quedan dos semanas",
+     "size": 68,
+     "color": "yellow",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
