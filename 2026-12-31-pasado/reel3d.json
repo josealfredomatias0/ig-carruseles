@@ -1,0 +1,52 @@
+{
+ "subtitulos": [
+  {"texto": "En esta isla ya es", "claves": ["isla"]},
+  {"texto": "dos mil veintisiete.", "claves": ["veintisiete."]},
+  {"texto": "Es Kiribati.", "claves": ["Kiribati."]},
+  {"texto": "Allí el Año Nuevo llega", "claves": ["Año", "Nuevo"]},
+  {"texto": "antes que en ningún otro lugar.", "claves": ["antes"], "estilo": "r"},
+  {"texto": "Pero si esa noche vuelas al este", "claves": ["este"]},
+  {"texto": "y cruzas la línea de cambio de fecha,", "claves": ["línea"]},
+  {"texto": "aterrizas en dos mil veintiséis.", "claves": ["veintiséis."], "estilo": "r"},
+  {"texto": "Samoa hizo lo contrario:", "claves": ["Samoa"]},
+  {"texto": "en dos mil once se saltó", "claves": ["saltó"]},
+  {"texto": "el treinta de diciembre.", "claves": ["treinta", "diciembre."]},
+  {"texto": "Ese día nunca existió allí.", "claves": ["nunca"], "estilo": "r"},
+  {"texto": "Stephen Hawking hizo una fiesta", "claves": ["fiesta"]},
+  {"texto": "para viajeros del tiempo,", "claves": ["tiempo,"]},
+  {"texto": "mandó las invitaciones después…", "claves": ["después…"], "estilo": "r"},
+  {"texto": "y no llegó nadie.", "claves": ["nadie."]},
+  {"texto": "Entonces, ¿se puede volver al pasado o no?", "claves": ["pasado"]},
+  {"texto": "No.", "claves": ["No."], "estilo": "r"},
+  {"texto": "Solo cambias el calendario:", "claves": ["calendario:"]},
+  {"texto": "tu reloj y tu cuerpo siguen avanzando.", "claves": ["avanzando."]},
+  {"texto": "Eso sí: puedes celebrar", "claves": ["celebrar"]},
+  {"texto": "el Año Nuevo dos veces.", "claves": ["dos", "veces."], "estilo": "r"}
+ ],
+ "cifras": [
+  {"texto": "2027", "tipo": "gold", "palabra": "veintisiete", "y": 1060},
+  {"texto": "UTC+14", "tipo": "pill", "palabra": "antes"},
+  {"texto": "-1 DÍA", "tipo": "red", "palabra": "cruzas"},
+  {"texto": "2026", "tipo": "gold", "palabra": "dos", "despues": 13.0, "y": 1060},
+  {"texto": "SAMOA, 2011", "tipo": "pill", "palabra": "once"},
+  {"texto": "30 DIC.", "tipo": "red", "palabra": "treinta"},
+  {"texto": "28 JUN. 2009", "tipo": "pill", "palabra": "fiesta"},
+  {"texto": "0 INVITADOS", "tipo": "red", "palabra": "nadie"},
+  {"texto": "NO", "tipo": "big", "palabra": "No", "despues": 31.9, "y": 1000},
+  {"texto": "x2", "tipo": "gold", "palabra": "dos", "despues": 39.0, "y": 1060}
+ ],
+ "escenas": [
+  {"img": "i1", "z0": 1.20, "z1": 1.04, "d": [0, 0.03]},
+  {"img": "i2", "palabra": "Es", "z0": 1.0, "z1": 1.22},
+  {"img": "i3", "palabra": "Pero", "z0": 1.05, "z1": 1.22, "d": [0.03, -0.02]},
+  {"img": "i4", "palabra": "aterrizas", "z0": 1.18, "z1": 1.04, "d": [0, 0.02]},
+  {"img": "i5", "palabra": "Samoa", "z0": 1.04, "z1": 1.2, "d": [-0.03, 0]},
+  {"img": "i6", "palabra": "el", "despues": 18.0, "z0": 1.0, "z1": 1.25, "d": [0, -0.02]},
+  {"img": "i7", "palabra": "Stephen", "z0": 1.18, "z1": 1.03, "d": [0, 0.03]},
+  {"img": "i8", "palabra": "mandó", "z0": 1.02, "z1": 1.2, "d": [0.02, 0]},
+  {"img": "i9", "palabra": "Entonces", "z0": 1.0, "z1": 1.3},
+  {"img": "i10", "palabra": "No", "despues": 31.9, "z0": 1.15, "z1": 1.03, "d": [0, -0.02]},
+  {"img": "i11", "palabra": "Eso", "z0": 1.04, "z1": 1.18, "d": [0, 0.02]}
+ ],
+ "portada": {"etiqueta": "EN ESTA ISLA YA ES 2027", "lineas": ["¿SE PUEDE", "VIAJAR AL", "PASADO?"], "resaltada": 2}
+}
