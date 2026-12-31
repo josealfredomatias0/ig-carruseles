@@ -1,0 +1,176 @@
+{
+ "voice_timing": "voz_timing.json",
+ "duracion_max": 45,
+ "escenas": [
+  {
+   "who": "narrador",
+   "say": "¿Tu WhatsApp se apaga el uno de enero?",
+   "layout": "duo",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "char2": "primo",
+   "bg2": "calle",
+   "mood2": "shock",
+   "titulo": [
+    "¿WHATSAPP SE",
+    "APAGA EN ENERO?"
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[shocked] ¡Mira! Dicen que el uno de enero se muere el WhatsApp.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "shock",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Tía",
+     "texto": "Dicen que se apaga el 1",
+     "lado": "der",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "La cadena trae una lista de celulares. Pero las fechas oficiales son otras.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "serio",
+   "tag": "DE DÓNDE SALIÓ",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "La cadena",
+     "texto": "Lista de celulares y una fecha",
+     "nota": "Fechas oficiales: otras",
+     "icono": "alerta",
+     "at": "fechas"
+    }
+   ]
+  },
+  {
+   "who": "primo",
+   "say": "[worried] ¿Y me compro otro celular?",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "sad",
+   "tag": "DRAMATIZACIÓN",
+   "cards": [
+    {
+     "tipo": "burbuja",
+     "nombre": "Primo",
+     "texto": "¿Me compro otro celular?",
+     "lado": "izq",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "periodista",
+   "say": "Según su centro de ayuda, WhatsApp pide Android seis desde septiembre, e iOS quince punto cinco desde noviembre.",
+   "char": "periodista",
+   "bg": "noticias",
+   "mood": "serio",
+   "tag": "LO OFICIAL",
+   "cards": [
+    {
+     "tipo": "lados",
+     "a": {
+      "titulo": "Android",
+      "texto": "6.0 o más, desde 8 sept. 2026"
+     },
+     "b": {
+      "titulo": "iPhone",
+      "texto": "iOS 15.5 o más, desde 30 nov. 2026"
+     },
+     "at": "android"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Así que mira tu versión, actualiza si puedes y haz tu copia de seguridad.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "QUÉ HACER",
+   "cards": [
+    {
+     "tipo": "lista",
+     "titulo": "Qué hacer",
+     "numerada": true,
+     "items": [
+      "Mira tu versión",
+      "Actualiza si puedes",
+      "Haz tu copia"
+     ],
+     "ats": [
+      "mira",
+      "actualiza",
+      "copia"
+     ],
+     "at": "mira"
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "¡Para! ¿Entonces se apaga o no?",
+   "char": "primo",
+   "bg": "calle",
+   "mood": "shock",
+   "alto": "¡PARA!",
+   "tag": "¿SE APAGA O NO?",
+   "cards": [
+    {
+     "tipo": "aviso",
+     "titulo": "La pregunta",
+     "texto": "¿Se apaga o no?",
+     "icono": "reloj",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrador",
+   "say": "Veredicto: a medias. Solo afecta a celulares viejos o sin actualizar, como el iPhone seis o el Galaxy S tres.",
+   "layout": "limpio",
+   "bg": "azul",
+   "tag": "VEREDICTO",
+   "cards": [
+    {
+     "tipo": "sello",
+     "texto": "A MEDIAS",
+     "at": "medias"
+    },
+    {
+     "tipo": "aviso",
+     "titulo": "Solo afecta a",
+     "texto": "Celulares viejos o sin actualizar",
+     "nota": "Ej.: iPhone 6, Galaxy S3",
+     "icono": "chip",
+     "at": "solo"
+    }
+   ]
+  },
+  {
+   "who": "tia",
+   "say": "[relieved] Compártelo con quien te lo mandó.",
+   "char": "tia",
+   "bg": "sala",
+   "mood": "proud",
+   "tag": "MÁNDASELO",
+   "cards": [
+    {
+     "tipo": "enviar",
+     "a": "Primo",
+     "at": 0.1,
+     "at2": "mando"
+    }
+   ]
+  }
+ ]
+}

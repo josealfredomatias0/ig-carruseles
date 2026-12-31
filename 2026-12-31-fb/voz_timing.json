@@ -1,0 +1,567 @@
+[
+ {
+  "dur": 2.32,
+  "words": [
+   {
+    "text": "¿Tu",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "WhatsApp",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "se",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "apaga",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "el",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "uno",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "de",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "enero?",
+    "start": 1.76,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "dur": 3.44,
+  "words": [
+   {
+    "text": "[shocked]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¡Mira!",
+    "start": 0.08,
+    "end": 0.8
+   },
+   {
+    "text": "Dicen",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "que",
+    "start": 1.36,
+    "end": 1.4
+   },
+   {
+    "text": "el",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "uno",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "de",
+    "start": 1.76,
+    "end": 1.8
+   },
+   {
+    "text": "enero",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "text": "se",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "muere",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "el",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "WhatsApp.",
+    "start": 2.8,
+    "end": 3.52
+   }
+  ]
+ },
+ {
+  "dur": 5.12,
+  "words": [
+   {
+    "text": "La",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "cadena",
+    "start": 0.36,
+    "end": 0.56
+   },
+   {
+    "text": "trae",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "una",
+    "start": 1,
+    "end": 1.12
+   },
+   {
+    "text": "lista",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "de",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "celulares.",
+    "start": 1.68,
+    "end": 2.4
+   },
+   {
+    "text": "Pero",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "las",
+    "start": 3.04,
+    "end": 3.12
+   },
+   {
+    "text": "fechas",
+    "start": 3.2,
+    "end": 3.44
+   },
+   {
+    "text": "oficiales",
+    "start": 3.52,
+    "end": 4.16
+   },
+   {
+    "text": "son",
+    "start": 4.28,
+    "end": 4.4
+   },
+   {
+    "text": "otras.",
+    "start": 4.48,
+    "end": 5.2
+   }
+  ]
+ },
+ {
+  "dur": 2.08,
+  "words": [
+   {
+    "text": "[worried]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "¿Y",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "me",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "compro",
+    "start": 0.56,
+    "end": 0.88
+   },
+   {
+    "text": "otro",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "celular?",
+    "start": 1.2,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "dur": 8,
+  "words": [
+   {
+    "text": "Según",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "su",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "centro",
+    "start": 0.6,
+    "end": 0.8
+   },
+   {
+    "text": "de",
+    "start": 0.88,
+    "end": 0.92
+   },
+   {
+    "text": "ayuda,",
+    "start": 0.96,
+    "end": 1.6
+   },
+   {
+    "text": "WhatsApp",
+    "start": 1.68,
+    "end": 2.16
+   },
+   {
+    "text": "pide",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "Android",
+    "start": 2.64,
+    "end": 3.04
+   },
+   {
+    "text": "seis",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "desde",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "septiembre,",
+    "start": 3.76,
+    "end": 4.64
+   },
+   {
+    "text": "e",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "iOS",
+    "start": 4.96,
+    "end": 5.68
+   },
+   {
+    "text": "quince",
+    "start": 5.76,
+    "end": 6
+   },
+   {
+    "text": "punto",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "cinco",
+    "start": 6.48,
+    "end": 6.8
+   },
+   {
+    "text": "desde",
+    "start": 7.04,
+    "end": 7.24
+   },
+   {
+    "text": "noviembre.",
+    "start": 7.28,
+    "end": 8.08
+   }
+  ]
+ },
+ {
+  "dur": 4.96,
+  "words": [
+   {
+    "text": "Así",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "text": "que",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "mira",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "tu",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "versión,",
+    "start": 1.16,
+    "end": 1.84
+   },
+   {
+    "text": "actualiza",
+    "start": 2.04,
+    "end": 2.4
+   },
+   {
+    "text": "si",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "puedes",
+    "start": 2.72,
+    "end": 3.12
+   },
+   {
+    "text": "y",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "haz",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "text": "tu",
+    "start": 3.64,
+    "end": 3.68
+   },
+   {
+    "text": "copia",
+    "start": 3.76,
+    "end": 4.08
+   },
+   {
+    "text": "de",
+    "start": 4.12,
+    "end": 4.16
+   },
+   {
+    "text": "seguridad.",
+    "start": 4.24,
+    "end": 5.04
+   }
+  ]
+ },
+ {
+  "dur": 2.8,
+  "words": [
+   {
+    "text": "¡Para!",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "¿Entonces",
+    "start": 0.72,
+    "end": 1.28
+   },
+   {
+    "text": "se",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "apaga",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "o",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "no?",
+    "start": 2.4,
+    "end": 2.88
+   }
+  ]
+ },
+ {
+  "dur": 8.4,
+  "words": [
+   {
+    "text": "Veredicto:",
+    "start": 0,
+    "end": 0.8
+   },
+   {
+    "text": "a",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "medias.",
+    "start": 1.36,
+    "end": 2.16
+   },
+   {
+    "text": "Solo",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "text": "afecta",
+    "start": 2.64,
+    "end": 3.04
+   },
+   {
+    "text": "a",
+    "start": 3.08,
+    "end": 3.12
+   },
+   {
+    "text": "celulares",
+    "start": 3.2,
+    "end": 3.68
+   },
+   {
+    "text": "viejos",
+    "start": 3.76,
+    "end": 4.24
+   },
+   {
+    "text": "o",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "sin",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "actualizar,",
+    "start": 4.64,
+    "end": 5.52
+   },
+   {
+    "text": "como",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "el",
+    "start": 5.8,
+    "end": 5.84
+   },
+   {
+    "text": "iPhone",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "text": "seis",
+    "start": 6.32,
+    "end": 6.64
+   },
+   {
+    "text": "o",
+    "start": 6.8,
+    "end": 6.88
+   },
+   {
+    "text": "el",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "Galaxy",
+    "start": 7.12,
+    "end": 7.52
+   },
+   {
+    "text": "S",
+    "start": 7.6,
+    "end": 7.76
+   },
+   {
+    "text": "tres.",
+    "start": 7.84,
+    "end": 8.48
+   }
+  ]
+ },
+ {
+  "dur": 2.32,
+  "words": [
+   {
+    "text": "[relieved]",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "Compártelo",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "con",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "quien",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "text": "te",
+    "start": 1.48,
+    "end": 1.52
+   },
+   {
+    "text": "lo",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "mandó.",
+    "start": 1.84,
+    "end": 2.4
+   }
+  ]
+ }
+]

@@ -1,0 +1,67 @@
+{
+ "pregunta": "¿WhatsApp deja de funcionar el 1 de enero?",
+ "respuesta": "A medias: solo celulares viejos o sin actualizar pierden WhatsApp.",
+ "spoilers": [
+  "a medias",
+  "viejos",
+  "sin actualizar",
+  "iphone seis",
+  "galaxy"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿Tu WhatsApp se apaga el uno de enero?",
+   "pantalla": "¿SE APAGA TU WHATSAPP EL 1? | ",
+   "seg": 2.64
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¡Mira! Dicen que el uno de enero se muere el WhatsApp.",
+   "pantalla": " | {\"tipo\": \"burbuja\", \"nombre\": \"Tía\", \"texto\": \"Dicen que se apaga el 1\", \"lado\": \"der\", \"at\": 0.2} | DRAMATIZACIÓN",
+   "seg": 3.52
+  },
+  {
+   "rol": "giro",
+   "voz": "La cadena trae una lista de celulares. Pero las fechas oficiales son otras.",
+   "pantalla": " | {\"tipo\": \"aviso\", \"titulo\": \"La cadena\", \"texto\": \"Lista de celulares y una fecha\", \"nota\": \"Fechas oficiales: otras\", \"icono\": \"alerta\", \"at\": \"fechas\"} | DE DÓNDE SALIÓ",
+   "seg": 5.13
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "¿Y me compro otro celular?",
+   "pantalla": " | {\"tipo\": \"burbuja\", \"nombre\": \"Primo\", \"texto\": \"¿Me compro otro celular?\", \"lado\": \"izq\", \"at\": 0.1} | DRAMATIZACIÓN",
+   "seg": 2.13
+  },
+  {
+   "rol": "giro",
+   "voz": "Según su centro de ayuda, WhatsApp pide Android seis desde septiembre, e iOS quince punto cinco desde noviembre.",
+   "pantalla": " | {\"tipo\": \"lados\", \"a\": {\"titulo\": \"Android\", \"texto\": \"6.0 o más, desde 8 sept. 2026\"}, \"b\": {\"titulo\": \"iPhone\", \"texto\": \"iOS 15.5 o más, desde 30 nov. 2026\"}, \"at\": \"android\"} | LO OFICIAL",
+   "seg": 7.9
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que mira tu versión, actualiza si puedes y haz tu copia de seguridad.",
+   "pantalla": " | {\"tipo\": \"lista\", \"titulo\": \"Qué hacer\", \"numerada\": true, \"items\": [\"Mira tu versión\", \"Actualiza si puedes\", \"Haz tu copia\"], \"ats\": [\"mira\", \"actualiza\", \"copia\"], \"at\": \"mira\"} | QUÉ HACER",
+   "seg": 5.13
+  },
+  {
+   "rol": "giro",
+   "voz": "¡Para! ¿Entonces se apaga o no?",
+   "pantalla": " | {\"tipo\": \"aviso\", \"titulo\": \"La pregunta\", \"texto\": \"¿Se apaga o no?\", \"icono\": \"reloj\", \"at\": 0.3} | ¿SE APAGA O NO?",
+   "seg": 2.9
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Veredicto: a medias. Solo afecta a celulares viejos o sin actualizar, como el iPhone seis o el Galaxy S tres.",
+   "pantalla": " | {\"tipo\": \"sello\", \"texto\": \"A MEDIAS\", \"at\": \"medias\"} | {\"tipo\": \"aviso\", \"titulo\": \"Solo afecta a\", \"texto\": \"Celulares viejos o sin actualizar\", \"nota\": \"Ej.: iPhone 6, Galaxy S3\", \"icono\": \"chip\", \"at\": \"solo\"} | VEREDICTO",
+   "seg": 8.28
+  },
+  {
+   "rol": "cierre",
+   "voz": "Compártelo con quien te lo mandó.",
+   "pantalla": " | {\"tipo\": \"enviar\", \"a\": \"Tía\", \"at\": 0.1, \"at2\": \"mando\"} | MÁNDASELO",
+   "seg": 2.94
+  }
+ ]
+}
