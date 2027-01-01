@@ -1,0 +1,300 @@
+{
+ "subtitulos": [
+  {
+   "texto": "Te llega una cadena:",
+   "claves": [
+    "cadena:"
+   ]
+  },
+  {
+   "texto": "el mundo se apagará.",
+   "claves": [
+    "apagará."
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "Seis minutos de noche,",
+   "claves": [
+    "Seis",
+    "minutos"
+   ]
+  },
+  {
+   "texto": "el dos de agosto",
+   "claves": [
+    "agosto"
+   ]
+  },
+  {
+   "texto": "de dos mil veintisiete.",
+   "claves": [
+    "veintisiete."
+   ]
+  },
+  {
+   "texto": "Pero la fecha no es inventada:",
+   "claves": [
+    "inventada:"
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "ese lunes habrá",
+   "claves": [
+    "lunes"
+   ]
+  },
+  {
+   "texto": "un eclipse total de sol.",
+   "claves": [
+    "eclipse",
+    "total"
+   ]
+  },
+  {
+   "texto": "El más largo del siglo:",
+   "claves": [
+    "siglo:"
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "la Luna tapará el sol",
+   "claves": [
+    "Luna"
+   ]
+  },
+  {
+   "texto": "más de seis minutos.",
+   "claves": [
+    "seis",
+    "minutos."
+   ]
+  },
+  {
+   "texto": "No habrá otro tan largo",
+   "claves": [
+    "otro"
+   ]
+  },
+  {
+   "texto": "sobre tierra hasta",
+   "claves": [
+    "tierra"
+   ]
+  },
+  {
+   "texto": "dos mil ciento catorce.",
+   "claves": [
+    "catorce."
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "Así que, ¿de día",
+   "claves": [
+    "día"
+   ]
+  },
+  {
+   "texto": "y de repente noche",
+   "claves": [
+    "noche"
+   ]
+  },
+  {
+   "texto": "en todo el planeta?",
+   "claves": [
+    "planeta?"
+   ]
+  },
+  {
+   "texto": "A medias.",
+   "claves": [
+    "A",
+    "medias."
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "La sombra mide unos",
+   "claves": [
+    "sombra"
+   ]
+  },
+  {
+   "texto": "doscientos sesenta kilómetros:",
+   "claves": [
+    "kilómetros:"
+   ]
+  },
+  {
+   "texto": "solo ahí se hace de noche.",
+   "claves": [
+    "solo",
+    "ahí"
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "En República Dominicana,",
+   "claves": [
+    "República",
+    "Dominicana,"
+   ]
+  },
+  {
+   "texto": "ni se verá.",
+   "claves": [
+    "verá."
+   ],
+   "estilo": "r"
+  },
+  {
+   "texto": "Compártelo con quien te la mandó.",
+   "claves": [
+    "Compártelo"
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "6 MIN",
+   "tipo": "red",
+   "palabra": "Seis",
+   "y": 930
+  },
+  {
+   "texto": "2 AGO. 2027",
+   "tipo": "pill",
+   "palabra": "agosto",
+   "y": 1160
+  },
+  {
+   "texto": "ECLIPSE",
+   "tipo": "pill",
+   "palabra": "eclipse"
+  },
+  {
+   "texto": "+6 MIN",
+   "tipo": "gold",
+   "palabra": "seis",
+   "despues": 14.0,
+   "y": 1060
+  },
+  {
+   "texto": "2114",
+   "tipo": "gold",
+   "palabra": "catorce",
+   "y": 1060
+  },
+  {
+   "texto": "A MEDIAS",
+   "tipo": "red",
+   "palabra": "medias",
+   "y": 930
+  },
+  {
+   "texto": "260 KM",
+   "tipo": "gold",
+   "palabra": "sesenta",
+   "y": 1200
+  },
+  {
+   "texto": "EN RD: NO",
+   "tipo": "pill",
+   "palabra": "verá"
+  }
+ ],
+ "escenas": [
+  {
+   "img": "i1",
+   "z0": 1.2,
+   "z1": 1.04,
+   "d": [
+    0,
+    0.03
+   ]
+  },
+  {
+   "img": "i2",
+   "palabra": "Seis",
+   "z0": 1.0,
+   "z1": 1.22
+  },
+  {
+   "img": "i3",
+   "palabra": "Pero",
+   "z0": 1.05,
+   "z1": 1.22,
+   "d": [
+    0.03,
+    -0.02
+   ]
+  },
+  {
+   "img": "i4",
+   "palabra": "El",
+   "despues": 12.0,
+   "z0": 1.2,
+   "z1": 1.04,
+   "d": [
+    0,
+    0.02
+   ]
+  },
+  {
+   "img": "i5",
+   "palabra": "No",
+   "despues": 16.0,
+   "z0": 1.04,
+   "z1": 1.2,
+   "d": [
+    -0.03,
+    0
+   ]
+  },
+  {
+   "img": "i6",
+   "palabra": "Así",
+   "z0": 1.0,
+   "z1": 1.25,
+   "d": [
+    0,
+    -0.02
+   ]
+  },
+  {
+   "img": "i7",
+   "palabra": "A",
+   "despues": 25.0,
+   "z0": 1.18,
+   "z1": 1.03,
+   "d": [
+    0,
+    0.02
+   ]
+  },
+  {
+   "img": "i8",
+   "palabra": "En",
+   "despues": 30.0,
+   "z0": 1.03,
+   "z1": 1.18,
+   "d": [
+    0.02,
+    0
+   ]
+  }
+ ],
+ "portada": {
+  "etiqueta": "TE LLEGÓ ESTA CADENA",
+  "lineas": [
+   "¿EL MUNDO",
+   "A OSCURAS",
+   "6 MINUTOS?"
+  ],
+  "resaltada": 1
+ }
+}

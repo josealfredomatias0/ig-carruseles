@@ -1,0 +1,62 @@
+{
+ "pregunta": "¿El mundo entero se quedará a oscuras seis minutos el 2 de agosto de 2027?",
+ "respuesta": "A medias: el eclipse es real, pero solo oscurece una franja estrecha.",
+ "spoilers": [
+  "franja",
+  "doscientos sesenta",
+  "solo ahí",
+  "no es mundial",
+  "a medias",
+  "ni se verá"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Te llega una cadena: el mundo se apagará.",
+   "pantalla": "Celular con una cadena brillando de noche; el sol a punto de apagarse sobre la ciudad",
+   "seg": 3.36
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Seis minutos de noche, el dos de agosto de dos mil veintisiete.",
+   "pantalla": "Ciudad de día que se vuelve noche; cifras 6 MIN y 2 AGO. 2027",
+   "seg": 3.97
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero la fecha no es inventada: ese lunes habrá un eclipse total de sol.",
+   "pantalla": "La Luna entra delante del Sol sobre un desierto",
+   "seg": 4.91
+  },
+  {
+   "rol": "giro",
+   "voz": "El más largo del siglo: la Luna tapará el sol más de seis minutos.",
+   "pantalla": "Corona solar en el cielo negro; cifra +6 MIN",
+   "seg": 4.88
+  },
+  {
+   "rol": "giro",
+   "voz": "No habrá otro tan largo sobre tierra hasta dos mil ciento catorce.",
+   "pantalla": "Calendario que pasa años volando; cifra 2114",
+   "seg": 4.4
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que, ¿de día y de repente noche en todo el planeta?",
+   "pantalla": "Globo terráqueo desde el espacio",
+   "seg": 3.84
+  },
+  {
+   "rol": "respuesta",
+   "voz": "A medias. La sombra mide unos doscientos sesenta kilómetros: solo ahí se hace de noche.",
+   "pantalla": "Sombra estrecha cruza el planeta; A MEDIAS en cápsula roja; 260 KM",
+   "seg": 5.44
+  },
+  {
+   "rol": "cierre",
+   "voz": "En República Dominicana, ni se verá. Compártelo con quien te la mandó.",
+   "pantalla": "Playa caribeña con sol normal; celular con la cadena",
+   "seg": 4.08
+  }
+ ]
+}
