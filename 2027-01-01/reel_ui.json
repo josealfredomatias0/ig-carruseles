@@ -1,0 +1,114 @@
+{
+ "theme": "azul",
+ "voz": "elevenlabs",
+ "velocidad": 1.13,
+ "chip": "IA PARA TU DINERO",
+ "out": "reel_mudo",
+ "cover_scene": 0,
+ "cover_ms": 300,
+ "scenes": [
+  {
+   "say": [
+    "La cuota es *baja*. El préstamo *no*."
+   ],
+   "flash": false,
+   "html": "<div class='title'>CUOTA BAJITA<br><span class='o'>¿Y EL TOTAL?</span></div><div class='white in' style='--d:0s'><div class='lab' style='color:#8a7a6e'>PRÉSTAMO RÁPIDO · APROBADO EN 24 H</div><div style='font:900 96px Inter Display;color:#1a0f09'>RD$50,000</div><div style='font:800 46px Inter;color:#1a0f09'>Cuota desde <span style='background:var(--acc);padding:2px 12px;border-radius:10px'>RD$2,100</span></div></div><div class='row' style='justify-content:center'><div class='pill shake' style='--d:calc({t0} + .6s);background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;font-size:44px'>¿Cuánto devuelves?</div></div>"
+  },
+  {
+   "say": [
+    "Y lo mejor: *ChatGPT* te saca",
+    "la *cuenta real* en un minuto.",
+    "*Gratis*."
+   ],
+   "html": "<div class='row' style='justify-content:center;gap:30px'><div class='white left' style='--d:{t0};font:800 54px Inter Display;padding:40px 44px'>ChatGPT</div><div class='white right' style='--d:{t1};font:800 54px Inter Display;padding:40px 44px'>= Cuenta real</div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:{t2};font-size:56px;background:rgba(61,220,132,.15);color:#3DDC84;border-color:#3DDC84'>GRATIS · RD$0</div></div><div class='sub fade' style='--d:{t1}'>Total, intereses y tasa en un minuto</div>"
+  },
+  {
+   "say": [
+    "Sin pagar un *asesor*",
+    "y sin saber de *finanzas*."
+   ],
+   "html": "<div class='title' style='font-size:92px'>SIN <span class='o'>ASESOR</span><br>NI <span class='o'>FINANZAS</span></div><div class='panel in strike' style='--d:{t0};--s:{t1}'><div class='ph'><span class='dot'></span>Contrato de préstamo<span class='r'>12 páginas</span></div><div class='led'><span class='k'>Tasa nominal</span><span class='v'>¿?</span></div><div class='led'><span class='k'>Comisión de cierre</span><span class='v'>¿?</span></div><div class='led'><span class='k'>Seguro de vida</span><span class='v'>¿?</span></div></div>"
+  },
+  {
+   "say": [
+    "Solo *cuatro pasos*,",
+    "y al final te digo qué préstamo le convenía a *Luis*."
+   ],
+   "html": "<div class='title' style='font-size:96px'>SOLO <span class='o'>4 PASOS</span></div><div class='tiles'><div class='tile c1 pop' style='--d:calc({t0} + 0.00s)'>1</div><div class='tile c2 pop' style='--d:calc({t0} + 0.12s)'>2</div><div class='tile c3 pop' style='--d:calc({t0} + 0.24s)'>3</div><div class='tile c4 pop' style='--d:calc({t0} + 0.36s)'>4</div></div><div class='row in' style='--d:{t1};justify-content:center'><div class='avatar'>L</div><div style='font:800 46px Inter'>Luis: ¿oferta A u oferta B?</div></div>"
+  },
+  {
+   "say": [
+    "Paso uno: busca *cuatro datos*:",
+    "lo que *recibes*, la *cuota*,",
+    "cuántas *cuotas* y los *cargos*."
+   ],
+   "step": "PASO 1",
+   "html": "<div class='tile solo c1 pop' style='--d:0s'>1</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Tu oferta o contrato<span class='r'>4 datos</span></div><div class='led left' style='--d:{t1}'><span class='k'><b>1</b>Lo que recibes</span><span class='v' style='color:#FFD23F'>RD$50,000</span></div><div class='led left' style='--d:calc({t1} + .7s)'><span class='k'><b>2</b>Cuota</span><span class='v' style='color:#FFD23F'>RD$2,100</span></div><div class='led left' style='--d:{t2}'><span class='k'><b>3</b>Número de cuotas</span><span class='v' style='color:#FFD23F'>36</span></div><div class='led left' style='--d:calc({t2} + .8s)'><span class='k'><b>4</b>Cargos y seguros</span><span class='v' style='color:#FFD23F'>Revisa</span></div></div>"
+  },
+  {
+   "say": [
+    "Paso dos, *el truco*:",
+    "pega *el mensaje* de la guía",
+    "y pídele que te muestre *la cuenta*."
+   ],
+   "step": "PASO 2",
+   "html": "<div class='tile solo c2 pop' style='--d:0s'>2</div><div class='panel in' style='--d:0.1s'><div class='ph'><span class='dot'></span>ChatGPT · EL TRUCO<span class='r'></span></div><div class='chat'><div class='msg me fade' style='--d:{t1};max-width:100%'><span class='type' data-d='{n1}' data-cps='45'>Actúa como asesor financiero. Te doy los datos de dos préstamos. Calcula el total a pagar...</span></div><div class='msg ia pop' style='--d:{t2};max-width:100%'>Muestra la operación: cuota × cuotas = total</div></div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:calc({t2} + .8s);font-size:42px;background:var(--acc);color:#1a0f09;border-color:var(--acc)'>Con la cuenta, no solo el resultado</div></div>"
+  },
+  {
+   "say": [
+    "Paso tres: dile que *compare* las dos ofertas:",
+    "*total a pagar*, *intereses*",
+    "y *tasa anual*."
+   ],
+   "step": "PASO 3",
+   "html": "<div class='tile solo c3 pop' style='--d:0s'>3</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Comparación<span class='r'>A vs B</span></div><div class='led'><span class='k'>&nbsp;</span><span class='v' style='min-width:360px;display:flex;justify-content:space-between'><span>A</span><span>B</span></span></div><div class='led left' style='--d:{n0}'><span class='k'>Cuota</span><span class='v' style='min-width:360px;display:flex;justify-content:space-between'><span>2,650</span><span>2,100</span></span></div><div class='led left' style='--d:calc({n0} + .5s)'><span class='k'>Cuotas</span><span class='v' style='min-width:360px;display:flex;justify-content:space-between'><span>24</span><span>36</span></span></div><div class='led left' style='--d:{t1}'><span class='k'>Total a pagar</span><span class='v' style='color:#FFD23F;min-width:360px;display:flex;justify-content:space-between'><span>¿?</span><span>¿?</span></span></div><div class='led left' style='--d:calc({t1} + .6s)'><span class='k'>Intereses</span><span class='v' style='color:#FFD23F;min-width:360px;display:flex;justify-content:space-between'><span>¿?</span><span>¿?</span></span></div><div class='led left' style='--d:{t2}'><span class='k'>Tasa anual</span><span class='v' style='color:#FFD23F;min-width:360px;display:flex;justify-content:space-between'><span>¿?</span><span>¿?</span></span></div></div>"
+  },
+  {
+   "say": [
+    "Paso cuatro: pídele *qué preguntar* antes de firmar:",
+    "el *seguro*, la *mora*",
+    "y si te cobran por *pagar antes*."
+   ],
+   "step": "PASO 4",
+   "html": "<div class='tile solo c4 pop' style='--d:0s'>4</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Pregunta antes de firmar<span class='r'></span></div><div class='led left' style='--d:{t1}'><span class='k'><b>1</b>¿El seguro es obligatorio?</span><span class='v' style='color:#3DDC84'>✓</span></div><div class='led left' style='--d:calc({t1} + .6s)'><span class='k'><b>2</b>¿Cuánto es la mora?</span><span class='v' style='color:#3DDC84'>✓</span></div><div class='led left' style='--d:{t2}'><span class='k'><b>3</b>¿Cobran por pagar antes?</span><span class='v' style='color:#3DDC84'>✓</span></div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:calc({t2} + 1s);font-size:42px;background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D'>No firmes con dudas</div></div>"
+  },
+  {
+   "say": [
+    "Tip extra: los bancos aquí deben darte la *TAE*,",
+    "la *tasa anual* con todos los cargos.",
+    "Si no cuadra, *pregunta*."
+   ],
+   "step": "TIP EXTRA",
+   "html": "<div class='white in' style='--d:{t0}'><div class='lab' style='color:#8a7a6e'>CONTRATO · TABLA DE AMORTIZACIÓN</div><div style='font:700 40px Inter;color:#1a0f09;opacity:.5'>Tasa nominal ........ 24.3%</div><div class='pop' style='--d:{n0}'><div style='font:900 56px Inter Display;color:#1a0f09;background:var(--acc);padding:6px 16px;border-radius:12px;display:inline-block'>TAE ........ 27.1%</div></div></div><div class='sub fade' style='--d:{t1}'>Incluye comisiones, seguros obligatorios e impuestos</div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:{t2};font-size:44px;background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D'>¿No cuadra? Pregunta</div></div>"
+  },
+  {
+   "say": [
+    "¿Y Luis?",
+    {
+     "say": "La cuota de *dos mil cien* parecía mejor.",
+     "cap": "La cuota de *RD$2,100* parecía mejor."
+    },
+    {
+     "say": "Pero eran *treinta y seis* cuotas:",
+     "cap": "Pero eran *36* cuotas:"
+    },
+    {
+     "say": "pagaba *doce mil pesos más*.",
+     "cap": "pagaba *RD$12,000 más*."
+    }
+   ],
+   "step": "LA RESPUESTA",
+   "html": "<div class='row in' style='--d:0s;justify-content:center'><div class='avatar'>L</div><div><div style='font:800 46px Inter'>Luis pidió RD$50,000</div><div class='lab'>EJEMPLO · dos ofertas</div></div></div><div class='led left' style='--d:{t1}'><span class='k'><b>B</b>36 × 2,100</span><span class='v' style='color:#FF6B6B'>RD$75,600</span></div><div class='led left' style='--d:{t2}'><span class='k'><b>A</b>24 × 2,650</span><span class='v' style='color:#3DDC84'>RD$63,600</span></div><div class='big pop' style='--d:{t3};font-size:150px'>+12,000</div><div class='pill shake' style='--d:calc({t3} + .6s);font-size:44px;background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;align-self:center'>La cuota baja salía más cara</div>"
+  },
+  {
+   "say": [
+    "¿Quieres *el mensaje exacto*?",
+    "Comenta *GUÍA* y sígueme",
+    "para recibirlo *gratis*."
+   ],
+   "step": "GRATIS",
+   "html": "<div class='white in' style='--d:{t0}'><div class='row'><div class='avatar' style='background:#ddd;width:80px;height:80px;font-size:34px;color:#888'>T</div><div style='flex:1'><div style='font:600 28px Inter;color:#8a7a6e'>tu_usuario · ahora</div><div style='display:inline-block;margin-top:8px;background:var(--acc);color:#1a0f09;font:900 64px Inter Display;padding:4px 20px;border-radius:14px'>GUÍA</div></div><div style='width:70px;height:70px;border-radius:18px;background:var(--acc);display:grid;place-items:center;font:900 40px Inter;color:#1a0f09'>↑</div></div></div><div class='fade' style='--d:calc({t1} + .5s);font:700 34px Inter;color:#F3E9DF'><span class='o'>●</span> Comentario enviado</div><div class='white pop' style='--d:{t2}'><div style='font:800 36px Inter'>Mensaje privado</div><div class='lab' style='color:#8a7a6e;margin-bottom:20px'>Activo ahora</div><div style='background:#15100c;border-radius:26px;padding:28px 30px;color:#fff'><div style='font:800 44px Inter Display'>Tu guía gratis</div><div style='font:600 32px Inter;color:#CDBFB2;margin-top:6px'>El mensaje exacto para comparar préstamos</div><div style='margin-top:20px;display:inline-block;background:var(--acc);color:#1a0f09;font:800 32px Inter;padding:12px 26px;border-radius:16px'>Ver la guía</div></div></div>"
+  }
+ ],
+ "voice_timing": "voz_timing.json"
+}

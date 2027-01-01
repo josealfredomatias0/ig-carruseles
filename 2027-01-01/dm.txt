@@ -1,0 +1,11 @@
+¡Aquí tienes tu guía! 📩 Con ella vas a saber cuánto pagas de verdad por un préstamo y cuál oferta te sale más barata en total.
+
+Cómo usarla:
+1. Busca 4 datos: lo que recibes, la cuota, cuántas cuotas y los cargos.
+2. Pega el mensaje de la guía en ChatGPT con tus datos y pídele la cuenta paso a paso.
+3. Pídele que compare las ofertas: total, intereses y tasa anual.
+4. Pídele qué preguntar antes de firmar. Repasa el total con la calculadora.
+
+Guía completa: https://github.com/josealfredomatias0/ig-carruseles/blob/main/guias/cuanto-cuesta-tu-prestamo.md
+
+¿Te sirvió?

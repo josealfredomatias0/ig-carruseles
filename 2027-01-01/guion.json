@@ -1,0 +1,88 @@
+{
+ "pregunta": "¿Cuál de los dos préstamos le convenía a Luis?",
+ "respuesta": "La cuota más baja le costaba doce mil pesos más.",
+ "spoilers": [
+  "doce mil",
+  "12,000",
+  "12000",
+  "75,600",
+  "63,600",
+  "setenta y cinco"
+ ],
+ "ganchos": [
+  "La cuota es baja. El préstamo no.",
+  "Esa cuota bajita te puede costar miles.",
+  "Te prestan cincuenta mil. ¿Cuánto devuelves?",
+  "Pagar menos al mes puede salir más caro.",
+  "Antes de firmar ese préstamo, haz esta cuenta."
+ ],
+ "momento_repetible": "La cuota es baja. El préstamo no.",
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "La cuota es baja. El préstamo no.",
+   "pantalla": "Título CUOTA BAJITA / ¿Y EL TOTAL?; anuncio de préstamo RD$50,000 cuota desde RD$2,100; pastilla roja ¿Cuánto devuelves?",
+   "seg": 2.8
+  },
+  {
+   "rol": "giro",
+   "voz": "Y lo mejor: ChatGPT te saca la cuenta real en un minuto. Gratis.",
+   "pantalla": "Tarjeta ChatGPT + calculadora; pastilla verde GRATIS",
+   "seg": 5.0
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Sin pagar un asesor y sin saber de finanzas.",
+   "pantalla": "SIN ASESOR NI FINANZAS; hoja de contrato tachada",
+   "seg": 3.3
+  },
+  {
+   "rol": "giro",
+   "voz": "Solo cuatro pasos, y al final te digo qué préstamo le convenía a Luis.",
+   "pantalla": "Fichas 1-4; avatar de Luis con dos ofertas A y B",
+   "seg": 4.7
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso uno: busca cuatro datos: lo que recibes, la cuota, cuántas cuotas y los cargos.",
+   "pantalla": "PASO 1; contrato con 4 datos que se marcan en amarillo",
+   "seg": 6.6
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso dos, el truco: pega el mensaje de la guía y pídele que te muestre la cuenta.",
+   "pantalla": "PASO 2 EL TRUCO; chat con el mensaje que se escribe solo; respuesta con operación paso a paso",
+   "seg": 5.4
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso tres: dile que compare las dos ofertas: total a pagar, intereses y tasa anual.",
+   "pantalla": "PASO 3; tabla Oferta A vs Oferta B con filas que aparecen (sin totales)",
+   "seg": 6.1
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso cuatro: pídele qué preguntar antes de firmar: el seguro, la mora y si te cobran por pagar antes.",
+   "pantalla": "PASO 4; lista de 3 preguntas con check",
+   "seg": 7.3
+  },
+  {
+   "rol": "giro",
+   "voz": "Tip extra: los bancos aquí deben darte la TAE, la tasa anual con todos los cargos. Si no cuadra, pregunta.",
+   "pantalla": "TIP EXTRA; sello TAE; contrato con línea TAE resaltada",
+   "seg": 7.6
+  },
+  {
+   "rol": "respuesta",
+   "voz": "¿Y Luis? La cuota de dos mil cien parecía mejor. Pero eran treinta y seis cuotas: pagaba doce mil pesos más.",
+   "pantalla": "EJEMPLO; A 24 x 2,650 = 63,600; B 36 x 2,100 = 75,600; cifra +RD$12,000",
+   "seg": 7.4
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Quieres el mensaje exacto? Comenta GUÍA y sígueme para recibirlo gratis.",
+   "pantalla": "Comentario GUÍA → Comentario enviado → DM con Ver la guía",
+   "seg": 5.0
+  }
+ ]
+}
