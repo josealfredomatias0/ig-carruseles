@@ -130,10 +130,16 @@
   {
    "id": "prestamo-real",
    "linea": "trabajo_dinero",
-   "estado": "pendiente",
+   "estado": "usado",
    "gancho_base": "La cuota es baja. El préstamo no.",
    "que_ensena": "Calcular cuánto se paga en total",
-   "ia_sugerida": "cualquier asistente"
+   "ia_sugerida": "cualquier asistente",
+   "fecha": "2027-01-01",
+   "guia": "guias/cuanto-cuesta-tu-prestamo.md",
+   "guia_lista": true,
+   "ia_usada": "ChatGPT (gratis); Gemini como alternativa",
+   "pregunta": "¿Cuál de los dos préstamos le convenía a Luis?",
+   "respuesta": "La cuota más baja le costaba doce mil pesos más."
   },
   {
    "id": "no-firmes",
@@ -214,6 +220,33 @@
    "gancho_base": "Te escriben a las 11 de la noche y pierdes la venta.",
    "que_ensena": "Crear con IA el mensaje de bienvenida y el de ausencia de WhatsApp Business que ya responde precio, horario y pago",
    "ia_sugerida": "cualquier asistente gratis + WhatsApp Business"
+  },
+  {
+   "id": "tarjeta-pago-minimo",
+   "linea": "trabajo_dinero",
+   "estado": "pendiente",
+   "gancho_base": "Si pagas solo el mínimo de la tarjeta, mira cuántos años tardas.",
+   "que_ensena": "Calcular con IA cuánto tiempo e intereses cuesta pagar solo el mínimo y un plan para salir (verificar con el estado de cuenta y ProUsuario)",
+   "ia_sugerida": "ChatGPT o Gemini",
+   "por_verificar": "tasas y reglas de pago mínimo en RD (Reglamento de Tarjetas de Crédito)"
+  },
+  {
+   "id": "entrevista-simulada",
+   "linea": "trabajo_dinero",
+   "estado": "pendiente",
+   "gancho_base": "Tu próxima entrevista de trabajo, ensáyala hoy con la IA.",
+   "que_ensena": "Simular una entrevista por voz con la vacante real y recibir correcciones",
+   "ia_sugerida": "Gemini Live o modo voz de ChatGPT",
+   "por_verificar": "límites gratis del modo voz en RD"
+  },
+  {
+   "id": "facturas-a-tabla",
+   "linea": "trabajo_dinero",
+   "estado": "pendiente",
+   "gancho_base": "Tus facturas arrugadas, convertidas en una tabla de gastos.",
+   "que_ensena": "Fotografiar facturas y que la IA arme una tabla de gastos por categoría para el mes",
+   "ia_sugerida": "Gemini o ChatGPT (subir fotos)",
+   "por_verificar": "límite gratis de subida de fotos"
   }
  ]
 }
