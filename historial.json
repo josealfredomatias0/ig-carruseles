@@ -2433,5 +2433,45 @@
   "publicado_con": "manual_facebook",
   "formato": "reel",
   "pedido": "usuario, formato del video de referencia (3D)"
+ },
+ {
+  "fecha": "2027-01-01",
+  "turno": "am",
+  "tipo": "tutorial",
+  "linea": "trabajo_dinero",
+  "formato_contenido": "tutorial_4_pasos",
+  "tema": "Cuánto cuesta tu préstamo de verdad: 4 datos (lo que recibes, cuota, número de cuotas, cargos), pegar el mensaje de la guía en ChatGPT pidiendo la cuenta paso a paso, comparar dos ofertas (total, intereses, tasa anual) y preguntas antes de firmar (seguro, mora, pago anticipado); tip: en RD las entidades financieras deben mostrar la TAE (Carta Circular SB CCI-REG-202500009). Ejemplo inventado: Luis, RD$50,000; A 24 x 2,650 = 63,600; B 36 x 2,100 = 75,600; la cuota baja sale RD$12,000 más cara.",
+  "categoria": "finanzas_personales",
+  "palabras_clave": [
+   "préstamo",
+   "cuota",
+   "TAE",
+   "intereses",
+   "ChatGPT"
+  ],
+  "ia_usada": "ChatGPT (gratis); Gemini como alternativa",
+  "fuentes": [
+   "https://help.openai.com/en/articles/11989085",
+   "https://www.engadget.com/2234173/chatgpt-free-features-2026/",
+   "https://support.google.com/gemini/answer/16275805",
+   "https://9to5google.com/2026/07/04/gemini-app-free-plus-pro-features/",
+   "https://sb.gob.do/media/iz2bpfcc/carta-circular-cci-reg-202500009-tasa-anua-efectiva-tae-signed.pdf",
+   "https://www.sb.gob.do/media/0nkbgbai/reglamento-de-proteccion-al-usuario-de-los-productos-y-servicios-financieros.pdf"
+  ],
+  "voz": "mi_voz_elevenlabs",
+  "estilo": "app_azul",
+  "personajes": [
+   "Luis (inventado)"
+  ],
+  "gancho": "La cuota es baja. El préstamo no.",
+  "variante_gancho": "Esa cuota bajita te puede costar miles.",
+  "respuesta_pct": 80,
+  "palabra_clave": "GUÍA",
+  "guia": "guias/cuanto-cuesta-tu-prestamo.md",
+  "automation_id": "6b377a68e017c59c3b674b17",
+  "elevenlabs_flow_id": "JiN00wjAJmXI73MQIzBe",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b377a5c2cd01819edd0fc85",
+  "formato": "reel"
  }
 ]

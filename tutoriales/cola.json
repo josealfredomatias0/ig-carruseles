@@ -139,7 +139,9 @@
    "guia_lista": true,
    "ia_usada": "ChatGPT (gratis); Gemini como alternativa",
    "pregunta": "¿Cuál de los dos préstamos le convenía a Luis?",
-   "respuesta": "La cuota más baja le costaba doce mil pesos más."
+   "respuesta": "La cuota más baja le costaba doce mil pesos más.",
+   "zernio_post_id": "6b377a5c2cd01819edd0fc85",
+   "automation_id": "6b377a68e017c59c3b674b17"
   },
   {
    "id": "no-firmes",
