@@ -42,3 +42,8 @@ Probado de punta a punta el 30 dic. 2026 (pruebas/2026-12-30-ui-voz).
 
 ## Voz gratis (pruebas)
 Sin "voz" ni "voice_timing": Kokoro "em_alex" local (se descarga de GitHub). Edge TTS está bloqueado en este entorno.
+
+## Portada con el tema (desde el 1 ene. 2027, pedido del usuario)
+El usuario quiere que la portada diga el tema a primera vista. `CARPETA/portada.json` + `python3 tools/portada_tema.py CARPETA/portada.json CARPETA/cover.jpg`
+(chip, título de 3-4 líneas con la palabra clave entre *asteriscos* para el amarillo, tarjeta de ejemplo con 1-3 filas y una incógnita "¿?", pastilla "4 pasos con [IA] · gratis").
+Nunca la respuesta del video. Modelo: `2027-01-01/portada.json`. Esa portada es la que va como thumbnailUrl; el primer cuadro del video sigue siendo el gancho.
