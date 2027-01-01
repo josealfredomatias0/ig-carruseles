@@ -7,7 +7,7 @@ portada.json:
 {"chip": "IA PARA TU DINERO",
  "titulo": ["¿CUÁNTO TE", "CUESTA TU", "*PRÉSTAMO*", "DE VERDAD?"],   # 3-4 líneas, máx. ~11 letras; *x* = amarillo
  "tarjeta": {"etiqueta": "OFERTA DE PRÉSTAMO · EJEMPLO",
-             "filas": [["Cuota", "RD$2,100", "hl"], ["Total a pagar", "¿?", "q"]]},  # 1-3 filas; estilo hl (amarillo), q (rojo) o ""
+             "filas": [["Cuota", "RD$2,100", "hl"], ["Total a pagar", "¿?", "q"]]},  # 1-3 filas; estilo hl (amarillo), q (rojo), ok (check verde) o ""
  "pastilla": "4 pasos con ChatGPT · gratis"}
 
 El título y la tarjeta quedan dentro del recorte cuadrado del perfil (y 420-1500).
@@ -45,6 +45,7 @@ background:radial-gradient(70% 45% at 20% 15%,#1b3a8f 0%,#0c1638 45%,#060914 85%
 .lab{{font:700 30px Inter;color:#6b7699;letter-spacing:.06em}}
 .hl{{background:#FFD23F;padding:2px 16px;border-radius:12px}}
 .q{{color:#E23B3B;font-size:74px}}
+.ok{{color:#1fae5b;font-size:64px}}
 .pill{{white-space:nowrap;font:800 50px Inter;padding:20px 40px;border-radius:60px;background:rgba(61,220,132,.15);color:#3DDC84;border:3px solid #3DDC84}}
 .h{{position:absolute;bottom:120px;width:100%;text-align:center;font:600 30px Inter;color:#8fa0d0}}
 </style></head><body><div class="g"></div><div class="wrap">
