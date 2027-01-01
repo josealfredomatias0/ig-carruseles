@@ -83,7 +83,7 @@ def badge(text, kind):
         return im
     if kind == "titulo":
         # franja roja arriba, tipo titulo del video
-        f = font(80, "Black"); tw = int(f.getlength(text)); pad = 44; H = 140; Wd = tw + pad * 2
+        f = font(64, "Black"); tw = int(f.getlength(text)); pad = 40; H = 124; Wd = tw + pad * 2
         im = Image.new("RGBA", (Wd + 40, H + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([20, 30, 20 + Wd, 30 + H - 10], 26, fill=(0, 0, 0, 120))
         im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8))); d = ImageDraw.Draw(im)

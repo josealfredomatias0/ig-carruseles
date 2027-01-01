@@ -157,65 +157,65 @@
    "tipo": "titulo",
    "palabra": null,
    "hasta": 7.33,
-   "y": 110
+   "y": 105
   },
   {
    "texto": "6 MIN",
    "tipo": "toy",
    "palabra": "Seis",
    "hasta": 5.28,
-   "y": 420
+   "y": 345
   },
   {
    "texto": "2 AGO.",
    "tipo": "toy",
    "palabra": "agosto",
    "hasta": 6.24,
-   "y": 420
+   "y": 345
   },
   {
    "texto": "2027",
    "tipo": "toy",
    "palabra": "veintisiete",
-   "y": 420
+   "y": 345
   },
   {
    "texto": "ECLIPSE",
    "tipo": "toy",
    "palabra": "eclipse",
-   "y": 420
+   "y": 345
   },
   {
    "texto": "+6 MIN",
    "tipo": "toy",
    "palabra": "seis",
    "despues": 14.0,
-   "y": 420
+   "y": 345
   },
   {
    "texto": "2114",
    "tipo": "toy",
    "palabra": "catorce",
-   "y": 420
+   "y": 345
   },
   {
    "texto": "A MEDIAS",
    "tipo": "red",
    "palabra": "medias",
    "hasta": 27.92,
-   "y": 420
+   "y": 345
   },
   {
    "texto": "260 KM",
    "tipo": "toy",
    "palabra": "sesenta",
-   "y": 420
+   "y": 345
   },
   {
    "texto": "EN RD: NO",
    "tipo": "toy",
    "palabra": "verá",
-   "y": 420
+   "y": 345
   }
  ],
  "escenas": [
@@ -309,6 +309,6 @@
   "resaltada": 1
  },
  "karaoke": false,
- "cap_y": 1330,
+ "cap_y": 1130,
  "degradado": false
 }
