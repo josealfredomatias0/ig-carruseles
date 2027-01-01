@@ -25,3 +25,7 @@ IMPORTANTE: la máquina de la tarea NO puede descargar nada de elevenlabsusercon
 
 ## Créditos (plan Starter, 40,000 al mes)
 Voz ~300 + imágenes 8-11 × 31-63 + revisión ~100 ≈ 800-1,200 por reel con la música reutilizada. Si `account_get_usage` deja menos de 1,500, usa el motor de sketches (`motor_sketch/`) con la misma voz de catálogo y avisa.
+
+## Variante "estilo juguete" (referencia del usuario, 1 ene. 2027)
+Colores vivos de día, toy 3D tipo animación infantil, un personaje propio recurrente, números 3D crema con canto rojo arriba y subtítulos blancos/amarillos abajo sin karaoke. En reel3d.json: `"karaoke": false, "cap_y": 1330, "degradado": false`; cifras `tipo` "toy" (número 3D, y≈420) y "titulo" (franja roja arriba, `"palabra": null, "hasta": seg, "y": 110`); cualquier cifra acepta `"hasta"`. Ejemplo: 2027-01-01-fb/juguete/.
+OJO CRÉDITOS: una imagen con imagen de referencia conectada (para mantener el personaje) cuesta ~305 créditos, no 63. Con menos de ~3,000 créditos, describe el personaje en cada prompt sin referencia. Sin audio: quita los puertos voz/mus y pasa "- -" a render.py.
