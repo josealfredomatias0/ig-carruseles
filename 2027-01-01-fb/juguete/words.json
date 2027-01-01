@@ -1,0 +1,596 @@
+[
+  {
+    "text": "Te",
+    "type": "word",
+    "start": 0,
+    "end": 0.08
+  },
+  {
+    "text": "llega",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.4
+  },
+  {
+    "text": "una",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.64
+  },
+  {
+    "text": "cadena:",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.44
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.68
+  },
+  {
+    "text": "mundo",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.16
+  },
+  {
+    "text": "se",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+  },
+  {
+    "text": "apagará.",
+    "type": "word",
+    "start": 2.4,
+    "end": 3.28
+  },
+  {
+    "text": "Seis",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.52
+  },
+  {
+    "text": "minutos",
+    "type": "word",
+    "start": 3.6,
+    "end": 4
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 4.04,
+    "end": 4.08
+  },
+  {
+    "text": "noche,",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.72
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.04
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.2
+  },
+  {
+    "text": "agosto",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.6
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 5.68,
+    "end": 5.76
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 5.84,
+    "end": 5.92
+  },
+  {
+    "text": "mil",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.16
+  },
+  {
+    "text": "veintisiete.",
+    "type": "word",
+    "start": 6.24,
+    "end": 7.28
+  },
+  {
+    "text": "Pero",
+    "type": "word",
+    "start": 7.333,
+    "end": 7.44
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 7.48,
+    "end": 7.52
+  },
+  {
+    "text": "fecha",
+    "type": "word",
+    "start": 7.6,
+    "end": 7.92
+  },
+  {
+    "text": "no",
+    "type": "word",
+    "start": 8,
+    "end": 8.16
+  },
+  {
+    "text": "es",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.4
+  },
+  {
+    "text": "inventada:",
+    "type": "word",
+    "start": 8.48,
+    "end": 9.28
+  },
+  {
+    "text": "ese",
+    "type": "word",
+    "start": 9.4,
+    "end": 9.52
+  },
+  {
+    "text": "lunes",
+    "type": "word",
+    "start": 9.56,
+    "end": 9.92
+  },
+  {
+    "text": "habrá",
+    "type": "word",
+    "start": 10,
+    "end": 10.24
+  },
+  {
+    "text": "un",
+    "type": "word",
+    "start": 10.28,
+    "end": 10.32
+  },
+  {
+    "text": "eclipse",
+    "type": "word",
+    "start": 10.4,
+    "end": 10.88
+  },
+  {
+    "text": "total",
+    "type": "word",
+    "start": 10.96,
+    "end": 11.44
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 11.52,
+    "end": 11.6
+  },
+  {
+    "text": "sol.",
+    "type": "word",
+    "start": 11.68,
+    "end": 12.12
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 12.24,
+    "end": 12.4
+  },
+  {
+    "text": "más",
+    "type": "word",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "text": "largo",
+    "type": "word",
+    "start": 12.96,
+    "end": 13.28
+  },
+  {
+    "text": "del",
+    "type": "word",
+    "start": 13.36,
+    "end": 13.44
+  },
+  {
+    "text": "siglo:",
+    "type": "word",
+    "start": 13.6,
+    "end": 14.16
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 14.2,
+    "end": 14.24
+  },
+  {
+    "text": "Luna",
+    "type": "word",
+    "start": 14.32,
+    "end": 14.56
+  },
+  {
+    "text": "tapará",
+    "type": "word",
+    "start": 14.64,
+    "end": 14.88
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 14.92,
+    "end": 14.96
+  },
+  {
+    "text": "sol",
+    "type": "word",
+    "start": 15.04,
+    "end": 15.28
+  },
+  {
+    "text": "más",
+    "type": "word",
+    "start": 15.44,
+    "end": 15.6
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 15.68,
+    "end": 15.76
+  },
+  {
+    "text": "seis",
+    "type": "word",
+    "start": 15.92,
+    "end": 16.16
+  },
+  {
+    "text": "minutos.",
+    "type": "word",
+    "start": 16.32,
+    "end": 17
+  },
+  {
+    "text": "No",
+    "type": "word",
+    "start": 17.12,
+    "end": 17.2
+  },
+  {
+    "text": "habrá",
+    "type": "word",
+    "start": 17.24,
+    "end": 17.44
+  },
+  {
+    "text": "otro",
+    "type": "word",
+    "start": 17.52,
+    "end": 17.68
+  },
+  {
+    "text": "tan",
+    "type": "word",
+    "start": 17.84,
+    "end": 18
+  },
+  {
+    "text": "largo",
+    "type": "word",
+    "start": 18.08,
+    "end": 18.4
+  },
+  {
+    "text": "sobre",
+    "type": "word",
+    "start": 18.48,
+    "end": 18.64
+  },
+  {
+    "text": "tierra",
+    "type": "word",
+    "start": 18.72,
+    "end": 19.12
+  },
+  {
+    "text": "hasta",
+    "type": "word",
+    "start": 19.2,
+    "end": 19.52
+  },
+  {
+    "text": "dos",
+    "type": "word",
+    "start": 19.6,
+    "end": 19.76
+  },
+  {
+    "text": "mil",
+    "type": "word",
+    "start": 19.92,
+    "end": 20
+  },
+  {
+    "text": "ciento",
+    "type": "word",
+    "start": 20.24,
+    "end": 20.48
+  },
+  {
+    "text": "catorce.",
+    "type": "word",
+    "start": 20.56,
+    "end": 21.44
+  },
+  {
+    "text": "Así",
+    "type": "word",
+    "start": 21.52,
+    "end": 21.68
+  },
+  {
+    "text": "que,",
+    "type": "word",
+    "start": 21.76,
+    "end": 22.08
+  },
+  {
+    "text": "¿de",
+    "type": "word",
+    "start": 22.32,
+    "end": 22.48
+  },
+  {
+    "text": "día",
+    "type": "word",
+    "start": 22.64,
+    "end": 22.8
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 22.84,
+    "end": 22.88
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 22.92,
+    "end": 22.96
+  },
+  {
+    "text": "repente",
+    "type": "word",
+    "start": 23.04,
+    "end": 23.44
+  },
+  {
+    "text": "noche",
+    "type": "word",
+    "start": 23.6,
+    "end": 24
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 24.08,
+    "end": 24.16
+  },
+  {
+    "text": "todo",
+    "type": "word",
+    "start": 24.32,
+    "end": 24.48
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 24.52,
+    "end": 24.56
+  },
+  {
+    "text": "planeta?",
+    "type": "word",
+    "start": 24.64,
+    "end": 25.2
+  },
+  {
+    "text": "A",
+    "type": "word",
+    "start": 25.36,
+    "end": 25.44
+  },
+  {
+    "text": "medias.",
+    "type": "word",
+    "start": 25.52,
+    "end": 26.12
+  },
+  {
+    "text": "La",
+    "type": "word",
+    "start": 26.24,
+    "end": 26.32
+  },
+  {
+    "text": "sombra",
+    "type": "word",
+    "start": 26.4,
+    "end": 26.64
+  },
+  {
+    "text": "mide",
+    "type": "word",
+    "start": 26.68,
+    "end": 26.88
+  },
+  {
+    "text": "unos",
+    "type": "word",
+    "start": 27,
+    "end": 27.12
+  },
+  {
+    "text": "doscientos",
+    "type": "word",
+    "start": 27.2,
+    "end": 27.84
+  },
+  {
+    "text": "sesenta",
+    "type": "word",
+    "start": 27.92,
+    "end": 28.24
+  },
+  {
+    "text": "kilómetros:",
+    "type": "word",
+    "start": 28.32,
+    "end": 29.2
+  },
+  {
+    "text": "solo",
+    "type": "word",
+    "start": 29.24,
+    "end": 29.44
+  },
+  {
+    "text": "ahí",
+    "type": "word",
+    "start": 29.52,
+    "end": 29.68
+  },
+  {
+    "text": "se",
+    "type": "word",
+    "start": 29.76,
+    "end": 29.84
+  },
+  {
+    "text": "hace",
+    "type": "word",
+    "start": 29.92,
+    "end": 30.08
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 30.12,
+    "end": 30.16
+  },
+  {
+    "text": "noche.",
+    "type": "word",
+    "start": 30.24,
+    "end": 30.64
+  },
+  {
+    "text": "En",
+    "type": "word",
+    "start": 30.8,
+    "end": 30.88
+  },
+  {
+    "text": "República",
+    "type": "word",
+    "start": 30.96,
+    "end": 31.36
+  },
+  {
+    "text": "Dominicana,",
+    "type": "word",
+    "start": 31.48,
+    "end": 32.24
+  },
+  {
+    "text": "ni",
+    "type": "word",
+    "start": 32.32,
+    "end": 32.4
+  },
+  {
+    "text": "se",
+    "type": "word",
+    "start": 32.48,
+    "end": 32.56
+  },
+  {
+    "text": "verá.",
+    "type": "word",
+    "start": 32.64,
+    "end": 32.96
+  },
+  {
+    "text": "Compártelo",
+    "type": "word",
+    "start": 33.2,
+    "end": 33.76
+  },
+  {
+    "text": "con",
+    "type": "word",
+    "start": 33.84,
+    "end": 33.92
+  },
+  {
+    "text": "quien",
+    "type": "word",
+    "start": 33.96,
+    "end": 34.08
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 34.12,
+    "end": 34.16
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 34.2,
+    "end": 34.24
+  },
+  {
+    "text": "mandó.",
+    "type": "word",
+    "start": 34.32,
+    "end": 34.88
+  }
+]

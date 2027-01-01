@@ -57,7 +57,7 @@ def pop(t, t0, d=0.22):
 
 def frame(t):
     f = bg(t).convert("RGBA")
-    f = Image.alpha_composite(f, grad)
+    if plan.get("grad", True): f = Image.alpha_composite(f, grad)
     for c in plan["caps"]:
         if c["t0"] <= t < c["t1"]:
             dim = tiles[c["dim"]]; br = tiles[c["br"]]
