@@ -2473,5 +2473,39 @@
   "publicado_con": "zernio",
   "zernio_post_id": "6b377a5c2cd01819edd0fc85",
   "formato": "reel"
+ },
+ {
+  "fecha": "2027-01-01",
+  "turno": "fb",
+  "tipo": "noticia_facebook",
+  "destino": "facebook_perfil",
+  "formato_contenido": "rumor",
+  "veredicto": "A MEDIAS",
+  "tema": "¿El mundo se quedará a oscuras seis minutos el 2 de agosto de 2027? Cadena viral. A medias: ese lunes habrá un eclipse total de sol, el más largo sobre tierra en el siglo (hasta 6 min 23 s cerca de Luxor, Egipto; no habrá otro tan largo hasta 2114, según Space.com), pero la sombra total mide unos 258 km de ancho y solo oscurece esa franja (sur de España, Marruecos, Argelia, Libia, Egipto, Arabia Saudita, Yemen, Somalia); en República Dominicana no se verá (Revista Mercado)",
+  "categoria": "ciencia",
+  "palabras_clave": [
+   "eclipse",
+   "2 de agosto de 2027",
+   "oscuridad",
+   "cadena",
+   "bulo",
+   "seis minutos"
+  ],
+  "fuentes": [
+   "https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html",
+   "https://www.space.com/where-will-total-solar-eclipse-2027-be-visible-maps",
+   "https://www.nacion.com/tendencias/el-dia-se-oscurecera-durante-6-minutos-como-y/XNV7XY6F5FHKZHBBR24X22WEBE/story/",
+   "https://revistamercado.do/technology/ciencia-y-espacio/eclipse-solar-mas-largo-del-siglo-se-vera-en-republica-dominicana-o-quedara-fuera-del-evento/",
+   "https://grupoanimal.mx/verificacion-viral/eclipse-lunar-oscuridad-2025"
+  ],
+  "voz": "david_c_catalogo",
+  "estilo": "3d",
+  "gancho": "Te llega una cadena: el mundo se apagará.",
+  "variante_gancho": "Seis minutos de noche en pleno día. ¿Te llegó esta cadena?",
+  "respuesta_pct": 73,
+  "elevenlabs_flow_id": "KDrUo2BRv8yiHpGFMOxa",
+  "creditos_usados": 1532,
+  "publicado_con": "manual_facebook",
+  "formato": "reel"
  }
 ]
