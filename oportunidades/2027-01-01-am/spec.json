@@ -1,0 +1,271 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Tu meta de 2027 es una maestría afuera? Mira esta beca.",
+     "¿Tu meta de dos mil veintisiete es una maestría afuera? Mira esta beca."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "BECA",
+     "size": 190,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "£15,000",
+     "size": 170,
+     "weight": "bold",
+     "color": "d",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Maestría en Inglaterra",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es la beca Exeter Excellence, de la Universidad de Exeter, en el Reino Unido.",
+     "Es la beca Éxeter Éxelens, de la Universidad de Éxeter, en el Reino Unido."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Exeter Excellence",
+     "size": 104,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Universidad de Exeter",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 1.9
+    },
+    {
+     "type": "text",
+     "text": "Reino Unido",
+     "size": 68,
+     "weight": "med",
+     "color": "grey",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son 150 becas de 15,000 libras cada una.",
+     "Son ciento cincuenta becas, de quince mil libras cada una."
+    ],
+    [
+     "Se descuentan de la matrícula del primer año.",
+     "Se descuentan de la matrícula del primer año."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "150",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "text": "becas de £15,000",
+     "size": 92,
+     "weight": "bold",
+     "color": "d",
+     "at": 1.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Descuento en la matrícula del primer año",
+     "size": 66,
+     "weight": "bold",
+     "color": "white",
+     "at": "s1+0.2"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es para estudiantes internacionales con buenas notas.",
+     "Es para estudiantes internacionales, con buenas notas."
+    ],
+    [
+     "Ojo: primero necesitas una oferta de admisión, aunque sea condicional.",
+     "Ojo: primero necesitas una oferta de admisión, aunque sea condicional."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué necesitas?",
+     "size": 84,
+     "weight": "bold",
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ser estudiante internacional",
+      "Buen expediente académico",
+      "Carta de hasta 300 palabras"
+     ],
+     "size": 60,
+     "step": 0.9,
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Primero: oferta de admisión",
+     "size": 68,
+     "weight": "bold",
+     "color": "b",
+     "at": "s1+0.5"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "La fecha límite es el 28 de enero de 2027.",
+     "La fecha límite es el veintiocho de enero, de dos mil veintisiete."
+    ],
+    [
+     "Solicita tu maestría cuanto antes.",
+     "Solicita tu maestría cuanto antes."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "FECHA LÍMITE",
+     "size": 92,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "28 ENE",
+     "size": 230,
+     "color": "b",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 110,
+     "weight": "bold",
+     "color": "b",
+     "at": 2.2
+    },
+    {
+     "type": "text",
+     "text": "Solicita tu maestría ya",
+     "size": 68,
+     "weight": "bold",
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "weight": "bold",
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "weight": "bold",
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "weight": "bold",
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
