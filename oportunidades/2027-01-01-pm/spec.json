@@ -1,0 +1,278 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Eres estudiante y sabes programar? Apple quiere ver tu app.",
+     "¿Eres estudiante y sabes programar? Ápol quiere ver tu ap."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CONCURSO",
+     "size": 150,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "DE APPS",
+     "size": 150,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Para estudiantes",
+     "size": 84,
+     "color": "a",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Es el Swift Student Challenge 2027, el concurso de Apple para estudiantes de todo el mundo.",
+     "Es el Suift Stiúdent Chálench dos mil veintisiete, el concurso de Ápol para estudiantes de todo el mundo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Swift Student Challenge",
+     "size": 100,
+     "color": "a",
+     "at": 0.2
+    },
+    {
+     "type": "big",
+     "text": "2027",
+     "size": 200,
+     "color": "yellow",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "text": "Concurso mundial de Apple",
+     "size": 68,
+     "color": "white",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Los ganadores reciben un año del programa de desarrolladores de Apple y un regalo especial.",
+     "Los ganadores reciben un año del programa de desarrolladores de Ápol, y un regalo especial."
+    ],
+    [
+     "Y los más destacados son invitados a Cupertino, California.",
+     "Y los más destacados, son invitados a Cupertino, California."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Los ganadores reciben",
+     "size": 72,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "1 AÑO",
+     "size": 220,
+     "color": "d",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "del Apple Developer Program + regalo especial",
+     "size": 66,
+     "color": "white",
+     "at": 1.8
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Destacados: invitación a Cupertino",
+     "size": 76,
+     "color": "yellow",
+     "at": "s1"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Necesitas 13 años o más, estar estudiando y no trabajar a tiempo completo como desarrollador.",
+     "Necesitas trece años o más, estar estudiando, y no trabajar a tiempo completo como desarrollador."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Para quién?",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "13+ años",
+     "size": 190,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudiante activo",
+      "Sin empleo a tiempo completo como desarrollador"
+     ],
+     "size": 62,
+     "step": 1.5,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Haz tú solo una app en inglés, que se pruebe en tres minutos y funcione sin internet.",
+     "Haz tú solo una ap en inglés, que se pruebe en tres minutos, y funcione sin internet."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Tu app debe ser",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hecha por ti, sin equipo",
+      "Con contenido en inglés",
+      "De 3 minutos o menos",
+      "Sin conexión a internet"
+     ],
+     "size": 66,
+     "step": 1.1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se envía del 8 al 28 de febrero. ¡Empieza a prepararla ya!",
+     "Se envía del ocho al veintiocho de febrero. ¡Empieza a prepararla ya!"
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "FECHA LÍMITE",
+     "size": 100,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "28 FEB",
+     "size": 240,
+     "color": "b",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "text": "2027",
+     "size": 130,
+     "color": "b",
+     "at": 1.7
+    },
+    {
+     "type": "text",
+     "text": "Envíos desde el 8 de febrero",
+     "size": 66,
+     "color": "yellow",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "weight": "med",
+     "color": "grey",
+     "at": "s1+1.0"
+    }
+   ]
+  }
+ ]
+}
