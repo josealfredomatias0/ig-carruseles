@@ -1,0 +1,282 @@
+{
+ "karaoke": false,
+ "cap_y": 1130,
+ "degradado": false,
+ "subtitulos": [
+  {
+   "texto": "¿Está muerto el líder",
+   "claves": [
+    "muerto"
+   ]
+  },
+  {
+   "texto": "de Irán,",
+   "claves": [
+    "Irán,"
+   ]
+  },
+  {
+   "texto": "como dice Trump?",
+   "claves": [
+    "Trump?"
+   ]
+  },
+  {
+   "texto": "Lo escribió el dos",
+   "claves": []
+  },
+  {
+   "texto": "de enero:",
+   "claves": [
+    "enero:"
+   ]
+  },
+  {
+   "texto": "murió con muchos de",
+   "claves": []
+  },
+  {
+   "texto": "sus generales.",
+   "claves": [
+    "generales."
+   ]
+  },
+  {
+   "texto": "Y suena creíble:",
+   "claves": [
+    "creíble:"
+   ]
+  },
+  {
+   "texto": "Israel confirmó que lo",
+   "claves": [
+    "Israel"
+   ]
+  },
+  {
+   "texto": "atacó en Mashhad.",
+   "claves": [
+    "atacó",
+    "Mashhad."
+   ]
+  },
+  {
+   "texto": "Pero Trump no mostró",
+   "claves": []
+  },
+  {
+   "texto": "pruebas.",
+   "claves": [
+    "pruebas."
+   ]
+  },
+  {
+   "texto": "Y la noche antes",
+   "claves": []
+  },
+  {
+   "texto": "solo hablaba de probabilidades:",
+   "claves": [
+    "probabilidades:"
+   ]
+  },
+  {
+   "texto": "cincuenta y cincuenta,",
+   "claves": [
+    "cincuenta"
+   ]
+  },
+  {
+   "texto": "quizá setenta y treinta.",
+   "claves": [
+    "setenta"
+   ]
+  },
+  {
+   "texto": "Irán dice lo contrario:",
+   "claves": [
+    "contrario:"
+   ]
+  },
+  {
+   "texto": "su canciller asegura que",
+   "claves": [
+    "canciller"
+   ]
+  },
+  {
+   "texto": "está bien,",
+   "claves": [
+    "bien,"
+   ]
+  },
+  {
+   "texto": "y que pronto lo",
+   "claves": []
+  },
+  {
+   "texto": "verán.",
+   "claves": [
+    "verán."
+   ]
+  },
+  {
+   "texto": "Así que,",
+   "claves": []
+  },
+  {
+   "texto": "¿está muerto o no?",
+   "claves": [
+    "muerto",
+    "no?"
+   ]
+  },
+  {
+   "texto": "Aún no confirmado.",
+   "claves": [
+    "Aún",
+    "confirmado."
+   ]
+  },
+  {
+   "texto": "Nadie ha mostrado una",
+   "claves": []
+  },
+  {
+   "texto": "prueba: ni de que",
+   "claves": [
+    "prueba:"
+   ]
+  },
+  {
+   "texto": "murió, ni de que",
+   "claves": [
+    "murió,"
+   ]
+  },
+  {
+   "texto": "está vivo.",
+   "claves": [
+    "vivo."
+   ]
+  },
+  {
+   "texto": "Hasta entonces,",
+   "claves": []
+  },
+  {
+   "texto": "no compartas la noticia",
+   "claves": [
+    "compartas"
+   ]
+  },
+  {
+   "texto": "como un hecho.",
+   "claves": [
+    "hecho."
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "¿ESTÁ MUERTO EL LÍDER DE IRÁN?",
+   "tipo": "titulo",
+   "palabra": null,
+   "hasta": 8.03,
+   "y": 105
+  },
+  {
+   "texto": "2 ENE. 2027",
+   "tipo": "pill",
+   "palabra": "enero",
+   "y": 380
+  },
+  {
+   "texto": "MASHHAD",
+   "tipo": "pill",
+   "palabra": "Mashhad",
+   "y": 380
+  },
+  {
+   "texto": "SIN PRUEBAS",
+   "tipo": "red",
+   "palabra": "pruebas",
+   "hasta": 16.99,
+   "y": 380
+  },
+  {
+   "texto": "50-50",
+   "tipo": "toy",
+   "palabra": "cincuenta",
+   "hasta": 18.46,
+   "y": 345
+  },
+  {
+   "texto": "70-30",
+   "tipo": "toy",
+   "palabra": "setenta",
+   "y": 345
+  },
+  {
+   "texto": "IRÁN: ESTÁ VIVO",
+   "tipo": "pill",
+   "palabra": "bien",
+   "y": 380
+  },
+  {
+   "texto": "AÚN NO CONFIRMADO",
+   "tipo": "red",
+   "palabra": "confirmado",
+   "y": 380
+  }
+ ],
+ "escenas": [
+  {
+   "img": "a"
+  },
+  {
+   "img": "b",
+   "palabra": "Lo",
+   "despues": 3.51
+  },
+  {
+   "img": "c",
+   "palabra": "Y",
+   "despues": 8.02
+  },
+  {
+   "img": "d",
+   "palabra": "Pero",
+   "despues": 12.21
+  },
+  {
+   "img": "e",
+   "palabra": "Irán",
+   "despues": 20.39
+  },
+  {
+   "img": "f",
+   "palabra": "Así",
+   "despues": 25.82
+  },
+  {
+   "img": "g",
+   "palabra": "Aún",
+   "despues": 28.83
+  },
+  {
+   "img": "h",
+   "palabra": "Hasta",
+   "despues": 34.72
+  }
+ ],
+ "portada": {
+  "etiqueta": "TRUMP DICE QUE ESTÁ MUERTO",
+  "lineas": [
+   "¿MURIÓ EL",
+   "LÍDER DE",
+   "IRÁN?"
+  ],
+  "resaltada": 2
+ }
+}

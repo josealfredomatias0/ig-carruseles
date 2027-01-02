@@ -1,0 +1,590 @@
+[
+ {
+  "text": "¿Está",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.297
+ },
+ {
+  "text": "muerto",
+  "type": "word",
+  "start": 0.323,
+  "end": 0.62
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 0.646,
+  "end": 0.829
+ },
+ {
+  "text": "líder",
+  "type": "word",
+  "start": 0.844,
+  "end": 1.141
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 1.167,
+  "end": 1.35
+ },
+ {
+  "text": "Irán,",
+  "type": "word",
+  "start": 1.366,
+  "end": 1.72
+ },
+ {
+  "text": "como",
+  "type": "word",
+  "start": 1.751,
+  "end": 2.048
+ },
+ {
+  "text": "dice",
+  "type": "word",
+  "start": 2.074,
+  "end": 2.371
+ },
+ {
+  "text": "Trump?",
+  "type": "word",
+  "start": 2.397,
+  "end": 2.579
+ },
+ {
+  "text": "Lo",
+  "type": "word",
+  "start": 3.523,
+  "end": 3.661
+ },
+ {
+  "text": "escribió",
+  "type": "word",
+  "start": 3.673,
+  "end": 3.984
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 4.011,
+  "end": 4.149
+ },
+ {
+  "text": "dos",
+  "type": "word",
+  "start": 4.161,
+  "end": 4.299
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 4.311,
+  "end": 4.45
+ },
+ {
+  "text": "enero:",
+  "type": "word",
+  "start": 4.462,
+  "end": 4.772
+ },
+ {
+  "text": "murió",
+  "type": "word",
+  "start": 5.48,
+  "end": 5.759
+ },
+ {
+  "text": "con",
+  "type": "word",
+  "start": 5.783,
+  "end": 5.955
+ },
+ {
+  "text": "muchos",
+  "type": "word",
+  "start": 5.97,
+  "end": 6.249
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 6.273,
+  "end": 6.445
+ },
+ {
+  "text": "sus",
+  "type": "word",
+  "start": 6.46,
+  "end": 6.632
+ },
+ {
+  "text": "generales.",
+  "type": "word",
+  "start": 6.647,
+  "end": 7.141
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 8.029,
+  "end": 8.186
+ },
+ {
+  "text": "suena",
+  "type": "word",
+  "start": 8.2,
+  "end": 8.456
+ },
+ {
+  "text": "creíble:",
+  "type": "word",
+  "start": 8.479,
+  "end": 8.735
+ },
+ {
+  "text": "Israel",
+  "type": "word",
+  "start": 9.155,
+  "end": 9.446
+ },
+ {
+  "text": "confirmó",
+  "type": "word",
+  "start": 9.471,
+  "end": 9.875
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 9.91,
+  "end": 10.089
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 10.104,
+  "end": 10.284
+ },
+ {
+  "text": "atacó",
+  "type": "word",
+  "start": 10.299,
+  "end": 10.703
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 10.738,
+  "end": 10.917
+ },
+ {
+  "text": "Mashhad.",
+  "type": "word",
+  "start": 10.933,
+  "end": 11.224
+ },
+ {
+  "text": "Pero",
+  "type": "word",
+  "start": 12.224,
+  "end": 12.537
+ },
+ {
+  "text": "Trump",
+  "type": "word",
+  "start": 12.564,
+  "end": 12.756
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 12.773,
+  "end": 12.965
+ },
+ {
+  "text": "mostró",
+  "type": "word",
+  "start": 12.981,
+  "end": 13.294
+ },
+ {
+  "text": "pruebas.",
+  "type": "word",
+  "start": 13.321,
+  "end": 13.633
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 14.174,
+  "end": 14.355
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 14.371,
+  "end": 14.553
+ },
+ {
+  "text": "noche",
+  "type": "word",
+  "start": 14.569,
+  "end": 14.864
+ },
+ {
+  "text": "antes",
+  "type": "word",
+  "start": 14.89,
+  "end": 15.186
+ },
+ {
+  "text": "solo",
+  "type": "word",
+  "start": 15.211,
+  "end": 15.507
+ },
+ {
+  "text": "hablaba",
+  "type": "word",
+  "start": 15.532,
+  "end": 15.942
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 15.977,
+  "end": 16.159
+ },
+ {
+  "text": "probabilidades:",
+  "type": "word",
+  "start": 16.175,
+  "end": 16.925
+ },
+ {
+  "text": "cincuenta",
+  "type": "word",
+  "start": 16.99,
+  "end": 17.399
+ },
+ {
+  "text": "y",
+  "type": "word",
+  "start": 17.435,
+  "end": 17.617
+ },
+ {
+  "text": "cincuenta,",
+  "type": "word",
+  "start": 17.632,
+  "end": 18.098
+ },
+ {
+  "text": "quizá",
+  "type": "word",
+  "start": 18.139,
+  "end": 18.434
+ },
+ {
+  "text": "setenta",
+  "type": "word",
+  "start": 18.46,
+  "end": 18.869
+ },
+ {
+  "text": "y",
+  "type": "word",
+  "start": 18.905,
+  "end": 19.087
+ },
+ {
+  "text": "treinta.",
+  "type": "word",
+  "start": 19.102,
+  "end": 19.398
+ },
+ {
+  "text": "Irán",
+  "type": "word",
+  "start": 20.399,
+  "end": 20.622
+ },
+ {
+  "text": "dice",
+  "type": "word",
+  "start": 20.641,
+  "end": 20.864
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 20.883,
+  "end": 21.02
+ },
+ {
+  "text": "contrario:",
+  "type": "word",
+  "start": 21.032,
+  "end": 21.34
+ },
+ {
+  "text": "su",
+  "type": "word",
+  "start": 22.023,
+  "end": 22.177
+ },
+ {
+  "text": "canciller",
+  "type": "word",
+  "start": 22.191,
+  "end": 22.538
+ },
+ {
+  "text": "asegura",
+  "type": "word",
+  "start": 22.568,
+  "end": 23.011
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 23.05,
+  "end": 23.204
+ },
+ {
+  "text": "está",
+  "type": "word",
+  "start": 23.217,
+  "end": 23.468
+ },
+ {
+  "text": "bien,",
+  "type": "word",
+  "start": 23.49,
+  "end": 23.692
+ },
+ {
+  "text": "y",
+  "type": "word",
+  "start": 23.71,
+  "end": 23.864
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 23.877,
+  "end": 24.031
+ },
+ {
+  "text": "pronto",
+  "type": "word",
+  "start": 24.045,
+  "end": 24.295
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 24.317,
+  "end": 24.471
+ },
+ {
+  "text": "verán.",
+  "type": "word",
+  "start": 24.485,
+  "end": 24.735
+ },
+ {
+  "text": "Así",
+  "type": "word",
+  "start": 25.832,
+  "end": 26.098
+ },
+ {
+  "text": "que,",
+  "type": "word",
+  "start": 26.121,
+  "end": 26.336
+ },
+ {
+  "text": "¿está",
+  "type": "word",
+  "start": 26.719,
+  "end": 27.015
+ },
+ {
+  "text": "muerto",
+  "type": "word",
+  "start": 27.041,
+  "end": 27.337
+ },
+ {
+  "text": "o",
+  "type": "word",
+  "start": 27.362,
+  "end": 27.544
+ },
+ {
+  "text": "no?",
+  "type": "word",
+  "start": 27.56,
+  "end": 27.742
+ },
+ {
+  "text": "Aún",
+  "type": "word",
+  "start": 28.838,
+  "end": 29.046
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 29.064,
+  "end": 29.273
+ },
+ {
+  "text": "confirmado.",
+  "type": "word",
+  "start": 29.291,
+  "end": 29.891
+ },
+ {
+  "text": "Nadie",
+  "type": "word",
+  "start": 30.576,
+  "end": 30.829
+ },
+ {
+  "text": "ha",
+  "type": "word",
+  "start": 30.851,
+  "end": 31.007
+ },
+ {
+  "text": "mostrado",
+  "type": "word",
+  "start": 31.021,
+  "end": 31.371
+ },
+ {
+  "text": "una",
+  "type": "word",
+  "start": 31.402,
+  "end": 31.655
+ },
+ {
+  "text": "prueba:",
+  "type": "word",
+  "start": 31.677,
+  "end": 31.931
+ },
+ {
+  "text": "ni",
+  "type": "word",
+  "start": 31.953,
+  "end": 32.109
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 32.122,
+  "end": 32.278
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 32.292,
+  "end": 32.448
+ },
+ {
+  "text": "murió,",
+  "type": "word",
+  "start": 32.461,
+  "end": 32.763
+ },
+ {
+  "text": "ni",
+  "type": "word",
+  "start": 32.79,
+  "end": 32.946
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 32.959,
+  "end": 33.115
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 33.129,
+  "end": 33.284
+ },
+ {
+  "text": "está",
+  "type": "word",
+  "start": 33.298,
+  "end": 33.551
+ },
+ {
+  "text": "vivo.",
+  "type": "word",
+  "start": 33.573,
+  "end": 33.827
+ },
+ {
+  "text": "Hasta",
+  "type": "word",
+  "start": 34.733,
+  "end": 34.98
+ },
+ {
+  "text": "entonces,",
+  "type": "word",
+  "start": 35.001,
+  "end": 35.391
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 35.424,
+  "end": 35.576
+ },
+ {
+  "text": "compartas",
+  "type": "word",
+  "start": 35.59,
+  "end": 35.931
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 35.961,
+  "end": 36.113
+ },
+ {
+  "text": "noticia",
+  "type": "word",
+  "start": 36.126,
+  "end": 36.468
+ },
+ {
+  "text": "como",
+  "type": "word",
+  "start": 36.498,
+  "end": 36.745
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 36.766,
+  "end": 36.918
+ },
+ {
+  "text": "hecho.",
+  "type": "word",
+  "start": 36.932,
+  "end": 37.179
+ }
+]

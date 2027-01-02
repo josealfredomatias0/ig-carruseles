@@ -1,0 +1,51 @@
+{
+ "pregunta": "¿Es verdad que el líder de Irán está muerto, como dice Trump?",
+ "palabras_por_segundo": 2.9,
+ "spoilers": [
+  "no confirmado",
+  "ninguna prueba",
+  "nadie ha mostrado"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿Está muerto el líder de Irán, como dice Trump?",
+   "pantalla": "Título rojo; silla vacía bajo un foco"
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Lo escribió el dos de enero: murió con muchos de sus generales.",
+   "pantalla": "Celular con el mensaje; 2 ENE. 2027"
+  },
+  {
+   "rol": "giro",
+   "voz": "Y suena creíble: Israel confirmó que lo atacó en Mashhad.",
+   "pantalla": "Mapa de Irán con punto en Mashhad"
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero Trump no mostró pruebas. Y la noche antes solo hablaba de probabilidades: cincuenta y cincuenta, quizá setenta y treinta.",
+   "pantalla": "Balanza que oscila; 50-50 y 70-30"
+  },
+  {
+   "rol": "giro",
+   "voz": "Irán dice lo contrario: su canciller asegura que está bien, y que pronto lo verán.",
+   "pantalla": "Teléfono que suena en la oscuridad"
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que, ¿está muerto o no?",
+   "pantalla": "Signo de interrogación"
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Aún no confirmado. Nadie ha mostrado una prueba: ni de que murió, ni de que está vivo.",
+   "pantalla": "AÚN NO CONFIRMADO en cápsula roja"
+  },
+  {
+   "rol": "cierre",
+   "voz": "Hasta entonces, no la compartas como un hecho.",
+   "pantalla": "Dedo que se detiene antes de reenviar"
+  }
+ ]
+}

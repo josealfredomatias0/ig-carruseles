@@ -320,7 +320,7 @@ B.silla = (o) => {
   const flash = new THREE.PointLight('#ff3a2a', 0, 40); flash.position.set(-8, 6, -10); s.add(flash);
   return { s, cam, update(t, p) {
     dolly(cam, t, p, new THREE.Vector3(0, 4.2, 15), new THREE.Vector3(0, 3.6, 10.5), new THREE.Vector3(0, 3, 0));
-    const late = p > 0.45; const f = late ? Math.max(0, Math.sin(t * 9) - 0.55) * 60 : 0; flash.intensity = f;
+    const late = !o.espera && p > 0.45; const f = late ? Math.max(0, Math.sin(t * 9) - 0.55) * 60 : 0; flash.intensity = f;
   } };
 };
 B.ciudad_humo = (o) => {
@@ -427,6 +427,31 @@ B.isla = (o) => {
   const upd = smokeColumn(s, 0.5, -3); const fire = new THREE.PointLight('#ff7a2a', 50, 18); fire.position.set(0.5, 1.5, -2.5); s.add(fire);
   s.add(stars(50, 40, 9, -25));
   return { s, cam, update(t, p) { dolly(cam, t, p, new THREE.Vector3(-2, 5.5, 16), new THREE.Vector3(0.5, 5, 13), new THREE.Vector3(0.5, 4.5, -3)); upd(t); fire.intensity = 40 + Math.sin(t * 11) * 12; } };
+};
+
+B.balanza = (o) => {
+  const { s, cam } = darkScene('#07080f', '#1d1a2e', { hemi: 0.4, sunI: 0.5 });
+  const floor = mesh(new THREE.CylinderGeometry(16, 16, 0.3, 64), mat('#17151f', { roughness: 0.4 })); floor.position.y = -0.15; s.add(floor);
+  const gold = mat('#c9a13a', { metalness: 0.75, roughness: 0.3 });
+  const base = cyl(1.4, 1.8, 0.4, gold); base.position.y = 0.2; s.add(base);
+  const pole = cyl(0.14, 0.18, 5.2, gold); pole.position.y = 2.9; s.add(pole);
+  const top = sph(0.3, gold); top.position.y = 5.6; s.add(top);
+  const beam = new THREE.Group(); beam.position.y = 5.4; s.add(beam);
+  const bar = rbox(4.4, 0.2, 0.2, 0.08, gold); beam.add(bar);
+  const pans = [];
+  for (const x of [-2, 2]) {
+    const hang = new THREE.Group(); hang.position.x = x; beam.add(hang);
+    for (const a of [0, 2.1, 4.2]) { const c = cyl(0.025, 0.025, 2.2, gold); c.position.set(Math.cos(a) * 0.55, -1.1, Math.sin(a) * 0.55); c.rotation.z = Math.cos(a) * 0.24; c.rotation.x = -Math.sin(a) * 0.24; hang.add(c); }
+    const pan = cyl(0.95, 0.7, 0.18, gold); pan.position.y = -2.25; hang.add(pan);
+    const w = sph(0.42, glow(x < 0 ? '#ff2d3a' : '#e8e4f0', 0.9)); w.position.y = -1.85; hang.add(w);
+    pans.push(hang);
+  }
+  const spot = new THREE.SpotLight('#fff1d0', 170, 30, 0.4, 0.5, 1.2); spot.position.set(0, 15, 5); spot.target = pole; s.add(spot);
+  return { s, cam, update(t, p) {
+    dolly(cam, t, p, new THREE.Vector3(0, 4.2, 19), new THREE.Vector3(0.4, 4, 16.5), new THREE.Vector3(0, 3.6, 0));
+    const a = p < 0.55 ? Math.sin(t * 3.2) * 0.22 : -0.18 + Math.sin(t * 3.2) * 0.04 * (1 - p);
+    beam.rotation.z = a; pans.forEach(h => { h.rotation.z = -a; });
+  } };
 };
 
 let ESC = [];
