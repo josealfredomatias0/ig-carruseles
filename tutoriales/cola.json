@@ -224,7 +224,9 @@
    "ia_sugerida": "cualquier asistente gratis + WhatsApp Business",
    "fecha": "2027-01-02",
    "ia_usada": "Gemini (gratis) + WhatsApp Business",
-   "guia": "guias/mensajes-automaticos-whatsapp.md"
+   "guia": "guias/mensajes-automaticos-whatsapp.md",
+   "zernio_post_id": "6b38ccc23b37c014e00511bb",
+   "automation_id": "6b38cccf433254f8f8bb422f"
   },
   {
    "id": "tarjeta-pago-minimo",

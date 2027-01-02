@@ -2507,5 +2507,46 @@
   "creditos_usados": 1532,
   "publicado_con": "manual_facebook",
   "formato": "reel"
+ },
+ {
+  "fecha": "2027-01-02",
+  "turno": "am",
+  "tipo": "tutorial",
+  "linea": "crear_whatsapp",
+  "formato_contenido": "tutorial_4_pasos",
+  "tema": "Tu WhatsApp contesta mientras duermes: pegar en Gemini precios, horario y pago; pedir que cada mensaje termine con una pregunta (el cliente deja el pedido escrito); en WhatsApp Business, Herramientas > Mensaje de bienvenida y Herramientas > Mensaje de ausencia con Fuera del horario comercial; tip: la bienvenida solo llega la primera vez o tras 14 días sin hablar. Ejemplo inventado: Yari, uñas a domicilio, contestaba lo mismo 30 veces al día (30 x 2 min = 60 min): casi una hora libre al día.",
+  "categoria": "whatsapp_negocio",
+  "palabras_clave": [
+   "WhatsApp Business",
+   "mensaje de bienvenida",
+   "mensaje de ausencia",
+   "Gemini",
+   "respuestas automáticas"
+  ],
+  "ia_usada": "Gemini (gratis) + WhatsApp Business",
+  "fuentes": [
+   "https://whatsappbusiness.com/es-la/resources/resource-library/automation-101-whatsapp-business-app/",
+   "https://learn.rasayel.io/en/books/whatsapp/whatsapp-business-app/greeting-and-away-messages",
+   "https://www.eesel.ai/es/blog/respuesta-automatica-whatsapp",
+   "https://sendpulse.com/latam/blog/mensaje-de-ausencia-en-whatsapp-business-como-usarlo-y-ejemplos",
+   "https://gemini.google/plans/",
+   "https://support.google.com/gemini/answer/16275805"
+  ],
+  "voz": "alex_respaldo",
+  "estilo": "app_azul",
+  "portada": "tema",
+  "personajes": [
+   "Yari (inventada)"
+  ],
+  "gancho": "Mientras duermes, tus clientes le compran a otro.",
+  "variante_gancho": "Ese 'info' de las once de la noche era una venta.",
+  "respuesta_pct": 77,
+  "palabra_clave": "GUÍA",
+  "guia": "guias/mensajes-automaticos-whatsapp.md",
+  "automation_id": "6b38cccf433254f8f8bb422f",
+  "elevenlabs_flow_id": "giUKvm1V2WNieVPYKDkG (sin usar: sin créditos)",
+  "publicado_con": "zernio",
+  "zernio_post_id": "6b38ccc23b37c014e00511bb",
+  "formato": "reel"
  }
 ]
