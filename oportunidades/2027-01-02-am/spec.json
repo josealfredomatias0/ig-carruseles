@@ -1,0 +1,278 @@
+{
+ "voice": "em_alex",
+ "speed": 1.1,
+ "theme": {
+  "bg": "#0A1A2F",
+  "yellow": "#FFD23F",
+  "a": "#4FC3F7",
+  "b": "#FF6B6B",
+  "c": "#B39DDB",
+  "d": "#5EE6A8"
+ },
+ "scenes": [
+  {
+   "say": [
+    [
+     "¿Quieres aprender a analizar datos sin pagar inscripción? Mira esto.",
+     "¿Quieres aprender a analizar datos sin pagar inscripción? Mira esto."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "CURSO",
+     "size": 150,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "GRATIS",
+     "size": 150,
+     "color": "d",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Ciencia de datos",
+     "size": 84,
+     "color": "yellow",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Se llama Ciencia de Datos para Principiantes, y lo publica Microsoft.",
+     "Se llama Ciencia de Datos para Principiantes, y lo publica Máicrosoft."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Ciencia de Datos para Principiantes",
+     "size": 100,
+     "color": "a",
+     "at": 0.3
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Publicado por Microsoft",
+     "size": 68,
+     "color": "white",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Son 20 lecciones, pensadas para 10 semanas, y las haces en línea.",
+     "Son veinte lecciones, pensadas para diez semanas, y las haces en línea."
+    ],
+    [
+     "Está traducido al español y no pagas inscripción.",
+     "Está traducido al español, y no pagas inscripción."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "big",
+     "text": "20",
+     "size": 240,
+     "color": "yellow",
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "lecciones en 10 semanas",
+     "size": 76,
+     "color": "white",
+     "at": 1.2
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "En español",
+     "size": 76,
+     "color": "a",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Inscripción: RD$0",
+     "size": 92,
+     "color": "d",
+     "at": "s1+1.3"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Aprendes a organizar y limpiar datos, usar bases de datos y Python, y crear gráficos que se entiendan.",
+     "Aprendes a organizar y limpiar datos, usar bases de datos y Páiton, y crear gráficos que se entiendan."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Lo que aprendes",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Limpiar datos",
+      "Bases de datos (SQL)",
+      "Python para datos",
+      "Crear gráficos",
+      "Estadística básica"
+     ],
+     "size": 62,
+     "step": 1.1,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "Necesitas una computadora, internet y una cuenta gratis de GitHub.",
+     "Necesitas una computadora, internet, y una cuenta gratis de Guit Jab."
+    ],
+    [
+     "Ayuda saber un poco de Python, pero hay ejemplos para empezar de cero.",
+     "Ayuda saber un poco de Páiton, pero hay ejemplos para empezar de cero."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "¿Qué necesitas?",
+     "size": 84,
+     "color": "yellow",
+     "at": 0
+    },
+    {
+     "type": "gap",
+     "h": 20
+    },
+    {
+     "type": "list",
+     "items": [
+      "Una computadora",
+      "Internet",
+      "Cuenta gratis de GitHub"
+     ],
+     "size": 66,
+     "step": 0.9,
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 30
+    },
+    {
+     "type": "text",
+     "text": "Hay ejemplos para empezar de cero",
+     "size": 64,
+     "color": "d",
+     "at": "s1+1.8"
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "No hay fecha límite: puedes empezar hoy mismo.",
+     "No hay fecha límite: puedes empezar hoy mismo."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "SIN FECHA LÍMITE",
+     "size": 100,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "ABIERTO",
+     "size": 210,
+     "color": "d",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Empieza cuando quieras",
+     "size": 68,
+     "color": "yellow",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": [
+    [
+     "El enlace oficial y todos los detalles están en la descripción.",
+     "El enlace oficial, y todos los detalles, están en la descripción."
+    ],
+    [
+     "Compártelo con quien lo necesite y sigue la página para más oportunidades.",
+     "Compártelo con quien lo necesite, y sigue la página para más oportunidades."
+    ]
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Enlace oficial y detalles",
+     "size": 76,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "en la descripción",
+     "size": 96,
+     "color": "a",
+     "at": 0.5
+    },
+    {
+     "type": "gap",
+     "h": 40
+    },
+    {
+     "type": "text",
+     "text": "Compártelo y sigue la página",
+     "size": 64,
+     "color": "d",
+     "at": "s1"
+    },
+    {
+     "type": "text",
+     "text": "Oportunidades para Dominicanos",
+     "size": 50,
+     "color": "grey",
+     "at": "s1+1.0",
+     "weight": "med"
+    }
+   ]
+  }
+ ]
+}
