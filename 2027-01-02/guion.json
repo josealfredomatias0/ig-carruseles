@@ -1,0 +1,79 @@
+{
+ "pregunta": "¿Qué ganó Yari al dejar que WhatsApp conteste solo?",
+ "respuesta": "Casi una hora libre al día: ya no contesta lo mismo treinta veces.",
+ "spoilers": [
+  "treinta",
+  "30 veces",
+  "una hora",
+  "hora libre",
+  "60 min"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "Mientras duermes, tus clientes le compran a otro.",
+   "pantalla": "11:00 P.M. ¿QUIÉN CONTESTA? Chat de clienta nueva: '¿Precio de las uñas acrílicas?', '¿Tienes cita mañana?', 'Ya conseguí en otro lado'; pastilla roja 'Sin respuesta · venta perdida'",
+   "seg": 3.2
+  },
+  {
+   "rol": "giro",
+   "voz": "Y lo mejor: Gemini te la escribe, y WhatsApp contesta mientras duermes. Gratis.",
+   "pantalla": "Tarjetas Gemini y WhatsApp Business (nombres en texto); pastilla verde GRATIS · RD$0",
+   "seg": 5.2
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Sin pagar un bot y sin saber de programación.",
+   "pantalla": "SIN BOT NI PROGRAMAR; panel de código de un bot de pago que se tacha",
+   "seg": 3.2
+  },
+  {
+   "rol": "giro",
+   "voz": "Solo cuatro pasos, y al final te digo qué ganó Yari.",
+   "pantalla": "Fichas 1 2 3 4; avatar Y: '¿qué ganó?'",
+   "seg": 3.7
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso uno: pega en Gemini el mensaje de la guía con tus precios, horario y forma de pago.",
+   "pantalla": "PASO 1: chat de Gemini escribiendo el mensaje; filas Precios, Horario, Pago",
+   "seg": 5.3
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso dos, el truco: que termine con una pregunta. Así te dejan el pedido escrito.",
+   "pantalla": "PASO 2 · EL TRUCO: 'Termina con una pregunta' → la IA pregunta diseño y día → la clienta responde 'Francesas, el jueves a las 10'; pastilla 'Pedido ya escrito'",
+   "seg": 5.5
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso tres: en WhatsApp Business, toca Herramientas, Mensaje de bienvenida, y pega el primero.",
+   "pantalla": "PASO 3: menú Herramientas; brilla Mensaje de bienvenida; tarjeta 'Enviar mensaje de bienvenida · activado'",
+   "seg": 5.5
+  },
+  {
+   "rol": "giro",
+   "voz": "Paso cuatro: Mensaje de ausencia, pega el segundo y elige Fuera del horario comercial.",
+   "pantalla": "PASO 4: Mensaje de ausencia; opciones Enviar siempre / Personalizar horario / Fuera del horario comercial (marcada)",
+   "seg": 5.6
+  },
+  {
+   "rol": "giro",
+   "voz": "Tip extra: la bienvenida solo llega la primera vez, o tras catorce días sin hablar.",
+   "pantalla": "TIP EXTRA: 'Primera vez que te escribe ✓' y contador 14 días sin hablar; 'No molesta a tus clientas fijas'",
+   "seg": 5.3
+  },
+  {
+   "rol": "respuesta",
+   "voz": "¿Y Yari? Contestaba lo mismo treinta veces al día. Ahora llegan sabiendo precio y pago. Casi una hora libre al día.",
+   "pantalla": "Yari, uñas a domicilio · EJEMPLO; contador 30 veces/día; preguntas repetidas; respuesta automática; 30 × 2 min = 60 min",
+   "seg": 7.7
+  },
+  {
+   "rol": "cierre",
+   "voz": "¿Quieres los mensajes? Comenta GUÍA y sígueme para recibirlos gratis.",
+   "pantalla": "Comentario GUÍA → Comentario enviado → DM 'Tu guía gratis' con 'Ver la guía'",
+   "seg": 4.8
+  }
+ ]
+}

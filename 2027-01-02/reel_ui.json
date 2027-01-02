@@ -1,0 +1,111 @@
+{
+ "theme": "azul",
+ "chip": "IA PARA TU WHATSAPP",
+ "out": "reel",
+ "cover_scene": 0,
+ "cover_ms": 300,
+ "scenes": [
+  {
+   "say": [
+    "Mientras duermes,",
+    "tus clientes *le compran a otro*."
+   ],
+   "flash": false,
+   "html": "<div class='title'>11:00 P.M.<br><span class='o'>¿QUIÉN CONTESTA?</span></div><div class='panel in' style='--d:0s'><div class='ph'><span class='dot'></span>Clienta nueva<span class='r'>11:02 p.m.</span></div><div class='chat'><div class='msg me' style='max-width:80%'>¿Precio de las uñas acrílicas?</div><div class='msg me pop' style='--d:.5s;max-width:80%'>¿Tienes cita mañana?</div><div class='msg me pop' style='--d:{t1};max-width:80%'>Ya conseguí en otro lado</div></div></div><div class='row' style='justify-content:center'><div class='pill shake' style='--d:calc({t1} + .6s);background:rgba(255,77,77,.12);color:#FF6B6B;border-color:#FF4D4D;font-size:42px'>Sin respuesta · venta perdida</div></div>"
+  },
+  {
+   "say": [
+    "Y lo mejor: *Gemini* te la escribe,",
+    "y *WhatsApp* contesta *mientras duermes*.",
+    "*Gratis*."
+   ],
+   "html": "<div class='row' style='justify-content:center;gap:30px'><div class='white left' style='--d:{t0};font:800 54px Inter Display;padding:40px 44px'>Gemini</div><div class='white right' style='--d:{t1};font:800 50px Inter Display;padding:40px 36px'>WhatsApp<br>Business</div></div><div class='sub fade' style='--d:{t1}'>Contesta solo, aunque estés dormido</div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:{t2};font-size:56px;background:rgba(61,220,132,.15);color:#3DDC84;border-color:#3DDC84'>GRATIS · RD$0</div></div>"
+  },
+  {
+   "say": [
+    "Sin pagar un *bot*",
+    "y sin saber de *programación*."
+   ],
+   "html": "<div class='title' style='font-size:96px'>SIN <span class='o'>BOT</span><br>NI <span class='o'>PROGRAMAR</span></div><div class='panel in strike' style='--d:{t0};--s:{t1}'><div class='ph'><span class='dot'></span>Bot para WhatsApp<span class='r'>Pago mensual</span></div><div class='led'><span class='k'>if mensaje == precio:</span><span class='v'></span></div><div class='led'><span class='k'>responder(lista)</span><span class='v'></span></div><div class='led'><span class='k'>Plan mensual</span><span class='v'>US$</span></div></div>"
+  },
+  {
+   "say": [
+    "Solo *cuatro pasos*,",
+    "y al final te digo qué ganó *Yari*."
+   ],
+   "html": "<div class='title' style='font-size:96px'>SOLO <span class='o'>4 PASOS</span></div><div class='tiles'><div class='tile c1 pop' style='--d:calc({t0} + 0.00s)'>1</div><div class='tile c2 pop' style='--d:calc({t0} + 0.12s)'>2</div><div class='tile c3 pop' style='--d:calc({t0} + 0.24s)'>3</div><div class='tile c4 pop' style='--d:calc({t0} + 0.36s)'>4</div></div><div class='row in' style='--d:{t1};justify-content:center'><div class='avatar'>Y</div><div style='font:800 46px Inter'>Yari: ¿qué ganó?</div></div>"
+  },
+  {
+   "say": [
+    "Paso uno: pega en *Gemini* el mensaje de la guía",
+    "con tus *precios*, *horario* y forma de *pago*."
+   ],
+   "step": "PASO 1",
+   "html": "<div class='tile solo c1 pop' style='--d:0s'>1</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Gemini<span class='r'>Chat</span></div><div class='chat'><div class='msg me fade' style='--d:calc({t0} + .4s);max-width:100%'><span class='type' data-d='{n0}' data-cps='40'>Escribe dos mensajes automáticos para mi negocio de WhatsApp. Mis datos son estos...</span></div></div></div><div class='led left' style='--d:{t1}'><span class='k'><b>1</b>Precios</span><span class='v'>Acrílicas RD$1,200</span></div><div class='led left' style='--d:calc({t1} + .6s)'><span class='k'><b>2</b>Horario</span><span class='v'>9 a.m. a 7 p.m.</span></div><div class='led left' style='--d:calc({t1} + 1.2s)'><span class='k'><b>3</b>Pago</span><span class='v'>Transferencia</span></div>"
+  },
+  {
+   "say": [
+    "Paso dos, *el truco*:",
+    "que termine *con una pregunta*.",
+    "Así te dejan *el pedido escrito*."
+   ],
+   "step": "PASO 2",
+   "html": "<div class='tile solo c2 pop' style='--d:0s'>2</div><div class='panel in' style='--d:0.1s'><div class='ph'><span class='dot'></span>EL TRUCO<span class='r'></span></div><div class='chat'><div class='msg me pop' style='--d:{t1};max-width:90%'>Termina con una pregunta</div><div class='msg ia pop' style='--d:calc({t1} + .8s);max-width:95%'>…¿Qué diseño quieres y qué día te queda mejor?</div><div class='msg me pop' style='--d:{t2};max-width:90%'>Francesas, el jueves a las 10</div></div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:calc({t2} + .8s);font-size:46px;background:var(--acc);color:#1a0f09;border-color:var(--acc)'>Pedido ya escrito</div></div>"
+  },
+  {
+   "say": [
+    "Paso tres: en *WhatsApp Business*, toca *Herramientas*,",
+    "*Mensaje de bienvenida*, y pega el primero."
+   ],
+   "step": "PASO 3",
+   "html": "<div class='tile solo c3 pop' style='--d:0s'>3</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>WhatsApp Business<span class='r'>Herramientas</span></div><div class='led left' style='--d:calc({t0} + 1.2s)'><span class='k'>Perfil de empresa</span><span class='v'>›</span></div><div class='led left' style='--d:calc({t0} + 1.4s)'><span class='k'>Catálogo</span><span class='v'>›</span></div><div class='pop' style='--d:{t1}'><div class='led glowp' style='border-radius:20px;padding:22px 18px'><span class='k o'>Mensaje de bienvenida</span><span class='v o'>›</span></div></div><div class='led left' style='--d:calc({t0} + 1.6s)'><span class='k'>Mensaje de ausencia</span><span class='v'>›</span></div></div><div class='white pop' style='--d:calc({t1} + 1.6s)'><div class='lab' style='color:#8a7a6e'>Enviar mensaje de bienvenida · activado</div><div style='font:700 38px Inter;color:#1a0f09'>¡Hola! Bienvenida a Uñas Yari. Acrílicas RD$1,200…</div></div>"
+  },
+  {
+   "say": [
+    "Paso cuatro: *Mensaje de ausencia*,",
+    "pega el segundo",
+    "y elige *Fuera del horario comercial*."
+   ],
+   "step": "PASO 4",
+   "html": "<div class='tile solo c4 pop' style='--d:0s'>4</div><div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Mensaje de ausencia<span class='r'>Horario</span></div><div class='white pop' style='--d:{t1}'><div style='font:700 36px Inter;color:#1a0f09'>Ahora estoy cerrada, pero mañana a las 9 te contesto. Precios…</div></div><div class='led left' style='--d:{t2}'><span class='k'>Enviar siempre</span><span class='v'>○</span></div><div class='led left' style='--d:calc({t2} + .2s)'><span class='k'>Personalizar horario</span><span class='v'>○</span></div><div class='pop' style='--d:calc({t2} + .5s)'><div class='led glowp' style='border-radius:20px;padding:22px 18px'><span class='k o'>Fuera del horario comercial</span><span class='v o'>●</span></div></div></div>"
+  },
+  {
+   "say": [
+    "Tip extra: la bienvenida solo llega *la primera vez*,",
+    {
+     "say": "o tras *catorce días* sin hablar.",
+     "cap": "o tras *14 días* sin hablar."
+    }
+   ],
+   "step": "TIP EXTRA",
+   "html": "<div class='panel in' style='--d:{t0}'><div class='ph'><span class='dot'></span>Mensaje de bienvenida<span class='r'>Cuándo llega</span></div><div class='led left' style='--d:{n0}'><span class='k'><b>1</b>Primera vez que te escribe</span><span class='v grn'>✓</span></div><div class='big pop' style='--d:{t1};font-size:160px'><span class='count' data-to='14' data-d='{n1}' data-dur='1'>0</span><small> días</small></div><div class='sub fade' style='--d:{t1}'>sin hablar contigo</div></div><div class='row' style='justify-content:center'><div class='pill pop' style='--d:calc({t1} + 1.4s);font-size:42px'>No molesta a tus clientas fijas</div></div>"
+  },
+  {
+   "say": [
+    "¿Y Yari?",
+    {
+     "say": "Contestaba lo mismo *treinta veces* al día.",
+     "cap": "Contestaba lo mismo *30 veces* al día."
+    },
+    "Ahora llegan sabiendo *precio y pago*.",
+    {
+     "say": "*Casi una hora* libre al día.",
+     "cap": "*Casi 1 hora* libre al día."
+    }
+   ],
+   "step": "LA RESPUESTA",
+   "html": "<div class='row in' style='--d:0s;justify-content:center'><div class='avatar'>Y</div><div><div style='font:800 46px Inter'>Yari, uñas a domicilio</div><div class='lab'>EJEMPLO · un día normal</div></div></div><div class='big pop' style='--d:{t1};font-size:170px'><span class='count' data-to='30' data-d='{n1}' data-dur='1'>0</span><small> veces/día</small></div><div class='pill pop' style='--d:calc({t1} + 1s);font-size:40px;align-self:center'>“¿Precio?” · “¿Horario?” · “¿Cómo pago?”</div><div class='panel in' style='--d:{t2}'><div class='chat'><div class='msg ia'>Acrílicas RD$1,200 · 9 a.m. a 7 p.m. · Transferencia</div></div></div><div class='white pop' style='--d:{t3}'><div style='font:800 44px Inter;color:#1a0f09'>30 × 2 min = <span style='background:var(--acc);padding:2px 12px;border-radius:10px'>60 min</span></div></div>"
+  },
+  {
+   "say": [
+    "¿Quieres *los mensajes*?",
+    "Comenta *GUÍA* y sígueme",
+    "para recibirlos *gratis*."
+   ],
+   "step": "GRATIS",
+   "html": "<div class='white in' style='--d:{t0}'><div class='row'><div class='avatar' style='background:#ddd;width:80px;height:80px;font-size:34px;color:#888'>T</div><div style='flex:1'><div style='font:600 28px Inter;color:#8a7a6e'>tu_usuario · ahora</div><div style='display:inline-block;margin-top:8px;background:var(--acc);color:#1a0f09;font:900 64px Inter Display;padding:4px 20px;border-radius:14px'>GUÍA</div></div><div style='width:70px;height:70px;border-radius:18px;background:var(--acc);display:grid;place-items:center;font:900 40px Inter;color:#1a0f09'>↑</div></div></div><div class='fade' style='--d:calc({t1} + .5s);font:700 34px Inter;color:#F3E9DF'><span class='o'>●</span> Comentario enviado</div><div class='white pop' style='--d:{t2}'><div style='font:800 36px Inter'>Mensaje privado</div><div class='lab' style='color:#8a7a6e;margin-bottom:20px'>Activo ahora</div><div style='background:#15100c;border-radius:26px;padding:28px 30px;color:#fff'><div style='font:800 44px Inter Display'>Tu guía gratis</div><div style='font:600 32px Inter;color:#CDBFB2;margin-top:6px'>Los 2 mensajes listos para copiar</div><div style='margin-top:20px;display:inline-block;background:var(--acc);color:#1a0f09;font:800 32px Inter;padding:12px 26px;border-radius:16px'>Ver la guía</div></div></div>"
+  }
+ ],
+ "speed": 1.05,
+ "voice": "em_alex"
+}

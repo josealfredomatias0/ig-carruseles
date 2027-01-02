@@ -1,0 +1,11 @@
+¡Aquí tienes tu guía! Con ella tu WhatsApp Business contesta solo, con tus precios, horario y forma de pago, aunque estés dormido.
+
+Cómo usarla:
+1. Copia el mensaje de la guía en Gemini y cambia lo que está entre [corchetes].
+2. Revisa que cada mensaje termine con una pregunta.
+3. Pega el primero en Herramientas > Mensaje de bienvenida.
+4. Pega el segundo en Herramientas > Mensaje de ausencia y elige Fuera del horario comercial.
+
+Guía: https://github.com/josealfredomatias0/ig-carruseles/blob/main/guias/mensajes-automaticos-whatsapp.md
+
+¿A qué te dedicas tú?
