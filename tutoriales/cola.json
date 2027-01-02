@@ -218,10 +218,13 @@
   {
    "id": "mensaje-bienvenida-ausencia",
    "linea": "crear_whatsapp",
-   "estado": "pendiente",
+   "estado": "usado",
    "gancho_base": "Te escriben a las 11 de la noche y pierdes la venta.",
    "que_ensena": "Crear con IA el mensaje de bienvenida y el de ausencia de WhatsApp Business que ya responde precio, horario y pago",
-   "ia_sugerida": "cualquier asistente gratis + WhatsApp Business"
+   "ia_sugerida": "cualquier asistente gratis + WhatsApp Business",
+   "fecha": "2027-01-02",
+   "ia_usada": "Gemini (gratis) + WhatsApp Business",
+   "guia": "guias/mensajes-automaticos-whatsapp.md"
   },
   {
    "id": "tarjeta-pago-minimo",
