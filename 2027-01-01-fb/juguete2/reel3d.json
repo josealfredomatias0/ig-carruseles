@@ -1,0 +1,272 @@
+{
+ "karaoke": false,
+ "cap_y": 1130,
+ "degradado": false,
+ "subtitulos": [
+  {
+   "texto": "¿El mundo entero",
+   "claves": [
+    "mundo"
+   ]
+  },
+  {
+   "texto": "a oscuras seis minutos?",
+   "claves": [
+    "oscuras",
+    "seis",
+    "minutos?"
+   ]
+  },
+  {
+   "texto": "Te llega la cadena:",
+   "claves": [
+    "cadena:"
+   ]
+  },
+  {
+   "texto": "el dos de agosto",
+   "claves": [
+    "agosto"
+   ]
+  },
+  {
+   "texto": "de dos mil veintisiete.",
+   "claves": [
+    "veintisiete."
+   ]
+  },
+  {
+   "texto": "Pero la fecha no es inventada:",
+   "claves": [
+    "inventada:"
+   ]
+  },
+  {
+   "texto": "ese lunes habrá",
+   "claves": [
+    "lunes"
+   ]
+  },
+  {
+   "texto": "un eclipse total de sol.",
+   "claves": [
+    "eclipse",
+    "total"
+   ]
+  },
+  {
+   "texto": "El más largo del siglo:",
+   "claves": [
+    "siglo:"
+   ]
+  },
+  {
+   "texto": "la Luna tapará el sol",
+   "claves": [
+    "Luna"
+   ]
+  },
+  {
+   "texto": "más de seis minutos.",
+   "claves": [
+    "seis",
+    "minutos."
+   ]
+  },
+  {
+   "texto": "No habrá otro tan largo",
+   "claves": [
+    "otro"
+   ]
+  },
+  {
+   "texto": "sobre tierra hasta",
+   "claves": [
+    "tierra"
+   ]
+  },
+  {
+   "texto": "dos mil ciento catorce.",
+   "claves": [
+    "catorce."
+   ]
+  },
+  {
+   "texto": "Así que, si todo es verdad,",
+   "claves": [
+    "verdad,"
+   ]
+  },
+  {
+   "texto": "¿de día y de repente noche",
+   "claves": [
+    "noche"
+   ]
+  },
+  {
+   "texto": "en todo el planeta,",
+   "claves": [
+    "planeta,"
+   ]
+  },
+  {
+   "texto": "al mismo tiempo?",
+   "claves": [
+    "mismo",
+    "tiempo?"
+   ]
+  },
+  {
+   "texto": "A medias.",
+   "claves": [
+    "A",
+    "medias."
+   ]
+  },
+  {
+   "texto": "La sombra mide unos",
+   "claves": [
+    "sombra"
+   ]
+  },
+  {
+   "texto": "doscientos sesenta kilómetros:",
+   "claves": [
+    "kilómetros:"
+   ]
+  },
+  {
+   "texto": "solo ahí es de noche.",
+   "claves": [
+    "solo",
+    "ahí"
+   ]
+  },
+  {
+   "texto": "En RD, ni se verá.",
+   "claves": [
+    "RD,",
+    "verá."
+   ]
+  },
+  {
+   "texto": "Compártelo con quien te la mandó.",
+   "claves": [
+    "Compártelo"
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "¿EL MUNDO A OSCURAS?",
+   "tipo": "titulo",
+   "palabra": null,
+   "hasta": 7.0,
+   "y": 105
+  },
+  {
+   "texto": "6 MIN",
+   "tipo": "toy",
+   "palabra": "seis",
+   "hasta": 4.92,
+   "y": 345
+  },
+  {
+   "texto": "2 AGO.",
+   "tipo": "toy",
+   "palabra": "agosto",
+   "hasta": 6.08,
+   "y": 345
+  },
+  {
+   "texto": "2027",
+   "tipo": "toy",
+   "palabra": "veintisiete",
+   "y": 345
+  },
+  {
+   "texto": "ECLIPSE",
+   "tipo": "toy",
+   "palabra": "eclipse",
+   "y": 345
+  },
+  {
+   "texto": "+6 MIN",
+   "tipo": "toy",
+   "palabra": "seis",
+   "despues": 10.0,
+   "y": 345
+  },
+  {
+   "texto": "2114",
+   "tipo": "toy",
+   "palabra": "catorce",
+   "y": 345
+  },
+  {
+   "texto": "A MEDIAS",
+   "tipo": "red",
+   "palabra": "medias",
+   "hasta": 29.87,
+   "y": 345
+  },
+  {
+   "texto": "260 KM",
+   "tipo": "toy",
+   "palabra": "sesenta",
+   "y": 345
+  },
+  {
+   "texto": "EN RD: NO",
+   "tipo": "toy",
+   "palabra": "verá",
+   "y": 345
+  }
+ ],
+ "escenas": [
+  {
+   "img": "i1"
+  },
+  {
+   "img": "i2",
+   "palabra": "Te"
+  },
+  {
+   "img": "i3",
+   "palabra": "Pero"
+  },
+  {
+   "img": "i4",
+   "palabra": "El",
+   "despues": 11.0
+  },
+  {
+   "img": "i5",
+   "palabra": "No",
+   "despues": 15.0
+  },
+  {
+   "img": "i6",
+   "palabra": "Así"
+  },
+  {
+   "img": "i7",
+   "palabra": "A",
+   "despues": 26.0
+  },
+  {
+   "img": "i8",
+   "palabra": "En",
+   "despues": 32.0
+  }
+ ],
+ "portada": {
+  "etiqueta": "TE LLEGÓ ESTA CADENA",
+  "lineas": [
+   "¿EL MUNDO",
+   "A OSCURAS",
+   "6 MINUTOS?"
+  ],
+  "resaltada": 1
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "dur": 36.85,
+ "escenas": [
+  {
+   "tipo": "ciudad",
+   "t0": 0,
+   "t1": 2.8,
+   "opc": {
+    "celular": true,
+    "mordida": true
+   }
+  },
+  {
+   "tipo": "ciudad",
+   "t0": 2.8,
+   "t1": 6.998,
+   "opc": {
+    "noche": true,
+    "pose": "mejillas"
+   }
+  },
+  {
+   "tipo": "desierto",
+   "t0": 6.998,
+   "t1": 12.056,
+   "opc": {}
+  },
+  {
+   "tipo": "eclipse",
+   "t0": 12.056,
+   "t1": 16.559,
+   "opc": {}
+  },
+  {
+   "tipo": "reloj",
+   "t0": 16.559,
+   "t1": 20.745,
+   "opc": {}
+  },
+  {
+   "tipo": "planeta",
+   "t0": 20.745,
+   "t1": 27.213,
+   "opc": {}
+  },
+  {
+   "tipo": "planeta",
+   "t0": 27.213,
+   "t1": 32.963,
+   "opc": {
+    "franja": true
+   }
+  },
+  {
+   "tipo": "playa",
+   "t0": 32.963,
+   "t1": 36.85,
+   "opc": {}
+  }
+ ]
+}

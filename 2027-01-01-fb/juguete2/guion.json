@@ -1,0 +1,62 @@
+{
+ "pregunta": "¿El mundo entero se quedará a oscuras seis minutos el 2 de agosto de 2027?",
+ "respuesta": "A medias: el eclipse es real, pero solo oscurece una franja estrecha.",
+ "spoilers": [
+  "franja",
+  "doscientos sesenta",
+  "solo ahí",
+  "no es mundial",
+  "a medias",
+  "ni se verá"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿El mundo entero a oscuras seis minutos?",
+   "pantalla": "Título rojo y la pregunta; el niño mira su celular, el sol empieza a taparse",
+   "seg": 2.8
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Te llega la cadena: el dos de agosto de dos mil veintisiete.",
+   "pantalla": "Pueblo que se vuelve noche; cifras 2 AGO. y 2027",
+   "seg": 4.2
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero la fecha no es inventada: ese lunes habrá un eclipse total de sol.",
+   "pantalla": "Desierto; la luna entra delante del sol",
+   "seg": 5.06
+  },
+  {
+   "rol": "giro",
+   "voz": "El más largo del siglo: la Luna tapará el sol más de seis minutos.",
+   "pantalla": "Eclipse total con corona; +6 MIN",
+   "seg": 4.5
+  },
+  {
+   "rol": "giro",
+   "voz": "No habrá otro tan largo sobre tierra hasta dos mil ciento catorce.",
+   "pantalla": "Reloj de arena y hojas de calendario volando; 2114",
+   "seg": 4.19
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que, si todo es verdad, ¿de día y de repente noche en todo el planeta, al mismo tiempo?",
+   "pantalla": "El niño sobre un planeta con signos de interrogación",
+   "seg": 6.47
+  },
+  {
+   "rol": "respuesta",
+   "voz": "A medias. La sombra mide unos doscientos sesenta kilómetros: solo ahí es de noche.",
+   "pantalla": "Globo soleado con una franja de sombra; A MEDIAS y 260 KM",
+   "seg": 5.75
+  },
+  {
+   "rol": "cierre",
+   "voz": "En RD, ni se verá. Compártelo con quien te la mandó.",
+   "pantalla": "Playa caribeña soleada; EN RD: NO",
+   "seg": 3.54
+  }
+ ]
+}
