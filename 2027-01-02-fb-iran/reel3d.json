@@ -1,0 +1,281 @@
+{
+ "karaoke": false,
+ "cap_y": 1130,
+ "degradado": false,
+ "subtitulos": [
+  {
+   "texto": "¿Mataron al nuevo líder",
+   "claves": [
+    "Mataron"
+   ]
+  },
+  {
+   "texto": "supremo de Irán?",
+   "claves": [
+    "Irán?"
+   ]
+  },
+  {
+   "texto": "Te llega el mensaje:",
+   "claves": [
+    "mensaje:"
+   ]
+  },
+  {
+   "texto": "Estados Unidos e Israel",
+   "claves": [
+    "Estados",
+    "Unidos",
+    "Israel"
+   ]
+  },
+  {
+   "texto": "lo bombardearon",
+   "claves": [
+    "bombardearon"
+   ]
+  },
+  {
+   "texto": "la noche del primero de enero.",
+   "claves": [
+    "primero",
+    "enero."
+   ]
+  },
+  {
+   "texto": "Y no suena a invento:",
+   "claves": [
+    "invento:"
+   ]
+  },
+  {
+   "texto": "en febrero de dos mil veintiséis,",
+   "claves": [
+    "febrero"
+   ]
+  },
+  {
+   "texto": "un ataque así",
+   "claves": [
+    "ataque"
+   ]
+  },
+  {
+   "texto": "mató a su padre, Alí Jamenei.",
+   "claves": [
+    "padre,"
+   ]
+  },
+  {
+   "texto": "Su hijo, Mojtaba,",
+   "claves": [
+    "Mojtaba,"
+   ]
+  },
+  {
+   "texto": "heredó el cargo en marzo.",
+   "claves": [
+    "heredó",
+    "marzo."
+   ]
+  },
+  {
+   "texto": "Pero según el sitio Axios,",
+   "claves": [
+    "Axios,"
+   ]
+  },
+  {
+   "texto": "esa noche Israel intentó matarlo.",
+   "claves": [
+    "intentó",
+    "matarlo."
+   ]
+  },
+  {
+   "texto": "Irán reconoce explosiones en Mashhad,",
+   "claves": [
+    "explosiones",
+    "Mashhad,"
+   ]
+  },
+  {
+   "texto": "pero calla sobre él.",
+   "claves": [
+    "calla"
+   ]
+  },
+  {
+   "texto": "Y el periodista que lo reveló",
+   "claves": [
+    "periodista"
+   ]
+  },
+  {
+   "texto": "cree que muy probablemente murió.",
+   "claves": [
+    "probablemente",
+    "murió."
+   ]
+  },
+  {
+   "texto": "Así que,",
+   "claves": []
+  },
+  {
+   "texto": "¿lo mataron",
+   "claves": [
+    "mataron"
+   ]
+  },
+  {
+   "texto": "o no?",
+   "claves": [
+    "no?"
+   ]
+  },
+  {
+   "texto": "Aún no confirmado.",
+   "claves": [
+    "Aún",
+    "no",
+    "confirmado."
+   ]
+  },
+  {
+   "texto": "Ningún gobierno ha dicho",
+   "claves": [
+    "Ningún",
+    "gobierno"
+   ]
+  },
+  {
+   "texto": "si está vivo, herido o muerto.",
+   "claves": [
+    "vivo,",
+    "herido",
+    "muerto."
+   ]
+  },
+  {
+   "texto": "Según Axios,",
+   "claves": [
+    "Axios,"
+   ]
+  },
+  {
+   "texto": "ni Israel lo sabe con certeza.",
+   "claves": [
+    "certeza."
+   ]
+  },
+  {
+   "texto": "Antes de reenviar la cadena,",
+   "claves": [
+    "reenviar"
+   ]
+  },
+  {
+   "texto": "espera la confirmación oficial.",
+   "claves": [
+    "espera",
+    "oficial."
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "¿MATARON AL LÍDER DE IRÁN?",
+   "tipo": "titulo",
+   "palabra": null,
+   "hasta": 8.56,
+   "y": 105
+  },
+  {
+   "texto": "1 ENE. 2027",
+   "tipo": "pill",
+   "palabra": "enero",
+   "y": 380
+  },
+  {
+   "texto": "FEB. 2026",
+   "tipo": "toy",
+   "palabra": "febrero",
+   "y": 345
+  },
+  {
+   "texto": "MAR. 2026",
+   "tipo": "toy",
+   "palabra": "marzo",
+   "y": 345,
+   "hasta": 17.31
+  },
+  {
+   "texto": "SEGÚN AXIOS",
+   "tipo": "pill",
+   "palabra": "Axios",
+   "y": 380
+  },
+  {
+   "texto": "MASHHAD",
+   "tipo": "pill",
+   "palabra": "Mashhad",
+   "y": 380
+  },
+  {
+   "texto": "AÚN NO CONFIRMADO",
+   "tipo": "red",
+   "palabra": "confirmado",
+   "y": 380
+  },
+  {
+   "texto": "ESPERA",
+   "tipo": "toy",
+   "palabra": "espera",
+   "y": 345
+  }
+ ],
+ "escenas": [
+  {
+   "img": "a"
+  },
+  {
+   "img": "b",
+   "palabra": "Te"
+  },
+  {
+   "img": "c",
+   "palabra": "Y"
+  },
+  {
+   "img": "d",
+   "palabra": "Su"
+  },
+  {
+   "img": "e",
+   "palabra": "Irán",
+   "despues": 20.0
+  },
+  {
+   "img": "f",
+   "palabra": "Así"
+  },
+  {
+   "img": "g",
+   "palabra": "Aún"
+  },
+  {
+   "img": "h",
+   "palabra": "Antes"
+  }
+ ],
+ "portada": {
+  "etiqueta": "TE LLEGÓ ESTA CADENA",
+  "lineas": [
+   "¿MATARON",
+   "AL LÍDER",
+   "DE IRÁN?"
+  ],
+  "resaltada": 2
+ }
+}

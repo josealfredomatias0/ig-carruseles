@@ -1,0 +1,60 @@
+{
+ "pregunta": "¿Estados Unidos e Israel mataron al nuevo líder supremo de Irán?",
+ "palabras_por_segundo": 2.9,
+ "spoilers": [
+  "no confirmado",
+  "nadie ha confirmado",
+  "no lo sabe",
+  "vivo, herido"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿Mataron al nuevo líder supremo de Irán?",
+   "pantalla": "Título rojo con la pregunta; mapa de Irán con un punto en Mashhad",
+   "seg": 2.98
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Te llega el mensaje: Estados Unidos e Israel lo bombardearon la noche del primero de enero.",
+   "pantalla": "Celular con la cadena; cifra 1 ENE. 2027",
+   "seg": 5.59
+  },
+  {
+   "rol": "giro",
+   "voz": "Y no suena a invento: en febrero de dos mil veintiséis, un ataque así mató a su padre, Alí Jamenei.",
+   "pantalla": "Silueta de un turbante y una fecha; cifra FEB. 2026",
+   "seg": 6.04
+  },
+  {
+   "rol": "giro",
+   "voz": "Su hijo, Mojtaba, heredó el cargo en marzo. Pero según el sitio Axios, esa noche Israel intentó matarlo.",
+   "pantalla": "Silla vacía con luz encima; AXIOS",
+   "seg": 7.12
+  },
+  {
+   "rol": "giro",
+   "voz": "Irán reconoce explosiones en Mashhad, pero calla sobre él. Y el periodista que lo reveló cree que muy probablemente murió.",
+   "pantalla": "Ciudad de noche con humo lejano, sin heridos",
+   "seg": 7.21
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que, ¿lo mataron o no?",
+   "pantalla": "Signo de interrogación grande",
+   "seg": 3.27
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Aún no confirmado. Ningún gobierno ha dicho si está vivo, herido o muerto. Según Axios, ni Israel lo sabe con certeza.",
+   "pantalla": "Cápsula roja AÚN NO CONFIRMADO",
+   "seg": 8.0
+  },
+  {
+   "rol": "cierre",
+   "voz": "Antes de reenviar la cadena, espera la confirmación oficial.",
+   "pantalla": "Dedo que se detiene antes de tocar Reenviar",
+   "seg": 2.98
+  }
+ ]
+}

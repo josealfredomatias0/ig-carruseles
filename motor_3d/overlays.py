@@ -83,7 +83,9 @@ def badge(text, kind):
         return im
     if kind == "titulo":
         # franja roja arriba, tipo titulo del video
-        f = font(64, "Black"); tw = int(f.getlength(text)); pad = 40; H = 124; Wd = tw + pad * 2
+        fs = 64
+        while font(fs, "Black").getlength(text) > 900: fs -= 2
+        f = font(fs, "Black"); tw = int(f.getlength(text)); pad = 40; H = 124; Wd = tw + pad * 2
         im = Image.new("RGBA", (Wd + 40, H + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([20, 30, 20 + Wd, 30 + H - 10], 26, fill=(0, 0, 0, 120))
         im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8))); d = ImageDraw.Draw(im)
@@ -104,7 +106,9 @@ def badge(text, kind):
         txt = Image.new("RGBA", (Wd, H), (0, 0, 0, 0)); txt.paste(grad, (0, 0), mask)
         d2 = Image.new("RGBA", (Wd, H), (0, 0, 0, 0)); ImageDraw.Draw(d2).text((x, 20), text, font=f, fill=(0, 0, 0, 0), stroke_width=6, stroke_fill=(90, 45, 0, 255))
         return Image.alpha_composite(Image.alpha_composite(glow, d2), txt)
-    f = font(120 if kind != "big" else 200, "Black"); tw = int(f.getlength(text)); pad = 50
+    fs = 120 if kind != "big" else 200
+    while font(fs, "Black").getlength(text) > 880: fs -= 6
+    f = font(fs, "Black"); tw = int(f.getlength(text)); pad = 50
     H = 190 if kind != "big" else 290; Wd = tw + pad * 2
     im = Image.new("RGBA", (Wd + 40, H + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     fill = RED if kind in ("red", "big") else (20, 24, 48)

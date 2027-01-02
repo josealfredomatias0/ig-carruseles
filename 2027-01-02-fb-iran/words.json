@@ -1,0 +1,704 @@
+[
+ {
+  "text": "¿Mataron",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.361
+ },
+ {
+  "text": "al",
+  "type": "word",
+  "start": 0.392,
+  "end": 0.553
+ },
+ {
+  "text": "nuevo",
+  "type": "word",
+  "start": 0.567,
+  "end": 0.827
+ },
+ {
+  "text": "líder",
+  "type": "word",
+  "start": 0.85,
+  "end": 1.111
+ },
+ {
+  "text": "supremo",
+  "type": "word",
+  "start": 1.133,
+  "end": 1.494
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 1.526,
+  "end": 1.686
+ },
+ {
+  "text": "Irán?",
+  "type": "word",
+  "start": 1.7,
+  "end": 1.961
+ },
+ {
+  "text": "Te",
+  "type": "word",
+  "start": 2.976,
+  "end": 3.1
+ },
+ {
+  "text": "llega",
+  "type": "word",
+  "start": 3.111,
+  "end": 3.312
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 3.329,
+  "end": 3.453
+ },
+ {
+  "text": "mensaje:",
+  "type": "word",
+  "start": 3.463,
+  "end": 3.742
+ },
+ {
+  "text": "Estados",
+  "type": "word",
+  "start": 4.247,
+  "end": 4.605
+ },
+ {
+  "text": "Unidos",
+  "type": "word",
+  "start": 4.636,
+  "end": 4.994
+ },
+ {
+  "text": "e",
+  "type": "word",
+  "start": 5.025,
+  "end": 5.184
+ },
+ {
+  "text": "Israel",
+  "type": "word",
+  "start": 5.198,
+  "end": 5.457
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 5.479,
+  "end": 5.638
+ },
+ {
+  "text": "bombardearon",
+  "type": "word",
+  "start": 5.652,
+  "end": 6.109
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 6.149,
+  "end": 6.308
+ },
+ {
+  "text": "noche",
+  "type": "word",
+  "start": 6.322,
+  "end": 6.58
+ },
+ {
+  "text": "del",
+  "type": "word",
+  "start": 6.602,
+  "end": 6.762
+ },
+ {
+  "text": "primero",
+  "type": "word",
+  "start": 6.775,
+  "end": 7.133
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 7.164,
+  "end": 7.323
+ },
+ {
+  "text": "enero.",
+  "type": "word",
+  "start": 7.337,
+  "end": 7.695
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 8.564,
+  "end": 8.683
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 8.693,
+  "end": 8.811
+ },
+ {
+  "text": "suena",
+  "type": "word",
+  "start": 8.821,
+  "end": 9.013
+ },
+ {
+  "text": "a",
+  "type": "word",
+  "start": 9.03,
+  "end": 9.148
+ },
+ {
+  "text": "invento:",
+  "type": "word",
+  "start": 9.158,
+  "end": 9.424
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 9.732,
+  "end": 9.891
+ },
+ {
+  "text": "febrero",
+  "type": "word",
+  "start": 9.905,
+  "end": 10.262
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 10.293,
+  "end": 10.451
+ },
+ {
+  "text": "dos",
+  "type": "word",
+  "start": 10.465,
+  "end": 10.624
+ },
+ {
+  "text": "mil",
+  "type": "word",
+  "start": 10.638,
+  "end": 10.796
+ },
+ {
+  "text": "veintiséis,",
+  "type": "word",
+  "start": 10.81,
+  "end": 11.217
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 11.252,
+  "end": 11.411
+ },
+ {
+  "text": "ataque",
+  "type": "word",
+  "start": 11.425,
+  "end": 11.782
+ },
+ {
+  "text": "así",
+  "type": "word",
+  "start": 11.813,
+  "end": 12.071
+ },
+ {
+  "text": "mató",
+  "type": "word",
+  "start": 12.093,
+  "end": 12.351
+ },
+ {
+  "text": "a",
+  "type": "word",
+  "start": 12.374,
+  "end": 12.532
+ },
+ {
+  "text": "su",
+  "type": "word",
+  "start": 12.546,
+  "end": 12.705
+ },
+ {
+  "text": "padre,",
+  "type": "word",
+  "start": 12.719,
+  "end": 13.026
+ },
+ {
+  "text": "Alí",
+  "type": "word",
+  "start": 13.053,
+  "end": 13.311
+ },
+ {
+  "text": "Jamenei.",
+  "type": "word",
+  "start": 13.333,
+  "end": 13.69
+ },
+ {
+  "text": "Su",
+  "type": "word",
+  "start": 14.599,
+  "end": 14.744
+ },
+ {
+  "text": "hijo,",
+  "type": "word",
+  "start": 14.757,
+  "end": 15.038
+ },
+ {
+  "text": "Mojtaba,",
+  "type": "word",
+  "start": 15.063,
+  "end": 15.435
+ },
+ {
+  "text": "heredó",
+  "type": "word",
+  "start": 15.467,
+  "end": 15.794
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 15.822,
+  "end": 15.967
+ },
+ {
+  "text": "cargo",
+  "type": "word",
+  "start": 15.98,
+  "end": 16.216
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 16.236,
+  "end": 16.382
+ },
+ {
+  "text": "marzo.",
+  "type": "word",
+  "start": 16.394,
+  "end": 16.63
+ },
+ {
+  "text": "Pero",
+  "type": "word",
+  "start": 17.313,
+  "end": 17.557
+ },
+ {
+  "text": "según",
+  "type": "word",
+  "start": 17.578,
+  "end": 17.823
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 17.844,
+  "end": 17.995
+ },
+ {
+  "text": "sitio",
+  "type": "word",
+  "start": 18.008,
+  "end": 18.252
+ },
+ {
+  "text": "Axios,",
+  "type": "word",
+  "start": 18.274,
+  "end": 18.565
+ },
+ {
+  "text": "esa",
+  "type": "word",
+  "start": 18.879,
+  "end": 19.156
+ },
+ {
+  "text": "noche",
+  "type": "word",
+  "start": 19.18,
+  "end": 19.457
+ },
+ {
+  "text": "Israel",
+  "type": "word",
+  "start": 19.481,
+  "end": 19.759
+ },
+ {
+  "text": "intentó",
+  "type": "word",
+  "start": 19.783,
+  "end": 20.167
+ },
+ {
+  "text": "matarlo.",
+  "type": "word",
+  "start": 20.2,
+  "end": 20.584
+ },
+ {
+  "text": "Irán",
+  "type": "word",
+  "start": 21.723,
+  "end": 21.945
+ },
+ {
+  "text": "reconoce",
+  "type": "word",
+  "start": 21.964,
+  "end": 22.357
+ },
+ {
+  "text": "explosiones",
+  "type": "word",
+  "start": 22.391,
+  "end": 22.784
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 22.818,
+  "end": 22.955
+ },
+ {
+  "text": "Mashhad,",
+  "type": "word",
+  "start": 22.967,
+  "end": 23.232
+ },
+ {
+  "text": "pero",
+  "type": "word",
+  "start": 23.518,
+  "end": 23.728
+ },
+ {
+  "text": "calla",
+  "type": "word",
+  "start": 23.746,
+  "end": 23.956
+ },
+ {
+  "text": "sobre",
+  "type": "word",
+  "start": 23.974,
+  "end": 24.184
+ },
+ {
+  "text": "él.",
+  "type": "word",
+  "start": 24.203,
+  "end": 24.332
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 24.946,
+  "end": 25.095
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 25.108,
+  "end": 25.257
+ },
+ {
+  "text": "periodista",
+  "type": "word",
+  "start": 25.27,
+  "end": 25.699
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 25.736,
+  "end": 25.885
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 25.898,
+  "end": 26.048
+ },
+ {
+  "text": "reveló",
+  "type": "word",
+  "start": 26.061,
+  "end": 26.396
+ },
+ {
+  "text": "cree",
+  "type": "word",
+  "start": 26.425,
+  "end": 26.574
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 26.587,
+  "end": 26.736
+ },
+ {
+  "text": "muy",
+  "type": "word",
+  "start": 26.749,
+  "end": 26.898
+ },
+ {
+  "text": "probablemente",
+  "type": "word",
+  "start": 26.911,
+  "end": 27.433
+ },
+ {
+  "text": "murió.",
+  "type": "word",
+  "start": 27.479,
+  "end": 27.721
+ },
+ {
+  "text": "Así",
+  "type": "word",
+  "start": 28.936,
+  "end": 29.12
+ },
+ {
+  "text": "que,",
+  "type": "word",
+  "start": 29.136,
+  "end": 29.284
+ },
+ {
+  "text": "¿lo",
+  "type": "word",
+  "start": 29.746,
+  "end": 29.916
+ },
+ {
+  "text": "mataron",
+  "type": "word",
+  "start": 29.931,
+  "end": 30.314
+ },
+ {
+  "text": "o",
+  "type": "word",
+  "start": 30.606,
+  "end": 30.708
+ },
+ {
+  "text": "no?",
+  "type": "word",
+  "start": 30.717,
+  "end": 30.818
+ },
+ {
+  "text": "Aún",
+  "type": "word",
+  "start": 32.204,
+  "end": 32.363
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 32.377,
+  "end": 32.536
+ },
+ {
+  "text": "confirmado.",
+  "type": "word",
+  "start": 32.549,
+  "end": 33.007
+ },
+ {
+  "text": "Ningún",
+  "type": "word",
+  "start": 33.618,
+  "end": 33.866
+ },
+ {
+  "text": "gobierno",
+  "type": "word",
+  "start": 33.887,
+  "end": 34.231
+ },
+ {
+  "text": "ha",
+  "type": "word",
+  "start": 34.261,
+  "end": 34.413
+ },
+ {
+  "text": "dicho",
+  "type": "word",
+  "start": 34.427,
+  "end": 34.675
+ },
+ {
+  "text": "si",
+  "type": "word",
+  "start": 34.696,
+  "end": 34.849
+ },
+ {
+  "text": "está",
+  "type": "word",
+  "start": 34.862,
+  "end": 35.11
+ },
+ {
+  "text": "vivo,",
+  "type": "word",
+  "start": 35.132,
+  "end": 35.427
+ },
+ {
+  "text": "herido",
+  "type": "word",
+  "start": 35.453,
+  "end": 35.796
+ },
+ {
+  "text": "o",
+  "type": "word",
+  "start": 35.826,
+  "end": 35.979
+ },
+ {
+  "text": "muerto.",
+  "type": "word",
+  "start": 35.992,
+  "end": 36.24
+ },
+ {
+  "text": "Según",
+  "type": "word",
+  "start": 36.971,
+  "end": 37.255
+ },
+ {
+  "text": "Axios,",
+  "type": "word",
+  "start": 37.279,
+  "end": 37.618
+ },
+ {
+  "text": "ni",
+  "type": "word",
+  "start": 37.647,
+  "end": 37.822
+ },
+ {
+  "text": "Israel",
+  "type": "word",
+  "start": 37.837,
+  "end": 38.121
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 38.146,
+  "end": 38.321
+ },
+ {
+  "text": "sabe",
+  "type": "word",
+  "start": 38.336,
+  "end": 38.62
+ },
+ {
+  "text": "con",
+  "type": "word",
+  "start": 38.644,
+  "end": 38.819
+ },
+ {
+  "text": "certeza.",
+  "type": "word",
+  "start": 38.834,
+  "end": 39.227
+ },
+ {
+  "text": "Antes",
+  "type": "word",
+  "start": 40.207,
+  "end": 40.486
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 40.51,
+  "end": 40.681
+ },
+ {
+  "text": "reenviar",
+  "type": "word",
+  "start": 40.696,
+  "end": 40.975
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 40.999,
+  "end": 41.171
+ },
+ {
+  "text": "cadena,",
+  "type": "word",
+  "start": 41.186,
+  "end": 41.625
+ },
+ {
+  "text": "espera",
+  "type": "word",
+  "start": 41.663,
+  "end": 42.049
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 42.082,
+  "end": 42.254
+ },
+ {
+  "text": "confirmación",
+  "type": "word",
+  "start": 42.269,
+  "end": 42.762
+ },
+ {
+  "text": "oficial.",
+  "type": "word",
+  "start": 42.805,
+  "end": 43.19
+ }
+]
