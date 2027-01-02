@@ -1,0 +1,584 @@
+[
+ {
+  "text": "¿Lanzaron",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.426
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 0.463,
+  "end": 0.652
+ },
+ {
+  "text": "madre",
+  "type": "word",
+  "start": 0.669,
+  "end": 0.977
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 1.003,
+  "end": 1.193
+ },
+ {
+  "text": "todas",
+  "type": "word",
+  "start": 1.209,
+  "end": 1.517
+ },
+ {
+  "text": "las",
+  "type": "word",
+  "start": 1.544,
+  "end": 1.733
+ },
+ {
+  "text": "bombas",
+  "type": "word",
+  "start": 1.749,
+  "end": 2.057
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 2.084,
+  "end": 2.273
+ },
+ {
+  "text": "Irán?",
+  "type": "word",
+  "start": 2.29,
+  "end": 2.597
+ },
+ {
+  "text": "Te",
+  "type": "word",
+  "start": 3.413,
+  "end": 3.515
+ },
+ {
+  "text": "llega",
+  "type": "word",
+  "start": 3.524,
+  "end": 3.691
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 3.706,
+  "end": 3.809
+ },
+ {
+  "text": "cadena:",
+  "type": "word",
+  "start": 3.817,
+  "end": 4.049
+ },
+ {
+  "text": "Estados",
+  "type": "word",
+  "start": 4.558,
+  "end": 4.987
+ },
+ {
+  "text": "Unidos",
+  "type": "word",
+  "start": 5.024,
+  "end": 5.453
+ },
+ {
+  "text": "soltó",
+  "type": "word",
+  "start": 5.49,
+  "end": 5.8
+ },
+ {
+  "text": "su",
+  "type": "word",
+  "start": 5.827,
+  "end": 6.017
+ },
+ {
+  "text": "bomba",
+  "type": "word",
+  "start": 6.034,
+  "end": 6.343
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 6.37,
+  "end": 6.561
+ },
+ {
+  "text": "nuclear",
+  "type": "word",
+  "start": 6.577,
+  "end": 6.887
+ },
+ {
+  "text": "más",
+  "type": "word",
+  "start": 6.914,
+  "end": 7.105
+ },
+ {
+  "text": "grande.",
+  "type": "word",
+  "start": 7.121,
+  "end": 7.431
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 8.326,
+  "end": 8.441
+ },
+ {
+  "text": "asusta:",
+  "type": "word",
+  "start": 8.451,
+  "end": 8.71
+ },
+ {
+  "text": "pesa",
+  "type": "word",
+  "start": 9.485,
+  "end": 9.761
+ },
+ {
+  "text": "casi",
+  "type": "word",
+  "start": 9.785,
+  "end": 10.061
+ },
+ {
+  "text": "diez",
+  "type": "word",
+  "start": 10.085,
+  "end": 10.255
+ },
+ {
+  "text": "toneladas,",
+  "type": "word",
+  "start": 10.27,
+  "end": 10.812
+ },
+ {
+  "text": "y",
+  "type": "word",
+  "start": 10.859,
+  "end": 11.029
+ },
+ {
+  "text": "solo",
+  "type": "word",
+  "start": 11.044,
+  "end": 11.32
+ },
+ {
+  "text": "se",
+  "type": "word",
+  "start": 11.344,
+  "end": 11.514
+ },
+ {
+  "text": "había",
+  "type": "word",
+  "start": 11.529,
+  "end": 11.805
+ },
+ {
+  "text": "usado",
+  "type": "word",
+  "start": 11.829,
+  "end": 12.212
+ },
+ {
+  "text": "una",
+  "type": "word",
+  "start": 12.245,
+  "end": 12.521
+ },
+ {
+  "text": "vez,",
+  "type": "word",
+  "start": 12.545,
+  "end": 12.769
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 12.788,
+  "end": 12.958
+ },
+ {
+  "text": "Afganistán,",
+  "type": "word",
+  "start": 12.973,
+  "end": 13.515
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 13.562,
+  "end": 13.732
+ },
+ {
+  "text": "dos",
+  "type": "word",
+  "start": 13.747,
+  "end": 13.917
+ },
+ {
+  "text": "mil",
+  "type": "word",
+  "start": 13.931,
+  "end": 14.101
+ },
+ {
+  "text": "diecisiete.",
+  "type": "word",
+  "start": 14.116,
+  "end": 14.605
+ },
+ {
+  "text": "Pero",
+  "type": "word",
+  "start": 15.514,
+  "end": 15.755
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 15.776,
+  "end": 15.924
+ },
+ {
+  "text": "es",
+  "type": "word",
+  "start": 15.937,
+  "end": 16.086
+ },
+ {
+  "text": "nuclear,",
+  "type": "word",
+  "start": 16.099,
+  "end": 16.386
+ },
+ {
+  "text": "ni",
+  "type": "word",
+  "start": 16.81,
+  "end": 16.959
+ },
+ {
+  "text": "rompe",
+  "type": "word",
+  "start": 16.972,
+  "end": 17.215
+ },
+ {
+  "text": "búnkeres:",
+  "type": "word",
+  "start": 17.236,
+  "end": 17.572
+ },
+ {
+  "text": "explota",
+  "type": "word",
+  "start": 18.279,
+  "end": 18.626
+ },
+ {
+  "text": "antes",
+  "type": "word",
+  "start": 18.656,
+  "end": 18.907
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 18.929,
+  "end": 19.083
+ },
+ {
+  "text": "tocar",
+  "type": "word",
+  "start": 19.097,
+  "end": 19.347
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 19.369,
+  "end": 19.523
+ },
+ {
+  "text": "suelo.",
+  "type": "word",
+  "start": 19.537,
+  "end": 19.788
+ },
+ {
+  "text": "Y",
+  "type": "word",
+  "start": 20.759,
+  "end": 20.913
+ },
+ {
+  "text": "nadie",
+  "type": "word",
+  "start": 20.926,
+  "end": 21.176
+ },
+ {
+  "text": "ha",
+  "type": "word",
+  "start": 21.198,
+  "end": 21.352
+ },
+ {
+  "text": "dicho",
+  "type": "word",
+  "start": 21.365,
+  "end": 21.615
+ },
+ {
+  "text": "cuánto",
+  "type": "word",
+  "start": 21.637,
+  "end": 21.887
+ },
+ {
+  "text": "daño",
+  "type": "word",
+  "start": 21.909,
+  "end": 22.159
+ },
+ {
+  "text": "hizo,",
+  "type": "word",
+  "start": 22.181,
+  "end": 22.479
+ },
+ {
+  "text": "ni",
+  "type": "word",
+  "start": 22.505,
+  "end": 22.658
+ },
+ {
+  "text": "si",
+  "type": "word",
+  "start": 22.672,
+  "end": 22.826
+ },
+ {
+  "text": "hubo",
+  "type": "word",
+  "start": 22.839,
+  "end": 23.089
+ },
+ {
+  "text": "muertos.",
+  "type": "word",
+  "start": 23.111,
+  "end": 23.361
+ },
+ {
+  "text": "Así",
+  "type": "word",
+  "start": 24.413,
+  "end": 24.592
+ },
+ {
+  "text": "que,",
+  "type": "word",
+  "start": 24.608,
+  "end": 24.753
+ },
+ {
+  "text": "¿pasó",
+  "type": "word",
+  "start": 25.192,
+  "end": 25.417
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 25.436,
+  "end": 25.575
+ },
+ {
+  "text": "verdad",
+  "type": "word",
+  "start": 25.587,
+  "end": 25.812
+ },
+ {
+  "text": "o",
+  "type": "word",
+  "start": 26.411,
+  "end": 26.536
+ },
+ {
+  "text": "es",
+  "type": "word",
+  "start": 26.547,
+  "end": 26.672
+ },
+ {
+  "text": "otra",
+  "type": "word",
+  "start": 26.683,
+  "end": 26.886
+ },
+ {
+  "text": "cadena",
+  "type": "word",
+  "start": 26.904,
+  "end": 27.185
+ },
+ {
+  "text": "más?",
+  "type": "word",
+  "start": 27.209,
+  "end": 27.334
+ },
+ {
+  "text": "Es",
+  "type": "word",
+  "start": 28.369,
+  "end": 28.521
+ },
+ {
+  "text": "verdad:",
+  "type": "word",
+  "start": 28.534,
+  "end": 28.782
+ },
+ {
+  "text": "el",
+  "type": "word",
+  "start": 29.38,
+  "end": 29.518
+ },
+ {
+  "text": "Comando",
+  "type": "word",
+  "start": 29.53,
+  "end": 29.841
+ },
+ {
+  "text": "Central",
+  "type": "word",
+  "start": 29.868,
+  "end": 30.093
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 30.112,
+  "end": 30.25
+ },
+ {
+  "text": "Estados",
+  "type": "word",
+  "start": 30.262,
+  "end": 30.573
+ },
+ {
+  "text": "Unidos",
+  "type": "word",
+  "start": 30.6,
+  "end": 30.911
+ },
+ {
+  "text": "lo",
+  "type": "word",
+  "start": 30.938,
+  "end": 31.076
+ },
+ {
+  "text": "confirmó.",
+  "type": "word",
+  "start": 31.088,
+  "end": 31.399
+ },
+ {
+  "text": "Cayó",
+  "type": "word",
+  "start": 32.222,
+  "end": 32.348
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 32.359,
+  "end": 32.486
+ },
+ {
+  "text": "una",
+  "type": "word",
+  "start": 32.497,
+  "end": 32.703
+ },
+ {
+  "text": "isla",
+  "type": "word",
+  "start": 32.72,
+  "end": 32.926
+ },
+ {
+  "text": "que",
+  "type": "word",
+  "start": 32.944,
+  "end": 33.07
+ },
+ {
+  "text": "usa",
+  "type": "word",
+  "start": 33.081,
+  "end": 33.287
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 33.305,
+  "end": 33.431
+ },
+ {
+  "text": "Guardia",
+  "type": "word",
+  "start": 33.442,
+  "end": 33.648
+ },
+ {
+  "text": "Revolucionaria.",
+  "type": "word",
+  "start": 33.666,
+  "end": 34.187
+ },
+ {
+  "text": "No",
+  "type": "word",
+  "start": 34.845,
+  "end": 35.007
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 35.021,
+  "end": 35.183
+ },
+ {
+  "text": "Teherán.",
+  "type": "word",
+  "start": 35.197,
+  "end": 35.56
+ }
+]

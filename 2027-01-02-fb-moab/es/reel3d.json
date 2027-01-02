@@ -1,0 +1,288 @@
+{
+ "karaoke": false,
+ "cap_y": 1130,
+ "degradado": false,
+ "subtitulos": [
+  {
+   "texto": "¿Lanzaron la madre de",
+   "claves": [
+    "madre"
+   ]
+  },
+  {
+   "texto": "todas las bombas en",
+   "claves": [
+    "bombas"
+   ]
+  },
+  {
+   "texto": "Irán?",
+   "claves": [
+    "Irán?"
+   ]
+  },
+  {
+   "texto": "Te llega la cadena:",
+   "claves": [
+    "cadena:"
+   ]
+  },
+  {
+   "texto": "Estados Unidos soltó su",
+   "claves": []
+  },
+  {
+   "texto": "bomba no nuclear más",
+   "claves": [
+    "nuclear"
+   ]
+  },
+  {
+   "texto": "grande.",
+   "claves": [
+    "grande."
+   ]
+  },
+  {
+   "texto": "Y asusta:",
+   "claves": [
+    "asusta:"
+   ]
+  },
+  {
+   "texto": "pesa casi diez toneladas,",
+   "claves": [
+    "diez",
+    "toneladas,"
+   ]
+  },
+  {
+   "texto": "y solo se había",
+   "claves": []
+  },
+  {
+   "texto": "usado una vez,",
+   "claves": []
+  },
+  {
+   "texto": "en Afganistán,",
+   "claves": [
+    "Afganistán,"
+   ]
+  },
+  {
+   "texto": "en dos mil diecisiete.",
+   "claves": [
+    "diecisiete."
+   ]
+  },
+  {
+   "texto": "Pero no es nuclear,",
+   "claves": [
+    "nuclear,"
+   ]
+  },
+  {
+   "texto": "ni rompe búnkeres:",
+   "claves": [
+    "búnkeres:"
+   ]
+  },
+  {
+   "texto": "explota antes de tocar",
+   "claves": []
+  },
+  {
+   "texto": "el suelo.",
+   "claves": [
+    "suelo."
+   ]
+  },
+  {
+   "texto": "Y nadie ha dicho",
+   "claves": []
+  },
+  {
+   "texto": "cuánto daño hizo,",
+   "claves": [
+    "daño"
+   ]
+  },
+  {
+   "texto": "ni si hubo muertos.",
+   "claves": [
+    "muertos."
+   ]
+  },
+  {
+   "texto": "Así que,",
+   "claves": []
+  },
+  {
+   "texto": "¿pasó de verdad o",
+   "claves": [
+    "verdad"
+   ]
+  },
+  {
+   "texto": "es otra cadena más?",
+   "claves": [
+    "cadena",
+    "más?"
+   ]
+  },
+  {
+   "texto": "Es verdad:",
+   "claves": [
+    "verdad:"
+   ]
+  },
+  {
+   "texto": "el Comando Central de",
+   "claves": [
+    "Comando",
+    "Central"
+   ]
+  },
+  {
+   "texto": "Estados Unidos lo confirmó.",
+   "claves": [
+    "confirmó."
+   ]
+  },
+  {
+   "texto": "Cayó en una isla",
+   "claves": [
+    "isla"
+   ]
+  },
+  {
+   "texto": "que usa la Guardia",
+   "claves": [
+    "Guardia"
+   ]
+  },
+  {
+   "texto": "Revolucionaria.",
+   "claves": [
+    "Revolucionaria."
+   ]
+  },
+  {
+   "texto": "No en Teherán.",
+   "claves": [
+    "Teherán."
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "¿LA MADRE DE TODAS LAS BOMBAS?",
+   "tipo": "titulo",
+   "palabra": null,
+   "hasta": 8.33,
+   "y": 105
+  },
+  {
+   "texto": "GBU-43",
+   "tipo": "pill",
+   "palabra": "bomba",
+   "y": 380,
+   "despues": 4.0
+  },
+  {
+   "texto": "9.8 T",
+   "tipo": "toy",
+   "palabra": "toneladas",
+   "y": 345,
+   "hasta": 12.97
+  },
+  {
+   "texto": "2017",
+   "tipo": "toy",
+   "palabra": "diecisiete",
+   "y": 345
+  },
+  {
+   "texto": "NO NUCLEAR",
+   "tipo": "red",
+   "palabra": "nuclear",
+   "y": 380,
+   "despues": 15.0
+  },
+  {
+   "texto": "¿DAÑOS?",
+   "tipo": "toy",
+   "palabra": "daño",
+   "y": 345
+  },
+  {
+   "texto": "VERDADERO",
+   "tipo": "red",
+   "palabra": "verdad",
+   "y": 380,
+   "despues": 28.0
+  },
+  {
+   "texto": "CENTCOM",
+   "tipo": "pill",
+   "palabra": "Comando",
+   "y": 580
+  },
+  {
+   "texto": "NO EN TEHERÁN",
+   "tipo": "pill",
+   "palabra": "Teherán",
+   "y": 380
+  }
+ ],
+ "escenas": [
+  {
+   "img": "a"
+  },
+  {
+   "img": "b",
+   "palabra": "Te",
+   "despues": 3.4
+  },
+  {
+   "img": "c",
+   "palabra": "Y",
+   "despues": 8.32
+  },
+  {
+   "img": "d",
+   "palabra": "Pero",
+   "despues": 15.5
+  },
+  {
+   "img": "e",
+   "palabra": "Y",
+   "despues": 20.75
+  },
+  {
+   "img": "f",
+   "palabra": "Así",
+   "despues": 24.4
+  },
+  {
+   "img": "g",
+   "palabra": "Es",
+   "despues": 28.36
+  },
+  {
+   "img": "h",
+   "palabra": "Cayó",
+   "despues": 32.21
+  }
+ ],
+ "portada": {
+  "etiqueta": "TE LLEGÓ ESTA CADENA",
+  "lineas": [
+   "¿LA MADRE",
+   "DE TODAS LAS",
+   "BOMBAS?"
+  ],
+  "resaltada": 2
+ }
+}

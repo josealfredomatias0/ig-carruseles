@@ -1,0 +1,52 @@
+{
+ "pregunta": "¿Estados Unidos lanzó la madre de todas las bombas en Irán?",
+ "palabras_por_segundo": 2.9,
+ "spoilers": [
+  "comando central",
+  "lo confirmó",
+  "es verdad",
+  "isla"
+ ],
+ "bloques": [
+  {
+   "rol": "gancho",
+   "voz": "¿Lanzaron la madre de todas las bombas en Irán?",
+   "pantalla": "Título rojo con la pregunta; silueta de bomba gigante sobre un mapa"
+  },
+  {
+   "rol": "desarrollo",
+   "voz": "Te llega la cadena: Estados Unidos soltó su bomba no nuclear más grande.",
+   "pantalla": "Celular con la cadena"
+  },
+  {
+   "rol": "giro",
+   "voz": "Y asusta: pesa casi diez toneladas, y solo se había usado una vez, en Afganistán, en dos mil diecisiete.",
+   "pantalla": "Báscula con la bomba; 9.8 TONELADAS y 2017"
+  },
+  {
+   "rol": "giro",
+   "voz": "Pero no es nuclear, ni rompe búnkeres: explota antes de tocar el suelo.",
+   "pantalla": "Onda expansiva sobre la superficie; NO ES NUCLEAR"
+  },
+  {
+   "rol": "giro",
+   "voz": "Y nadie ha dicho cuánto daño hizo, ni si hubo muertos.",
+   "pantalla": "Humo lejano, sin personas; ¿DAÑOS?"
+  },
+  {
+   "rol": "giro",
+   "voz": "Así que, ¿pasó de verdad o es otra cadena más?",
+   "pantalla": "Signo de interrogación"
+  },
+  {
+   "rol": "respuesta",
+   "voz": "Es verdad: el Comando Central de Estados Unidos lo confirmó.",
+   "pantalla": "VERDADERO en cápsula roja; 1 ENE. 2027"
+  },
+  {
+   "rol": "cierre",
+   "voz": "Cayó en una isla que usa la Guardia Revolucionaria. No en Teherán.",
+   "pantalla": "Isla en el golfo Pérsico; Teherán tachado en el mapa"
+  }
+ ]
+}

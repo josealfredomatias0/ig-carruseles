@@ -1,0 +1,284 @@
+{
+ "karaoke": false,
+ "cap_y": 1130,
+ "degradado": false,
+ "subtitulos": [
+  {
+   "texto": "Did they just drop",
+   "claves": []
+  },
+  {
+   "texto": "the mother of all",
+   "claves": [
+    "mother"
+   ]
+  },
+  {
+   "texto": "bombs on Iran?",
+   "claves": [
+    "bombs",
+    "Iran?"
+   ]
+  },
+  {
+   "texto": "The message says:",
+   "claves": [
+    "says:"
+   ]
+  },
+  {
+   "texto": "the United States dropped",
+   "claves": []
+  },
+  {
+   "texto": "its biggest non-nuclear bomb.",
+   "claves": [
+    "biggest",
+    "non-nuclear"
+   ]
+  },
+  {
+   "texto": "And it's scary:",
+   "claves": [
+    "scary:"
+   ]
+  },
+  {
+   "texto": "it weighs almost ten",
+   "claves": [
+    "ten"
+   ]
+  },
+  {
+   "texto": "tons, and it had",
+   "claves": [
+    "tons,"
+   ]
+  },
+  {
+   "texto": "only been used once,",
+   "claves": []
+  },
+  {
+   "texto": "in Afghanistan,",
+   "claves": [
+    "Afghanistan,"
+   ]
+  },
+  {
+   "texto": "in twenty seventeen.",
+   "claves": [
+    "seventeen."
+   ]
+  },
+  {
+   "texto": "But it's not nuclear,",
+   "claves": [
+    "nuclear,"
+   ]
+  },
+  {
+   "texto": "and it doesn't break",
+   "claves": []
+  },
+  {
+   "texto": "bunkers: it explodes before",
+   "claves": [
+    "bunkers:"
+   ]
+  },
+  {
+   "texto": "it hits the ground.",
+   "claves": [
+    "ground."
+   ]
+  },
+  {
+   "texto": "And no one has",
+   "claves": []
+  },
+  {
+   "texto": "said how much damage",
+   "claves": [
+    "damage"
+   ]
+  },
+  {
+   "texto": "it did,",
+   "claves": []
+  },
+  {
+   "texto": "or if anyone died.",
+   "claves": [
+    "died."
+   ]
+  },
+  {
+   "texto": "So, did it really",
+   "claves": [
+    "really"
+   ]
+  },
+  {
+   "texto": "happen, or is it",
+   "claves": []
+  },
+  {
+   "texto": "just another chain message?",
+   "claves": [
+    "chain"
+   ]
+  },
+  {
+   "texto": "It's true:",
+   "claves": [
+    "true:"
+   ]
+  },
+  {
+   "texto": "U.S.",
+   "claves": []
+  },
+  {
+   "texto": "Central Command confirmed it.",
+   "claves": [
+    "Central",
+    "Command",
+    "confirmed"
+   ]
+  },
+  {
+   "texto": "It hit an island",
+   "claves": [
+    "island"
+   ]
+  },
+  {
+   "texto": "used by the Revolutionary",
+   "claves": [
+    "Revolutionary"
+   ]
+  },
+  {
+   "texto": "Guard.",
+   "claves": [
+    "Guard."
+   ]
+  },
+  {
+   "texto": "Not Tehran.",
+   "claves": [
+    "Tehran."
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "texto": "THE MOTHER OF ALL BOMBS?",
+   "tipo": "titulo",
+   "palabra": null,
+   "hasta": 8.49,
+   "y": 105
+  },
+  {
+   "texto": "GBU-43",
+   "tipo": "pill",
+   "palabra": "bomb",
+   "y": 380,
+   "despues": 4.0
+  },
+  {
+   "texto": "9.8 TONS",
+   "tipo": "toy",
+   "palabra": "tons",
+   "y": 345,
+   "hasta": 13.03
+  },
+  {
+   "texto": "2017",
+   "tipo": "toy",
+   "palabra": "seventeen",
+   "y": 345
+  },
+  {
+   "texto": "NOT NUCLEAR",
+   "tipo": "red",
+   "palabra": "nuclear",
+   "y": 380,
+   "despues": 15.0
+  },
+  {
+   "texto": "DAMAGE?",
+   "tipo": "toy",
+   "palabra": "damage",
+   "y": 345
+  },
+  {
+   "texto": "TRUE",
+   "tipo": "red",
+   "palabra": "true",
+   "y": 380
+  },
+  {
+   "texto": "CENTCOM",
+   "tipo": "pill",
+   "palabra": "Central",
+   "y": 580
+  },
+  {
+   "texto": "NOT TEHRAN",
+   "tipo": "pill",
+   "palabra": "Tehran",
+   "y": 380
+  }
+ ],
+ "escenas": [
+  {
+   "img": "a"
+  },
+  {
+   "img": "b",
+   "palabra": "The",
+   "despues": 3.48
+  },
+  {
+   "img": "c",
+   "palabra": "And",
+   "despues": 8.48
+  },
+  {
+   "img": "d",
+   "palabra": "But",
+   "despues": 15.66
+  },
+  {
+   "img": "e",
+   "palabra": "And",
+   "despues": 21.96
+  },
+  {
+   "img": "f",
+   "palabra": "So",
+   "despues": 26.32
+  },
+  {
+   "img": "g",
+   "palabra": "It's",
+   "despues": 30.39
+  },
+  {
+   "img": "h",
+   "palabra": "It",
+   "despues": 33.84
+  }
+ ],
+ "portada": {
+  "etiqueta": "YOU GOT THIS MESSAGE",
+  "lineas": [
+   "THE MOTHER",
+   "OF ALL",
+   "BOMBS?"
+  ],
+  "resaltada": 2
+ }
+}

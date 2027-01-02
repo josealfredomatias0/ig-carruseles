@@ -262,12 +262,15 @@ B.mapa = (o) => {
   const duda = !!o.duda; const { s, cam } = darkScene('#070b1c', '#1a2246');
   s.add(table('#15182a'));
   const m = iranMap(); m.position.set(0, 0.05, 0); s.add(m);
-  const [mx, mz] = geo(59.6, 36.3); const pn = pin(duda ? '#ffb020' : '#ff2d3a'); pn.position.set(mx, 0.45, -mz); pn.scale.setScalar(0.8); s.add(pn);
+  if (o.mar) { const w = mesh(new THREE.PlaneGeometry(40, 40), mat('#123a66', { roughness: 0.3 })); w.rotation.x = -Math.PI / 2; w.position.y = 0.02; s.add(w); }
+  const [mx, mz] = geo(...(o.pin || [59.6, 36.3])); const pn = pin(duda ? '#ffb020' : '#ff2d3a'); pn.position.set(mx, 0.45, -mz); pn.scale.setScalar(0.8); s.add(pn);
+  if (o.tachar) { const [tx, tz] = geo(51.4, 35.7); const dot = sph(0.25, mat('#9aa0b0')); dot.position.set(tx, 0.55, -tz); s.add(dot);
+    for (const r of [0.785, -0.785]) { const bar = rbox(1.6, 0.16, 0.16, 0.05, glow('#ff2d3a', 1.5)); bar.position.set(tx, 0.75, -tz); bar.rotation.y = r; s.add(bar); } }
   const glowL = new THREE.PointLight(duda ? '#ffb020' : '#ff3040', 14, 7); glowL.position.set(mx, 1.6, -mz); s.add(glowL);
   let q = null; if (duda) { q = qmark('#ffb020'); q.position.set(mx, 3, -mz); q.scale.setScalar(1.2); s.add(q); }
   s.add(stars(50, 40, 10, -25));
   return { s, cam, update(t, p) {
-    dolly(cam, t, p, new THREE.Vector3(0, 17, 9.5), new THREE.Vector3(0.6, 14.5, 8), new THREE.Vector3(0.2, 0, -1.2));
+    dolly(cam, t, p, new THREE.Vector3(0, 19, 11), new THREE.Vector3(0.4, 17, 10), new THREE.Vector3(0.2, 0, -0.8));
     const k = (t * 1.2) % 1; pn.userData.ring.scale.setScalar(1 + k * 2.2); pn.userData.ring.material.opacity = 0.8 * (1 - k);
     glowL.intensity = 10 + Math.sin(t * 6) * 5; if (q) { q.rotation.y = t * 1.2; q.position.y = 3 + Math.sin(t * 2) * 0.15; }
   } };
@@ -369,6 +372,61 @@ B.reenviar = (o) => {
     finger.position.set(0.85 + d * 0.4, 2.85 + d * 1.2, 1.6 + d * 1.5);
     disc.material.emissiveIntensity = 0.8 + (t > 1.1 ? Math.sin(t * 10) * 0.3 : 0);
   } };
+};
+
+// bomba grande genérica (cuerpo, nariz y aletas en rejilla)
+function bigBomb() {
+  const g = new THREE.Group(); const body = mat('#6f7658', { roughness: 0.55, metalness: 0.25 });
+  const c = cyl(0.55, 0.55, 5.2, body, 40); g.add(c);
+  const nose = mesh(new THREE.SphereGeometry(0.55, 32, 20, 0, Math.PI * 2, 0, Math.PI / 2), body); nose.position.y = -2.6; nose.rotation.x = Math.PI; g.add(nose);
+  const tail = cyl(0.55, 0.35, 0.8, body, 40); tail.position.y = 3; g.add(tail);
+  for (let i = 0; i < 4; i++) { const f = rbox(1.6, 1.3, 0.08, 0.03, mat('#5b6248', { metalness: 0.3 })); f.position.y = 3.1; f.rotation.y = i * Math.PI / 2; f.translateX(0.6); g.add(f); }
+  const band = cyl(0.57, 0.57, 0.15, mat('#d9b33a'), 40); band.position.y = -1.8; g.add(band);
+  return g;
+}
+function sea(c = '#0f2a4a') { const m = mesh(new THREE.CylinderGeometry(40, 40, 0.3, 64), mat(c, { roughness: 0.2, metalness: 0.2 })); m.position.y = -0.2; return m; }
+function island() { const g = new THREE.Group(); const b = sph(3.2, mat('#b89a62', { roughness: 0.9 })); b.scale.set(1.4, 0.25, 1); g.add(b); const h = rbox(1.2, 0.8, 0.9, 0.08, '#5a5f6e'); h.position.set(-0.8, 0.9, 0.2); g.add(h); const h2 = rbox(0.8, 0.6, 0.8, 0.08, '#4f5464'); h2.position.set(1, 0.8, -0.4); g.add(h2); const t = cyl(0.06, 0.08, 2.2, '#3a3f55'); t.position.set(0.2, 1.6, 0.6); g.add(t); return g; }
+function smokeColumn(s, x, z, n = 20) { const arr = []; for (let i = 0; i < n; i++) { const p = sph(1, new THREE.MeshStandardMaterial({ color: '#8d8794', emissive: '#3a2a22', emissiveIntensity: 0.6, transparent: true, opacity: 0.7, roughness: 1 })); p.castShadow = false; s.add(p); arr.push({ p, off: i / n }); } return (t) => arr.forEach(({ p: q, off }) => { const k = (off + t * 0.08) % 1; q.position.set(x + Math.sin(off * 20) * 0.5 + k * 2, 0.8 + k * 9, z); q.scale.setScalar(0.6 + k * 2.2); q.material.opacity = 0.7 * (1 - k * 0.8); }); }
+B.bomba = (o) => {
+  const { s, cam } = darkScene('#05070f', '#16203c', { hemi: 0.5, sunI: 0.9 });
+  s.add(sea()); const is = island(); is.position.set(0, 0, -4); s.add(is); s.add(stars(60, 40, 8, -25));
+  const b = bigBomb(); b.rotation.z = 0.08; s.add(b);
+  const red = new THREE.PointLight('#ff3a2a', 18, 20); red.position.set(3, 9, 4); s.add(red);
+  return { s, cam, update(t, p) {
+    dolly(cam, t, p, new THREE.Vector3(0, 5, 20), new THREE.Vector3(0.8, 5, 17), new THREE.Vector3(0, 5, 0));
+    b.position.set(0.2, 7.2 - 2.4 * ease(p), 0); b.rotation.y = t * 0.4; red.intensity = 14 + Math.sin(t * 6) * 6;
+  } };
+};
+B.peso = (o) => {
+  const { s, cam } = darkScene('#080a12', '#1f2438', { hemi: 0.5, sunI: 0.6 });
+  const floor = mesh(new THREE.CylinderGeometry(16, 16, 0.3, 64), mat('#20222c', { roughness: 0.5 })); floor.position.y = -0.15; s.add(floor);
+  const st = rbox(4.6, 0.5, 1.6, 0.1, '#3a3d4a'); st.position.set(-0.6, 0.25, 0); s.add(st);
+  const b = bigBomb(); b.rotation.z = Math.PI / 2; b.scale.setScalar(0.62); b.position.set(-0.6, 1.0, 0); s.add(b);
+  const truck = new THREE.Group(); const cab = rbox(1.1, 1, 1, 0.12, '#d9d4c7'); cab.position.set(0.9, 0.75, 0); truck.add(cab); const box = rbox(1.7, 1.2, 1.05, 0.08, '#c9c2b0'); box.position.set(-0.55, 0.85, 0); truck.add(box);
+  [[-0.9, 0.5], [0.9, 0.5], [-0.9, -0.5], [0.9, -0.5]].forEach(([x, z]) => { const w = cyl(0.25, 0.25, 0.2, '#15151a'); w.rotation.x = Math.PI / 2; w.position.set(x, 0.25, z); truck.add(w); });
+  truck.position.set(2.6, 0, 1.4); truck.scale.setScalar(0.75); s.add(truck);
+  const spot = new THREE.SpotLight('#fff1d0', 180, 30, 0.45, 0.5, 1.2); spot.position.set(0, 14, 4); spot.target = b; spot.castShadow = true; s.add(spot);
+  return { s, cam, update(t, p) { dolly(cam, t, p, new THREE.Vector3(-0.5, 4.5, 19), new THREE.Vector3(0.6, 4, 16.5), new THREE.Vector3(0.3, 2.6, 0)); } };
+};
+B.onda = (o) => {
+  const { s, cam } = darkScene('#070912', '#1a1f38', { hemi: 0.5, sunI: 0.6 });
+  s.add(ground('#3a3426'));
+  for (let i = 0; i < 10; i++) { const h = 0.6 + (i % 3) * 0.4; const b = rbox(1, h, 1, 0.06, '#50546a'); b.position.set(-6 + i * 1.4, h / 2, -3 - (i % 2) * 2); s.add(b); }
+  const fire = sph(1, new THREE.MeshBasicMaterial({ color: '#ff8a2a', transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false })); fire.position.set(0, 3.5, -3); s.add(fire);
+  const ring = mesh(new THREE.TorusGeometry(1, 0.12, 12, 60), new THREE.MeshBasicMaterial({ color: '#ffe2a0', transparent: true, opacity: 0.8 }), false); ring.rotation.x = Math.PI / 2; ring.position.set(0, 0.3, -3); s.add(ring);
+  const L = new THREE.PointLight('#ff9a40', 0, 40); L.position.set(0, 4, -2); s.add(L);
+  return { s, cam, update(t, p) {
+    dolly(cam, t, p, new THREE.Vector3(0, 5, 17), new THREE.Vector3(0, 4.6, 14), new THREE.Vector3(0, 3, -3));
+    const k = (t % 2.2) / 2.2; const e = 1 - Math.pow(1 - k, 3);
+    fire.scale.setScalar(0.3 + e * 2.2); fire.material.opacity = 0.9 * (1 - k); ring.scale.setScalar(0.5 + e * 9); ring.material.opacity = 0.8 * (1 - k); L.intensity = 80 * (1 - k);
+  } };
+};
+B.isla = (o) => {
+  const { s, cam } = darkScene('#070b1c', '#22264a', { hemi: 0.5, sunI: 0.5, fog: '#121632' });
+  s.add(sea('#0c2240')); const is = island(); is.position.set(0, 0, -2); is.scale.setScalar(1.4); s.add(is);
+  const upd = smokeColumn(s, 0.5, -3); const fire = new THREE.PointLight('#ff7a2a', 50, 18); fire.position.set(0.5, 1.5, -2.5); s.add(fire);
+  s.add(stars(50, 40, 9, -25));
+  return { s, cam, update(t, p) { dolly(cam, t, p, new THREE.Vector3(-2, 5.5, 16), new THREE.Vector3(0.5, 5, 13), new THREE.Vector3(0.5, 4.5, -3)); upd(t); fire.intensity = 40 + Math.sin(t * 11) * 12; } };
 };
 
 let ESC = [];

@@ -1,0 +1,614 @@
+[
+ {
+  "text": "Did",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.194
+ },
+ {
+  "text": "they",
+  "type": "word",
+  "start": 0.211,
+  "end": 0.405
+ },
+ {
+  "text": "just",
+  "type": "word",
+  "start": 0.422,
+  "end": 0.616
+ },
+ {
+  "text": "drop",
+  "type": "word",
+  "start": 0.633,
+  "end": 0.828
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 0.844,
+  "end": 1.039
+ },
+ {
+  "text": "mother",
+  "type": "word",
+  "start": 1.056,
+  "end": 1.371
+ },
+ {
+  "text": "of",
+  "type": "word",
+  "start": 1.399,
+  "end": 1.593
+ },
+ {
+  "text": "all",
+  "type": "word",
+  "start": 1.61,
+  "end": 1.804
+ },
+ {
+  "text": "bombs",
+  "type": "word",
+  "start": 1.821,
+  "end": 2.015
+ },
+ {
+  "text": "on",
+  "type": "word",
+  "start": 2.032,
+  "end": 2.226
+ },
+ {
+  "text": "Iran?",
+  "type": "word",
+  "start": 2.243,
+  "end": 2.559
+ },
+ {
+  "text": "The",
+  "type": "word",
+  "start": 3.492,
+  "end": 3.687
+ },
+ {
+  "text": "message",
+  "type": "word",
+  "start": 3.704,
+  "end": 4.144
+ },
+ {
+  "text": "says:",
+  "type": "word",
+  "start": 4.182,
+  "end": 4.377
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 4.788,
+  "end": 5.015
+ },
+ {
+  "text": "United",
+  "type": "word",
+  "start": 5.034,
+  "end": 5.544
+ },
+ {
+  "text": "States",
+  "type": "word",
+  "start": 5.588,
+  "end": 5.956
+ },
+ {
+  "text": "dropped",
+  "type": "word",
+  "start": 5.988,
+  "end": 6.356
+ },
+ {
+  "text": "its",
+  "type": "word",
+  "start": 6.388,
+  "end": 6.615
+ },
+ {
+  "text": "biggest",
+  "type": "word",
+  "start": 6.635,
+  "end": 7.003
+ },
+ {
+  "text": "non-nuclear",
+  "type": "word",
+  "start": 7.035,
+  "end": 7.544
+ },
+ {
+  "text": "bomb.",
+  "type": "word",
+  "start": 7.588,
+  "end": 7.815
+ },
+ {
+  "text": "And",
+  "type": "word",
+  "start": 8.495,
+  "end": 8.669
+ },
+ {
+  "text": "it's",
+  "type": "word",
+  "start": 8.684,
+  "end": 8.858
+ },
+ {
+  "text": "scary:",
+  "type": "word",
+  "start": 8.874,
+  "end": 9.157
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 9.598,
+  "end": 9.794
+ },
+ {
+  "text": "weighs",
+  "type": "word",
+  "start": 9.811,
+  "end": 10.007
+ },
+ {
+  "text": "almost",
+  "type": "word",
+  "start": 10.024,
+  "end": 10.342
+ },
+ {
+  "text": "ten",
+  "type": "word",
+  "start": 10.37,
+  "end": 10.566
+ },
+ {
+  "text": "tons,",
+  "type": "word",
+  "start": 10.583,
+  "end": 10.84
+ },
+ {
+  "text": "and",
+  "type": "word",
+  "start": 10.862,
+  "end": 11.058
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 11.075,
+  "end": 11.271
+ },
+ {
+  "text": "had",
+  "type": "word",
+  "start": 11.288,
+  "end": 11.484
+ },
+ {
+  "text": "only",
+  "type": "word",
+  "start": 11.501,
+  "end": 11.819
+ },
+ {
+  "text": "been",
+  "type": "word",
+  "start": 11.847,
+  "end": 12.042
+ },
+ {
+  "text": "used",
+  "type": "word",
+  "start": 12.059,
+  "end": 12.378
+ },
+ {
+  "text": "once,",
+  "type": "word",
+  "start": 12.405,
+  "end": 12.785
+ },
+ {
+  "text": "in",
+  "type": "word",
+  "start": 12.818,
+  "end": 13.013
+ },
+ {
+  "text": "Afghanistan,",
+  "type": "word",
+  "start": 13.031,
+  "end": 13.655
+ },
+ {
+  "text": "in",
+  "type": "word",
+  "start": 13.709,
+  "end": 13.905
+ },
+ {
+  "text": "twenty",
+  "type": "word",
+  "start": 13.922,
+  "end": 14.24
+ },
+ {
+  "text": "seventeen.",
+  "type": "word",
+  "start": 14.268,
+  "end": 14.708
+ },
+ {
+  "text": "But",
+  "type": "word",
+  "start": 15.673,
+  "end": 15.917
+ },
+ {
+  "text": "it's",
+  "type": "word",
+  "start": 15.938,
+  "end": 16.182
+ },
+ {
+  "text": "not",
+  "type": "word",
+  "start": 16.203,
+  "end": 16.448
+ },
+ {
+  "text": "nuclear,",
+  "type": "word",
+  "start": 16.469,
+  "end": 16.942
+ },
+ {
+  "text": "and",
+  "type": "word",
+  "start": 16.983,
+  "end": 17.227
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 17.248,
+  "end": 17.493
+ },
+ {
+  "text": "doesn't",
+  "type": "word",
+  "start": 17.514,
+  "end": 17.758
+ },
+ {
+  "text": "break",
+  "type": "word",
+  "start": 17.779,
+  "end": 18.023
+ },
+ {
+  "text": "bunkers:",
+  "type": "word",
+  "start": 18.045,
+  "end": 18.441
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 19.115,
+  "end": 19.286
+ },
+ {
+  "text": "explodes",
+  "type": "word",
+  "start": 19.301,
+  "end": 19.685
+ },
+ {
+  "text": "before",
+  "type": "word",
+  "start": 19.719,
+  "end": 20.103
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 20.137,
+  "end": 20.308
+ },
+ {
+  "text": "hits",
+  "type": "word",
+  "start": 20.323,
+  "end": 20.494
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 20.509,
+  "end": 20.679
+ },
+ {
+  "text": "ground.",
+  "type": "word",
+  "start": 20.694,
+  "end": 20.865
+ },
+ {
+  "text": "And",
+  "type": "word",
+  "start": 21.975,
+  "end": 22.112
+ },
+ {
+  "text": "no",
+  "type": "word",
+  "start": 22.124,
+  "end": 22.262
+ },
+ {
+  "text": "one",
+  "type": "word",
+  "start": 22.274,
+  "end": 22.497
+ },
+ {
+  "text": "has",
+  "type": "word",
+  "start": 22.516,
+  "end": 22.654
+ },
+ {
+  "text": "said",
+  "type": "word",
+  "start": 22.666,
+  "end": 22.803
+ },
+ {
+  "text": "how",
+  "type": "word",
+  "start": 22.815,
+  "end": 22.953
+ },
+ {
+  "text": "much",
+  "type": "word",
+  "start": 22.965,
+  "end": 23.102
+ },
+ {
+  "text": "damage",
+  "type": "word",
+  "start": 23.114,
+  "end": 23.424
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 23.451,
+  "end": 23.588
+ },
+ {
+  "text": "did,",
+  "type": "word",
+  "start": 23.6,
+  "end": 23.781
+ },
+ {
+  "text": "or",
+  "type": "word",
+  "start": 24.167,
+  "end": 24.352
+ },
+ {
+  "text": "if",
+  "type": "word",
+  "start": 24.368,
+  "end": 24.554
+ },
+ {
+  "text": "anyone",
+  "type": "word",
+  "start": 24.57,
+  "end": 24.987
+ },
+ {
+  "text": "died.",
+  "type": "word",
+  "start": 25.023,
+  "end": 25.208
+ },
+ {
+  "text": "So,",
+  "type": "word",
+  "start": 26.334,
+  "end": 26.567
+ },
+ {
+  "text": "did",
+  "type": "word",
+  "start": 26.588,
+  "end": 26.765
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 26.78,
+  "end": 26.958
+ },
+ {
+  "text": "really",
+  "type": "word",
+  "start": 26.973,
+  "end": 27.261
+ },
+ {
+  "text": "happen,",
+  "type": "word",
+  "start": 27.286,
+  "end": 27.63
+ },
+ {
+  "text": "or",
+  "type": "word",
+  "start": 27.66,
+  "end": 27.837
+ },
+ {
+  "text": "is",
+  "type": "word",
+  "start": 27.853,
+  "end": 28.03
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 28.046,
+  "end": 28.223
+ },
+ {
+  "text": "just",
+  "type": "word",
+  "start": 28.238,
+  "end": 28.416
+ },
+ {
+  "text": "another",
+  "type": "word",
+  "start": 28.431,
+  "end": 28.83
+ },
+ {
+  "text": "chain",
+  "type": "word",
+  "start": 28.865,
+  "end": 29.042
+ },
+ {
+  "text": "message?",
+  "type": "word",
+  "start": 29.058,
+  "end": 29.457
+ },
+ {
+  "text": "It's",
+  "type": "word",
+  "start": 30.4,
+  "end": 30.639
+ },
+ {
+  "text": "true:",
+  "type": "word",
+  "start": 30.66,
+  "end": 30.899
+ },
+ {
+  "text": "U.S.",
+  "type": "word",
+  "start": 31.486,
+  "end": 31.687
+ },
+ {
+  "text": "Central",
+  "type": "word",
+  "start": 31.704,
+  "end": 32.03
+ },
+ {
+  "text": "Command",
+  "type": "word",
+  "start": 32.058,
+  "end": 32.384
+ },
+ {
+  "text": "confirmed",
+  "type": "word",
+  "start": 32.413,
+  "end": 32.864
+ },
+ {
+  "text": "it.",
+  "type": "word",
+  "start": 32.903,
+  "end": 33.103
+ },
+ {
+  "text": "It",
+  "type": "word",
+  "start": 33.846,
+  "end": 34.007
+ },
+ {
+  "text": "hit",
+  "type": "word",
+  "start": 34.021,
+  "end": 34.183
+ },
+ {
+  "text": "an",
+  "type": "word",
+  "start": 34.197,
+  "end": 34.358
+ },
+ {
+  "text": "island",
+  "type": "word",
+  "start": 34.373,
+  "end": 34.635
+ },
+ {
+  "text": "used",
+  "type": "word",
+  "start": 34.658,
+  "end": 34.921
+ },
+ {
+  "text": "by",
+  "type": "word",
+  "start": 34.943,
+  "end": 35.105
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 35.119,
+  "end": 35.281
+ },
+ {
+  "text": "Revolutionary",
+  "type": "word",
+  "start": 35.295,
+  "end": 35.961
+ },
+ {
+  "text": "Guard.",
+  "type": "word",
+  "start": 36.019,
+  "end": 36.181
+ },
+ {
+  "text": "Not",
+  "type": "word",
+  "start": 36.702,
+  "end": 36.969
+ },
+ {
+  "text": "Tehran.",
+  "type": "word",
+  "start": 36.992,
+  "end": 37.426
+ }
+]
